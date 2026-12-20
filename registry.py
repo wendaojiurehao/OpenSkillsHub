@@ -84,6 +84,13 @@ def get(url, save=None):
 
 def sync(s):
     p = cache(s)
+    if s == "obra/superpowers":
+        approved = "522986dabe61efd8bee711a6ffe30df679cf6195"
+        if p.exists():
+            with zipfile.ZipFile(p) as z:
+                if z.comment.decode() == approved:
+                    return
+        return get("https://codeload.github.com/" + s + "/zip/" + approved, p)
     if p.exists():
         with zipfile.ZipFile(p) as z:
             old = z.comment.decode()
@@ -153,6 +160,9 @@ def collect(s, old, errors):
         if not re.fullmatch("[a-f0-9]{40}", rev):
             raise ValueError("missing SHA")
         names = z.namelist()
+        paths = set(names)
+        import pipeline
+
         for f in names:
             if not f.endswith("/SKILL.md"):
                 continue
@@ -251,6 +261,21 @@ def collect(s, old, errors):
                         + urllib.parse.quote(path),
                         "commit_sha": rev,
                         "license": license,
+                        "license_evidence": pipeline.license_evidence(z, f, paths),
+                        "dependency_files": sorted(
+                            k
+                            for k in files
+                            if k.rsplit("/", 1)[-1]
+                            in (
+                                "requirements.txt",
+                                "pyproject.toml",
+                                "package.json",
+                                "Cargo.toml",
+                                "go.mod",
+                                "environment.yml",
+                            )
+                        ),
+                        "file_count": len(files),
                         "local_path": archive,
                         "content_hash": sha(files["SKILL.md"]),
                         "package_hash": h,
@@ -320,6 +345,9 @@ def build(sources):
         seen.setdefault(r["package_hash"], r["id"])
     if len({r["id"] for r in rows}) != len(rows):
         raise ValueError("id collision")
+    import pipeline
+
+    pipeline.translate(rows)
     database(rows)
     dump("catalog/index.json", rows)
     report = {

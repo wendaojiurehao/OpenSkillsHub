@@ -1,28 +1,28 @@
 论文与学术写作: scientific-writing|latex|peer-review|citation|manuscript|paper
 金融与量化研究: finance|financial|stock-market|quantitative-trading|alpha-vantage|fred-economic
-办公自动化: "^doc$|docx|pdf|pptx|xlsx|spreadsheet|slides|presentation"
+办公自动化: invoice-organizer|file-organizer|^doc$|docx|pdf|pptx|xlsx|spreadsheet|slides|presentation
 学术研究: lit(erature)?-review|research|scholar|pubmed|arxiv|scientific|openalex
-数据分析与可视化: data-analysis|plot|statistics|visualization|matplotlib|seaborn|statistical|pandas
+数据分析与可视化: jupyter-notebook|data-analysis|plot|statistics|visualization|matplotlib|seaborn|statistical|pandas
 软件测试与质量保障: test|debug|verification|review|playwright
 前端开发: react|frontend|nextjs|web-design|web-artifact|composition-patterns
-UI 与设计: design|figma|canvas|theme
-图片与多媒体: image|video|audio|speech|sora|gif|art
-DevOps 与云计算: deploy|github|cloudflare|netlify|^gh-|git-|worktree|sentry
+UI 与设计: brand-guidelines|shadcn-ui|stitch|site-md|design|figma|canvas|theme
+图片与多媒体: remotion|transcribe|youtube-downloader|screenshot|image|video|audio|speech|sora|gif|art
+DevOps 与云计算: vercel-|pr-labeling|triage|yeet|deploy|github|cloudflare|netlify|^gh-|git-|worktree|sentry
 网络与信息安全: security|audit
 知识管理: notion|obsidian
 浏览器与桌面自动化: browser|computer-use
-办公协作: slack|linear|internal-comms
-Skills 创建与管理: skill-|skills$|writing-skills|superpowers
-MCP 与工具集成: mcp|api|plugin|-automation$
-AI 与机器学习: pytorch|transformer|machine-learning|openai|scikit|deep-learning|neural
-数据库与数据工程: database|sql|warehouse
+办公协作: meeting-insights|slack|linear|internal-comms
+Skills 创建与管理: template-skill|my-first-skill|skill-|skills$|writing-skills|superpowers
+MCP 与工具集成: automation$|^connect$|langsmith-fetch|mcp|api|plugin|-automation$
+AI 与机器学习: enhance-prompt|pytorch|transformer|machine-learning|openai|scikit|deep-learning|neural
+数据库与数据工程: supabase|database|sql|warehouse
 Agent 与多智能体: agent|parallel|subagent|plan
 搜索与信息收集: search|lookup
-写作与内容创作: writing|content|copywriting
+写作与内容创作: doc-coauthoring|twitter-algorithm|tailored-resume|writing|content|copywriting
 后端开发: aspnet|backend|fastapi
-编程与软件开发: code|development|programming|branch|brainstorming|app|rust|python
-教育与学习: learn|education|tutorial
-商业与产品管理: product|market-research
-个人效率与生活: calendar|todo
+编程与软件开发: changelog-generator|cli-creator|developer-growth|code|development|programming|branch|brainstorming|app|rust|python
+教育与学习: academy-guide|discernment-nudge|learn|education|tutorial
+商业与产品管理: competitive-ads|domain-name|product|market-research
+个人效率与生活: define-goal|raffle-winner|hatch-pet|calendar|todo
 数学与自然科学: chemistry|physics|math|biology|bioinformatics|genom|protein|molecular
 其他与待分类: "(?!)"

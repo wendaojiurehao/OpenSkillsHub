@@ -17,6 +17,8 @@ def search(rows, q):
             + " "
             + (r.get("description_zh") or "")
             + " "
+            + (r.get("translation_zh") or "")
+            + " "
             + r["description"]
             + " "
             + " ".join(r["categories"])
@@ -30,9 +32,18 @@ def search(rows, q):
     )
 
 
-def serve(port):
+def serve(port, dest=None):
+    from management import Manager, endpoint
+
+    manager = Manager(dest)
+
     class Web(BaseHTTPRequestHandler):
+        def do_POST(self):
+            return endpoint(self, manager)
+
         def do_GET(self):
+            if self.path == "/api/manage":
+                return endpoint(self, manager)
             path = urlsplit(self.path).path
             if path not in ["/", "/api/skills"]:
                 return self.send_error(404)
@@ -60,6 +71,10 @@ def rpc(m):
     if mid is None:
         return
     tools = {
+        "get_install_instructions": "安装预览命令",
+        "list_installed_skills": "本机托管记录",
+        "check_skill_updates": "比较索引版本",
+        "plan_workflow": "按需求推荐步骤",
         "search_skills": "按名称或分类搜索",
         "get_skill_details": "按 ID 获取记录",
         "list_categories": "分类列表",
@@ -72,7 +87,7 @@ def rpc(m):
         v = {
             "protocolVersion": "2025-03-26",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "skillhub", "version": "0.1.0"},
+            "serverInfo": {"name": "skillhub", "version": "0.2.0"},
         }
     elif method == "ping":
         v = {}
@@ -95,7 +110,31 @@ def rpc(m):
         name = p["name"]
         q = p.get("arguments", {}).get("query", "")
         rows = read("catalog/index.json", [])
-        if name == "list_categories":
+        if name == "plan_workflow":
+            from retrieval import workflow
+
+            out = workflow(rows, q)
+        elif name in ["list_installed_skills", "check_skill_updates"]:
+            from lifecycle import installed
+
+            revisions = {r["id"]: r["commit_sha"] for r in rows}
+            out = [
+                {
+                    "id": x["id"],
+                    "revision": x.get("revision"),
+                    "catalog": revisions.get(x["id"]),
+                }
+                for x in installed()
+                if name == "list_installed_skills"
+                or x.get("revision") != revisions.get(x["id"])
+            ]
+        elif name == "get_install_instructions":
+            out = [
+                "skillhub install " + r["id"] + " --agent codex --dry-run"
+                for r in rows
+                if r["id"] == q and r["local_path"] and not r["findings"]
+            ]
+        elif name == "list_categories":
             out = sorted({k for r in rows for k in r["categories"]})
         elif name in ["search_skills", "recommend_skills"]:
             out = search(

@@ -3,12 +3,14 @@ import json
 import os
 import re
 import sys
-import urllib.parse
 from pathlib import Path as P
 
 from jsonschema import Draft202012Validator
 
+import lifecycle
+import pipeline
 import registry as reg
+import retrieval
 from services import mcp, search, serve
 
 
@@ -53,48 +55,8 @@ def package(r):
     return files
 
 
-def manage(r, dest, cmd, preview):
-    files = package(r)
-    if not re.fullmatch("[a-z0-9-]+", r["name"]):
-        raise ValueError("unsafe name")
-    root = P(dest).absolute()
-    if root.resolve() != root:
-        raise ValueError("unsafe path")
-    target = root / r["name"]
-    plan = {
-        "target": str(target),
-        "files": list(files),
-        "status": r["security_status"],
-        "source": r["source_url"],
-        "preview": preview,
-    }
-    if preview:
-        return plan
-    record = P("data/installed") / (reg.sha(str(target).encode()) + ".json")
-    if cmd == "install":
-        target.mkdir(parents=True, exist_ok=False)
-        for f, b in files.items():
-            with (target / f).open("xb") as out:
-                out.write(b)
-        reg.dump(
-            record,
-            {"id": r["id"], "hash": reg.fingerprint(files), "target": str(target)},
-        )
-    else:
-        meta = reg.read(record, {})
-        if (
-            meta.get("id") != r["id"]
-            or target.resolve() != target
-            or any(x.is_symlink() or not x.is_file() for x in target.iterdir())
-            or reg.fingerprint({x.name: x.read_bytes() for x in target.iterdir()})
-            != meta.get("hash")
-        ):
-            raise ValueError("非托管目录或文件已修改")
-        for x in target.iterdir():
-            x.unlink()
-        target.rmdir()
-        record.unlink()
-    return plan
+def manage(r, dest, cmd, preview, pin=None):
+    return lifecycle.change(r, dest, cmd, preview, package, pin)
 
 
 def pages(rows):
@@ -107,7 +69,9 @@ def pages(rows):
 
     def render(r):
         name = re.sub(r"[^\w .-]", " ", r["name"])
-        summary = re.sub(r"[^\w .-]", " ", r.get("description_zh") or "")
+        summary = re.sub(r"[^\w .-]", " ", r.get("description_zh") or "")[:100].strip()
+        if summary and r.get("translation_zh") == r.get("description_zh"):
+            summary = "机译 · " + summary
         return f"- [{name}]({r['source_url']}) {summary} · {r['repository']} · {r['security_status']} · {r['id']}"
 
     links = []
@@ -141,6 +105,16 @@ def pages(rows):
         "# MIT · Jesse Vincent · 各归档目录内保留 LICENSE\n\n"
         + "\n".join(render(x) for x in rows if x["local_path"]),
     )
+    write(
+        "rankings/newest.md",
+        "# 最近收录 · 仅按首次发现时间排列\n\n"
+        + "\n".join(
+            map(
+                render,
+                sorted(unique, key=lambda x: x["first_seen_at"], reverse=True)[:40],
+            )
+        ),
+    )
     for file in ["README.md", "README_EN.md"]:
         src = P(file).read_text(encoding="utf8").split("<!-- generated -->")[0]
         write(
@@ -158,6 +132,18 @@ def main():
         "cmd",
         choices=[
             "init",
+            "report",
+            "observe",
+            "update",
+            "rollback",
+            "workflow",
+            "semantic",
+            "translate",
+            "import",
+            "classify",
+            "score",
+            "deduplicate",
+            "check",
             "build",
             "sync",
             "add",
@@ -189,6 +175,16 @@ def main():
     a.add_argument("--dry-run", action="store_true")
     a.add_argument("--json", action="store_true")
     a.add_argument("--resume", action="store_true")
+    a.add_argument("--agent", choices=lifecycle.AGENTS)
+    a.add_argument("--scope", choices=["project", "user"], default="project")
+    a.add_argument("--pin")
+    a.add_argument(
+        "--mode", choices=["repositories", "code", "events"], default="repositories"
+    )
+    a.add_argument("--model", default="lsa")
+    a.add_argument("--format", choices=["json", "jsonl", "csv"], default="json")
+    a.add_argument("--period", choices=["daily", "weekly", "monthly"], default="daily")
+    a.add_argument("--incremental", "--all", action="store_true")
     o = a.parse_args()
     c = o.cmd
     q = " ".join(o.args)
@@ -197,23 +193,42 @@ def main():
     if c == "mcp":
         return mcp()
     if c in ["serve", "dashboard"]:
-        return serve(o.port)
-    if c == "discover":
-        query = q or "topic:agent-skills"
-        state = reg.read("data/search.json", {}) if o.resume else {}
-        page = state.get(query, 1)
-        found = reg.get(
-            "https://api.github.com/search/repositories?"
-            + urllib.parse.urlencode({"q": query, "page": page, "per_page": 100})
-        )
-        result = [
-            x["full_name"] for x in found["items"] if x["full_name"] not in sources
-        ]
-        reg.dump(f"data/candidates/{reg.sha(query.encode())[:10]}-{page}.json", result)
-        state[query] = page + 1
-        reg.dump("data/search.json", state)
-        result = result[: o.limit]
-    elif c in ["build", "sync", "add"]:
+        return serve(o.port, o.dest)
+    if c == "observe":
+        import insights
+
+        result = insights.observe(rows)
+    elif c == "workflow":
+        result = retrieval.workflow(rows, q)
+    elif c == "semantic":
+        if o.model == "lsa":
+            try:
+                result = retrieval.latent(rows, q)[: o.limit]
+            except ImportError:
+                a.error("本地语义检索需要安装 numpy")
+        else:
+            result = retrieval.vector(rows, q, o.model)[: o.limit]
+    elif c == "report":
+        result = pipeline.report(rows, o.period)
+    elif c == "translate":
+        pipeline.translate(rows)
+        validate(rows)
+        reg.dump("catalog/index.json", rows)
+        pages(rows)
+        result = sum(bool(r.get("translation_zh")) for r in rows)
+    elif c == "import":
+        repos = [reg.repo(v) for v in reg.read(q)]
+        for source in repos:
+            reg.sync(source)
+        sources = sorted(set(sources + repos))
+        reg.dump("data/extra.json", sorted(set(sources) - set(reg.config("sources"))))
+        result = reg.build(sources)
+        rows = reg.read("catalog/index.json")
+        validate(rows)
+        pages(rows)
+    elif c == "discover":
+        result = pipeline.discover(o.mode, q, o.resume, o.limit, sources)
+    elif c in ["build", "classify", "score", "deduplicate", "sync", "add"]:
         failures = []
         if c == "add":
             s = reg.repo(q)
@@ -239,7 +254,7 @@ def main():
     elif c == "init":
         reg.database(rows)
         result = len(rows)
-    elif c == "validate":
+    elif c in ["validate", "check"]:
         result = validate(rows)
     elif c == "stats":
         result = reg.read("reports/latest.json")
@@ -252,17 +267,22 @@ def main():
     elif c == "config":
         result = sources
     elif c == "export":
-        result = rows
+        print(pipeline.export(rows, o.format))
+        return
     elif c == "installed":
         result = [reg.read(p) for p in P("data/installed").glob("*.json")]
-    elif c in ["install", "uninstall", "info", "compare"]:
+    elif c in ["install", "uninstall", "update", "rollback", "info", "compare"]:
         found = [x for x in rows if x["id"] in o.args]
         if len(found) != len(o.args) or not found:
             a.error("请指定有效 ID")
-        if c in ["install", "uninstall"]:
+        if c in ["install", "uninstall", "update", "rollback"]:
+            if o.agent and o.dest:
+                a.error("指定 --agent 或 --dest 之一")
+            if o.agent:
+                o.dest = lifecycle.destination(o.agent, o.scope)
             if not o.dest or len(found) != 1:
                 a.error("需一个 ID 和 --dest")
-            result = manage(found[0], o.dest, c, o.dry_run)
+            result = manage(found[0], o.dest, c, o.dry_run, o.pin)
         else:
             result = found
     else:

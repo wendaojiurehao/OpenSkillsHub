@@ -4,17 +4,32 @@
 header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}strong,a{color:var(--accent)}h1{font-size:clamp(28px,4vw,46px);margin:30px 0 5px;letter-spacing:-1px}small,p{opacity:.78}input,select,button{border:1px solid var(--line);border-radius:7px;padding:11px;font:inherit;background:transparent;color:inherit}option{background:Canvas;color:CanvasText}input{flex:auto}button{cursor:pointer}article{padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650;font-size:18px}p{margin:6px 0}footer{justify-content:center}a{text-decoration:none}button:hover,a:hover{text-decoration:underline}code{font-size:13px}details div{white-space:pre-wrap}</style>
 <header><strong>◈　OpenSkillsHub</strong><button id="theme">切换主题</button></header>
 <h1>探索开源技能</h1><p id="stats">正在读取本地索引…</p>
-<nav><input id="q" placeholder="搜索技能名称、分类或作者" aria-label="搜索"><select id="cat" aria-label="分类"><option value="">所有分类</option></select><select id="risk" aria-label="审核状态"><option value="">全部状态</option><option value="1">待复核</option><option value="0">未审核</option><option value="2">已归档</option></select></nav>
-<p id="count"></p><main id="list"></main><footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+<nav><input id="q" placeholder="搜索技能名称、分类或作者" aria-label="搜索"><select id="cat" aria-label="分类"><option value="">所有分类</option></select><select id="risk" aria-label="审核状态"><option value="">全部状态</option><option value="1">待复核</option><option value="2">未审核</option><option value="3">已归档</option></select></nav>
+<nav><select id="license" aria-label="许可线索"><option value="">全部许可线索</option></select><select id="sort" aria-label="排序"><option value="">默认顺序</option><option value="score">文档评分</option><option value="time">最新收录</option></select><small id="mode">只读</small></nav><p id="count"></p><main id="list"></main><footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
 <script>
 let data=[],i=0;const $=s=>document.getElementById(s),add=(p,t,v)=>{let e=document.createElement(t);e.textContent=v;p.append(e);return e}
 $('theme').onclick=()=>document.documentElement.style.colorScheme=getComputedStyle(document.documentElement).colorScheme==='dark'?'light':'dark'
+let local={installed:[]}
+async function refresh(){local=await (await fetch('/api/manage')).json();$('mode').textContent=local.token?'管理模式 · 已安装 '+local.installed.length:'只读模式';render()}
+async function manage(r,action){
+const send=async confirm=> (await fetch('/api/manage',{method:'POST',headers:{'Content-Type':'application/json','X-Hub-Token':local.token},body:JSON.stringify({id:r.id,action,confirm})})).json()
+const plan=await send()
+if(plan.error)return alert(plan.error)
+const nonce=plan.confirm;delete plan.confirm
+if(!window.confirm('请核对来源、路径与文件。技能未经安全审核。\n'+JSON.stringify(plan,null,2)))return
+const result=await send(nonce)
+if(result.error)alert(result.error)
+await refresh()
+}
 function render(){
-let a=data.filter(r=>(!$('cat').value||r.categories.includes($('cat').value))&&[true,r.findings.length>0,!r.findings.length,r.local_path][+$('risk').value]&&[r.name,r.description_zh,r.description,r.repository,...r.categories].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
+let a=data.filter(r=>(!$('cat').value||r.categories.includes($('cat').value))&&[true,r.findings.length>0,!r.findings.length,r.local_path][+$('risk').value]&&[r.name,r.translation_zh,r.description_zh,r.description,r.repository,...r.categories].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
+if($('license').value)a=a.filter(r=>r.license_evidence?.candidate===$('license').value)
+if($('sort').value==='score')a.sort((a,b)=>b.documentation_score-a.documentation_score)
+if($('sort').value==='time')a.sort((a,b)=>b.first_seen_at.localeCompare(a.first_seen_at))
 $('count').textContent=a.length+' 条结果 · 点击名称查看版本和检查记录';$('list').replaceChildren()
-for(let r of a.slice(i,i+15)){let e=add($('list'),'article',''),d=add(e,'details','');add(d,'summary',r.name);add(d,'div',[r.id,r.commit_sha,r.license,r.local_path,...r.findings].filter(Boolean).join('\n'));if(r.description_zh)add(e,'strong',r.description_zh);add(e,'p',r.description);add(e,'small',r.categories.join(' / ')+'　·　'+(r.findings.length?'待复核':'未审核')+'　·　');let link=add(e,'a',r.repository+' ↗');if(r.source_url.startsWith('https://github.com/'))link.href=r.source_url}
+for(let r of a.slice(i,i+15)){let e=add($('list'),'article',''),d=add(e,'details','');add(d,'summary',r.name);add(d,'div',[r.id,r.commit_sha,"许可线索 "+(r.license_evidence?.candidate||r.license),"文档评分 "+r.documentation_score,...(r.dependency_files||[]),r.local_path,...r.findings].filter(Boolean).join('\n'));if(r.translation_zh)add(d,'p','机器翻译 · '+r.translation_zh);if(local.token&&r.local_path){let meta=local.installed.find(x=>x.id===r.id);for(let [key,label] of (meta?[['update','升级'],['rollback','回滚'],['uninstall','卸载']]:[['install','安装']]))add(d,'button',label+'预览').onclick=()=>manage(r,key)}if(r.description_zh)add(e,'strong',(r.translation_zh===r.description_zh?'机译 · ':'')+r.description_zh.slice(0,130));add(e,'p',r.description);add(e,'small',r.categories.join(' / ')+'　·　'+(r.findings.length?'待复核':'未审核')+'　·　');let link=add(e,'a',r.repository+' ↗');if(r.source_url.startsWith('https://github.com/'))link.href=r.source_url}
 $('prev').disabled=!i;$('next').disabled=i+15>=a.length;$('page').textContent=(i/15+1)+' / '+Math.max(1,Math.ceil(a.length/15))}
-for(let k of ['cat','risk','q'])$(k).oninput=()=>{i=0;render()}
+for(let k of ['cat','risk','q','license','sort'])$(k).oninput=()=>{i=0;render()}
 $('prev').onclick=()=>{i-=15;render()};$('next').onclick=()=>{i+=15;render()}
-fetch('/api/skills').then(r=>r.json()).then(a=>{data=a;for(let c of [...new Set(a.flatMap(r=>r.categories))].sort())add($('cat'),'option',c);$('stats').textContent=a.length+' 条来源记录　 /　'+new Set(a.map(r=>r.repository)).size+' 个来源仓库　 /　'+a.filter(r=>r.local_path).length+' 个本地归档';render()}).catch(()=>$('stats').textContent='无法读取索引，请使用 skillhub serve 启动。')
+fetch('/api/skills').then(r=>r.json()).then(a=>{data=a;refresh();for(let x of new Set(a.map(r=>r.license_evidence?.candidate||'unknown')))add($('license'),'option',x);for(let c of [...new Set(a.flatMap(r=>r.categories))].sort())add($('cat'),'option',c);$('stats').textContent=a.length+' 条来源记录　 /　'+new Set(a.map(r=>r.repository)).size+' 个来源仓库　 /　'+a.filter(r=>r.local_path).length+' 个本地归档';render()}).catch(()=>$('stats').textContent='无法读取索引，请使用 skillhub serve 启动。')
 </script></html>
