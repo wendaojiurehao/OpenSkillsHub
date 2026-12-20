@@ -72,3 +72,14 @@
 ## 首页与分类导航
 
 首页统计与分组取自当前索引。运行 python -c "import skillhub as s; s.pages(s.reg.read('catalog/index.json'))" 可离线刷新。手写内容放在两个 generated 标记之外。新增类别若尚未配置 config/navigation.json，会自动归入其他。此次更新沿用原索引和分类文件路径，无需迁移数据。
+
+## Web 技能管理
+
+在项目根目录运行以下任一命令，再访问 [本机页面](http://127.0.0.1:8765)。
+
+- 浏览目录使用 python skillhub.py serve。按 / 聚焦搜索，按 Esc 关闭弹窗或清除搜索内容。
+- 启用管理使用 python skillhub.py serve --dest ./data/managed。进入「本地管理」，打开已归档技能的详情，核对目标目录、版本和文件清单后确认。预览在 90 秒内有效。存在历史备份才显示回滚操作。
+
+横幅统计不同内容包，列表展示每条来源记录。默认排序优先展示一组常见技能，文档分数只评价文档结构。切换卡片、列表、主题或收藏会保存在当前浏览器的本地存储中，换浏览器或端口后不共享。原有索引和安装记录无需迁移。
+
+界面回归测试可用 python scripts/check_web.py。另安装 Python Playwright，Windows 使用 Edge，其他平台使用 Playwright Chromium。检查在临时目录进行，保留真实安装目录不变。

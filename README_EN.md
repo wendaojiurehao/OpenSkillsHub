@@ -17,6 +17,15 @@
 
 [Quick start](#quick-start) · [Latest additions](rankings/newest.md) · [Repository stats](rankings/repositories.md) · [Usage guide (中文)](docs/usage.md)
 
+<details>
+<summary>Preview the web interface</summary>
+
+![OpenSkillsHub Web UI](docs/assets/web-ui.png)
+
+[Mobile dark theme](docs/assets/web-mobile.png)
+
+</details>
+
 <!-- generated -->
 
 <p align="center"><b>2,094</b>&nbsp;Distinct packages &nbsp; · &nbsp; <b>19</b>&nbsp;Source repositories &nbsp; · &nbsp; <b>27</b>&nbsp;Topics &nbsp; · &nbsp; <b>8</b>&nbsp;Local archives</p>

@@ -106,7 +106,23 @@ def test_http(monkeypatch):
         t.start()
         try:
             url = "http://127.0.0.1:" + str(server.server_port)
-            assert b"OpenSkillsHub" in urllib.request.urlopen(url).read()
+            with urllib.request.urlopen(url) as home:
+                assert b"OpenSkillsHub" in home.read()
+                assert "unsafe-inline" not in home.headers["Content-Security-Policy"]
+            for filename, mime in [
+                ("app.css", "text/css"),
+                ("app.js", "text/javascript"),
+                ("stack.svg", "image/svg+xml"),
+                ("mark.svg", "image/svg+xml"),
+            ]:
+                with urllib.request.urlopen(url + "/" + filename) as asset:
+                    assert asset.headers.get_content_type() == mime
+                    assert asset.read()
+            with pytest.raises(urllib.error.HTTPError) as rejected:
+                urllib.request.urlopen(url + "/services.py")
+            assert rejected.value.code == 404
+            with urllib.request.urlopen(url + "/api/manage") as response:
+                assert not json.load(response)["token"]
             assert (
                 len(json.load(urllib.request.urlopen(url + "/api/skills")))
                 == r.read("reports/latest.json")["records"]

@@ -17,6 +17,15 @@
 
 [快速开始](#快速开始) · [最近收录](rankings/newest.md) · [来源热度](rankings/repositories.md) · [使用手册](docs/usage.md) · [参与贡献](CONTRIBUTING.md)
 
+<details>
+<summary>查看 Web 管理界面</summary>
+
+![OpenSkillsHub Web UI](docs/assets/web-ui.png)
+
+[手机端深色主题](docs/assets/web-mobile.png)
+
+</details>
+
 <!-- generated -->
 
 <p align="center"><b>2,094</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>19</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>27</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>

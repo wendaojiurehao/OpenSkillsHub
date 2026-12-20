@@ -1,0 +1,604 @@
+"use strict";
+const $ = (id) => document.getElementById(id);
+const paths = {
+  compass: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16.5 7.5l-3 6-6 3 3-6z",
+  bookmark: "M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z",
+  box: "m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7 4.8l9 5",
+  moon: "M21 13A9 9 0 1 1 11 3 7 7 0 0 0 21 13Z",
+  sun: "M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4",
+  github:
+    "M9 22v-4c-4 1-4-2-6-2m12 6v-4a3 3 0 0 0-1-2.3c3.3-.4 6.8-1.6 6.8-7A5 5 0 0 0 19.4 5 4.5 4.5 0 0 0 19.2 1.5S18 1 15 3a14 14 0 0 0-6 0C6 1 4.8 1.5 4.8 1.5A4.5 4.5 0 0 0 4.6 5a5 5 0 0 0-1.4 3.7c0 5.4 3.5 6.6 6.8 7A3 3 0 0 0 9 18",
+  search: "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5",
+  x: "M6 6l12 12M6 18 18 6",
+  left: "m15 18-6-6 6-6",
+  right: "m9 18 6-6-6-6",
+  layers: "M2 7l10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5",
+  filter:
+    "M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0",
+  sort: "M3 5h12M3 11h8m-8 6h5M18 6v14m-4-4 4 4 4-4",
+  grid: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
+  list: "M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13",
+  refresh: "M3 4v6h6M3 10a9 9 0 1 1 1 7",
+  code: "m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16",
+  file: "M6 2h8l5 5v15H5V2zm7 0v6h6M9 12h6m-6 4h4",
+  window: "M3 4h18v16H3zM3 9h18M6 6.5h.1m3 0h.1m0 7.5 2 2 4-4",
+  book: "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
+  photo: "M3 3h18v18H3zM3 17l5-5 4 4 5-6 4 5M11 8a2 2 0 1 1-4 0 2 2 0 1 1 4 0",
+  chart: "M3 3v18h18M8 16v-5m5 5V6m5 10v-8",
+  check: "M6 2h8l5 5v15H5V2zm7 0v6h6M8 15l2 2 5-5",
+  terminal: "M4 6l6 6-6 6m9 0h7",
+  spark: "M10 3q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9M19 2v6m-3-3h6",
+};
+function icon(name) {
+  if (!Object.hasOwn(paths, name)) name = "box";
+  const ns = "http://www.w3.org/2000/svg",
+    svg = document.createElementNS(ns, "svg"),
+    p = document.createElementNS(ns, "path");
+  for (const [k, v] of Object.entries({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round",
+    "aria-hidden": "true",
+  }))
+    svg.setAttribute(k, v);
+  p.setAttribute("d", paths[name]);
+  svg.append(p);
+  return svg;
+}
+document
+  .querySelectorAll("[data-icon]")
+  .forEach((el) => el.prepend(icon(el.dataset.icon)));
+function add(parent, tag, cls = "", text = "") {
+  const n = document.createElement(tag);
+  n.className = cls;
+  n.textContent = text;
+  parent.append(n);
+  return n;
+}
+function button(p, label, fn, cls = "") {
+  const b = add(p, "button", cls, label);
+  b.onclick = fn;
+  return b;
+}
+function pref(k, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem("hub." + k)) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+function store(k, v) {
+  try {
+    localStorage.setItem("hub." + k, JSON.stringify(v));
+  } catch {
+    notify("浏览器存储不可用，设置仅在本次生效");
+  }
+}
+let timer;
+function notify(text) {
+  $("toast").textContent = text;
+  $("toast").hidden = false;
+  clearTimeout(timer);
+  timer = setTimeout(() => ($("toast").hidden = true), 2600);
+}
+function theme(dark) {
+  document.documentElement.classList.toggle("dark", dark);
+  $("theme").replaceChildren(icon(dark ? "sun" : "moon"));
+}
+theme(pref("dark", matchMedia("(prefers-color-scheme:dark)").matches));
+$("theme").onclick = () => {
+  const dark = !document.documentElement.classList.contains("dark");
+  theme(dark);
+  store("dark", dark);
+};
+const featured = [
+  [
+    "anthropics/skills",
+    "frontend-design",
+    "violet",
+    "code",
+    "设计前端页面和组件，编写带有自定义布局、配色和排版的界面代码。",
+  ],
+  [
+    "anthropics/skills",
+    "pdf",
+    "red",
+    "file",
+    "提取 PDF 文本和表格，合并、拆分、旋转文档或填写表单。",
+  ],
+  [
+    "openai/skills",
+    "playwright",
+    "green",
+    "window",
+    "在浏览器中自动执行网页操作，验证交互流程并采集页面截图。",
+  ],
+  [
+    "openai/skills",
+    "imagegen",
+    "blue",
+    "photo",
+    "根据文字描述生成图像，或对已有图片进行局部编辑和背景替换。",
+  ],
+  [
+    "K-Dense-AI/claude-scientific-skills",
+    "literature-review",
+    "orange",
+    "book",
+    "从多个学术数据库检索文献，筛选研究、核查引用并整理综述。",
+  ],
+  [
+    "obra/superpowers",
+    "test-driven-development",
+    "cyan",
+    "check",
+    "先编写失败的测试，再实现功能并重构代码，逐步验证预期行为。",
+  ],
+  [
+    "anthropics/skills",
+    "xlsx",
+    "green",
+    "chart",
+    "创建和编辑电子表格，清理数据、设置公式并制作图表。",
+  ],
+  [
+    "openai/skills",
+    "skill-creator",
+    "violet",
+    "spark",
+    "创建或更新 Agent 技能，组织技能说明、参考资料和脚本。",
+  ],
+  [
+    "anthropics/skills",
+    "pptx",
+    "orange",
+    "layers",
+    "创建或更新幻灯片，编辑演示文稿内容和页面布局。",
+  ],
+];
+const fmt = (n) => n.toLocaleString("en-US"),
+  size = 12;
+const filters = ["cat", "risk", "archive", "license", "repo"];
+let data = [],
+  local = { installed: [] },
+  view = "all",
+  page = 0,
+  layout = pref("layout", "grid"),
+  busy = false,
+  ready = false;
+const saved = new Set(pref("saved", []));
+const installed = (r) => local.installed.find((x) => x.id === r.id);
+const license = (r) => r.license_evidence?.candidate || r.license || "unknown";
+const categoryIcons = [
+  [/论文|研究|教育|知识|科学/, "orange", "book"],
+  [/金融|数据/, "green", "chart"],
+  [/办公|写作|内容/, "red", "file"],
+  [/编程|前端|后端|开发/, "violet", "code"],
+  [/自动化|测试/, "green", "window"],
+  [/设计|媒体/, "blue", "photo"],
+  [/人工智能|AI|Agent/, "violet", "spark"],
+  [/云计算|安全|运维/, "cyan", "terminal"],
+];
+function glyph(el, r) {
+  const featuredItem = featured[r.rank];
+  const [, color, shape] = categoryIcons.find(([pattern]) =>
+    pattern.test(r.primary_category),
+  ) || [null, "blue", "box"];
+  add(el, "span", "glyph " + (featuredItem?.[2] || color)).append(
+    icon(featuredItem?.[3] || shape),
+  );
+}
+function card(r) {
+  const entry = add($("list"), "article");
+  const head = add(entry, "div", "cardhead");
+  glyph(head, r);
+  const name = add(head, "div");
+  const open = button(name, r.name, () => details(r), "open");
+  open.title = r.name;
+  add(name, "span", "origin", r.repository).title = r.repository;
+  const save = button(
+    head,
+    "",
+    () => {
+      const had = saved.has(r.id);
+      if (had) saved.delete(r.id);
+      else saved.add(r.id);
+      store("saved", [...saved]);
+      mark();
+      notify(had ? "已取消收藏" : "已加入我的收藏");
+      if (view === "saved") render();
+    },
+    "save",
+  );
+  save.append(icon("bookmark"));
+  function mark() {
+    const on = saved.has(r.id);
+    save.setAttribute("aria-pressed", on);
+    save.title = on ? "取消收藏" : "收藏";
+    save.setAttribute("aria-label", save.title + " " + r.name);
+  }
+  mark();
+  const summary = featured[r.rank]?.[4] || r.description_zh || r.description;
+  add(
+    entry,
+    "p",
+    "desc",
+    (summary === r.translation_zh ? "机译 · " : "") + summary,
+  );
+  const foot = add(entry, "div", "cardfoot");
+  add(foot, "span", "tag", r.primary_category);
+  if (r.findings.length) add(foot, "span", "flag warn", "待复核");
+  else if (r.local_path)
+    add(foot, "span", "flag", installed(r) ? "已安装" : "已归档");
+  const score = add(foot, "span", "score", "文档 " + r.documentation_score);
+  score.title = "文档结构评分，满分 100";
+  score.prepend(icon("check"));
+}
+function jump(n) {
+  page = n;
+  render();
+  $("workspace").scrollIntoView();
+}
+function render() {
+  if (!ready) return;
+  const query = $("q").value.trim().toLowerCase(),
+    words = query.split(/\s+/);
+  const [cat, risk, archive, lic, repo] = filters.map((k) => $(k).value);
+  let results = data.filter(
+    (r) =>
+      (view === "all" ||
+        (view === "saved" ? saved.has(r.id) : r.local_path || installed(r))) &&
+      (!cat || r.categories.includes(cat)) &&
+      (!risk || (risk === "review") === !!r.findings.length) &&
+      (!archive || (archive === "yes") === !!r.local_path) &&
+      (!lic || license(r) === lic) &&
+      (!repo || r.repository === repo) &&
+      words.every((w) => r.search.includes(w)),
+  );
+  const sort = $("sort").value;
+  if (sort === "score")
+    results.sort((a, b) => b.documentation_score - a.documentation_score);
+  else if (sort === "time")
+    results.sort((a, b) => b.first_seen_at.localeCompare(a.first_seen_at));
+  else if (sort === "name")
+    results.sort((a, b) => a.name.localeCompare(b.name));
+  else if (query)
+    results.sort(
+      (a, b) =>
+        Number(b.name.toLowerCase() === query) -
+        Number(a.name.toLowerCase() === query),
+    );
+  else if (view === "local")
+    results.sort((a, b) => Number(!!installed(b)) - Number(!!installed(a)));
+  $("heading").textContent = query
+    ? "搜索结果"
+    : { all: "全部技能", saved: "我的收藏", local: "本地归档" }[view];
+  $("count").textContent = fmt(results.length) + " 条记录";
+  $("count").title = "来源记录数，包含不同来源的相同技能包";
+  $("clear").hidden = !query;
+  $("filter").classList.toggle(
+    "active",
+    !!(risk || archive || lic || repo) || !$("filters").hidden,
+  );
+  $("hint").hidden = view !== "local";
+  $("hint").textContent = local.token
+    ? "当前目录已安装 " +
+      local.installed.length +
+      " 个技能。打开技能详情，预览文件与目标路径后再确认操作。"
+    : "当前为只读模式。如需管理本地归档，请在项目根目录运行 python skillhub.py serve --dest ./data/managed。";
+  $("list").replaceChildren();
+  $("list").className = layout;
+  for (const key of ["grid", "rows"])
+    $(key).setAttribute("aria-pressed", layout === key);
+  const last = Math.max(0, Math.ceil(results.length / size) - 1);
+  page = Math.min(last, page);
+  results.slice(page * size, (page + 1) * size).forEach(card);
+  if (!results.length) {
+    const empty = add($("list"), "div", "empty");
+    const first = view === "saved" && !data.some((r) => saved.has(r.id));
+    add(
+      empty,
+      "h3",
+      "",
+      first ? "点击技能右上角的书签即可收藏" : "没有找到匹配的技能",
+    );
+    button(
+      empty,
+      first ? "浏览技能广场" : "清除搜索与筛选",
+      () => (first ? switchTo("all") : reset()),
+      "btn",
+    );
+  }
+  $("pager").hidden = !last;
+  $("prev").disabled = !page;
+  $("next").disabled = page === last;
+  $("pages").replaceChildren();
+  for (let n = 0; n <= last; n++) {
+    if (n !== 0 && n !== last && Math.abs(n - page) > 1) {
+      if (Math.abs(n - page) === 2) add($("pages"), "span", "", "…");
+      continue;
+    }
+    const b = button($("pages"), n + 1, () => jump(n));
+    if (n === page) b.setAttribute("aria-current", "page");
+  }
+}
+function reset() {
+  for (const key of [...filters, "sort", "q"]) $(key).value = "";
+  page = 0;
+  render();
+}
+function switchTo(key) {
+  view = key;
+  document.querySelectorAll("[data-view]").forEach((b) => {
+    if (b.dataset.view === view) {
+      b.setAttribute("aria-current", "page");
+      document.title = b.textContent + " · OpenSkillsHub";
+    } else b.removeAttribute("aria-current");
+  });
+  $("filters").hidden = true;
+  $("filter").setAttribute("aria-expanded", "false");
+  reset();
+}
+for (const b of document.querySelectorAll("[data-view]"))
+  b.onclick = () => switchTo(b.dataset.view);
+for (const key of ["rows", "grid"])
+  $(key).onclick = () => {
+    layout = key;
+    store("layout", key);
+    render();
+  };
+for (const key of [...filters, "q", "sort"])
+  $(key).oninput = () => {
+    page = 0;
+    render();
+  };
+$("filter").onclick = () => {
+  $("filters").hidden = !$("filters").hidden;
+  $("filter").setAttribute("aria-expanded", !$("filters").hidden);
+  render();
+};
+$("reset").onclick = reset;
+$("prev").onclick = () => jump(page - 1);
+$("next").onclick = () => jump(page + 1);
+$("clear").onclick = () => {
+  $("q").value = "";
+  $("q").focus();
+  page = 0;
+  render();
+};
+document.addEventListener("keydown", (e) => {
+  if ($("detail").open) return;
+  if (e.key === "/" && !e.ctrlKey && !e.metaKey && e.target !== $("q")) {
+    e.preventDefault();
+    $("q").focus();
+  }
+  if (e.key === "Escape" && e.target === $("q")) $("clear").click();
+});
+function modal(r, caption) {
+  $("caption").textContent = caption;
+  $("actions").replaceChildren();
+  $("body").replaceChildren();
+  const head = add($("body"), "div", "cardhead");
+  glyph(head, r);
+  const title = add(head, "div");
+  add(title, "h2", "", r.name).id = "title";
+  const link = add(title, "a", "", r.repository + " ↗");
+  if (r.source_url.startsWith("https://github.com/")) {
+    link.href = r.source_url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  }
+  if (!$("detail").open) $("detail").showModal();
+  $("detail").scrollTop = 0;
+}
+function fields(items) {
+  const dl = add($("body"), "dl");
+  for (const [key, value] of Object.entries(items)) {
+    add(dl, "dt", "", key);
+    add(dl, "dd", "", value || "—");
+  }
+}
+const labels = {
+  install: "安装",
+  uninstall: "卸载",
+  update: "升级",
+  rollback: "回滚",
+};
+function details(r) {
+  modal(r, "技能详情");
+  const brief = featured[r.rank]?.[4] || r.description_zh;
+  if (brief)
+    add(
+      $("body"),
+      "p",
+      "",
+      (brief === r.translation_zh ? "机器翻译 · " : "") + brief,
+    );
+  const original = add($("body"), "details");
+  add(original, "summary", "", "查看原文");
+  add(original, "p", "", r.description);
+  if (r.translation_zh && r.translation_zh !== brief)
+    add(original, "p", "", "机器翻译 · " + r.translation_zh);
+  fields({
+    "技能 ID": r.id,
+    分类: r.categories.join(" · "),
+    文档评分: r.documentation_score + " / 100",
+    提交版本: r.commit_sha,
+    许可线索: license(r),
+    依赖声明: r.dependency_files?.join("\n") || "未识别",
+    本地归档: r.local_path || "仅索引",
+    首次收录: r.first_seen_at.slice(0, 10),
+  });
+  if (r.findings.length) {
+    add(
+      $("body"),
+      "p",
+      "warn",
+      "待复核 · " + r.findings.length + " 项静态检查线索",
+    );
+    for (const [file, line, reason] of r.findings)
+      add($("body"), "p", "", file + " · 第 " + line + " 行 · " + reason);
+  } else
+    add($("body"), "p", "", "未经人工安全审核，使用前请检查原始文件和许可证。");
+  const meta = installed(r);
+  if (meta)
+    add($("body"), "p", "", "已安装版本 · " + (meta.revision || "未知"));
+  button($("actions"), "复制 ID", async (e) => {
+    try {
+      await navigator.clipboard.writeText(r.id);
+      e.target.textContent = "已复制";
+    } catch {
+      e.target.textContent = "请手动复制";
+    }
+  });
+  if (local.token) {
+    const ops = meta ? ["update", "rollback", "uninstall"] : ["install"];
+    for (const action of ops) {
+      if (action === "rollback" && !meta?.history) continue;
+      if (action !== "uninstall" && (!r.local_path || r.findings.length))
+        continue;
+      button(
+        $("actions"),
+        labels[action] + "预览",
+        () => manage(r, action),
+        action === "install" ? "primary" : "",
+      );
+    }
+  }
+}
+async function json(url, options) {
+  const res = await fetch(url, options);
+  if (!res.ok) throw Error("请求失败 · " + res.status);
+  return res.json();
+}
+async function refresh() {
+  try {
+    local = await json("/api/manage");
+  } catch {
+    local = { installed: [] };
+  }
+  $("mode").textContent = local.token ? "管理模式" : "只读模式";
+}
+async function manage(r, action, confirm) {
+  if (busy) return;
+  busy = true;
+  const dialog = $("detail");
+  $("close").disabled = true;
+  dialog
+    .querySelectorAll("#actions button")
+    .forEach((b) => (b.disabled = true));
+  try {
+    const plan = await json("/api/manage", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-Hub-Token": local.token,
+      },
+      body: JSON.stringify({ id: r.id, action, confirm }),
+    });
+    if (plan.error) throw Error(plan.error);
+    if (!confirm) {
+      if (!plan.confirm) throw Error("预览失败，请重新打开详情");
+      modal(r, labels[action] + "预览");
+      fields({
+        目标路径: plan.target,
+        文件清单: plan.files.join("\n"),
+        版本: plan.revision,
+        许可证: plan.license,
+        内容哈希: plan.hash,
+      });
+      add(
+        $("body"),
+        "p",
+        "warn",
+        "请核对文件和路径。技能未经安全审核，预览在 90 秒内有效。",
+      );
+      button($("actions"), "返回", () => details(r));
+      button(
+        $("actions"),
+        "确认" + labels[action],
+        () => manage(r, action, plan.confirm),
+        action === "uninstall" ? "danger" : "primary",
+      );
+    } else {
+      await refresh();
+      dialog.close();
+      render();
+      notify(labels[action] + "完成");
+    }
+  } catch (error) {
+    details(r);
+    add($("body"), "p", "warn", error.message);
+    dialog.scrollTop = dialog.scrollHeight;
+  } finally {
+    busy = false;
+    $("close").disabled = false;
+  }
+}
+$("detail").oncancel = (e) => {
+  if (busy) e.preventDefault();
+};
+$("close").onclick = () => $("detail").close();
+async function init() {
+  try {
+    const [rows] = await Promise.all([json("/api/skills"), refresh()]);
+    data = rows;
+    for (const r of data) {
+      r.rank = featured.findIndex(
+        ([repo, name]) => repo === r.repository && name === r.name,
+      );
+      r.search = [
+        r.id,
+        r.name,
+        r.repository,
+        r.description,
+        r.description_zh,
+        r.translation_zh,
+        featured[r.rank]?.[4],
+        ...r.categories,
+      ]
+        .join(" ")
+        .toLowerCase();
+    }
+    data.sort(
+      (a, b) =>
+        (a.rank < 0 ? Infinity : a.rank) - (b.rank < 0 ? Infinity : b.rank),
+    );
+    const cats = new Set(data.flatMap((r) => r.categories)),
+      repos = new Set(data.map((r) => r.repository));
+    for (const [key, values] of [
+      ["cat", cats],
+      ["repo", repos],
+      ["license", new Set(data.map(license))],
+    ]) {
+      for (const v of [...values].sort((a, b) => a.localeCompare(b, "zh-CN")))
+        add($(key), "option", "", v === "unknown" ? "未识别" : v).value = v;
+    }
+    $("stats").replaceChildren();
+    for (const [value, label] of [
+      [new Set(data.map((r) => r.package_hash)).size, "技能包"],
+      [repos.size, "来源仓库"],
+      [cats.size, "分类"],
+    ]) {
+      const item = add($("stats"), "span", "", label);
+      const b = document.createElement("b");
+      b.textContent = fmt(value);
+      item.prepend(b);
+    }
+    ready = true;
+    render();
+  } catch {
+    $("stats").textContent = "无法加载本地目录";
+    $("mode").textContent = "连接失败";
+    button(
+      add($("list"), "div", "empty"),
+      "重新加载",
+      () => location.reload(),
+      "btn",
+    );
+  }
+}
+init();

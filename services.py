@@ -45,18 +45,26 @@ def serve(port, dest=None):
             if self.path == "/api/manage":
                 return endpoint(self, manager)
             path = urlsplit(self.path).path
-            if path not in ["/", "/api/skills"]:
+            assets = {
+                "/": ("web/index.html", "text/html"),
+                "/app.js": ("web/app.js", "text/javascript"),
+                "/app.css": ("web/app.css", "text/css"),
+                "/mark.svg": ("web/mark.svg", "image/svg+xml"),
+                "/stack.svg": ("web/stack.svg", "image/svg+xml"),
+                "/api/skills": ("catalog/index.json", "application/json"),
+            }
+            if path not in assets:
                 return self.send_error(404)
-            page = path == "/"
-            b = Path("web/index.html" if page else "catalog/index.json").read_bytes()
+            filename, mime = assets[path]
+            b = Path(filename).read_bytes()
             self.send_response(200)
             self.send_header(
                 "Content-Type",
-                ("text/html" if page else "application/json") + "; charset=utf-8",
+                mime + "; charset=utf-8",
             )
             self.send_header(
                 "Content-Security-Policy",
-                "default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-ancestors 'none'",
+                "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
             )
             self.end_headers()
             self.wfile.write(b)

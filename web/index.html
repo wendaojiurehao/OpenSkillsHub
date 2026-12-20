@@ -1,35 +1,143 @@
-<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenSkillsHub · 技能目录</title>
-<style>
-:root{color-scheme:light dark;--line:#828b973e;--accent:light-dark(#006754,#65dcc4)}body{max-width:1060px;margin:auto;padding:4vw;font:15px/1.6 system-ui;background:light-dark(#fafbf9,#101819);color:light-dark(#182b2a,#effaf8)}
-header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}strong,a{color:var(--accent)}h1{font-size:clamp(28px,4vw,46px);margin:30px 0 5px;letter-spacing:-1px}small,p{opacity:.78}input,select,button{border:1px solid var(--line);border-radius:7px;padding:11px;font:inherit;background:transparent;color:inherit}option{background:Canvas;color:CanvasText}input{flex:auto}button{cursor:pointer}article{padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650;font-size:18px}p{margin:6px 0}footer{justify-content:center}a{text-decoration:none}button:hover,a:hover{text-decoration:underline}code{font-size:13px}details div{white-space:pre-wrap}</style>
-<header><strong>◈　OpenSkillsHub</strong><button id="theme">切换主题</button></header>
-<h1>探索开源技能</h1><p id="stats">正在读取本地索引…</p>
-<nav><input id="q" placeholder="搜索技能名称、分类或作者" aria-label="搜索"><select id="cat" aria-label="分类"><option value="">所有分类</option></select><select id="risk" aria-label="审核状态"><option value="">全部状态</option><option value="1">待复核</option><option value="2">未审核</option><option value="3">已归档</option></select></nav>
-<nav><select id="license" aria-label="许可线索"><option value="">全部许可线索</option></select><select id="sort" aria-label="排序"><option value="">默认顺序</option><option value="score">文档评分</option><option value="time">最新收录</option></select><small id="mode">只读</small></nav><p id="count"></p><main id="list"></main><footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
-<script>
-let data=[],i=0;const $=s=>document.getElementById(s),add=(p,t,v)=>{let e=document.createElement(t);e.textContent=v;p.append(e);return e}
-$('theme').onclick=()=>document.documentElement.style.colorScheme=getComputedStyle(document.documentElement).colorScheme==='dark'?'light':'dark'
-let local={installed:[]}
-async function refresh(){local=await (await fetch('/api/manage')).json();$('mode').textContent=local.token?'管理模式 · 已安装 '+local.installed.length:'只读模式';render()}
-async function manage(r,action){
-const send=async confirm=> (await fetch('/api/manage',{method:'POST',headers:{'Content-Type':'application/json','X-Hub-Token':local.token},body:JSON.stringify({id:r.id,action,confirm})})).json()
-const plan=await send()
-if(plan.error)return alert(plan.error)
-const nonce=plan.confirm;delete plan.confirm
-if(!window.confirm('请核对来源、路径与文件。技能未经安全审核。\n'+JSON.stringify(plan,null,2)))return
-const result=await send(nonce)
-if(result.error)alert(result.error)
-await refresh()
-}
-function render(){
-let a=data.filter(r=>(!$('cat').value||r.categories.includes($('cat').value))&&[true,r.findings.length>0,!r.findings.length,r.local_path][+$('risk').value]&&[r.name,r.translation_zh,r.description_zh,r.description,r.repository,...r.categories].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
-if($('license').value)a=a.filter(r=>r.license_evidence?.candidate===$('license').value)
-if($('sort').value==='score')a.sort((a,b)=>b.documentation_score-a.documentation_score)
-if($('sort').value==='time')a.sort((a,b)=>b.first_seen_at.localeCompare(a.first_seen_at))
-$('count').textContent=a.length+' 条结果 · 点击名称查看版本和检查记录';$('list').replaceChildren()
-for(let r of a.slice(i,i+15)){let e=add($('list'),'article',''),d=add(e,'details','');add(d,'summary',r.name);add(d,'div',[r.id,r.commit_sha,"许可线索 "+(r.license_evidence?.candidate||r.license),"文档评分 "+r.documentation_score,...(r.dependency_files||[]),r.local_path,...r.findings].filter(Boolean).join('\n'));if(r.translation_zh)add(d,'p','机器翻译 · '+r.translation_zh);if(local.token&&r.local_path){let meta=local.installed.find(x=>x.id===r.id);for(let [key,label] of (meta?[['update','升级'],['rollback','回滚'],['uninstall','卸载']]:[['install','安装']]))add(d,'button',label+'预览').onclick=()=>manage(r,key)}if(r.description_zh)add(e,'strong',(r.translation_zh===r.description_zh?'机译 · ':'')+r.description_zh.slice(0,130));add(e,'p',r.description);add(e,'small',r.categories.join(' / ')+'　·　'+(r.findings.length?'待复核':'未审核')+'　·　');let link=add(e,'a',r.repository+' ↗');if(r.source_url.startsWith('https://github.com/'))link.href=r.source_url}
-$('prev').disabled=!i;$('next').disabled=i+15>=a.length;$('page').textContent=(i/15+1)+' / '+Math.max(1,Math.ceil(a.length/15))}
-for(let k of ['cat','risk','q','license','sort'])$(k).oninput=()=>{i=0;render()}
-$('prev').onclick=()=>{i-=15;render()};$('next').onclick=()=>{i+=15;render()}
-fetch('/api/skills').then(r=>r.json()).then(a=>{data=a;refresh();for(let x of new Set(a.map(r=>r.license_evidence?.candidate||'unknown')))add($('license'),'option',x);for(let c of [...new Set(a.flatMap(r=>r.categories))].sort())add($('cat'),'option',c);$('stats').textContent=a.length+' 条来源记录　 /　'+new Set(a.map(r=>r.repository)).size+' 个来源仓库　 /　'+a.filter(r=>r.local_path).length+' 个本地归档';render()}).catch(()=>$('stats').textContent='无法读取索引，请使用 skillhub serve 启动。')
-</script></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>技能广场 · OpenSkillsHub</title>
+    <link rel="stylesheet" href="/app.css" />
+    <link rel="icon" href="/mark.svg" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="/"
+          ><img width="34" height="34" src="/mark.svg" alt="" />OpenSkillsHub</a
+        >
+        <nav aria-label="工作区">
+          <button data-view="all" data-icon="compass" aria-current="page">
+            技能广场
+          </button>
+          <button data-view="saved" data-icon="bookmark">我的收藏</button>
+          <button data-view="local" data-icon="box">本地管理</button>
+        </nav>
+        <div class="tools">
+          <span id="mode">连接中</span>
+          <button id="theme" aria-label="切换主题" title="切换主题"></button>
+          <a
+            class="icon"
+            href="https://github.com/wendaojiurehao/OpenSkillsHub"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub 仓库"
+            title="GitHub 仓库"
+            data-icon="github"
+          ></a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <h1>探索开源技能</h1>
+        <div id="stats">正在读取本地索引…</div>
+        <div class="search" data-icon="search">
+          <input
+            id="q"
+            aria-label="搜索技能"
+            placeholder="搜索技能名称、功能、作者或 ID"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button aria-label="清空搜索" id="clear" data-icon="x" hidden></button
+          ><kbd>/</kbd>
+        </div>
+      </section>
+      <section id="workspace">
+        <div class="toolbar">
+          <h2 id="heading">全部技能</h2>
+          <span id="count" aria-live="polite"></span>
+          <div class="controls">
+            <label class="select" data-icon="layers"
+              ><select id="cat" aria-label="分类">
+                <option value="">全部分类</option>
+              </select></label
+            >
+            <button
+              id="filter"
+              data-icon="filter"
+              aria-expanded="false"
+              aria-controls="filters"
+            >
+              筛选
+            </button>
+            <label class="select" data-icon="sort"
+              ><select id="sort" aria-label="排序">
+                <option value="">默认排序</option>
+                <option value="score">文档评分</option>
+                <option value="time">最新收录</option>
+                <option value="name">名称排序</option>
+              </select></label
+            >
+            <div class="switch">
+              <button
+                id="grid"
+                aria-label="卡片视图"
+                title="卡片视图"
+                data-icon="grid"
+              ></button
+              ><button
+                id="rows"
+                aria-label="列表视图"
+                title="列表视图"
+                data-icon="list"
+              ></button>
+            </div>
+          </div>
+        </div>
+        <div id="filters" hidden>
+          <label
+            >审核状态<select id="risk">
+              <option value="">全部状态</option>
+              <option value="review">待复核</option>
+              <option value="unreviewed">未审核</option>
+            </select></label
+          >
+          <label
+            >本地归档<select id="archive">
+              <option value="">不限</option>
+              <option value="yes">已归档</option>
+              <option value="no">仅索引</option>
+            </select></label
+          >
+          <label
+            >许可线索<select id="license">
+              <option value="">全部许可</option>
+            </select></label
+          >
+          <label
+            >来源仓库<select id="repo">
+              <option value="">全部来源</option>
+            </select></label
+          >
+          <button id="reset" data-icon="refresh">重置筛选</button>
+        </div>
+        <div id="hint" hidden></div>
+        <section id="list" aria-label="技能列表"></section>
+        <footer id="pager" hidden>
+          <button id="prev" data-icon="left" aria-label="上一页"></button>
+          <div id="pages"></div>
+          <button id="next" data-icon="right" aria-label="下一页"></button>
+        </footer>
+      </section>
+    </main>
+    <dialog id="detail" aria-labelledby="title">
+      <div class="modalhead">
+        <span id="caption">技能详情</span
+        ><button aria-label="关闭" id="close" data-icon="x"></button>
+      </div>
+      <div id="body"></div>
+      <div id="actions"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
