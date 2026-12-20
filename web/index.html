@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenSkillsHub · 技能目录</title>
+<style>
+:root{color-scheme:light dark;--line:#828b973e;--accent:light-dark(#006754,#65dcc4)}body{max-width:1060px;margin:auto;padding:4vw;font:15px/1.6 system-ui;background:light-dark(#fafbf9,#101819);color:light-dark(#182b2a,#effaf8)}
+header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}strong,a{color:var(--accent)}h1{font-size:clamp(28px,4vw,46px);margin:30px 0 5px;letter-spacing:-1px}small,p{opacity:.78}input,select,button{border:1px solid var(--line);border-radius:7px;padding:11px;font:inherit;background:transparent;color:inherit}option{background:Canvas;color:CanvasText}input{flex:auto}button{cursor:pointer}article{padding:18px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}summary{cursor:pointer;font-weight:650;font-size:18px}p{margin:6px 0}footer{justify-content:center}a{text-decoration:none}button:hover,a:hover{text-decoration:underline}code{font-size:13px}details div{white-space:pre-wrap}</style>
+<header><strong>◈　OpenSkillsHub</strong><button id="theme">切换主题</button></header>
+<h1>探索开源技能</h1><p id="stats">正在读取本地索引…</p>
+<nav><input id="q" placeholder="搜索技能名称、分类或作者" aria-label="搜索"><select id="cat" aria-label="分类"><option value="">所有分类</option></select><select id="risk" aria-label="审核状态"><option value="">全部状态</option><option value="1">待复核</option><option value="0">未审核</option><option value="2">已归档</option></select></nav>
+<p id="count"></p><main id="list"></main><footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+<script>
+let data=[],i=0;const $=s=>document.getElementById(s),add=(p,t,v)=>{let e=document.createElement(t);e.textContent=v;p.append(e);return e}
+$('theme').onclick=()=>document.documentElement.style.colorScheme=getComputedStyle(document.documentElement).colorScheme==='dark'?'light':'dark'
+function render(){
+let a=data.filter(r=>(!$('cat').value||r.categories.includes($('cat').value))&&[true,r.findings.length>0,!r.findings.length,r.local_path][+$('risk').value]&&[r.name,r.description_zh,r.description,r.repository,...r.categories].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
+$('count').textContent=a.length+' 条结果 · 点击名称查看版本和检查记录';$('list').replaceChildren()
+for(let r of a.slice(i,i+15)){let e=add($('list'),'article',''),d=add(e,'details','');add(d,'summary',r.name);add(d,'div',[r.id,r.commit_sha,r.license,r.local_path,...r.findings].filter(Boolean).join('\n'));if(r.description_zh)add(e,'strong',r.description_zh);add(e,'p',r.description);add(e,'small',r.categories.join(' / ')+'　·　'+(r.findings.length?'待复核':'未审核')+'　·　');let link=add(e,'a',r.repository+' ↗');if(r.source_url.startsWith('https://github.com/'))link.href=r.source_url}
+$('prev').disabled=!i;$('next').disabled=i+15>=a.length;$('page').textContent=(i/15+1)+' / '+Math.max(1,Math.ceil(a.length/15))}
+for(let k of ['cat','risk','q'])$(k).oninput=()=>{i=0;render()}
+$('prev').onclick=()=>{i-=15;render()};$('next').onclick=()=>{i+=15;render()}
+fetch('/api/skills').then(r=>r.json()).then(a=>{data=a;for(let c of [...new Set(a.flatMap(r=>r.categories))].sort())add($('cat'),'option',c);$('stats').textContent=a.length+' 条来源记录　 /　'+new Set(a.map(r=>r.repository)).size+' 个来源仓库　 /　'+a.filter(r=>r.local_path).length+' 个本地归档';render()}).catch(()=>$('stats').textContent='无法读取索引，请使用 skillhub serve 启动。')
+</script></html>

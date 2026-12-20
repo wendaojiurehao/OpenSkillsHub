@@ -1,0 +1,25 @@
+{
+ "time": "2026-12-20T13:23:00+00:00",
+ "processed": [
+  "K-Dense-AI/claude-scientific-skills",
+  "SkillsCat/skillscat",
+  "VoltAgent/claude-code-skills",
+  "anthropics/skills",
+  "obra/superpowers",
+  "openai/skills",
+  "vercel-labs/agent-skills",
+  "vercel-labs/skills"
+ ],
+ "pending": [
+  "ComposioHQ/awesome-claude-skills",
+  "agentskills/agentskills",
+  "numman-ali/openskills"
+ ],
+ "records": 267,
+ "unique": 267,
+ "new": 267,
+ "updated": 0,
+ "archived": 8,
+ "review": 29,
+ "errors": []
+}

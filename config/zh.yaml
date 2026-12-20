@@ -1,0 +1,43 @@
+pdf: 处理 PDF 文档
+pptx: 创建和编辑 PowerPoint 演示文稿
+xlsx: 处理 Excel 工作簿与电子表格
+docx: 创建和编辑 Word 文档
+skill-creator: 创建与改进 Agent 技能
+skill-installer: 安装 Agent 技能
+playwright: 使用 Playwright 自动化操作浏览器
+playwright-interactive: 交互式调试浏览器页面
+screenshot: 截取桌面或窗口画面
+transcribe: 将音频转写为文字
+speech: 将文字转换成语音
+imagegen: 生成与编辑图片
+openai-docs: 查询 OpenAI 开发文档
+jupyter-notebook: 创建和编辑 Jupyter 笔记本
+gh-fix-ci: 排查 GitHub Actions 检查失败的原因
+gh-address-comments: 处理 GitHub 代码审查意见
+security-threat-model: 建立应用安全威胁模型
+security-best-practices: 检查开发语言和框架的安全实践
+figma: 在设计开发中使用 Figma
+figma-implement-design: 将 Figma 设计稿转成界面代码
+webapp-testing: 测试本地网页应用
+mcp-builder: 创建 MCP 服务
+frontend-design: 设计与实现前端界面
+doc-coauthoring: 协作撰写和修订文档
+algorithmic-art: 使用算法创作图形
+canvas-design: 创作平面视觉设计
+notion-knowledge-capture: 将讨论内容整理为 Notion 知识条目
+notion-meeting-intelligence: 使用 Notion 资料准备会议
+test-driven-development: 用测试驱动软件开发
+receiving-code-review: 分析代码审查意见
+requesting-code-review: 发起代码审查
+writing-plans: 编写开发实施计划
+using-git-worktrees: 使用 Git 工作树隔离开发目录
+verification-before-completion: 在交付前检查完成情况
+finishing-a-development-branch: 整理开发分支并选择合并方式
+dispatching-parallel-agents: 分派可独立并行的任务
+scientific-writing: 撰写学术论文
+literature-review: 检索并综合文献以撰写综述
+citation-management: 管理学术引用与参考文献
+statistical-analysis: 选择统计方法并解释分析结果
+scientific-visualization: 绘制科研图表
+peer-review: 按审稿要求评阅论文
+scientific-slides: 制作科研汇报幻灯片
