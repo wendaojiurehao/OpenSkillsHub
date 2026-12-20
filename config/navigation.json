@@ -1,0 +1,146 @@
+[
+  {
+    "zh": "开发与运维",
+    "en": "Development",
+    "labels": {
+      "编程与软件开发": [
+        "编程",
+        "Programming"
+      ],
+      "前端开发": [
+        "前端",
+        "Frontend"
+      ],
+      "后端开发": [
+        "后端",
+        "Backend"
+      ],
+      "软件测试与质量保障": [
+        "测试",
+        "Testing"
+      ],
+      "DevOps 与云计算": [
+        "云与运维",
+        "DevOps"
+      ],
+      "网络与信息安全": [
+        "信息安全",
+        "Security"
+      ]
+    }
+  },
+  {
+    "zh": "智能体与工具",
+    "en": "Agents & tools",
+    "labels": {
+      "Agent 与多智能体": [
+        "智能体",
+        "Agents"
+      ],
+      "Skills 创建与管理": [
+        "技能开发",
+        "Skill authoring"
+      ],
+      "MCP 与工具集成": [
+        "MCP与集成",
+        "MCP & integrations"
+      ],
+      "AI 与机器学习": [
+        "机器学习",
+        "AI & ML"
+      ],
+      "浏览器与桌面自动化": [
+        "自动化浏览",
+        "Automation"
+      ]
+    }
+  },
+  {
+    "zh": "研究与数据",
+    "en": "Research & data",
+    "labels": {
+      "学术研究": [
+        "研究工具",
+        "Research"
+      ],
+      "论文与学术写作": [
+        "论文写作",
+        "Academic writing"
+      ],
+      "数据分析与可视化": [
+        "数据分析",
+        "Analytics"
+      ],
+      "数据库与数据工程": [
+        "数据库",
+        "Databases"
+      ],
+      "金融与量化研究": [
+        "量化金融",
+        "Finance"
+      ],
+      "数学与自然科学": [
+        "自然科学",
+        "Science"
+      ]
+    }
+  },
+  {
+    "zh": "办公与协作",
+    "en": "Productivity",
+    "labels": {
+      "办公自动化": [
+        "办公自动化",
+        "Office"
+      ],
+      "办公协作": [
+        "团队协作",
+        "Collaboration"
+      ],
+      "知识管理": [
+        "知识管理",
+        "Knowledge bases"
+      ],
+      "个人效率与生活": [
+        "个人效率",
+        "Personal tools"
+      ]
+    }
+  },
+  {
+    "zh": "设计与创作",
+    "en": "Design & media",
+    "labels": {
+      "UI 与设计": [
+        "UI设计",
+        "UI design"
+      ],
+      "图片与多媒体": [
+        "多媒体",
+        "Multimedia"
+      ],
+      "写作与内容创作": [
+        "写作",
+        "Writing"
+      ]
+    }
+  },
+  {
+    "zh": "学习与商业",
+    "en": "Learning & business",
+    "labels": {
+      "教育与学习": [
+        "教育",
+        "Education"
+      ],
+      "搜索与信息收集": [
+        "搜索",
+        "Search"
+      ],
+      "商业与产品管理": [
+        "产品管理",
+        "Products"
+      ]
+    }
+  }
+]

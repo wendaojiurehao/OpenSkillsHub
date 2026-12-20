@@ -1,52 +1,68 @@
-# OpenSkillsHub
-Browse versioned public skill metadata locally. Run `python -m pip install -r requirements.txt` in a virtual environment, then `python skillhub.py serve` from the repository root. Open http://127.0.0.1:8765. Treat all entries as untrusted. Counts use whole-package hashes. The category labels below are in Chinese.
-Original code is [MIT licensed](LICENSE). Third-party skills and upstream descriptions retain their original terms. See [third-party notices](THIRD_PARTY_NOTICES.md).
+<p align="center">
+  <img src="docs/assets/openskillshub.svg" width="100%" alt="OpenSkillsHub · Agent Skills Catalog">
+</p>
 
-Version 0.2 adds optional offline semantic retrieval, task planning, pinned installs, rollback, and opt-in management. Chinese translations are machine generated and may contain errors. [Repository activity](rankings/repositories.md) · [Latest entries](rankings/newest.md)
+<p align="center">
+  <a href="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/check.yml"><img src="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/check.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml"><img src="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml/badge.svg" alt="Index maintenance"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-316e98?logo=python&amp;logoColor=white" alt="Python 3.11+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-147d6d" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> · <b>English</b>
+</p>
+
+**Find Agent Skills for your next task.** Browse by topic on GitHub, check the exact source revision, or search the local catalog offline in English and Chinese.
+
+[Quick start](#quick-start) · [Latest additions](rankings/newest.md) · [Repository stats](rankings/repositories.md) · [Usage guide (中文)](docs/usage.md)
 
 <!-- generated -->
 
-**2094 packages · 2161 records · 19 repositories**
+<p align="center"><b>2,094</b>&nbsp;Distinct packages &nbsp; · &nbsp; <b>19</b>&nbsp;Source repositories &nbsp; · &nbsp; <b>27</b>&nbsp;Topics &nbsp; · &nbsp; <b>8</b>&nbsp;Local archives</p>
 
-- [论文与学术写作 · 1–9](categories/1-1.md)
-- [金融与量化研究 · 1–1](categories/2-1.md)
-- [办公自动化 · 1–27](categories/3-1.md)
-- [学术研究 · 1–100](categories/4-1.md)
-- [学术研究 · 101–147](categories/4-2.md)
-- [数据分析与可视化 · 1–8](categories/5-1.md)
-- [软件测试与质量保障 · 1–73](categories/6-1.md)
-- [前端开发 · 1–51](categories/7-1.md)
-- [UI 与设计 · 1–48](categories/8-1.md)
-- [图片与多媒体 · 1–62](categories/9-1.md)
-- [DevOps 与云计算 · 1–100](categories/10-1.md)
-- [DevOps 与云计算 · 101–200](categories/10-2.md)
-- [DevOps 与云计算 · 201–224](categories/10-3.md)
-- [网络与信息安全 · 1–98](categories/11-1.md)
-- [知识管理 · 1–4](categories/12-1.md)
-- [浏览器与桌面自动化 · 1–7](categories/13-1.md)
-- [办公协作 · 1–8](categories/14-1.md)
-- [Skills 创建与管理 · 1–21](categories/15-1.md)
-- [MCP 与工具集成 · 1–100](categories/16-1.md)
-- [MCP 与工具集成 · 101–200](categories/16-2.md)
-- [MCP 与工具集成 · 201–300](categories/16-3.md)
-- [MCP 与工具集成 · 301–400](categories/16-4.md)
-- [MCP 与工具集成 · 401–500](categories/16-5.md)
-- [MCP 与工具集成 · 501–600](categories/16-6.md)
-- [MCP 与工具集成 · 601–700](categories/16-7.md)
-- [MCP 与工具集成 · 701–800](categories/16-8.md)
-- [MCP 与工具集成 · 801–887](categories/16-9.md)
-- [AI 与机器学习 · 1–31](categories/17-1.md)
-- [数据库与数据工程 · 1–13](categories/18-1.md)
-- [Agent 与多智能体 · 1–60](categories/19-1.md)
-- [搜索与信息收集 · 1–28](categories/20-1.md)
-- [写作与内容创作 · 1–21](categories/21-1.md)
-- [后端开发 · 1–6](categories/22-1.md)
-- [编程与软件开发 · 1–100](categories/23-1.md)
-- [编程与软件开发 · 101–200](categories/23-2.md)
-- [编程与软件开发 · 201–300](categories/23-3.md)
-- [编程与软件开发 · 301–400](categories/23-4.md)
-- [编程与软件开发 · 401–412](categories/23-5.md)
-- [教育与学习 · 1–7](categories/24-1.md)
-- [商业与产品管理 · 1–10](categories/25-1.md)
-- [个人效率与生活 · 1–5](categories/26-1.md)
-- [数学与自然科学 · 1–5](categories/27-1.md)
+## Browse by topic
+
+| Area | Topics · package count |
+|---|---|
+| **Development** | [Programming](categories/23-1.md)&nbsp;412 · [Frontend](categories/7-1.md)&nbsp;51 · [Backend](categories/22-1.md)&nbsp;6 · [Testing](categories/6-1.md)&nbsp;73 · [DevOps](categories/10-1.md)&nbsp;224 · [Security](categories/11-1.md)&nbsp;98 |
+| **Agents & tools** | [Agents](categories/19-1.md)&nbsp;60 · [Skill authoring](categories/15-1.md)&nbsp;21 · [MCP & integrations](categories/16-1.md)&nbsp;887 · [AI & ML](categories/17-1.md)&nbsp;31 · [Automation](categories/13-1.md)&nbsp;7 |
+| **Research & data** | [Research](categories/4-1.md)&nbsp;147 · [Academic writing](categories/1-1.md)&nbsp;9 · [Analytics](categories/5-1.md)&nbsp;8 · [Databases](categories/18-1.md)&nbsp;13 · [Finance](categories/2-1.md)&nbsp;1 · [Science](categories/27-1.md)&nbsp;5 |
+| **Productivity** | [Office](categories/3-1.md)&nbsp;27 · [Collaboration](categories/14-1.md)&nbsp;8 · [Knowledge bases](categories/12-1.md)&nbsp;4 · [Personal tools](categories/26-1.md)&nbsp;5 |
+| **Design & media** | [UI design](categories/8-1.md)&nbsp;48 · [Multimedia](categories/9-1.md)&nbsp;62 · [Writing](categories/21-1.md)&nbsp;21 |
+| **Learning & business** | [Education](categories/24-1.md)&nbsp;7 · [Search](categories/20-1.md)&nbsp;28 · [Products](categories/25-1.md)&nbsp;10 |
+
+Packages can appear in several topics. Detail pages include Chinese annotations.
+
+<!-- /generated -->
+
+## Quick start
+
+Use Python 3.11 or later. Run these commands in a virtual environment.
+
+```bash
+git clone https://github.com/wendaojiurehao/OpenSkillsHub.git
+cd OpenSkillsHub
+python -m pip install -r requirements.txt
+python skillhub.py search "PDF" --limit 5
+python skillhub.py serve
+```
+
+Open [the local catalog](http://127.0.0.1:8765) to filter by topic, license evidence or review status. The web interface starts in read-only mode.
+
+| Task | Run from the project root |
+|---|---|
+| Compare two skills | `python skillhub.py compare ID1 ID2` |
+| Find steps for a research paper | `python skillhub.py workflow "毕业论文"` |
+| Preview a Codex installation | `python skillhub.py install b6d1a4791d87b89a --agent codex --dry-run` |
+| Start a read-only MCP server | `python skillhub.py mcp` |
+
+Installation targets include Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot and OpenClaw. Inspect the target path with `--dry-run`.
+
+## Sources and safety
+
+The index links to specific commits. Only locally archived packages are available through the installer. Review the original code and license before use. Translations, classification and static checks can be wrong.
+
+Daily [maintenance runs](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml) propose changes for human review. [Report](reports/latest.json) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+Original code is [MIT licensed](LICENSE). [Third-party terms](THIRD_PARTY_NOTICES.md) apply to upstream materials.

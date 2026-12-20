@@ -68,3 +68,7 @@
 每日 UTC 01:23 抓取候选和来源快照，周一及每月首日额外生成报告。预览保存在 Actions 产物。默认不写远端。可选 PR 作业需要仓库允许 GitHub Actions 创建 PR，并设置 AUTO_INDEX_PR=true 或手动选择 propose。无自动合并。Code Search 缺少权限时会给出警告，候选不会直接进入主索引。MCP 新增 plan_workflow、list_installed_skills、check_skill_updates、get_install_instructions，均为只读。检查更新比较提交号，不保证新版本可安装。
 
 遇到 429 或剩余配额为零的 403 时优先遵守 Retry-After 或重置时间，最多重试两次。单次等待超过 120 秒时结束当前请求，下次从未完成的页继续。
+
+## 首页与分类导航
+
+首页统计与分组取自当前索引。运行 python -c "import skillhub as s; s.pages(s.reg.read('catalog/index.json'))" 可离线刷新。手写内容放在两个 generated 标记之外。新增类别若尚未配置 config/navigation.json，会自动归入其他。此次更新沿用原索引和分类文件路径，无需迁移数据。

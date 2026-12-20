@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="318" viewBox="0 0 1280 318" role="img" aria-labelledby="title">
+<title id="title">OpenSkillsHub — Agent Skills Catalog</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#0b1325"/><stop offset=".72" stop-color="#102442"/><stop offset="1" stop-color="#0b1c33"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#168980" stop-opacity=".46"/><stop offset="1" stop-color="#157b77" stop-opacity="0"/></radialGradient>
+  <linearGradient id="face" x2=".8" y2=".98"><stop stop-color="#d3fff1"/><stop offset=".6" stop-color="#76f5cd"/><stop offset="1" stop-color="#1bbfac"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#1da58e"/><stop offset=".48" stop-color="#1bb7a6"/><stop offset=".51" stop-color="#0c938b"/><stop offset="1" stop-color="#067775"/></linearGradient>
+  <pattern id="mesh" width="100" height="52" patternUnits="userSpaceOnUse"><path d="M0 0l100 52M0 52L100 0" fill="none" stroke="#43658b" stroke-opacity=".28"/><circle r="2" fill="#5385ac" opacity=".7"/></pattern>
+  <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white"/></linearGradient>
+  <mask id="grid"><rect x="570" width="710" height="318" fill="url(#fade)"/></mask>
+  <path id="tile" d="M-118 -8L-16 -61Q0 -69 16 -61L118 -8Q133 0 118 8L16 61Q0 69 -16 61L-118 8Q-133 0 -118 -8Z"/>
+  <path id="depth" d="M-125.5 0V15Q-125 20 -118 23L-16 76Q0 84 16 76L118 23Q125.5 19 125.5 15V0L0 58Z"/>
+  <g id="plate"><use xlink:href="#depth" fill="#10243f" stroke="#4383ae"/><use xlink:href="#tile" fill="#173b57" stroke="#699fd2" stroke-width="2"/><path d="M28 63l23-12m8-4 9-5" stroke="#79ffe4" stroke-width="4" stroke-linecap="round"/></g>
+  <g id="node"><circle r="11" fill="#0a273b" stroke="#41a396"/><circle r="4" fill="#8affe0"/></g>
+</defs>
+<rect width="1280" height="318" rx="20" fill="url(#bg)"/>
+<ellipse cx="998" cy="155" rx="320" ry="222" fill="url(#halo)"/>
+<rect x="600" width="670" height="318" fill="url(#mesh)" mask="url(#grid)"/>
+<g fill="none" stroke="#5ee4cf" stroke-width="2" opacity=".65"><path d="M740 104l100 52 120-62m-180 166 150-78M1240 52l-190 99m-20 16 160 84m-24-96 60 31" /><path d="M801 38l158 82m130 46 112-58" stroke-dasharray="4 8"/></g>
+<use xlink:href="#node" x="740" y="104"/><use xlink:href="#node" x="780" y="260"/><use xlink:href="#node" x="1190" y="251"/><use xlink:href="#node" x="1240" y="52"/>
+<g transform="translate(998 106)">
+<use xlink:href="#plate" y="86"/><use xlink:href="#plate" y="43"/>
+<use xlink:href="#depth" fill="url(#edge)" stroke="#49c5b2"/>
+<use xlink:href="#tile" fill="url(#face)" stroke="#ccfff1" stroke-width="2"/>
+<g fill="none" stroke="#09384a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M-44 -10l29 11-29 13m49 0h35"/></g>
+</g>
+<g transform="translate(70 76)" stroke="#69efd0" stroke-width="3" stroke-linejoin="round" fill="none"><path d="M0 0l18-10L36 0 18 10Z M0 8l18 10L36 8"/></g>
+<text x="125" y="88" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="19" letter-spacing="5" fill="#85f3d9">AGENT SKILLS CATALOG</text>
+<text x="63" y="190" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="bold" letter-spacing="-4" fill="#f4f8ff">OpenSkills<tspan fill="#72efd0">Hub</tspan></text>
+<text x="71" y="250" font-family="Consolas,monospace" font-size="23" fill="#adc6df">Offline search<tspan fill="#59d9c6">  /  </tspan>CLI<tspan fill="#59d9c6">  /  </tspan>Web UI<tspan fill="#59d9c6">  /  </tspan>MCP</text>
+</svg>

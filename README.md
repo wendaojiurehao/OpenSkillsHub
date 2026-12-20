@@ -1,70 +1,68 @@
-# OpenSkillsHub · 开源技能中心
-[English](README_EN.md) · [参考项目](docs/reference-projects.md) · [文档评分](rankings/documentation.md) · [同步报告](reports/latest.json) · [当前进度](PROJECT_STATUS.md)
+<p align="center">
+  <img src="docs/assets/openskillshub.svg" width="100%" alt="OpenSkillsHub · 开源技能目录">
+</p>
 
-在本地浏览 GitHub 技能，按中英文关键词筛选，查看原始版本与静态检查线索。首次打开可从下方分类目录直接浏览。
+<p align="center">
+  <a href="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/check.yml"><img src="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/check.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml"><img src="https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml/badge.svg" alt="Index maintenance"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-316e98?logo=python&amp;logoColor=white" alt="Python 3.11+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-147d6d" alt="MIT"></a>
+</p>
 
-[来源热度](rankings/repositories.md) · [最近收录](rankings/newest.md) · [0.2 使用与迁移](docs/usage.md#02-使用与迁移)
+<p align="center">
+  <b>简体中文</b> · <a href="README_EN.md">English</a>
+</p>
 
-**0.2** 支持本地语义搜索、任务组合、版本锁定和可选网页管理。索引中的机译可能误译术语，请以原文为准。许可线索只供复核，只有带独立授权声明的本地归档可安装。
+**按任务查找 Agent Skills。** 在 GitHub 上按分类浏览，点进技能名称查看对应版本的源码。下载仓库后，还能用中英文离线搜索。
 
-## Windows 快速启动
-```powershell
-python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements.txt
-.venv/Scripts/python skillhub.py search PDF
-.venv/Scripts/python skillhub.py serve
-```
+[快速开始](#快速开始) · [最近收录](rankings/newest.md) · [来源热度](rankings/repositories.md) · [使用手册](docs/usage.md) · [参与贡献](CONTRIBUTING.md)
 
-访问 http://127.0.0.1:8765 。其他系统使用 .venv/bin/python。请在项目根目录运行。[完整命令](docs/usage.md)
-
-外部技能未经信任审核。仅有独立许可证的本地归档可用于安装预览。文档评分只描述结构。不同仓库即使功能相近也可能分别计数。
-
-自有代码采用 [MIT 许可证](LICENSE)。第三方技能和上游描述保留原有权利，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
-
-## 分类索引
 <!-- generated -->
 
-**2094 packages · 2161 records · 19 repositories**
+<p align="center"><b>2,094</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>19</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>27</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>
 
-- [论文与学术写作 · 1–9](categories/1-1.md)
-- [金融与量化研究 · 1–1](categories/2-1.md)
-- [办公自动化 · 1–27](categories/3-1.md)
-- [学术研究 · 1–100](categories/4-1.md)
-- [学术研究 · 101–147](categories/4-2.md)
-- [数据分析与可视化 · 1–8](categories/5-1.md)
-- [软件测试与质量保障 · 1–73](categories/6-1.md)
-- [前端开发 · 1–51](categories/7-1.md)
-- [UI 与设计 · 1–48](categories/8-1.md)
-- [图片与多媒体 · 1–62](categories/9-1.md)
-- [DevOps 与云计算 · 1–100](categories/10-1.md)
-- [DevOps 与云计算 · 101–200](categories/10-2.md)
-- [DevOps 与云计算 · 201–224](categories/10-3.md)
-- [网络与信息安全 · 1–98](categories/11-1.md)
-- [知识管理 · 1–4](categories/12-1.md)
-- [浏览器与桌面自动化 · 1–7](categories/13-1.md)
-- [办公协作 · 1–8](categories/14-1.md)
-- [Skills 创建与管理 · 1–21](categories/15-1.md)
-- [MCP 与工具集成 · 1–100](categories/16-1.md)
-- [MCP 与工具集成 · 101–200](categories/16-2.md)
-- [MCP 与工具集成 · 201–300](categories/16-3.md)
-- [MCP 与工具集成 · 301–400](categories/16-4.md)
-- [MCP 与工具集成 · 401–500](categories/16-5.md)
-- [MCP 与工具集成 · 501–600](categories/16-6.md)
-- [MCP 与工具集成 · 601–700](categories/16-7.md)
-- [MCP 与工具集成 · 701–800](categories/16-8.md)
-- [MCP 与工具集成 · 801–887](categories/16-9.md)
-- [AI 与机器学习 · 1–31](categories/17-1.md)
-- [数据库与数据工程 · 1–13](categories/18-1.md)
-- [Agent 与多智能体 · 1–60](categories/19-1.md)
-- [搜索与信息收集 · 1–28](categories/20-1.md)
-- [写作与内容创作 · 1–21](categories/21-1.md)
-- [后端开发 · 1–6](categories/22-1.md)
-- [编程与软件开发 · 1–100](categories/23-1.md)
-- [编程与软件开发 · 101–200](categories/23-2.md)
-- [编程与软件开发 · 201–300](categories/23-3.md)
-- [编程与软件开发 · 301–400](categories/23-4.md)
-- [编程与软件开发 · 401–412](categories/23-5.md)
-- [教育与学习 · 1–7](categories/24-1.md)
-- [商业与产品管理 · 1–10](categories/25-1.md)
-- [个人效率与生活 · 1–5](categories/26-1.md)
-- [数学与自然科学 · 1–5](categories/27-1.md)
+## 分类导航
+
+| 领域 | 分类与技能包数量 |
+|---|---|
+| **开发与运维** | [编程](categories/23-1.md)&nbsp;412 · [前端](categories/7-1.md)&nbsp;51 · [后端](categories/22-1.md)&nbsp;6 · [测试](categories/6-1.md)&nbsp;73 · [云与运维](categories/10-1.md)&nbsp;224 · [信息安全](categories/11-1.md)&nbsp;98 |
+| **智能体与工具** | [智能体](categories/19-1.md)&nbsp;60 · [技能开发](categories/15-1.md)&nbsp;21 · [MCP与集成](categories/16-1.md)&nbsp;887 · [机器学习](categories/17-1.md)&nbsp;31 · [自动化浏览](categories/13-1.md)&nbsp;7 |
+| **研究与数据** | [研究工具](categories/4-1.md)&nbsp;147 · [论文写作](categories/1-1.md)&nbsp;9 · [数据分析](categories/5-1.md)&nbsp;8 · [数据库](categories/18-1.md)&nbsp;13 · [量化金融](categories/2-1.md)&nbsp;1 · [自然科学](categories/27-1.md)&nbsp;5 |
+| **办公与协作** | [办公自动化](categories/3-1.md)&nbsp;27 · [团队协作](categories/14-1.md)&nbsp;8 · [知识管理](categories/12-1.md)&nbsp;4 · [个人效率](categories/26-1.md)&nbsp;5 |
+| **设计与创作** | [UI设计](categories/8-1.md)&nbsp;48 · [多媒体](categories/9-1.md)&nbsp;62 · [写作](categories/21-1.md)&nbsp;21 |
+| **学习与商业** | [教育](categories/24-1.md)&nbsp;7 · [搜索](categories/20-1.md)&nbsp;28 · [产品管理](categories/25-1.md)&nbsp;10 |
+
+同一个技能包可以归入多个分类。分类页支持翻页，点击技能名可查看源码。
+
+<!-- /generated -->
+
+## 快速开始
+
+使用 Python 3.11 或更高版本。建议在虚拟环境中运行以下命令。
+
+```bash
+git clone https://github.com/wendaojiurehao/OpenSkillsHub.git
+cd OpenSkillsHub
+python -m pip install -r requirements.txt
+python skillhub.py search "PDF" --limit 5
+python skillhub.py serve
+```
+
+打开 [本地技能目录](http://127.0.0.1:8765)，按分类、许可线索或审核状态筛选。网页默认只读。
+
+| 想做什么 | 在项目根目录运行 |
+|---|---|
+| 查找适合毕业论文的技能组合 | `python skillhub.py workflow "毕业论文"` |
+| 对比两个技能 | `python skillhub.py compare ID1 ID2` |
+| 预览 Codex 安装路径和文件 | `python skillhub.py install b6d1a4791d87b89a --agent codex --dry-run` |
+| 启动只读 MCP 服务 | `python skillhub.py mcp` |
+
+安装器支持 Codex、Claude Code、Cursor、Gemini CLI、GitHub Copilot 和 OpenClaw。先用 `--dry-run` 核对[目标目录](docs/usage.md#安装与升级)。
+
+## 收录与安全
+
+技能名称链接到收录时的源码版本。安装器仅支持已归档的技能。机器翻译、分类和静态检查可能出错，使用前请核对原文、依赖与许可证。
+
+[每日同步](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)生成更新 PR，人工审核后合并。查看[同步报告](reports/latest.json) · [安全说明](SECURITY.md) · [路线图](ROADMAP.md)
+
+项目自有代码采用 [MIT 许可证](LICENSE)，上游内容保留原授权，详见[第三方声明](THIRD_PARTY_NOTICES.md)。

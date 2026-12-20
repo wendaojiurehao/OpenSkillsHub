@@ -59,6 +59,61 @@ def manage(r, dest, cmd, preview, pin=None):
     return lifecycle.change(r, dest, cmd, preview, package, pin)
 
 
+def directory(rows, categories, english):
+    other = dict(categories)
+    lines = []
+    for group in reg.read("config/navigation.json", []):
+        links = []
+        for label, (zh, en) in group["labels"].items():
+            if label in other:
+                path, count = other.pop(label)
+                links.append(f"[{en if english else zh}]({path})&nbsp;{count:,}")
+        if links:
+            title = group["en" if english else "zh"]
+            lines.append(f"| **{title}** | " + " · ".join(links) + " |")
+    if other:
+        title = "Other" if english else "其他"
+        links = [f"[{k}]({p}) {n:,}" for k, (p, n) in other.items()]
+        lines.append(f"| **{title}** | " + " · ".join(links) + " |")
+    metrics = [
+        len({r["package_hash"] for r in rows}),
+        len({r["repository"] for r in rows}),
+        len(categories),
+        sum(bool(r["local_path"]) for r in rows),
+    ]
+    labels = (
+        ["Distinct packages", "Source repositories", "Topics", "Local archives"]
+        if english
+        else ["去重技能包", "来源仓库", "收录分类", "本地归档"]
+    )
+    header = (
+        "## Browse by topic\n\n| Area | Topics · package count |"
+        if english
+        else "## 分类导航\n\n| 领域 | 分类与技能包数量 |"
+    )
+    note = (
+        "Packages can appear in several topics. Detail pages include Chinese annotations."
+        if english
+        else "同一个技能包可以归入多个分类。分类页支持翻页，点击技能名可查看源码。"
+    )
+    return "\n".join(
+        [
+            '<p align="center">'
+            + " &nbsp; · &nbsp; ".join(
+                f"<b>{n:,}</b>&nbsp;{label}"
+                for label, n in zip(labels, metrics, strict=True)
+            )
+            + "</p>",
+            "",
+            header,
+            "|---|---|",
+            *lines,
+            "",
+            note,
+        ]
+    )
+
+
 def pages(rows):
     unique = [x for x in rows if not x["duplicate_of"]]
 
@@ -74,18 +129,65 @@ def pages(rows):
             summary = "机译 · " + summary
         return f"- [{name}]({r['source_url']}) {summary} · {r['repository']} · {r['security_status']} · {r['id']}"
 
-    links = []
+    categories = {}
     for n, k in enumerate(reg.config("categories"), 1):
         items = [r for r in unique if k in r["categories"]]
         if not items:
             continue
         for j in range(0, len(items), 100):
             path = f"categories/{n}-{j // 100 + 1}.md"
-            links.append(f"- [{k} · {j + 1}–{min(j + 100, len(items))}]({path})")
+            categories[k] = (f"categories/{n}-1.md", len(items))
+            page = j // 100 + 1
+            last = (len(items) + 99) // 100
+            nav = [
+                "[全部分类](../README.md#分类导航)",
+                "[English](../README_EN.md#browse-by-topic)",
+            ]
+            if last > 1:
+                nav.extend(
+                    f"**{i}**" if i == page else f"[{i}]({n}-{i}.md)"
+                    for i in range(1, last + 1)
+                )
+            entries = []
+            for r in items[j : j + 100]:
+                name = re.sub(r"[^\w .-]", " ", r["name"])
+                summary = re.sub(
+                    r"[^\w .，。；、（）!?！？-]", " ", r.get("description_zh") or ""
+                ).strip()
+                if len(summary) > 94:
+                    summary = summary[:94] + "…"
+                if summary and r.get("translation_zh") == r.get("description_zh"):
+                    summary = "机译 · " + summary
+                status = "待复核" if r["findings"] else "未审核"
+                if r["local_path"]:
+                    status += " · 已归档"
+                entries.append(
+                    f"| [{name}]({r['source_url']})<br>\u0060{r['id']}\u0060 | {summary or '—'} | {r['repository']}<br>{status} |"
+                )
+            pager = " · ".join(nav)
             write(
                 path,
-                f"# {k}\n\n[目录](../README.md)\n\n"
-                + "\n".join(map(render, items[j : j + 100])),
+                "\n".join(
+                    [
+                        f"# {k}",
+                        "",
+                        "共 "
+                        + str(len(items))
+                        + " 个技能包 · 第 "
+                        + str(page)
+                        + " / "
+                        + str(last)
+                        + " 页",
+                        "",
+                        pager,
+                        "",
+                        "| 技能与 ID | 简介 | 来源与状态 |",
+                        "|---|---|",
+                        *entries,
+                        "",
+                        pager,
+                    ]
+                ),
             )
     write(
         "rankings/documentation.md",
@@ -116,13 +218,22 @@ def pages(rows):
         ),
     )
     for file in ["README.md", "README_EN.md"]:
-        src = P(file).read_text(encoding="utf8").split("<!-- generated -->")[0]
+        original = P(file).read_text(encoding="utf8")
+        before, start, tail = original.partition("<!-- generated -->")
+        _, end, after = tail.partition("<!-- /generated -->")
+        if not start or not end:
+            raise ValueError(f"Missing generated markers in {file}")
         write(
             file,
-            src
-            + "<!-- generated -->\n\n"
-            + f"**{len(unique)} packages · {len(rows)} records · {len({x['repository'] for x in rows})} repositories**\n\n"
-            + "\n".join(links),
+            (
+                before
+                + start
+                + "\n\n"
+                + directory(rows, categories, file == "README_EN.md")
+                + "\n\n"
+                + end
+                + after
+            ).rstrip(),
         )
 
 
