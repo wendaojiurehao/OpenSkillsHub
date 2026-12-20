@@ -24,7 +24,7 @@ def discover(mode, query, resume, limit, sources):
     else:
         endpoint = "search/" + mode
         params["q"] = (
-            (query + " filename:SKILL.md").strip()
+            (query + " filename:SKILL.md is:public").strip()
             if mode == "code"
             else query or "topic:agent-skills"
         )

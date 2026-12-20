@@ -77,6 +77,27 @@ def get(url, save=None):
                 tmp.replace(save)
                 return
         except OSError as e:
+            if (
+                isinstance(e, urllib.error.HTTPError)
+                and i < 2
+                and (
+                    e.code == 429
+                    or (e.code == 403 and e.headers.get("X-RateLimit-Remaining") == "0")
+                )
+            ):
+                retry = e.headers.get("Retry-After", "")
+                reset = e.headers.get("X-RateLimit-Reset", "")
+                delay = (
+                    int(retry)
+                    if retry.isdigit()
+                    else int(reset) - int(time.time()) + 1
+                    if reset.isdigit()
+                    else 60 * (i + 1)
+                )
+                if delay > 120:
+                    raise
+                time.sleep(max(1, delay))
+                continue
             if i == 2 or getattr(e, "code", 500) < 500:
                 raise
             time.sleep(2**i)

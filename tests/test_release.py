@@ -161,3 +161,27 @@ def test_snapshot(tmp_path, monkeypatch):
     monkeypatch.setattr(reg, "get", lambda u: {"private": False, "stargazers_count": 5})
     assert insights.observe([{"repository": "org/demo"}])["ok"] == 1
     assert "|5|" in Path("rankings/repositories.md").read_text(encoding="utf8")
+
+
+def test_throttle(monkeypatch):
+    import urllib.error
+    from io import BytesIO
+
+    replies = [
+        urllib.error.HTTPError(
+            "https://api.github.com", 429, "limited", {"Retry-After": "12"}, None
+        ),
+        BytesIO(b"{}"),
+    ]
+
+    def reply(*args, **kwargs):
+        value = replies.pop(0)
+        if isinstance(value, Exception):
+            raise value
+        return value
+
+    delays = []
+    monkeypatch.setattr(reg.urllib.request, "urlopen", reply)
+    monkeypatch.setattr(reg.time, "sleep", delays.append)
+    assert reg.get("https://api.github.com/search/code") == {}
+    assert delays == [12]
