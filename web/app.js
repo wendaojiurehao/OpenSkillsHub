@@ -1,4 +1,5 @@
 "use strict";
+const staticCatalog = document.documentElement.dataset.catalog;
 const $ = (id) => document.getElementById(id);
 const paths = {
   compass: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16.5 7.5l-3 6-6 3 3-6z",
@@ -275,7 +276,11 @@ function render() {
     results.sort((a, b) => Number(!!installed(b)) - Number(!!installed(a)));
   $("heading").textContent = query
     ? "搜索结果"
-    : { all: "全部技能", saved: "我的收藏", local: "本地归档" }[view];
+    : {
+        all: "全部技能",
+        saved: "我的收藏",
+        local: staticCatalog ? "已归档技能" : "本地归档",
+      }[view];
   $("count").textContent = fmt(results.length) + " 条记录";
   $("count").title = "来源记录数，包含不同来源的相同技能包";
   $("clear").hidden = !query;
@@ -284,11 +289,13 @@ function render() {
     !!(risk || archive || lic || repo) || !$("filters").hidden,
   );
   $("hint").hidden = view !== "local";
-  $("hint").textContent = local.token
-    ? "当前目录已安装 " +
-      local.installed.length +
-      " 个技能。打开技能详情，预览文件与目标路径后再确认操作。"
-    : "当前为只读模式。如需管理本地归档，请在项目根目录运行 python skillhub.py serve --dest ./data/managed。";
+  $("hint").textContent = staticCatalog
+    ? "这些技能在 GitHub 仓库中提供完整归档。在线目录仅供查阅，安装和版本管理需在自己的电脑上运行。"
+    : local.token
+      ? "当前目录已安装 " +
+        local.installed.length +
+        " 个技能。打开技能详情，预览文件与目标路径后再确认操作。"
+      : "当前为只读模式。如需管理本地归档，请在项目根目录运行 python skillhub.py serve --dest ./data/managed。";
   $("list").replaceChildren();
   $("list").className = layout;
   for (const key of ["grid", "rows"])
@@ -429,7 +436,7 @@ function details(r) {
     提交版本: r.commit_sha,
     许可线索: license(r),
     依赖声明: r.dependency_files?.join("\n") || "未识别",
-    本地归档: r.local_path || "仅索引",
+    归档状态: r.local_path || "仅索引",
     首次收录: r.first_seen_at.slice(0, 10),
   });
   if (r.findings.length) {
@@ -454,7 +461,7 @@ function details(r) {
       e.target.textContent = "请手动复制";
     }
   });
-  if (local.token) {
+  if (!staticCatalog && local.token) {
     const ops = meta ? ["update", "rollback", "uninstall"] : ["install"];
     for (const action of ops) {
       if (action === "rollback" && !meta?.history) continue;
@@ -475,6 +482,10 @@ async function json(url, options) {
   return res.json();
 }
 async function refresh() {
+  if (staticCatalog) {
+    $("mode").textContent = "在线目录";
+    return;
+  }
   try {
     local = await json("/api/manage");
   } catch {
@@ -483,7 +494,7 @@ async function refresh() {
   $("mode").textContent = local.token ? "管理模式" : "只读模式";
 }
 async function manage(r, action, confirm) {
-  if (busy) return;
+  if (busy || staticCatalog) return;
   busy = true;
   const dialog = $("detail");
   $("close").disabled = true;
@@ -544,7 +555,10 @@ $("detail").oncancel = (e) => {
 $("close").onclick = () => $("detail").close();
 async function init() {
   try {
-    const [rows] = await Promise.all([json("/api/skills"), refresh()]);
+    const [rows] = await Promise.all([
+      json(staticCatalog || "/api/skills"),
+      refresh(),
+    ]);
     data = rows;
     for (const r of data) {
       r.rank = featured.findIndex(
@@ -591,7 +605,7 @@ async function init() {
     ready = true;
     render();
   } catch {
-    $("stats").textContent = "无法加载本地目录";
+    $("stats").textContent = "无法加载技能目录";
     $("mode").textContent = "连接失败";
     button(
       add($("list"), "div", "empty"),

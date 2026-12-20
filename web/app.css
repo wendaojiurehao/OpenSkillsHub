@@ -207,7 +207,7 @@ nav button:not(:disabled):hover {
 .hero {
   margin-top: 28px;
   background:
-    url("/stack.svg") right 2% center/auto 101% no-repeat,
+    url("./stack.svg") right 2% center/auto 101% no-repeat,
     linear-gradient(112deg, #101c36, #102c47);
   border-radius: 21px;
   color: #fff;

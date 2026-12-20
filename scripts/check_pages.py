@@ -1,0 +1,83 @@
+"""Check a local build or a live Pages deployment in a fresh browser context."""
+
+import json
+import sys
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from playwright.sync_api import expect, sync_playwright
+
+
+def verify(url):
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(
+            channel="msedge" if sys.platform == "win32" else None
+        )
+        page = browser.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.on(
+            "request",
+            lambda req: errors.append(req.url) if "/api/" in req.url else None,
+        )
+        page.on(
+            "response",
+            lambda res: (
+                errors.append(str(res.status) + " " + res.url)
+                if res.status >= 400
+                else None
+            ),
+        )
+        page.set_default_timeout(30000)
+        with page.expect_response(
+            lambda res: urlsplit(res.url).path.endswith("/skills.json")
+        ) as pending:
+            response = page.goto(url, timeout=60000)
+        assert response.ok and pending.value.ok
+        size = len(pending.value.json())
+        assert size == len(
+            json.loads(Path("catalog/index.json").read_text(encoding="utf8"))
+        )
+        find = page.locator
+        expect(find("#mode")).to_have_text("在线目录")
+        expect(find(".open").first).to_be_visible()
+        assert find(".brand img").evaluate("(el)=>el.naturalWidth") > 0
+        assert "stack.svg" in find(".hero").evaluate(
+            "(el)=>getComputedStyle(el).backgroundImage"
+        )
+        find("#q").fill("frontend-design")
+        expect(find(".open").first).to_have_text("frontend-design")
+        find(".save").first.click()
+        find('[data-view="saved"]').click()
+        expect(find("article")).to_have_count(1)
+        find('[data-view="local"]').click()
+        find(".open").first.click()
+        expect(find("#actions button")).to_have_count(1)
+        expect(find("#actions button")).to_have_text("复制 ID")
+        page.keyboard.press("Escape")
+        page.set_viewport_size({"width": 390, "height": 840})
+        find('[data-view="all"]').click()
+        find("#filter").click()
+        find("#archive").select_option("yes")
+        expect(find(".open").first).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert not errors, errors
+        print(url, size, "records, browser checks passed")
+        browser.close()
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        verify(sys.argv[1])
+    else:
+        with ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory="dist")
+        ) as server:
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            try:
+                verify(f"http://127.0.0.1:{server.server_port}/pages/")
+            finally:
+                server.shutdown()

@@ -83,3 +83,11 @@
 横幅统计不同内容包，列表展示每条来源记录。默认排序优先展示一组常见技能，文档分数只评价文档结构。切换卡片、列表、主题或收藏会保存在当前浏览器的本地存储中，换浏览器或端口后不共享。原有索引和安装记录无需迁移。
 
 界面回归测试可用 python scripts/check_web.py。另安装 Python Playwright，Windows 使用 Edge，其他平台使用 Playwright Chromium。检查在临时目录进行，保留真实安装目录不变。
+
+## GitHub Pages 在线目录
+
+访问 [OpenSkillsHub 在线目录](https://wendaojiurehao.github.io/OpenSkillsHub/)，无需安装 Python 或登录。搜索、筛选和收藏都在浏览器中完成。在线版与本机版的收藏按站点分别保存。安装、卸载、升级和回滚仅在本机管理模式中提供。
+
+main 分支的网页资源、catalog/index.json 或部署脚本发生变更时，Pages 工作流会校验索引并自动部署。首次配置需在 GitHub Pages 选择 GitHub Actions。维护预览提交到 PR 后，合并到 main 才会更新线上目录。
+
+本地运行 python scripts/build_pages.py 在 dist/pages 生成只读站点。使用 python scripts/check_pages.py 检查静态构建，也可附加带末尾斜杠的线上网址验证发布。浏览器测试依赖同上。原始索引无需迁移。
