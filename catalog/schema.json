@@ -1,1 +1,127 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","required":["id","repository","name","description","commit_sha","source_path","source_url","package_hash","content_hash","categories","security_status","license","findings","local_path","duplicate_of"],"properties":{"id":{"type":"string","pattern":"^[0-9a-f]{16}$"},"name":{"type":"string","minLength":1},"description":{"type":"string","minLength":1},"categories":{"type":"array","minItems":1,"items":{"type":"string"}},"commit_sha":{"pattern":"^[0-9a-f]{40}$"},"package_hash":{"pattern":"^[0-9a-f]{64}$"},"content_hash":{"pattern":"^[0-9a-f]{64}$"},"security_status":{"enum":["REVIEW_REQUIRED","UNREVIEWED"]}}}
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "categories",
+    "commit_sha",
+    "package_hash",
+    "content_hash",
+    "security_status",
+    "repository",
+    "source_path",
+    "source_url",
+    "primary_category",
+    "license",
+    "first_seen_at",
+    "documentation_score",
+    "duplicate_of",
+    "local_path",
+    "findings"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "commit_sha": {
+      "pattern": "^[0-9a-f]{40}$",
+      "type": "string"
+    },
+    "package_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "content_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "security_status": {
+      "enum": [
+        "REVIEW_REQUIRED",
+        "UNREVIEWED"
+      ]
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "first_seen_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "documentation_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "duplicate_of": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "local_path": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer",
+            "minimum": 1
+          },
+          {
+            "type": "string"
+          }
+        ]
+      }
+    }
+  }
+}

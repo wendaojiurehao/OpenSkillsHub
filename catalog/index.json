@@ -21,9 +21,9 @@
   "content_hash": "8455a64e627d203fd7b43df64c83d8870cb98907aae21edce4ec8eeef651d850",
   "package_hash": "bdb05cc14b3884aa0f1d489c1bf1b11fc708e33daba84c6f9922a7547002c979",
   "categories": [
-   "图片与多媒体"
+   "前端开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "前端开发",
   "security_status": "REVIEW_REQUIRED",
   "findings": [
    [
@@ -3160,10 +3160,9 @@
   "content_hash": "a7ae0b7e60bac5f81a9651687aacaf99a7ad732d5e96b2534d67d4dea515a8ff",
   "package_hash": "9f908a2f2c57dfc7ea382c2ac3326e6ed73a175c278a9de0bbf081f78f15dbfa",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -6701,10 +6700,9 @@
   "content_hash": "f5cfda8ae5d20bc8277a1afe9dedae0a2f37210d09e9dceda849747ced53ebd2",
   "package_hash": "0a343080d044769635e516c63faddd230818286515bfb2cbccef39460a126e88",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -15957,10 +15955,9 @@
   "content_hash": "dcde4038550314716815f63631513be1eac089c77f4a0e23e9f1abd2ad8066b0",
   "package_hash": "ce7f1e53f878d2554d9e1865faee831ca41edce8dca649a32f2ee467b07458ca",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -26727,10 +26724,9 @@
   "content_hash": "74c6d44ac00bf3a06a7fd5e6461bbfa5945f13aa6865328a20b7c5a43ebc5b50",
   "package_hash": "93fa5fc1749865d27cdba8a9d89ccd01e0a2d5692f432be6297778da60121370",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -26766,10 +26762,9 @@
   "content_hash": "9ac0945b979005861f6419a616fce3e9ecebdd29132dab81d4c761bed3e42bca",
   "package_hash": "b88488a030493117d8ab8c3283ea9cdd6c362b3117fff887d1e21de2de6a01ec",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -27299,10 +27294,9 @@
   "content_hash": "73ca1300043be75a70cc386a5b5af4f02665850ae9281da2bc639fcaa902192a",
   "package_hash": "fb779f9ff0906ebf9770817598571cfca10e10d736d22d0e81f93b510851523e",
   "categories": [
-   "图片与多媒体",
    "MCP 与工具集成"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "MCP 与工具集成",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -35827,7 +35821,7 @@
   "documentation_score": 85,
   "first_seen_at": "2026-12-20T13:22:48+00:00",
   "duplicate_of": null,
-  "description_zh": "检索并综合文献以撰写综述",
+  "description_zh": "文献检索、筛选与综述撰写",
   "translation_zh": "使用 PubMed、arXiv、BiroRxiv、语义学者和其他适当来源进行系统化、范围界定和叙事文献审查。用于研究综合、复制文献搜索、筛选、引用检查或编写Markdown和PDF评论。跟踪搜索覆盖面、记录与研究对比以及证据限制;支持元分析规划,但不提供元分析引擎。"
  },
  {
@@ -37035,9 +37029,9 @@
   "content_hash": "4f6fc05346aefdf5685b11d6d34fbe5b9782fc5156d69702c00dd8c71bf63473",
   "package_hash": "b906cbb4a1971e486a1380b597e7bdf889101fdc3504e97d4567f3f8c4da0569",
   "categories": [
-   "论文与学术写作"
+   "学术研究"
   ],
-  "primary_category": "论文与学术写作",
+  "primary_category": "学术研究",
   "security_status": "REVIEW_REQUIRED",
   "findings": [
    [
@@ -37081,9 +37075,9 @@
   "content_hash": "f1b5feb3c76ce064803e5d44757f0fc468bf670499015b9c6a9d487fca699771",
   "package_hash": "aa3977f886e24060c9a6082d70e881207ebb07fdae9caad50f0297740f5ac904",
   "categories": [
-   "论文与学术写作"
+   "学术研究"
   ],
-  "primary_category": "论文与学术写作",
+  "primary_category": "学术研究",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -40977,8 +40971,7 @@
   "content_hash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
   "package_hash": "f120131d8d3c14c4f8f286eb126b4e3ace3ea5889326b04a844c7dfa86efda95",
   "categories": [
-   "前端开发",
-   "图片与多媒体"
+   "前端开发"
   ],
   "primary_category": "前端开发",
   "security_status": "REVIEW_REQUIRED",
@@ -41145,9 +41138,9 @@
   "content_hash": "1fe49625d0c04ccf68cfa6f31e86d0204ba5db09cd9bf0d1de1ef3722a3d74b4",
   "package_hash": "c535e7798f1228511baaab5c1f387ba7d41224144557f8a8f732eeed3efafcf4",
   "categories": [
-   "图片与多媒体"
+   "DevOps 与云计算"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -47160,9 +47153,9 @@
   "content_hash": "eeb05e3e2288af37b2612c421f6e88d797de66b79c14d40ff0416882e77990d1",
   "package_hash": "767754cd636ac060a9653faca0fabc99fbc51e4ff645a7fb0380a05b7f06578e",
   "categories": [
-   "图片与多媒体"
+   "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -48819,9 +48812,9 @@
   "content_hash": "a7de35da1454e0858d443d681cc468ed109de6d33d9014e75556103895e64ff0",
   "package_hash": "5c22dc1e040758eb25e66162228cd3ca156f217c29305b7721cfaa9af579f8ba",
   "categories": [
-   "图片与多媒体"
+   "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -50473,10 +50466,9 @@
   "content_hash": "f8553b9dc0effb7e367c74775f59ab0bb11696ede69323ee75703194d67d5572",
   "package_hash": "418789a2173dfe4ecaabad02835bb25539b31b2f958bdef643cbf9b652b6e6f6",
   "categories": [
-   "图片与多媒体",
    "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -53296,10 +53288,9 @@
   "content_hash": "7288f9613ffd1bccd46a688a717b26f3c13e3821236bb1b29d4a6699d79bb6ba",
   "package_hash": "3c939d821c9b6f1136d3cb9d7ca2f0e12353a136eed663b235162fa71a925fb5",
   "categories": [
-   "图片与多媒体",
    "DevOps 与云计算"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -53857,9 +53848,9 @@
   "content_hash": "d7dab398f7ce5c16cb5a7026f7e9465a6cb077a7b16caf024b3b120502d924b4",
   "package_hash": "e776e92326d87f0d95b46889aa649309df0b076680f9a2f2f42811c37da5223d",
   "categories": [
-   "图片与多媒体"
+   "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -55017,9 +55008,9 @@
   "content_hash": "668d621d85b622ae11e52dba5121c2e3b45646bb6b93a2cb30a2634d4dd4b6b7",
   "package_hash": "544a04822b9263f6b8deae93679421162287a034be0051498e48cc44f0349d41",
   "categories": [
-   "图片与多媒体"
+   "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -55297,8 +55288,7 @@
   "content_hash": "12c170372a9e3d807ec33ba6c28da849b50d7019bcfbe7bf44a4a83dd223fa38",
   "package_hash": "4c268cd212b33d09b5cd577f67d9bf908c85e8a9b52838945094f4f67e72d4ae",
   "categories": [
-   "前端开发",
-   "图片与多媒体"
+   "前端开发"
   ],
   "primary_category": "前端开发",
   "security_status": "UNREVIEWED",
@@ -57248,10 +57238,9 @@
   "content_hash": "4ac9c35e14140129df922091b62288258887e5d0efc0760ab390b3b248a35c16",
   "package_hash": "a6f5036c5b7c7640fda662d4ab859e1c5267975502d4a236eb04bcfea0858c37",
   "categories": [
-   "MCP 与工具集成",
    "编程与软件开发"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -57289,10 +57278,9 @@
   "content_hash": "0ed7415ef4cca70d520e9267aadab8f1de2fadc1e9c308c71caeaa0782c89ff6",
   "package_hash": "4bcf984e6401ab27ca64f5870288af096881496b4ec89f50e5e270dd0fcd86c3",
   "categories": [
-   "MCP 与工具集成",
    "编程与软件开发"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -58597,9 +58585,9 @@
   "content_hash": "6e4284cff8db03f1d2104e9c8eee70f526d897326b1147c1470b46c981aae76c",
   "package_hash": "24739575d3c421f4976c67e3fba2b72ec5e36477b86334330c5611b9679eff9a",
   "categories": [
-   "图片与多媒体"
+   "编程与软件开发"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "编程与软件开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -63287,9 +63275,9 @@
   "content_hash": "b7efae1dd84de6f644daeac4e6f2f6a7f281b5edf68bb864fb79bb36cd3c4195",
   "package_hash": "cfe6632fd76d3bfe4d4448ede5277496bf11b4ed86131b6a6029988c6705c531",
   "categories": [
-   "编程与软件开发"
+   "DevOps 与云计算"
   ],
-  "primary_category": "编程与软件开发",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -65702,9 +65690,9 @@
   "content_hash": "88f64b91dee1ce464c06640e3df092a445b1f0cac3f814b4ca7025d461eccd8b",
   "package_hash": "99bd94b7c6842e63c8e22207bb506a8095dbb983ccc9fb1638422d6bc6668abd",
   "categories": [
-   "图片与多媒体"
+   "AI 与机器学习"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "AI 与机器学习",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -65822,9 +65810,9 @@
   "content_hash": "da0bee6321a304cd321b5ca2c443be0387b97f67702d5e840864405b46e09704",
   "package_hash": "af9b51df78421156353e4f69d8f172859ff8cdd99ade7d812a288dc2e923fd6e",
   "categories": [
-   "图片与多媒体"
+   "AI 与机器学习"
   ],
-  "primary_category": "图片与多媒体",
+  "primary_category": "AI 与机器学习",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -67868,9 +67856,9 @@
   "content_hash": "e902c513aee8662f55c2d3d36b6e38da6dc174198942858e95980c2173635b06",
   "package_hash": "50556cfc2ce60ed5dfc74098c966502ca23d8894e7f522e7681a09d4c14c3123",
   "categories": [
-   "MCP 与工具集成"
+   "DevOps 与云计算"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -67908,9 +67896,9 @@
   "content_hash": "71718aef3ae2343f90c9db33dee8ed9cbe146e66128c624cac069bf23d2083fe",
   "package_hash": "db4c269814b5e703e7bba03fbecb87004b080988a0188d5992af4bdeae0da154",
   "categories": [
-   "MCP 与工具集成"
+   "DevOps 与云计算"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -70588,9 +70576,9 @@
   "content_hash": "1f6aa252243b60aad3dd879b24e9fcba51b6833861baa5ee97b74ff2f0b3a726",
   "package_hash": "8564fe6af364ca775430f943a51025016d654433213aac886e23f1c628d77096",
   "categories": [
-   "MCP 与工具集成"
+   "DevOps 与云计算"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -70628,9 +70616,9 @@
   "content_hash": "f81c64f9313e75483ab37a657556eb9a9dfaa5c82d733e96bab7289ab78c4860",
   "package_hash": "23a503aafad8fed623ac2d63abe9b301359ade62567888256d39fec82ecc1835",
   "categories": [
-   "MCP 与工具集成"
+   "DevOps 与云计算"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "DevOps 与云计算",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {
@@ -71188,10 +71176,9 @@
   "content_hash": "a8c5911b2c67af768af99d0a1972e16c364ddd8194506d574ae90f375dca6bdf",
   "package_hash": "6360c023fbcead8dca337b16a5596f7ea883d60c783d4d573a930637edb35e95",
   "categories": [
-   "MCP 与工具集成",
    "后端开发"
   ],
-  "primary_category": "MCP 与工具集成",
+  "primary_category": "后端开发",
   "security_status": "UNREVIEWED",
   "findings": [],
   "score_evidence": {

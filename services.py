@@ -1,5 +1,4 @@
 import json
-import re
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -9,27 +8,35 @@ from registry import read
 
 
 def search(rows, q):
-    terms = re.findall(r"[a-zA-Z0-9_-]+|[\u4e00-\u9fff]{2}", q.lower())
-
-    def score(r):
-        s = (
-            r["name"]
-            + " "
-            + (r.get("description_zh") or "")
-            + " "
-            + (r.get("translation_zh") or "")
-            + " "
-            + r["description"]
-            + " "
-            + " ".join(r["categories"])
-        ).lower()
-        return sum((4 if t in r["name"].lower() else 1) for t in terms if t in s)
-
-    return sorted(
-        [x for x in rows if not q or score(x) or q == x["id"]],
-        key=lambda x: (score(x), x["documentation_score"]),
-        reverse=True,
-    )
+    phrase = q.strip().casefold()
+    if not phrase:
+        return sorted(rows, key=lambda r: -r["documentation_score"])
+    terms = phrase.split()
+    ranked = []
+    for row in rows:
+        name = row["name"].casefold()
+        fields = [
+            row["id"],
+            name,
+            row["repository"],
+            row["description"],
+            row.get("description_zh") or "",
+            row.get("translation_zh") or "",
+            *row["categories"],
+        ]
+        text = " ".join(fields).casefold()
+        if not all(term in text for term in terms):
+            continue
+        priority = (
+            phrase == row["id"],
+            phrase == name,
+            phrase in name,
+            phrase in (row.get("description_zh") or "").casefold(),
+            phrase in text,
+            row["documentation_score"],
+        )
+        ranked.append((priority, row))
+    return [row for _, row in sorted(ranked, key=lambda pair: pair[0], reverse=True)]
 
 
 def serve(port, dest=None):

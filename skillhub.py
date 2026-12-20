@@ -4,6 +4,7 @@ import os
 import re
 import sys
 from pathlib import Path as P
+from urllib.parse import quote
 
 from jsonschema import Draft202012Validator
 
@@ -17,17 +18,39 @@ from services import mcp, search, serve
 def validate(rows):
     schema = reg.read("catalog/schema.json")
     check = Draft202012Validator(schema)
+    if not isinstance(rows, list):
+        raise TypeError("索引必须是数组")
     ids = set()
-    for r in rows:
-        check.validate(r)
-        assert r["id"] not in ids and reg.repo(r["repository"]) == r["repository"]
-        assert r["source_url"].startswith(
-            "https://github.com/" + r["repository"] + "/blob/" + r["commit_sha"] + "/"
+    canonical = {}
+    for row in rows:
+        check.validate(row)
+        uid = row["id"]
+        source = reg.repo(row["repository"])
+        path = row["source_path"]
+        expected_id = reg.sha((source.lower() + "/" + path).encode())[:16]
+        if (
+            source != row["repository"]
+            or not reg.safe(path)
+            or uid in ids
+            or uid != expected_id
+        ):
+            raise ValueError(f"来源路径或 ID 不一致 · {uid}")
+        ids.add(uid)
+        expected_url = (
+            f"https://github.com/{source}/blob/{row['commit_sha']}/{quote(path)}"
         )
-        ids.add(r["id"])
-        if r["local_path"]:
-            package(r)
-    assert all(not x["duplicate_of"] or x["duplicate_of"] in ids for x in rows)
+        if row["source_url"] != expected_url:
+            raise ValueError(f"来源链接与版本不一致 · {uid}")
+        if row["primary_category"] not in row["categories"]:
+            raise ValueError(f"主分类不一致 · {uid}")
+        if bool(row["findings"]) != (row["security_status"] == "REVIEW_REQUIRED"):
+            raise ValueError(f"审核状态不一致 · {uid}")
+        digest = row["package_hash"]
+        if row["duplicate_of"] != canonical.get(digest):
+            raise ValueError(f"重复记录关联不一致 · {uid}")
+        canonical.setdefault(digest, uid)
+        if row["local_path"]:
+            package(row)
     return len(ids)
 
 
@@ -36,6 +59,9 @@ def package(r):
     if (
         not re.fullmatch("[a-f0-9]{16}", r["id"])
         or str(folder.as_posix()) != r["local_path"]
+        or r.get("repository") != "obra/superpowers"
+        or reg.read("config/archives.json", {}).get(r["id"]) != r["package_hash"]
+        or r.get("commit_sha") != "522986dabe61efd8bee711a6ffe30df679cf6195"
         or r["findings"]
     ):
         raise ValueError("未归档或需复核")
@@ -76,15 +102,16 @@ def directory(rows, categories, english):
         links = [f"[{k}]({p}) {n:,}" for k, (p, n) in other.items()]
         lines.append(f"| **{title}** | " + " · ".join(links) + " |")
     metrics = [
+        len(rows),
         len({r["package_hash"] for r in rows}),
         len({r["repository"] for r in rows}),
         len(categories),
         sum(bool(r["local_path"]) for r in rows),
     ]
     labels = (
-        ["Distinct packages", "Source repositories", "Topics", "Local archives"]
+        ["Records", "Distinct packages", "Repositories", "Topics", "Archives"]
         if english
-        else ["去重技能包", "来源仓库", "收录分类", "本地归档"]
+        else ["来源记录", "去重技能包", "来源仓库", "收录分类", "本地归档"]
     )
     header = (
         "## Browse by topic\n\n| Area | Topics · package count |"
@@ -92,9 +119,9 @@ def directory(rows, categories, english):
         else "## 分类导航\n\n| 领域 | 分类与技能包数量 |"
     )
     note = (
-        "Packages can appear in several topics. Detail pages include Chinese annotations."
+        "Identical packages from multiple sources count once. One package may appear in several topics. Detail pages include Chinese annotations."
         if english
-        else "同一个技能包可以归入多个分类。分类页支持翻页，点击技能名可查看源码。"
+        else "来源记录保留不同仓库和路径。相同内容包只计一次，一个包可以出现在多个分类中。点击技能名查看对应提交的源码。"
     )
     return "\n".join(
         [
@@ -122,12 +149,21 @@ def pages(rows):
         p.parent.mkdir(exist_ok=True)
         p.write_text(text + "\n", encoding="utf8")
 
-    def render(r):
-        name = re.sub(r"[^\w .-]", " ", r["name"])
-        summary = re.sub(r"[^\w .-]", " ", r.get("description_zh") or "")[:100].strip()
-        if summary and r.get("translation_zh") == r.get("description_zh"):
-            summary = "机译 · " + summary
-        return f"- [{name}]({r['source_url']}) {summary} · {r['repository']} · {r['security_status']} · {r['id']}"
+    def heading(r):
+        name = re.sub(r"[^\w .-]", " ", r["name"]).strip() or r["id"]
+        return f"[{name}]({r['source_url']})"
+
+    def description(r):
+        raw = r.get("description_zh") or r["description"]
+        text = re.sub(r"[^\w .，。；、（）!?！？-]", " ", raw).strip()
+        text = " ".join(text.split())
+        if len(text) > 94:
+            text = text[:94] + "…"
+        return ("机译 · " if raw == r.get("translation_zh") else "") + text
+
+    def status(r):
+        label = "待复核" if r["findings"] else "未审核"
+        return label + (" · 已归档" if r["local_path"] else "")
 
     categories = {}
     for n, k in enumerate(reg.config("categories"), 1):
@@ -150,19 +186,8 @@ def pages(rows):
                 )
             entries = []
             for r in items[j : j + 100]:
-                name = re.sub(r"[^\w .-]", " ", r["name"])
-                summary = re.sub(
-                    r"[^\w .，。；、（）!?！？-]", " ", r.get("description_zh") or ""
-                ).strip()
-                if len(summary) > 94:
-                    summary = summary[:94] + "…"
-                if summary and r.get("translation_zh") == r.get("description_zh"):
-                    summary = "机译 · " + summary
-                status = "待复核" if r["findings"] else "未审核"
-                if r["local_path"]:
-                    status += " · 已归档"
                 entries.append(
-                    f"| [{name}]({r['source_url']})<br>\u0060{r['id']}\u0060 | {summary or '—'} | {r['repository']}<br>{status} |"
+                    f"| {heading(r)}<br>\u0060{r['id']}\u0060 | {description(r)} | {r['repository']}<br>{status(r)} |"
                 )
             pager = " · ".join(nav)
             write(
@@ -189,32 +214,72 @@ def pages(rows):
                     ]
                 ),
             )
+    back = "[技能目录](../README.md#分类导航) · [来源热度](repositories.md)"
+    best = sorted(
+        (x for x in unique if not x["findings"]),
+        key=lambda x: (-x["documentation_score"], x["name"].casefold(), x["id"]),
+    )[:30]
     write(
         "rankings/documentation.md",
-        "# 文档结构评分前 30 · 未验证运行效果\n\n"
-        + "\n".join(
-            map(
-                render,
-                sorted(
-                    [x for x in unique if not x["findings"]],
-                    key=lambda x: -x["documentation_score"],
-                )[:30],
-            )
+        "\n".join(
+            [
+                "# 文档结构评分",
+                "",
+                back + " · [最近收录](newest.md)",
+                "",
+                "按分数降序列出前 30 个不同内容包，同分按名称排序。排除静态检查命中的条目。",
+                "",
+                "总分 100。描述长度占 30 分，章节和代码块各 20 分，示例关键词与已核实的 MIT 授权各 15 分。分数不代表运行效果或安全性。",
+                "",
+                "| 分数 | 技能 | 主分类 | 来源 |",
+                "|---:|---|---|---|",
+                *(
+                    f"| **{r['documentation_score']}** | {heading(r)} | {r['primary_category']} | {r['repository']} |"
+                    for r in best
+                ),
+            ]
         ),
     )
     write(
         "THIRD_PARTY_NOTICES.md",
-        "# MIT · Jesse Vincent · 各归档目录内保留 LICENSE\n\n"
-        + "\n".join(render(x) for x in rows if x["local_path"]),
+        "\n".join(
+            [
+                "# 第三方技能与授权",
+                "",
+                "[返回首页](README.md) · [安全说明](SECURITY.md) · [申请更正或移除](CONTRIBUTING.md)",
+                "",
+                "下表列出仓库内实际分发的第三方技能。每个归档保留 Jesse Vincent 的版权声明及 MIT 许可证。点击技能名查看上游固定版本。",
+                "",
+                "| 技能 | 用途 | 本地文件 | 许可证 |",
+                "|---|---|---|---|",
+                *(
+                    f"| {heading(r)} | {description(r)} | [目录]({r['local_path']}/) | [MIT]({r['local_path']}/LICENSE) |"
+                    for r in rows
+                    if r["local_path"]
+                ),
+                "",
+                "其余索引条目的原始内容和描述归上游权利人所有。使用或分发前请核对对应版本的授权。",
+            ]
+        ),
     )
+    newest = sorted(unique, key=lambda x: x["first_seen_at"], reverse=True)[:40]
     write(
         "rankings/newest.md",
-        "# 最近收录 · 仅按首次发现时间排列\n\n"
-        + "\n".join(
-            map(
-                render,
-                sorted(unique, key=lambda x: x["first_seen_at"], reverse=True)[:40],
-            )
+        "\n".join(
+            [
+                "# 最近收录",
+                "",
+                back + " · [文档评分](documentation.md)",
+                "",
+                "按本目录首次记录时间列出最近 40 个不同内容包。时间使用 UTC，与上游发布日期可能不同。",
+                "",
+                "| 收录时间（UTC） | 技能 | 主分类 | 审核状态 |",
+                "|---|---|---|---|",
+                *(
+                    f"| {r['first_seen_at'][:19].replace('T', ' ')} | {heading(r)} | {r['primary_category']} | {status(r)} |"
+                    for r in newest
+                ),
+            ]
         ),
     )
     for file in ["README.md", "README_EN.md"]:
@@ -295,9 +360,21 @@ def main():
     a.add_argument("--model", default="lsa")
     a.add_argument("--format", choices=["json", "jsonl", "csv"], default="json")
     a.add_argument("--period", choices=["daily", "weekly", "monthly"], default="daily")
-    a.add_argument("--incremental", "--all", action="store_true")
+    sync_mode = a.add_mutually_exclusive_group()
+    sync_mode.add_argument(
+        "--incremental",
+        action="store_true",
+        help="检查上游版本，跳过未变化的快照（默认）",
+    )
+    sync_mode.add_argument(
+        "--all", action="store_true", help="重新下载所有来源，保留归档版本锁定"
+    )
     o = a.parse_args()
     c = o.cmd
+    if o.limit < 1:
+        a.error("--limit 只能是正数")
+    if c != "sync" and (o.incremental or o.all):
+        a.error("--incremental 和 --all 仅用于 sync")
     q = " ".join(o.args)
     rows = reg.read("catalog/index.json", [])
     sources = reg.config("sources") + reg.read("data/extra.json", [])
@@ -333,7 +410,7 @@ def main():
             reg.sync(source)
         sources = sorted(set(sources + repos))
         reg.dump("data/extra.json", sorted(set(sources) - set(reg.config("sources"))))
-        result = reg.build(sources)
+        result = reg.build(sources, validator=validate)
         rows = reg.read("catalog/index.json")
         validate(rows)
         pages(rows)
@@ -352,11 +429,11 @@ def main():
         if c == "sync":
             for s in sources:
                 try:
-                    reg.sync(s)
+                    reg.sync(s, force=o.all)
                 except (OSError, ValueError, KeyError, reg.zipfile.BadZipFile) as e:
                     failures.append([s, str(e)])
             reg.dump("reports/network.json", failures)
-        result = reg.build(sources)
+        result = reg.build(sources, validator=validate)
         rows = reg.read("catalog/index.json")
         validate(rows)
         pages(rows)

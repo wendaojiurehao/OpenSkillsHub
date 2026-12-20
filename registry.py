@@ -103,16 +103,16 @@ def get(url, save=None):
             time.sleep(2**i)
 
 
-def sync(s):
+def sync(s, *, force=False):
     p = cache(s)
     if s == "obra/superpowers":
         approved = "522986dabe61efd8bee711a6ffe30df679cf6195"
-        if p.exists():
+        if not force and p.exists() and zipfile.is_zipfile(p):
             with zipfile.ZipFile(p) as z:
                 if z.comment.decode() == approved:
                     return
         return get("https://codeload.github.com/" + s + "/zip/" + approved, p)
-    if p.exists():
+    if not force and p.exists() and zipfile.is_zipfile(p):
         with zipfile.ZipFile(p) as z:
             old = z.comment.decode()
         if get("https://api.github.com/repos/" + s + "/commits/HEAD")["sha"] == old:
@@ -251,15 +251,9 @@ def collect(s, old, errors):
                     and rev == "522986dabe61efd8bee711a6ffe30df679cf6195"
                 ):
                     license = "MIT"
-                    if not hits and all(re.fullmatch(r"[\w.-]+\.md", k) for k in files):
+                    approved = read("config/archives.json", {}).get(uid)
+                    if not hits and approved == h:
                         archive = "skills/community/obra/" + uid
-                        folder = P(archive)
-                        folder.mkdir(parents=True, exist_ok=True)
-                        for k, b in files.items():
-                            (folder / k).write_bytes(b)
-                        (folder / "LICENSE").write_bytes(
-                            z.read(f.split("/")[0] + "/LICENSE")
-                        )
                 marks = {
                     "description": min(30, len(desc) // 5),
                     "sections": 20 if "## " in body else 0,
@@ -331,7 +325,7 @@ def database(rows):
         )
 
 
-def build(sources):
+def build(sources, *, validator=None):
     old = {r["id"]: r for r in read("catalog/index.json", [])}
     rows = []
     errors = []
@@ -369,6 +363,8 @@ def build(sources):
     import pipeline
 
     pipeline.translate(rows)
+    if validator is not None:
+        validator(rows)
     database(rows)
     dump("catalog/index.json", rows)
     report = {

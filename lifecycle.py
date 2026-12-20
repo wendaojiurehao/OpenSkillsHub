@@ -44,6 +44,8 @@ def contents(folder):
 
 
 def change(row, dest, cmd, preview, load, pin=None):
+    if cmd not in {"install", "update", "uninstall", "rollback"}:
+        raise ValueError("不支持的安装操作")
     name = row["name"]
     if not re.fullmatch("[a-z0-9-]+", name) or not reg.safe(name):
         raise ValueError("unsafe name")
@@ -51,6 +53,20 @@ def change(row, dest, cmd, preview, load, pin=None):
     if root.resolve() != root:
         raise ValueError("unsafe path")
     target = root / name
+    if Path("pyproject.toml").is_file() and any(
+        target.is_relative_to(Path.cwd() / folder)
+        for folder in (
+            "config",
+            "skills",
+            "catalog",
+            ".git",
+            "web",
+            "scripts",
+            "tests",
+            ".github",
+        )
+    ):
+        raise ValueError("安装目标与项目文件重叠，请指定独立目录")
     key = reg.sha(str(target).encode())
     record = Path("data/installed") / (key + ".json")
     state = reg.read(record, {})
@@ -72,6 +88,8 @@ def change(row, dest, cmd, preview, load, pin=None):
         if reg.fingerprint(files) != prior["hash"]:
             raise ValueError("backup mismatch")
         revision = prior.get("revision")
+        if pin is None:
+            pin = prior.get("pin")
     else:
         files = {} if cmd == "uninstall" else load(row)
         revision = row["commit_sha"]
@@ -79,7 +97,11 @@ def change(row, dest, cmd, preview, load, pin=None):
         raise ValueError("commit mismatch")
     if cmd == "update" and state.get("pin") and not pin and revision != state["pin"]:
         raise ValueError("version locked")
-    digest = reg.fingerprint(files)
+    if cmd == "update" and not pin:
+        pin = state.get("pin")
+    digest = reg.fingerprint(files) if cmd != "uninstall" else state["hash"]
+    if cmd == "uninstall":
+        revision = state.get("revision")
     plan = {
         "action": cmd,
         "target": str(target),
@@ -92,7 +114,12 @@ def change(row, dest, cmd, preview, load, pin=None):
         "status": row["security_status"],
         "license": row["license"],
     }
-    if preview or (cmd == "update" and digest == state["hash"]):
+    if preview or (
+        cmd == "update"
+        and digest == state["hash"]
+        and revision == state.get("revision")
+        and pin == state.get("pin")
+    ):
         return plan
     root.mkdir(parents=True, exist_ok=True)
     backups = root.parent / (".skillhub-backups-" + key)
@@ -119,7 +146,11 @@ def change(row, dest, cmd, preview, load, pin=None):
                 raise ValueError("backup mismatch")
             if cmd == "update":
                 history.append(
-                    {"hash": state["hash"], "revision": state.get("revision")}
+                    {
+                        "hash": state["hash"],
+                        "revision": state.get("revision"),
+                        "pin": state.get("pin"),
+                    }
                 )
             target.rename(old)
         try:

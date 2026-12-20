@@ -54,6 +54,8 @@ def test_manage(tmp_path, monkeypatch):
     import shutil
 
     shutil.copytree(src, tmp_path / item["local_path"])
+    (tmp_path / "config").mkdir()
+    shutil.copyfile("config/archives.json", tmp_path / "config/archives.json")
     monkeypatch.chdir(tmp_path)
     dest = tmp_path / "中文 测试"
     cli.manage(item, dest, "install", True)

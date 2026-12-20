@@ -28,9 +28,12 @@ jobs:
           python3 skillhub.py discover --mode events
           python3 skillhub.py discover --mode code || echo "::warning::Code Search unavailable"
       - run: python3 skillhub.py sync
+      - name: Verify public repository statistics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 skillhub.py observe
       - name: Audit and validate
         run: |
-          python3 skillhub.py observe
           python3 skillhub.py report
           if [ "$(date -u +%u)" = "1" ]; then python3 skillhub.py report --period weekly; fi
           if [ "$(date -u +%d)" = "01" ]; then python3 skillhub.py report --period monthly; fi
@@ -45,6 +48,7 @@ jobs:
           path: |
             reports/
             data/queue.json
+            data/last-observation.json
             changes.patch
   propose:
     needs: collect
