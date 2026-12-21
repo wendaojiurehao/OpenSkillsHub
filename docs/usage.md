@@ -10,6 +10,10 @@
 | 接入 Agent | [只读 MCP](#只读-mcp) |
 | 更新索引、生成报告或部署 | [维护说明](maintenance.md) |
 
+## 在线目录更新
+
+每天北京时间 09:23 计划启动同步。系统校验已配置来源的索引、统计和归档，自动创建并合并本次更新 PR，然后发布 GitHub Pages。可在[维护记录](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)查看结果。在线更新不会安装或激活本机技能。
+
 ## 本机启动
 
 需要 Git 和 Python 3.11 或更新版本。在终端运行以下命令，后续命令均从项目根目录执行。

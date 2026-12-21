@@ -5,7 +5,7 @@ on:
       propose:
         type: boolean
         default: false
-        description: Open a review PR
+        description: Publish via PR (auto-merge when AUTO_INDEX_MERGE is enabled)
   schedule:
     - cron: '23 1 * * *'
 permissions:
@@ -15,6 +15,8 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    outputs:
+      tree: ${{ steps.audit.outputs.tree }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -33,14 +35,19 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 skillhub.py observe
       - name: Audit and validate
+        id: audit
         run: |
           python3 skillhub.py report
           if [ "$(date -u +%u)" = "1" ]; then python3 skillhub.py report --period weekly; fi
           if [ "$(date -u +%d)" = "01" ]; then python3 skillhub.py report --period monthly; fi
           python3 -m pytest -q
           python3 skillhub.py validate
-          git add -- catalog/index.json catalog/repositories.json categories reports README.md README_EN.md THIRD_PARTY_NOTICES.md rankings
+          ruff check --isolated *.py scripts tests
+          python3 scripts/build_pages.py
+          git add -- catalog/index.json catalog/repositories.json categories reports/latest.json reports/daily reports/weekly reports/monthly README.md README_EN.md THIRD_PARTY_NOTICES.md rankings
+          python3 scripts/check_refresh.py
           git diff --cached --binary > changes.patch
+          echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
@@ -52,8 +59,16 @@ jobs:
             changes.patch
   propose:
     needs: collect
-    if: inputs.propose || (github.event_name == 'schedule' && vars.AUTO_INDEX_PR == 'true')
+    defaults:
+      run:
+        shell: bash
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (inputs.propose || (github.event_name == 'schedule' && vars.AUTO_INDEX_PR == 'true'))
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      merged: ${{ steps.merge.outputs.merged }}
     permissions:
       contents: write
       pull-requests: write
@@ -63,14 +78,55 @@ jobs:
         with:
           name: index-preview
           path: preview
-      - name: Propose changes without merging
+      - name: Create a PR only for the validated tree
+        id: pr
         env:
           GH_TOKEN: ${{ github.token }}
+          CHECKED_TREE: ${{ needs.collect.outputs.tree }}
         run: |
-          test -s preview/changes.patch || exit 0
-          git apply --index --include='catalog/index.json' --include='catalog/repositories.json' --include='categories/*.md' --include='reports/*.json' --include='README.md' --include='README_EN.md' --include='THIRD_PARTY_NOTICES.md' --include='rankings/*.md' preview/changes.patch
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          if [ "$(git write-tree)" = "$CHECKED_TREE" ]; then exit 0; fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
           branch="index-update-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           git switch -c "$branch"
+          git apply --cached --include='catalog/index.json' --include='catalog/repositories.json' --include='categories/*.md' --include='reports/*.json' --include='README.md' --include='README_EN.md' --include='THIRD_PARTY_NOTICES.md' --include='rankings/*.md' preview/changes.patch
+          test "$(git write-tree)" = "$CHECKED_TREE"
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh public skill metadata'
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --title 'Review catalog refresh' --body 'Generated metadata. Check license evidence and review flags before merging.'
+          number=$(gh api "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" \
+            -f title='Refresh public skill metadata' \
+            -f body="Automated catalog update. [Validation results]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)" --jq .number)
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Merge only this run's PR at its verified commit
+        id: merge
+        if: steps.pr.outputs.number && vars.AUTO_INDEX_MERGE == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ steps.pr.outputs.number }}
+          HEAD_SHA: ${{ steps.pr.outputs.head }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY/pulls/$NUMBER"
+          for attempt in {1..10}; do
+            pr=$(gh api "$api")
+            if jq -e '.mergeable != null' <<< "$pr" >/dev/null; then break; fi
+            sleep 2
+          done
+          jq -e '.state == "open" and .mergeable and .base.ref == "main" and
+            .base.sha == env.GITHUB_SHA and .head.sha == env.HEAD_SHA and
+            .head.repo.full_name == env.GITHUB_REPOSITORY' <<< "$pr"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh api --method PUT "$api/merge" -f sha="$HEAD_SHA" -f merge_method=squash | jq -e '.merged == true'
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: propose
+    if: needs.propose.outputs.merged == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      # A merge made with GITHUB_TOKEN does not trigger the Pages push workflow.
+      - name: Deploy the merged main branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main

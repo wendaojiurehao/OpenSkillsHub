@@ -49,7 +49,21 @@ python skillhub.py report --period monthly
 | [来源维护](../.github/workflows/sync.yml) | 每日 UTC 01:23、手动 | 发现、同步、报告和补丁，周一与每月首日增加相应报告 |
 | [网站部署](../.github/workflows/pages.yml) | main 的网站、索引或构建配置更新 | 校验后发布静态目录 |
 
-本仓库启用 `AUTO_INDEX_PR=true`。自动化仅发起更新 PR，合并需人工审核。复用该工作流时，创建 PR 需要 GitHub Actions 对应权限。只读预览可手动运行并关闭 `propose`。
+### 自动更新与发布
+
+1. 在只读任务中同步已配置来源，生成报告，运行测试、索引校验、代码检查和网站构建。候选搜索不会自动新增来源。可选的 Code Search 限流时，已配置来源仍可更新。
+2. [发布前检查](../scripts/check_refresh.py)核对来源完整性、归档清单、统计快照、变更路径和首页手写区。检查失败时停止，诊断信息保存在 `index-preview` 产物中。
+3. 仅从 `main` 创建本轮更新 PR。写入任务比对 Git 文件树，合并前再次核对主分支和 PR 提交。版本变化或冲突时停止，不强制合并。其他 PR 不受影响。
+4. 自动合并采用 squash。机器人提交不会触发常规推送部署，因此合并成功后单独触发 [Pages](../.github/workflows/pages.yml)。部署失败可从 `main` 手动重跑 Pages。
+
+在仓库 Settings → Secrets and variables → Actions → Variables 设置以下变量。手动运行维护时，默认只读预览，勾选 `propose` 才创建 PR，是否合并仍由第二个开关控制。
+
+| 仓库变量 | 设为 `true` | 设为 `false` 或未设置 |
+|---|---|---|
+| `AUTO_INDEX_PR` | 定时创建更新 PR | 定时只做预览 |
+| `AUTO_INDEX_MERGE` | 自动合并本轮通过检查的 PR 并发布 | 仅创建 PR，等待人工处理 |
+
+本仓库两个开关均启用。旧部署要切换到全自动模式，需启用这两个变量、允许 Actions 创建 PR，并允许 squash 合并。无需迁移索引或安装记录。工作流不绕过分支保护，不审批其他 PR，不修改归档或激活技能。
 
 ## 页面生成与验证
 

@@ -1,0 +1,83 @@
+from pathlib import Path
+
+import pytest
+import yaml
+
+from scripts.check_refresh import check_file, check_snapshot, handwritten
+
+
+@pytest.mark.parametrize(
+    "path",
+    [
+        "categories/2-1.md",
+        "reports/weekly/2026-W51.json",
+        "reports/daily/2026-12-21.json",
+        "reports/monthly/2026-12.json",
+    ],
+)
+def test_generated_file(path):
+    check_file(path)
+
+
+@pytest.mark.parametrize(
+    "path",
+    [
+        ".github/workflows/sync.yml",
+        "skills/demo/SKILL.md",
+        "config/archives.json",
+        "reports/initial.json",
+        "categories/../README.md",
+    ],
+)
+def test_non_catalog_file(path):
+    with pytest.raises(ValueError):
+        check_file(path)
+
+
+def test_only_generated_readme_text_can_change():
+    text = "intro<!-- generated -->table<!-- /generated -->end"
+    assert handwritten(text) == handwritten(text.replace("table", "new"))
+    assert handwritten(text) != handwritten(text + "edit")
+    with pytest.raises(ValueError):
+        handwritten("missing")
+
+
+def test_refresh_requires_complete_evidence():
+    rows = [{"id": "a", "repository": "org/a", "local_path": "skills/a", "package_hash": "abc"}]
+    data = {
+        "rows": rows,
+        "previous": rows,
+        "report": {"processed": ["org/a"], "pending": [], "errors": [], "records": 1},
+        "sources": ["org/a"],
+        "archives": {"a": "abc"},
+        "observation": {"day": "today", "ok": 1, "failures": {}},
+        "stats": {"today": {"org/a": {"stargazers_count": 0}}},
+    }
+    check_snapshot(**data)
+    for change in [
+        {"report": dict(data["report"], errors=["parse"])},
+        {"report": dict(data["report"], pending=["org/b"])},
+        {"previous": rows + [{"repository": "org/b"}]},
+        {"sources": ["org/a", "org/b"]},
+        {"archives": {}},
+        {"stats": {"today": {"org/a": {"error": "HTTPError"}}}},
+        {"observation": dict(data["observation"], failures={"org/a": {}})},
+    ]:
+        with pytest.raises(ValueError):
+            check_snapshot(**(data | change))
+
+
+def test_only_validated_main_refresh_can_publish():
+    jobs = yaml.safe_load(Path(".github/workflows/sync.yml").read_text(encoding="utf8"))["jobs"]
+    propose = jobs["propose"]
+    assert propose["needs"] == "collect"
+    assert "refs/heads/main" in propose["if"]
+    assert "inputs.propose" in propose["if"]
+    steps = {step["id"]: step for step in propose["steps"] if "id" in step}
+    assert 'test "$(git write-tree)" = "$CHECKED_TREE"' in steps["pr"]["run"]
+    assert "steps.pr.outputs.number" in steps["merge"]["if"]
+    assert "AUTO_INDEX_MERGE" in steps["merge"]["if"]
+    assert 'sha="$HEAD_SHA"' in steps["merge"]["run"]
+    assert ".base.sha == env.GITHUB_SHA" in steps["merge"]["run"]
+    assert jobs["publish"]["if"] == "needs.propose.outputs.merged == 'true'"
+    assert jobs["publish"]["permissions"] == {"actions": "write"}
