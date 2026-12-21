@@ -7,6 +7,8 @@ from pathlib import Path
 
 import yaml
 
+import intake
+
 
 def git(*args):
     return subprocess.check_output(["git", *args]).decode("utf8")
@@ -17,6 +19,7 @@ def check_file(path):
         "catalog/index.json",
         "catalog/repositories.json",
         "reports/latest.json",
+        "reports/intake.json",
         "THIRD_PARTY_NOTICES.md",
         "rankings/documentation.md",
         "rankings/newest.md",
@@ -39,15 +42,40 @@ def handwritten(text):
     return parts
 
 
-def check_snapshot(rows, previous, report, sources, archives, observation, stats):
+def check_admissions(rows, previous, sources, audit):
+    old = {r["id"]: r for r in previous}
+    dynamic = {r["repository"] for r in rows} - set(sources)
+    reviewed = {entry["repository"] for entry in audit["reviewed"]}
+    if dynamic != set(audit["rotation"]) or len(reviewed) > 33:
+        raise ValueError("Unexpected automatic sources")
+    if audit["new"] != len({r["id"] for r in rows} - old.keys()):
+        raise ValueError("Inconsistent admission count")
+    for r in rows:
+        prior = old.get(r["id"])
+        external = r["repository"] in dynamic
+        changed = not prior or prior["package_hash"] != r["package_hash"]
+        if (external or changed or (prior and prior.get("auto_indexed"))) and (
+            not r.get("auto_indexed") or intake.rejection(r)
+        ):
+            raise ValueError("Unapproved automatic skill")
+        if changed or (external and prior["commit_sha"] != r["commit_sha"]):
+            if external and r["repository"] not in reviewed:
+                raise ValueError("Unreviewed repository")
+            if audit["admitted"].get(r["id"]) != [r["repository"], r["commit_sha"], r["package_hash"]]:
+                raise ValueError("Missing admission evidence")
+    return dynamic
+
+
+def check_snapshot(rows, previous, report, sources, archives, observation, stats, audit=None):
     repos = {r["repository"] for r in rows}
+    dynamic = check_admissions(rows, previous, sources, audit) if audit is not None else set()
     if (
         report["errors"]
         or report["pending"]
         or set(report["processed"]) != set(sources)
         or report["records"] != len(rows)
         or not repos
-        or not repos.issubset(sources)
+        or not repos.issubset(set(sources) | dynamic)
         or not {r["repository"] for r in previous}.issubset(repos)
     ):
         raise ValueError("Incomplete source refresh")
@@ -83,6 +111,7 @@ def main():
         json.loads(git("show", "HEAD:config/archives.json")),
         json.loads(Path("data/last-observation.json").read_text(encoding="utf8")),
         json.loads(git("show", ":catalog/repositories.json")),
+        json.loads(git("show", ":reports/intake.json")),
     )
 
 

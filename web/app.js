@@ -437,6 +437,7 @@ function details(r) {
     许可线索: license(r),
     依赖声明: r.dependency_files?.join("\n") || "未识别",
     归档状态: r.local_path || "仅索引",
+    收录方式: r.auto_indexed ? "自动筛选通过 · 未经人工安全审核" : "已有目录记录",
     首次收录: r.first_seen_at.slice(0, 10),
   });
   if (r.findings.length) {

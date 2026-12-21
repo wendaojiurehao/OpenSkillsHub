@@ -53,7 +53,7 @@ def cache(s):
     return P("data/cache") / (repo(s).replace("/", "_") + ".zip")
 
 
-def get(url, save=None):
+def get(url, save=None, *, max_bytes=300_000_000):
     headers = {"User-Agent": "OpenSkillsHub"}
     if os.getenv("GITHUB_TOKEN") and url.startswith("https://api.github.com/"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
@@ -68,8 +68,8 @@ def get(url, save=None):
                 tmp = save.with_suffix(".part")
                 with tmp.open("wb") as out:
                     while b := r.read(1048576):
-                        if out.tell() + len(b) > 300_000_000:
-                            raise ValueError("300MB limit")
+                        if out.tell() + len(b) > max_bytes:
+                            raise ValueError("download limit")
                         out.write(b)
                 with zipfile.ZipFile(tmp) as z:
                     if not re.fullmatch(rb"[a-f0-9]{40}", z.comment):
@@ -173,15 +173,23 @@ def fingerprint(files):
     return sha(json.dumps(sorted((p, sha(b)) for p, b in files.items())).encode())
 
 
-def collect(s, old, errors):
+def collect(s, old, errors, *, candidate=None):
     cats = config("categories")
     rows = []
-    with zipfile.ZipFile(cache(s)) as z:
+    with zipfile.ZipFile(candidate or cache(s)) as z:
         rev = z.comment.decode()
         if not re.fullmatch("[a-f0-9]{40}", rev):
             raise ValueError("missing SHA")
         names = z.namelist()
         paths = set(names)
+        if candidate and (
+            len(names) > 6000
+            or len(names) != len(paths)
+            or sum(a.file_size for a in z.infolist()) > 64_000_000
+            or sum(f.endswith("/SKILL.md") for f in names) > 150
+        ):
+            raise ValueError("candidate archive limit")
+        budget = 64_000_000
         import pipeline
 
         for f in names:
@@ -202,6 +210,10 @@ def collect(s, old, errors):
                     for a in z.infolist()
                     if a.filename.startswith(prefix) and not a.is_dir()
                 ]
+                if candidate:
+                    budget -= sum(a.file_size for a in entries)
+                    if budget < 0:
+                        raise ValueError("candidate scan limit")
                 if (
                     sum(a.file_size for a in entries) > 32_000_000
                     or len(entries) > 1000
@@ -304,6 +316,9 @@ def collect(s, old, errors):
                         "duplicate_of": None,
                     }
                 )
+                previous = old.get(uid, {})
+                if previous.get("auto_indexed") and previous["package_hash"] == h and not hits:
+                    rows[-1]["auto_indexed"] = True
             except (ValueError, KeyError, yaml.YAMLError, RecursionError) as e:
                 errors.append([s, path, type(e).__name__])
     return rows
@@ -325,7 +340,7 @@ def database(rows):
         )
 
 
-def build(sources, *, validator=None):
+def build(sources, *, validator=None, review=None):
     old = {r["id"]: r for r in read("catalog/index.json", [])}
     rows = []
     errors = []
@@ -344,6 +359,8 @@ def build(sources, *, validator=None):
         if r["repository"] not in processed
         or any(x[:2] == [r["repository"], r["source_path"]] for x in errors)
     )
+    if review:
+        rows = review(rows, old)
     zh = config("zh") if P("config/zh.yaml").exists() else {}
     seen = {}
     for r in rows:

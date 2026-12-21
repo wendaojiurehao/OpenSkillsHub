@@ -10,8 +10,8 @@ from datetime import date
 import registry as reg
 
 
-def discover(mode, query, resume, limit, sources):
-    state = reg.read("data/search.json", {})
+def discover(mode, query, resume, limit, sources, *, cursors=None):
+    state = reg.read("data/search.json", {}) if cursors is None else cursors
     key = mode + ":" + query
     page = (
         state.get(key, state.get(query, 1) if mode == "repositories" else 1)
@@ -45,10 +45,16 @@ def discover(mode, query, resume, limit, sources):
             if not (v := x.get("repository", x)).get("private")
             and v.get("visibility", "public") == "public"
         ]
-    found = sorted({reg.repo(x) for x in items} - set(sources))
-    queue = reg.read("data/queue.json", [])
-    reg.dump("data/queue.json", list(dict.fromkeys(queue + found)))
-    reg.dump(f"data/candidates/{reg.sha(key.encode())[:10]}-{page}.json", found)
+    seen = {s.lower() for s in sources}
+    found = []
+    for item in items:
+        try:
+            name = reg.repo(item)
+        except ValueError:
+            continue
+        if name == item and name.lower() not in seen:
+            found.append(name)
+            seen.add(name.lower())
     state[key] = (
         1
         if not data
@@ -59,7 +65,12 @@ def discover(mode, query, resume, limit, sources):
         or (mode == "events" and page >= 3)
         else page + 1
     )
-    reg.dump("data/search.json", state)
+    if cursors is None:
+        found.sort()
+        queue = reg.read("data/queue.json", [])
+        reg.dump("data/queue.json", list(dict.fromkeys(queue + found)))
+        reg.dump(f"data/candidates/{reg.sha(key.encode())[:10]}-{page}.json", found)
+        reg.dump("data/search.json", state)
     return found[:limit]
 
 

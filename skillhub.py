@@ -162,7 +162,7 @@ def pages(rows):
         return ("机译 · " if raw == r.get("translation_zh") else "") + text
 
     def status(r):
-        label = "待复核" if r["findings"] else "未审核"
+        label = "待复核" if r["findings"] else "自动筛选通过" if r.get("auto_indexed") else "未审核"
         return label + (" · 已归档" if r["local_path"] else "")
 
     categories = {}
@@ -351,6 +351,7 @@ def main():
     a.add_argument("--dry-run", action="store_true")
     a.add_argument("--json", action="store_true")
     a.add_argument("--resume", action="store_true")
+    a.add_argument("--intake", action="store_true", help="同步时自动发现、审核并索引新技能")
     a.add_argument("--agent", choices=lifecycle.AGENTS)
     a.add_argument("--scope", choices=["project", "user"], default="project")
     a.add_argument("--pin")
@@ -375,6 +376,8 @@ def main():
         a.error("--limit 只能是正数")
     if c != "sync" and (o.incremental or o.all):
         a.error("--incremental 和 --all 仅用于 sync")
+    if o.intake and (c != "sync" or o.limit > 30):
+        a.error("--intake 仅用于 sync，每轮新来源上限为 30")
     q = " ".join(o.args)
     rows = reg.read("catalog/index.json", [])
     sources = reg.config("sources") + reg.read("data/extra.json", [])
@@ -433,7 +436,22 @@ def main():
                 except (OSError, ValueError, KeyError, reg.zipfile.BadZipFile) as e:
                     failures.append([s, str(e)])
             reg.dump("reports/network.json", failures)
-        result = reg.build(sources, validator=validate)
+        if o.intake:
+            import intake
+
+            if failures:
+                sys.exit("来源同步不完整，已停止自动收录")
+            admission = {}
+
+            def review(current, previous):
+                accepted, audit = intake.review(current, previous, sources, o.limit)
+                admission.update(audit)
+                return accepted
+
+            result = reg.build(sources, validator=validate, review=review)
+            reg.dump(intake.REPORT, admission)
+        else:
+            result = reg.build(sources, validator=validate)
         rows = reg.read("catalog/index.json")
         validate(rows)
         pages(rows)

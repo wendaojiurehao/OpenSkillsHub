@@ -22,14 +22,10 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m pip install -r requirements.txt
-      - name: Collect public candidates
+      - name: Discover, screen and index public skills
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          python3 skillhub.py discover
-          python3 skillhub.py discover --mode events
-          python3 skillhub.py discover --mode code || echo "::warning::Code Search unavailable"
-      - run: python3 skillhub.py sync
+        run: python3 skillhub.py sync --intake --limit 12
       - name: Verify public repository statistics
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -44,8 +40,8 @@ jobs:
           python3 skillhub.py validate
           ruff check --isolated *.py scripts tests
           python3 scripts/build_pages.py
-          git add -- catalog/index.json catalog/repositories.json categories reports/latest.json reports/daily reports/weekly reports/monthly README.md README_EN.md THIRD_PARTY_NOTICES.md rankings
-          python3 scripts/check_refresh.py
+          git add -- catalog/index.json catalog/repositories.json categories reports/intake.json reports/latest.json reports/daily reports/weekly reports/monthly README.md README_EN.md THIRD_PARTY_NOTICES.md rankings
+          python3 -m scripts.check_refresh
           git diff --cached --binary > changes.patch
           echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -54,7 +50,6 @@ jobs:
           name: index-preview
           path: |
             reports/
-            data/queue.json
             data/last-observation.json
             changes.patch
   propose:

@@ -11,13 +11,25 @@
 | 按文件搜索 | `python skillhub.py discover --mode code` | 搜索公开的 SKILL.md，需要认证 |
 | 查看事件 | `python skillhub.py discover --mode events` | 最近公开事件里的候选来源 |
 | 增量同步 | `python skillhub.py sync` | 检查上游版本后按需下载 |
+| 自动收录 | `python skillhub.py sync --intake --limit 12` | 同步、筛选新技能并更新本地索引和审核报告 |
 | 重新下载 | `python skillhub.py sync --all` | 刷新所有快照，仍遵守归档版本锁 |
 | 离线重建 | `python skillhub.py build` | 索引、数据库、首页及分类文件 |
 | 查看统计 | `python skillhub.py stats` | [最新同步报告](../reports/latest.json) |
 
-候选队列位于 `data/queue.json`，仅用于审核。添加一个公开来源可执行 `python skillhub.py add owner/repo`。批量导入使用 `python skillhub.py import approved.json`，文件内容为已核对的仓库名数组。新加入的本机来源写入 `data/extra.json`，共享来源通过 [配置文件](../config/sources.yaml) 维护。
+单独运行 `discover` 只写入本机队列 `data/queue.json`。添加一个公开来源可执行 `python skillhub.py add owner/repo`。批量导入使用 `python skillhub.py import approved.json`，文件内容为已核对的仓库名数组。新加入的本机来源写入 `data/extra.json`，固定来源通过 [配置文件](../config/sources.yaml) 维护。
 
 认证使用环境变量 `GITHUB_TOKEN`。遇到 429 或配额耗尽的 403 时，优先遵守重试或重置时间，单次等待最多 120 秒，最多重试两次。搜索失败时保留页码，不能保证覆盖所有公开仓库。
+
+## 自动收录
+
+每日任务使用 `sync --intake --limit 12`。本地运行同一命令会更新工作区，不会推送。普通 `sync` 不搜索新仓库。
+
+1. **发现** 每轮从队列取最多 12 个新仓库，再轮询复查最多 3 个已有自动来源。队列不足时，通过 GitHub 的 agent-skills 主题、SKILL.md 代码搜索、公开事件补充，保存翻页位置。单个渠道失败会记录异常，其余渠道继续运行。
+2. **来源筛选** 只读取名称匹配、公开、未归档、未停用的非派生仓库。GitHub 报告的仓库大小上限为 32,768 KiB，候选 ZIP 下载上限为 32 MB，解压后总量上限为 64 MB，最多 6,000 项和 150 个技能入口。候选只在临时目录中读取。网络异常的候选最多再排队一次。
+3. **逐包审核** 检查固定提交、路径、包大小、SKILL.md 元数据、静态风险及目录哈希。自动收录要求描述长度为 12 至 2,000 个字符，文档结构评分至少 20 分，许可文件可识别为 MIT、Apache-2.0、BSD-3-Clause、MPL-2.0、GPL-3.0 或 AGPL-3.0 之一。命中风险、许可不明或重复的包不新增。已配置来源的新包也走此流程。更新未通过时保留上次已收录版本。
+4. **发布** 保存通过条目的技能 ID、来源、提交与包哈希，发布前与索引逐项核对。保留既有技能的历史审核状态。自动收录不增加源码归档，也不授予执行权限。
+
+**状态与迁移** 首次运行自动创建 `reports/intake.json`。后续运行从已合并的报告恢复候选队列和复查顺序，不导入本机临时队列。索引增加可选布尔字段 `auto_indexed`，旧记录可直接读取，无需迁移数据库。删除该报告会丢失搜索进度。报告字段见[收录报告](../reports/README.md)。
 
 ## 数据与备份
 
@@ -51,7 +63,7 @@ python skillhub.py report --period monthly
 
 ### 自动更新与发布
 
-1. 在只读任务中同步已配置来源，生成报告，运行测试、索引校验、代码检查和网站构建。候选搜索不会自动新增来源。可选的 Code Search 限流时，已配置来源仍可更新。
+1. 在只读任务中同步已配置来源并自动收录候选，生成报告，运行测试、索引校验、代码检查和网站构建。可选的 Code Search 限流时，已配置来源仍可更新。
 2. [发布前检查](../scripts/check_refresh.py)核对来源完整性、归档清单、统计快照、变更路径和首页手写区。检查失败时停止，诊断信息保存在 `index-preview` 产物中。
 3. 仅从 `main` 创建本轮更新 PR。写入任务比对 Git 文件树，合并前再次核对主分支和 PR 提交。版本变化或冲突时停止，不强制合并。其他 PR 不受影响。
 4. 自动合并采用 squash。机器人提交不会触发常规推送部署，因此合并成功后单独触发 [Pages](../.github/workflows/pages.yml)。部署失败可从 `main` 手动重跑 Pages。

@@ -79,6 +79,6 @@ Installation targets include Codex, Claude Code, Cursor, Gemini CLI, GitHub Copi
 
 The index links to specific commits. Only locally archived packages are available through the installer. Review the original code and license before use. Translations, classification and static checks can be wrong.
 
-Daily [maintenance runs](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml) validate the catalog, open and merge the update PR, then publish the site. External contributions and new archives still require review. [Latest report](reports/latest.json) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+Daily [maintenance runs](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml) discover public repositories, screen individual skills, index accepted metadata, merge the update PR and publish the site. External contributions and source archives still require review. [Latest report](reports/latest.json) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 Original code is [MIT licensed](LICENSE). [Third-party terms](THIRD_PARTY_NOTICES.md) apply to upstream materials.

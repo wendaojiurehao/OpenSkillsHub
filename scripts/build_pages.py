@@ -18,6 +18,7 @@ FIELDS = (
     "description_zh",
     "translation_zh",
     "findings",
+    "auto_indexed",
     "documentation_score",
     "dependency_files",
 )

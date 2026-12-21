@@ -6,7 +6,7 @@
 
 | 项目 | 核对内容 | OpenSkillsHub 的实现 |
 |---|---|---|
-| [SkillsCat](https://github.com/SkillsCat/skillscat/tree/275fbd05c267fbb6cff7911a71cf3cac69c5f0b9) · AGPL-3.0 | 公开事件、搜索预算与索引队列 | 轮询事件并保存本地候选，定时工作流生成差异供审核 |
+| [SkillsCat](https://github.com/SkillsCat/skillscat/tree/275fbd05c267fbb6cff7911a71cf3cac69c5f0b9) · AGPL-3.0 | 公开事件、搜索预算与索引队列 | 持久化候选队列，定时工作流逐包筛选并发布索引 |
 | [Vercel Skills](https://github.com/vercel-labs/skills/tree/97dc068369c333513f644050f39315cb745d73d4) · MIT | 技能识别、目录重叠、安装路径 | 六种目录适配、显式预览、完整性检查和版本恢复 |
 | [VoltAgent](https://github.com/VoltAgent/claude-code-skills/tree/5bf3e6921d9067e6245488203f15d9c342c04844) · MIT | 首页导航、质量标准和贡献规则 | 按索引生成双语导航与分类页，区分文档评分和安全状态 |
 

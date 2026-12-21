@@ -11,7 +11,7 @@ semantic=["numpy>=1.26"]
 [project.scripts]
 skillhub="skillhub:main"
 [tool.setuptools]
-py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights"]
+py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake"]
 [tool.ruff]
 line-length=105
 

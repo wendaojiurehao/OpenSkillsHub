@@ -79,6 +79,6 @@ python skillhub.py serve
 
 技能名称链接到收录时的源码版本。安装器仅支持已归档的技能。机器翻译、分类和静态检查可能出错，使用前请核对原文、依赖与许可证。
 
-[每日同步](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)自动校验目录、创建并合并更新 PR，再发布在线目录。外部贡献和新增归档仍需审核。查看[同步结果](reports/latest.json) · [维护说明](docs/maintenance.md) · [安全说明](SECURITY.md) · [路线图](ROADMAP.md)
+[每日同步](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)自动发现公开仓库，逐包筛选新技能，收录通过的索引，合并更新 PR 并发布在线目录。外部贡献和新增源码归档仍需审核。查看[收录规则](docs/maintenance.md#自动收录) · [同步结果](reports/latest.json) · [安全说明](SECURITY.md) · [路线图](ROADMAP.md)
 
 项目自有代码采用 [MIT 许可证](LICENSE)，上游内容保留原授权，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
