@@ -1,28 +1,12 @@
 {
- "time": "2026-12-21T01:42:44+00:00",
- "channels": {
-  "repositories": 94,
-  "code": 88,
-  "events": 0
- },
+ "time": "2026-12-21T07:23:14+00:00",
+ "channels": {},
  "cursors": {
   "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
   "code:": 2,
   "events:": 2
  },
  "pending": [
-  "phuryn/pm-skills",
-  "google/elephant-goldfish-model",
-  "titanwings/distilly",
-  "KKKKhazix/khazix-skills",
-  "microsoft/SkillOpt",
-  "dreammis/social-auto-upload",
-  "gamedev-skills/awesome-gamedev-agent-skills",
-  "alibaba/zvec",
-  "patch-gg/pixelfx",
-  "Jakeschincariol/replica-skill",
-  "AgriciDaniel/claude-ads",
-  "miqdadbadjuber/anti-slop",
   "Agents365-ai/drawio-skill",
   "alchaincyf/zhangxuefeng-skill",
   "ScrapeCreators/social-media-research-skills",
@@ -203,69 +187,81 @@
    }
   },
   {
-   "repository": "coreyhaines31/marketingskills",
+   "repository": "phuryn/pm-skills",
    "counts": {
-    "accepted": 53
+    "accepted": 72
    }
   },
   {
-   "repository": "emilkowalski/skills",
+   "repository": "google/elephant-goldfish-model",
    "counts": {
-    "accepted": 17,
-    "static_check": 6
+    "accepted": 10
    }
   },
   {
-   "repository": "VoltAgent/awesome-openclaw-skills",
-   "counts": {
-    "no_skill": 1
-   }
-  },
-  {
-   "repository": "wshobson/agents",
-   "counts": {
-    "ValueError": 1
-   }
-  },
-  {
-   "repository": "virgiliojr94/book-to-skill",
+   "repository": "titanwings/distilly",
    "counts": {
     "static_check": 1
    }
   },
   {
-   "repository": "googleworkspace/cli",
+   "repository": "KKKKhazix/khazix-skills",
    "counts": {
-    "accepted": 95
+    "static_check": 2,
+    "accepted": 5
    }
   },
   {
-   "repository": "alirezarezvani/claude-skills",
+   "repository": "microsoft/SkillOpt",
    "counts": {
-    "ValueError": 1
+    "accepted": 5
    }
   },
   {
-   "repository": "NVIDIA/SkillSpector",
+   "repository": "dreammis/social-auto-upload",
    "counts": {
-    "accepted": 1
+    "accepted": 19
    }
   },
   {
-   "repository": "citrolabs/ego-lite",
+   "repository": "gamedev-skills/awesome-gamedev-agent-skills",
    "counts": {
-    "invalid_package": 1,
-    "accepted": 1,
-    "static_check": 2
+    "accepted": 82,
+    "static_check": 1
+   }
+  },
+  {
+   "repository": "alibaba/zvec",
+   "counts": {
+    "no_skill": 1
+   }
+  },
+  {
+   "repository": "patch-gg/pixelfx",
+   "counts": {
+    "static_check": 1
+   }
+  },
+  {
+   "repository": "Jakeschincariol/replica-skill",
+   "counts": {
+    "accepted": 11
+   }
+  },
+  {
+   "repository": "AgriciDaniel/claude-ads",
+   "counts": {
+    "accepted": 34
+   }
+  },
+  {
+   "repository": "miqdadbadjuber/anti-slop",
+   "counts": {
+    "accepted": 7
    }
   }
  ],
  "admitted": {
-  "4aef5a52e028666b": [
-   "vercel-labs/skills",
-   "655814b07d89475f77715f7025e32ea6a34bd9db",
-   "69fd6a34586958a19fc94df0560c11fc4bd7a63d486323eed552d7038daf5c38"
-  ],
   "3bb37c8c399a43f7": [
    "DietrichGebert/ponytail",
    "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
@@ -461,840 +457,1230 @@
    "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
    "7cbec06941eef70a141d86f86b93ccbbcd33724feb653aa1a845e429fa4042b3"
   ],
-  "34562761d7b14b55": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "a9f8b300827132a76e52cbe0e50d26e14fd950c85c9aeb1b872c0321d3d5e6a1"
-  ],
-  "0024572f95d2cd65": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "2f60acd94d03c26f3c427b438beb6b5906bab4df82dbeb0f0af7959f8b13cbd5"
-  ],
-  "3dbc3bc22c94b63a": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "9e127e3b4acf49410b0da648d66faad5ec02c05b50a2a684c25ccb6a68f7bae4"
-  ],
-  "fcb7d8381f6ca8f7": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "ec1a3bdde5b8d0483f85f054278dd7a461d3c8172266627896cb617af9f61059"
-  ],
-  "8a61ea597343c70c": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "06690e863f73a395839f7983a624e348f739ecdaad2611899df9e2ec52b56ba0"
-  ],
-  "2119da17d8ed4c2a": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "54ca6881c7106898d25e5c861af59197b069e06f60e96b69cab859abb24ca297"
-  ],
-  "3e0bee7b0236f08c": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "2a9bfffd1c6420e7619a8b90f75477de198177f3091b90b0dfa9a6a221188970"
-  ],
-  "ad6d1dce5bd214c8": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "f6b0d52263da05ab3c88ba34dde8367054761927224e3d792745aec7fd7d3d2c"
-  ],
-  "bc91f4832255852c": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "899544ef7efb8f4d23ffd9d7d2e719fd228cddfa3f5c42e2b269f9027e72f3a2"
-  ],
-  "7aab312ed2a3fc5b": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "a9c9271ba849fa3db893ab92b7fce156d302d743513fe572140230f6a0fdbb39"
-  ],
-  "a7fa266cc295df91": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "65ae8396a222fd6ec75d41fbef30debdf4a47fa40cc747b3459f2435e028da38"
-  ],
-  "637e77367448d815": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "ce570fbc70bd208fea4baac1707f28ac4900a7dc9b83c3a46162cc2d26ca9ccb"
-  ],
-  "8c8afb6d63e969c3": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "d70aedb6c19a40a20f1eb2e5efa990a9293600d7c70b365ab8beebc7df406be3"
-  ],
-  "86624595caf3b47f": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "b211479f4ddc62febb2d5ce9512817aa1b84fc6f86dd12e207c9136058254c8c"
-  ],
-  "5228a36b3b801d7e": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "d14c3b1d5b91bc4317cd24e616f530aee2bf55345634508dc74752600b47afcf"
-  ],
-  "aa67f747bb5d4404": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "b5c023641f22f8a008eab9ca27d2c37e4cd424dc55218606c33a59a37d6e3129"
-  ],
-  "4c644ee00e6b9818": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "f73a82b783a0db53b97759660f21a0a86ebbae05cdd08ff3f89daa0a062ffb3e"
-  ],
-  "0c08e3497840b56e": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "21560d2754ec25501536927ee3bebf4e1f669b37f0780f7b9b7a62ac1cd974a7"
-  ],
-  "fd9d19ceeb86e8d2": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "5e6f840c726fff61e577f6352e1178a67588dc0f15157665b91107e46344a2ba"
-  ],
-  "4141c5dbc1d8c869": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "6814f9f68e261eb82a205a2904d147d2b296fcb268a9dd1ce1a02005fa2c510d"
-  ],
-  "a9ef38a909bcb484": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "407fa8bcb2af90848ffa27308736924cfa16ba8c4e83e2c87cc7a6989cab8b28"
-  ],
-  "4ed81b6e2c4837ac": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "3d27fa92b0e55ffb744f7b51da7e716f05934c90ef3582d9ec78e3cf941bd492"
-  ],
-  "491dc6a9a64ecc32": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "66d7778b8f4991af7d6afa336630c5f7881f680e9da55ec97f0b713c36379ee9"
-  ],
-  "27b0572934accf87": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "86cc02fe19707606d1025e4ccc35e2bb815afc18b2e1d63a81d83ad50879c06b"
-  ],
-  "a40e0f290b0d24fd": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "970d766630f38f8f33a65c905866b089b155c3570d736b68e877228a56b736d6"
-  ],
-  "d84489a067c8ed34": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "992a06220004397632ef09db6ce11b3df54a80c71980c5fe7a92af45d941ccdf"
-  ],
-  "e7ec27562484595d": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "ed38fb1acbaf62c9fb41f64f461739619bfc9d635eea2bf87e85d7ab788e4bda"
-  ],
-  "c84210f581602816": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "baa40bda967ef9f4151f4af84fad5ae294e2d949bd9cc6e531c2e8a9177ffb4b"
-  ],
-  "73dece0685ca2298": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "dcf229c77c4293e562f08f9a2ad6dc727eb63563eab84b7832db8a59809acfaa"
-  ],
-  "ae17b02b4138c5ef": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "2c81f3fc835d004237b50cfbc9fd53a2a34e2f00f45f85633fc7490381f169ee"
-  ],
-  "ed25d20a26290b92": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "4fca580a611564b0c1752f5b8698d026599fd3406e67b3ad1449e51565454c9c"
-  ],
-  "c72f454e54b9c5d4": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "e5496a858058070ce0e62a0c98375e314b578a9a81906567759f3c555c6ff53e"
-  ],
-  "8c0c2765ab0eea4c": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "e893d3a767483ae8237cd928c736656ab086aee1f5dbfe53da50d7325b1436f3"
-  ],
-  "d3efab1852c5c6d0": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "ca8f83d9f1bc5b9b29eb3d6e1614119b701633e8e259fdda3ef83f2f5f01b16c"
-  ],
-  "a5aaa59ab885ad4a": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "4f904d3760c2855ea9f5b1e59daf8a74b36766fc15c4467da6e8ef797cbf0e02"
-  ],
-  "3851879bb3dcb7ba": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "96f9eaf74b138c685dbe06980cc85fc97ffcf87c8c2f3593a9c66aa0938d65bb"
-  ],
-  "03935d5f7cbd93e9": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "254c9053cae9e6ab3f2bc026546b3732cc169a02048e851c9ffe862fe7d584af"
-  ],
-  "a60eacaea16a751f": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "6e2f1f2f958e5da2328a5d805193d82831de3bbb466349d0c02c42f13f6acd60"
-  ],
-  "371cd7db2e9d11ee": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "5c49805110992c6b2d39fa5445052d0527880d0af93665ee6c5f34a412a15127"
-  ],
-  "186a9d399ef3ee1f": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "9f4e8defdfb10bcee79a5b5fe612b4d6f39223d2a22c7d8c948ef95bf812acbf"
-  ],
-  "98b0c1d25a737435": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "cf9822179816d6043312545ba518505a1de288bd9ed652d9df549d4806057821"
-  ],
-  "d6f28fcfa197ce7d": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "5126279477d9f0985ebc2b85801f2f3f000ccd421de739e4b0737e20ed6e05ab"
-  ],
-  "81ffe80b43b39255": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "d06444336ec6e90a2f55513901991de60b68d3fc63a09ef6d164f0e6e1be47a4"
-  ],
-  "8a5bd277e0d68609": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "37330836820c7ae23d0a3d36e5123ca508916d10f30c6722542607d55f073cdf"
-  ],
-  "082468b5d309fdd9": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "f12daf6f9e0bcab4cd097e5bec4fb8024667b20d2e2f592af14fc415d67d478a"
-  ],
-  "646c7685aad1078f": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "87d27114c3020902a676e16ccf450d08947de21b260da0cd097247fd113a9336"
-  ],
-  "60059002294983fd": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "1406e7a0a630d9fcffd6efaa23313171e455dbc182f846cb15b99ff7c3f2c1fc"
-  ],
-  "ca52259c11b05cfc": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "d96f564b6732ed57a520f723cf9fe02c0f0817d2ac5e298160dec47b9e034213"
-  ],
-  "33bc726cc306a50d": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "2fcc75688666101a5b365a66544910779f00111389c2eab8c0adcfcb3816ed43"
-  ],
-  "8bb27c8125d4df3d": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "4b456fc5fa3da198e6d6a08ae82db56622c29c2b2ebb2aa6989e18f6f3f93dc8"
-  ],
-  "b804107038703c5a": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "d33894e734946026a7e2b2b4585d8dde0e405f83c4a17d01ad1f4ff4dcec3254"
-  ],
-  "f6477a5038b1248c": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "0fbba6a382dd6c2823d447e99535494d27ebf3d46e46b211bdad1645b3a6ae99"
-  ],
-  "1df73aba6e7ac6fe": [
-   "coreyhaines31/marketingskills",
-   "90606af73c0848bc7d86e011a2e305c83961e0b3",
-   "12f12011432ba7af36cc03d511258453fb6fef42196a2eba3971bef9fdf1b39f"
-  ],
-  "9618119c156dbdd4": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "bb718b196112d03c3143309d704e9a642a1af7b5a5688f0ed6833931de3b3cc1"
-  ],
-  "7fb4383e280ce122": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "04308d7c04da38265b992dfcdc5c66617cd23571fad8cd13bb37baeb872131f7"
-  ],
-  "454df0b259585247": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "5be43253d3f5cccf40be29426094e51f38bf9271a9b74621c87a9f1643c187a2"
-  ],
-  "baf2c7d26dca27d1": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "7e082975594885b801b9c1d7159d6bd407042653d01cd7374968f862db1a5146"
-  ],
-  "87d58d8505c0770e": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "f0d4e70fb4084f3844535b775029711a659b0bfef902a9e0bc1b988a5ef572a4"
-  ],
-  "28a80228c174444e": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "15b698cf8884acedfdb00e9114440bcf8a9ca76e9fc644549ed98200658bb91b"
-  ],
-  "832fdbf455b4dfa4": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "0f6d81f089736bf8717aa78e59b6ed99e3323cb8bffe3a193e9919b977a1d38f"
-  ],
-  "009b726ba8760070": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "c19e1bda6c90f21de53a7f5dbc901c5756cc0ede9a0ba381e5b4d63c88cb288f"
-  ],
-  "25a49f0ce834ba6c": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "396c7216cbe0bfbed746cb39100e35496cff61d964ad3d15976a1e70f1bf0455"
-  ],
-  "b4242bb450a9cc6d": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "c7a4aff268e62114e1a70862a6d00617873aea5805e2d9fa195e445389a625d5"
-  ],
-  "72ec744ee0225ff6": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "47e930370d7079521fc961310b284659bdc8b5f929a3d3fd26982e27e5201a1e"
-  ],
-  "5ea206706fb57b60": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "877dffa10d5a5fbdc6531b70740810c25d711819c6ef051519dd1d3c13c66de3"
-  ],
-  "5a613b85167cff6c": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "835092f106f9402ee3ace2bc0159d33ce74c023af6ffa5f1ad939275af268ec2"
-  ],
-  "e9680aa5db076249": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "eee2169d6d7b25134665f8fdf0843a7d72fe966dd11fc9c0191893e5bff62d3b"
-  ],
-  "dd9267cde9c8041c": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "75615346fa2b859ca2e3a719d6be87befae823d52f961e7cb6263d11b73ddfe3"
-  ],
-  "b674460f311eb71b": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "cf5fb547b0ba269475629ca90eaf6659d589f849c3e6c02229744ea6ac5f1b54"
-  ],
-  "ee912a6b418ba672": [
-   "emilkowalski/skills",
-   "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "031a4770d5b4e7afbebe05de9208ba2d6758db497e2e44d579cade0e345a79d0"
-  ],
-  "2fa8e54a77d439ba": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "30c2fc3d3983d310600aff01d078807a076890c85fe050881e8d26ed4dac1197"
-  ],
-  "b76594e8e9a15f9b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "be4c1c955ec1ada80f9ed9bd795311fced5c20b5fa9c5fe829246bffb0dc145d"
-  ],
-  "9d26a7afaecdd7c9": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "e92647cbf14e77d281505b81d6bfc91dc2c8bf27f9777059d459af7fb3224193"
-  ],
-  "a3b9f59cd9085019": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "06594c9d6688056f8080c420fdf82f74324cae76d6dd687b085b2b3e39299a61"
-  ],
-  "2bf33d04d9e3137e": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "bf19162d9722579b9d13a2cff788ead94dacbeb6b6b035dc4d218938c473f92d"
-  ],
-  "ea858894884ee881": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "50543282795d27d8f7fc80bbf750318dca764a9e2e04b6f11ee93484da147276"
-  ],
-  "9796783175985b58": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5ce87d68a385af981879f10e70b9c3ee41758bfd4a22f31b8b519638d2a211ab"
-  ],
-  "82d4a836fe7568d8": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "9e435f49ea5d0e00546ec49ae920daea00a9fc1d91da6b543cb1f1cfee2f7cc6"
-  ],
-  "4bd3911c2e65bf03": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "f213f294aa949ceff2c535f6fdbc48096778bba7bbbff9509cdf11d3983920e9"
-  ],
-  "4439c5af75dee9af": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "701e1ba7f36db7811bc880716915f41ecc853d177d23798921f8115116234d9e"
-  ],
-  "66f393f85b4cf517": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "bd5b409b023b434ccfd530af87af772bbac7a40f8bfb5b827d6bb90b57f6a501"
-  ],
-  "98f4e830cfa59aef": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5b69fe687aa87806faef19dec4566a91349955bc42ca47f1926a99b1e7a92d1a"
-  ],
-  "e3ae1a85ef927aec": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "0d0e6a258f2a1a64caaabbe9860b551e28794f705c5d4d9e439d3a497503edb6"
-  ],
-  "6dd02aa7c2d9354d": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "9e84bbb82d68002c2c33f7fec4d2e83c09be6b7f0ea176584bba9c8a643294ba"
-  ],
-  "b96a4705049e4883": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "782d778de967f27ab327bff4528863ea43458dc76b5a2f7bf312213a89668967"
-  ],
-  "ba50e03345d0b9ed": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "478975cdb8dc28b2da8fe3fdf197b1bc9805ce10a9f02e90a482879a92f17afa"
-  ],
-  "77c43a9ed416b56c": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "1fdfcf726e667698f26de6342e6aed07adbfa1e760b06921275a7d4b7f2aac90"
-  ],
-  "2813032348acd7e1": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "b55764556de61c5c72ac5175d0e35a6ae6b67f0b6afc671647fc2d082e06a692"
-  ],
-  "82a6ba942ae004cf": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "2078f0d7cc0475c410733f24f346da749e5e514636095f8a51ade7cbda6e6c1b"
-  ],
-  "e39a93173b2a401a": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "f606aacf45d39c8d096407190174eace4c7ca53b08b4d8ec2ea35428b24f458c"
-  ],
-  "3bb8198b04ccee8b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a4ff1c71870b65a5019788cf464decd2f4a5890fd94df7be664c12af75799087"
-  ],
-  "de85d75b5a563611": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "99d2a80a441ee64e0a03a10a721f6113a5f04b138b0efb49d197b5af5d81e8f9"
-  ],
-  "df43996d571c6360": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5b673d757478e3a3977d1d368598fd543b32467d5ac1d5c263a9736629bc3e23"
-  ],
-  "0f87e846aad01d45": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "f722195141daad7d87269d90cdd33115fb57b26a83339fd3946df7c48e85f189"
-  ],
-  "74a376f95a87f96c": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "72a8bc375464025affdfb270c324aba4260cd1ba056db2dc3019086a1c6671f4"
-  ],
-  "7283eba9f4db8a6b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "159a410dff4b282534dcb54f4201b4a184269ec98cfdf0523074de5ce390899e"
-  ],
-  "d3da559056eac580": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "1d61ab709a13a7180cbedb07a5a32807301b15f067382afdf9461b45a506b93e"
-  ],
-  "3d692158365ad9a1": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "2b50f5c46a506d1bb883ceed6ba19b652c6c9a922560690bb369adfa01a54390"
-  ],
-  "62330dfbfacbbdbb": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "8eabba51d12d830804baaf4e9aaa1c075a9946ddef75feaad0319c6cee35ebcb"
-  ],
-  "aa16847bd2b321d9": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "bb7a077980e87856b42abaca2e1ea6302bd84167f1b2b576dc4cfc71c72f9d8b"
-  ],
-  "620b592575bab0ea": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a5470e1b697e05133e434458456113482628262a34dab39e59614fee8c3b2d4e"
-  ],
-  "f750c3978a4c8900": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "b4c41b3b7bc809b78431da744a2a311308c6fa13794eff538a5e450165da68bd"
-  ],
-  "64d0b934cac017a4": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "55764957eddc4fc06e2632bc74856cc79f028d1d01dab60fb77fbe57f994322c"
-  ],
-  "5d4d5139e9588bb4": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "4be3f13c80c1bcd5c1b7ba81d443d8aa45ee92e2e05040a303eff849eba2cab3"
-  ],
-  "c48079e7aeb918b3": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ae2cba59f9dd9fa67a1b67183857d479633b80da2397c53a25981eb157fb03ea"
-  ],
-  "7d9ca4d2299e7fe2": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "acaa62107df2398cabee24aaf46cc8eaff2f993792172cc6f0f9e8c9d0684723"
-  ],
-  "82ca731685210949": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "6f8d6cd9a3dfb64d4c85ae6d26f15f885a7a3375cdbfa11a5f4a62b810feb1a5"
-  ],
-  "7b3db4f2669b43b7": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "e17aae6de74d6a683a64293c625da1b30413fe506f35488484e3c7d927fa2766"
-  ],
-  "8aaac85435fce3df": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "b3e68fdb4b8f7a3cd1c201a0e5901f3a72c01c9cb25fd2f34153071ad39cffdc"
-  ],
-  "d6ccdb09f8f92aa0": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "3beab9bae6b9b850833206880f10f5707e413a3a35703e9887ec01d5027bb94b"
-  ],
-  "dd14478ce3487fa0": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "d1a31a6a8e0b24daa2c1e5b08c831226912f9c8d45c26105a35a5ea52565d698"
-  ],
-  "2a403f942bb1da00": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "31caa79b16e52ea99801e1e7c2d5f4b7b25333e46fd61e451e195e28e8534b1c"
-  ],
-  "9f2b354769c2f13d": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "6582176f3372ea2af383604a15a424f80043afe9d9a70665dced437bd0051405"
-  ],
-  "1b75f4b9900f5b36": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "1f8bd82dc20b471298f2afcc633b9d3b87276961c3fa058c946edd8698cee8e7"
-  ],
-  "087763b8cdcad947": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "d9b76793f75fbb8cf29cd06e858fd68054284269d4813a357f873a8f098f7b6b"
-  ],
-  "af3cee9ef9f162a1": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "6145c7a7122e0cde544383b71d00676af3916ae713bef361ef2f74200df600a9"
-  ],
-  "d877cbd5f3cda7b5": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ce4cd92386a77a727a8c23ed9c49ee2a0a77fa9f89d5b18869ce2ff89df98a75"
-  ],
-  "e7b72d84435955ca": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ff89b39ba0971b749d06825bbdd76d99c78b5ffb45659308790bc9ebd0894900"
-  ],
-  "63a741df75fbc3e8": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "7c4e011a2ddd7ede6622849c57a927c55215d96d42c282beb7ae8762f97834ca"
-  ],
-  "4239b5fb4c4da4e7": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "fd4b78fc0cf8fa35b07389da4ecb1eb5d59218ea433f56715464f4c150c8752a"
-  ],
-  "ba3b6b24967b3bfa": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ff0c6d82e651257d744709931dba2a46fd050f80a95aa06311da02200d91fcb9"
-  ],
-  "838f76b196223575": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5b5bc07e768db4c029e12fee32c43e4a9decd02521076475511b21cbc84d033f"
-  ],
-  "fff413c3d224fa67": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "c7587a8356163857358fb7a31110b5c749ef84b233fc22c3d3068e5614cd0988"
-  ],
-  "592d9e0acb9503ea": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "7b964e160a9143a712021c5fa00c6f2d0f3d529c38745b0ec4756b5acef5301f"
-  ],
-  "a5cc6b11aa76da32": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "3ee117591957f60bebb736b5f89b8c4123bd29f7dece7cafd0a17f6223bd15df"
-  ],
-  "a466a564195a1fe3": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ea992e0b4f0e03320fe471853ff4f64a4e4dc8fd8899342cceec7a4d3d821468"
-  ],
-  "1c5f40c50529ea64": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "678a6f1142e0de1a32070bc0d87fc969fb18734511cc6e51433f03eb1e59d04b"
-  ],
-  "1128253797bd2068": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "70b61de6b6c0d018d81fcf4defafa4b1837f3121a44fe70813dd6090cd362a73"
-  ],
-  "f4c84668062c16e5": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "6929afab479f49c7efc2136f9773de4654657bd04ea1bf2f09c40116ccc48e88"
-  ],
-  "76c20c764094c24a": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ed6af2698b6a97c092ca35764767ecc6c9a6b13f92a5c968e5b6ff5905a2387d"
-  ],
-  "77b408bbefc3fab6": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "97e29d66edad0c262c654097adda56c23835f0d91bea780e26fafcb1b3e2fd62"
-  ],
-  "aa01278a221a08f3": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5f506a7895d2f1d7ed665abcef2ea281cd87d71d9975426dc1161a2e3e050830"
-  ],
-  "d8227090c6d013a0": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ef46020e45e43d44fa949fe65dc4ec1de77b71fc97fc500c410fd3500f4cb490"
-  ],
-  "62d20de72668baeb": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "73c82233aadbf1e74304bad1f563f2e44df1edfe97ec1dd3e4f86e18e7d03921"
-  ],
-  "793d13293b643975": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "0eca321d9d7b60f65d60f1db1599dcd194fcafbafcd9b92f3968880602da3fb2"
-  ],
-  "656e1a6c836eec1b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "4d7d2b2e5e17285b70821b90bfe1b98af9d9a6fa15714b1a156349d748fe5d61"
-  ],
-  "0f639000f60407de": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ac39f911933b570de7642d2993a0b4f1097369428c668592ee3d71dcfa1f1145"
-  ],
-  "11d0b2ab553d0baa": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "c10300680c2abe86db64fab450d548519a1c872b8a84fc8e812a805d28591479"
-  ],
-  "a88d0e646668c1a9": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "72db4e137470caa0b4bf97cdaa0ec01d4a1fd85994c8f4a0e4075f72d6031a30"
-  ],
-  "f8ff0270c7311d54": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "24f5be7f6b4a8bd0fb383c148a7533643568d47e0a92a7933642e58edc3e9251"
-  ],
-  "d853ddd1434e9682": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "c26d884af1c44108c77f1b2c7ae854a9c63e20dd7e002b97ec3a2162c943f1c2"
-  ],
-  "7f373e164a345154": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "166420c409408a82eed05441a39de6200d23b51cb5c730cd3b861c77f6407134"
-  ],
-  "245dcb5dd6068ab9": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "9ea350735f4cda44b76ecb285ffb2609268f8495bc579a176cb53efbd304c28a"
-  ],
-  "34c1c95c17b677dc": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a514d7329011d1f94b6f2f1e15944f94ceb768b5e5f5e81e0bb53c2defbf9b43"
-  ],
-  "8cd49c004124ab5d": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "25da804fcfa1f6465691610e0986387dbdf63e81007bbe849693b499335e4615"
-  ],
-  "3467a8b5835f36b6": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "cf791dbb46c9726fbf7ecead1583d8b4991fedda9e47412c318b1ae821ae6ab8"
-  ],
-  "9ab432ef5a0c3bb2": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "02e69ed3dd1a9f5e05e02880c41dac863ec8b5de37d9e299c6cdd8db936ee7e5"
-  ],
-  "b090d9f6a7b5e714": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "4cc3eae3f0fcdf755b47450a20acd846defedadbf74343bb2903c19aba08775e"
-  ],
-  "10f445d66aa833db": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "e7e7a77a1c0294d22a2c6db2de4e7d9291a09d0b85309fe34a8889331495e9ae"
-  ],
-  "36d561fc46dafc34": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "cb1ae140e1bac0976d113c39311876cc9979b84eb1fea8057b75bf8ea0023842"
-  ],
-  "990439dcab58445b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a0234bb5b0c05fcba3c53c52700a98571422630e5caba0ae76bd65064f857b68"
-  ],
-  "54db86c9b15316bf": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "bfc305d126af3f94491e35599e2d13ac3ce8ab1113da801d81aef88a91cc230c"
-  ],
-  "7e884036d6237a9f": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "b7072a02014318f9839eed1c48bb1fed8cc8dff22883af56810c61d99973ebcf"
-  ],
-  "c9560cb658e97007": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "de748f1435b826bb578cd5f7a7e3957660686306e5a3adf15ffe072989455e59"
-  ],
-  "d4dccfafbeabed0b": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "ee6e141a7866089ec3920953d7ada2612b75e10d168bfbfd49c95afcbc953b4b"
-  ],
-  "c088c677519506e5": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a0793c833eb153586ecc346be87b553cfebc53367b781657a6218c373348512b"
-  ],
-  "e9c17bce0624b6b2": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "06660299cd72fbbf2a736ffdfd29500bad263978acea239848f336e0e474cacc"
-  ],
-  "0f1c0e643fac248a": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a38cb9840d23cade0f1312026642c7d47d9c4955aed9ff235edecae3287ec022"
-  ],
-  "7e39463bbf73c32d": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "7e0289d0518603bee93b94529ae763a7850bd34f887bb8ac4181c24ccd16ba67"
-  ],
-  "dbe8e285a1b83b3d": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a9573bf04ddea6c71cb1ee47bae2a340c5a4c16af7188f9f96b01fdfdbdb8d17"
-  ],
-  "f16e41130d7df212": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "a0223acf7cd2dc397615f6576813077d546dcdb677a4dccab71acc6e2b9836d8"
-  ],
-  "572853daf631df42": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "347da87e7bf3d95ac4cc156137fdda64774e68f15cb45464358b2e3d23203601"
-  ],
-  "d3b5f5490c48567f": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "5e92881cdd8c463c7dfb93979f75c1c98c5b761ad70217794b05216f28ab9710"
-  ],
-  "27cfc48b92be01cd": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "85ad231d5bc5412f3d5dfe8fbd89a701bcae00b84c7afa818aed1c4ee58f5146"
-  ],
-  "f3d3edc282c24724": [
-   "googleworkspace/cli",
-   "a03c82b813732736e64d62910fd98f48b01a40c7",
-   "6ea0de842e8356846635b6f6efbfa87f8c63597e8b78d7220f5f1683682a2b4e"
-  ],
-  "95585ef4c131fe0f": [
-   "NVIDIA/SkillSpector",
-   "c41a67a6e4a1832d0af964e4880f3f930863f602",
-   "b9ebe342965add0bf2d625e5270bf27e6e9dddf9d5915888000989eb372c7008"
-  ],
-  "ae95ec585ace63dd": [
-   "citrolabs/ego-lite",
-   "2240a0a7920fd185bbd79394d5c7a804c9892349",
-   "05a6a5f5f3b0c7db8aa91434fae0637fc654980be25316efdd4de987e7267612"
+  "363abf97d4539dde": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "60b629e8cc58f8263606b6676307d4f5ff72d2cf331dc97fca47112b42fda4f4"
+  ],
+  "1996bf9b862e7397": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "68c14d27cd15630cf45c4d4ef2b6ad592492e9b25e35b30160408e0d44e20072"
+  ],
+  "25d7c6a68778009a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "757d91837ac564c7e187cb76ff514adbd1fdcc7c857d338f650885cced66b04a"
+  ],
+  "ae0c2c3dabc0aa92": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b83496ad8752e986ae6c2d5c799a512d25059949eb040161030fc92ebe26fc85"
+  ],
+  "7720b45da6c90c14": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d0ab9020347ffbc90fd5c15f9a7cf5fe9be138f66d8e86416c8caba0db0e0af8"
+  ],
+  "abbce270fbcfd3f5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "be904edf047ac23a9998483ba03e3786842a8f70c4b38e11cc43ed76f2d25b3e"
+  ],
+  "3e59a6f86f812c9b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c27bddfc0283287ec2c7f5e5bf19d1d91fe360cf4f7385e20aea673d0316f71a"
+  ],
+  "401d6b1002e41893": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ee6a0051922ac2f68e73474d3cb84affc529a03313b11dae5fbc4c661ee615a0"
+  ],
+  "300fe533665127fb": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "43fe16d2d30ee76b7ec415560d4da07665545253daf3fbd118ed15647ba99d64"
+  ],
+  "7d81af1ea1ed31f1": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "0b26af8b2605448ea6a9a3bdb2793873afaed26169a3a6342b051f38db05e119"
+  ],
+  "311f5af74b83b637": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "236a1ee10c4058ca74df3441064231a5045c184f9ad1e0edcc801414ebf86c4d"
+  ],
+  "9dfe3fa4bb32e61b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "2ef8c4c3cc22b047d2f5a78a05324c14bb6d8d2074f71fdd33bf2ed97f2e19cc"
+  ],
+  "56c96dfa1d417f51": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4a8d4635158dd3ea3fe7f7210cb4768cc8d253513005902fb4bbcd574c1ea95f"
+  ],
+  "a28d59c22171f37a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "db9d67a741172ea08ddae1c3d1b84f66ef5d87d938917cd40a62c804b997847a"
+  ],
+  "52e9d98c241c9260": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b39267a0216fb6936d75c22cbd6d4709ee3d0c6ed79b5e22c500cd9aab453624"
+  ],
+  "5c0f128a2f04e37c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "57645dbc8bc66228858f5fb613288faa910cde0b1dae544a0f2568f36083d154"
+  ],
+  "974b32fcab5cdeaa": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "990f50c7e9af7baeb8c33e74a5a13f862c5904b4517490a4f94e90f010b4f674"
+  ],
+  "04d41130479f1b00": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "783e6e0c790ec585463d18b557b64cfc68c08bef7d4b85e62ba8254479191f42"
+  ],
+  "4786de9a9a632739": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d1a08bb15ccd779ec6e15b678c0c55eec6ddfb6bf5c7a6c8e23364d747e3a252"
+  ],
+  "6669054731da00f7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ded9c92809ba91d4210e8d09197603093523f0ae26d15648a7acf2593c0a54eb"
+  ],
+  "c6eb2c184c5147ac": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "58a1c60adbed0ba4653c5655aa453205a0b0bda9a4bd5d56a8ae17705b65c75c"
+  ],
+  "e78299b49e950783": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "6e60f955b64cf3cfc8e8bb59d17a4232ae8abbd94fa6a371538febad09dd6ae6"
+  ],
+  "211eb68b33a0ab2a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "80f4c38530deb091486193938b73bd3b2f5f1480de1c25a9a595798de3e82983"
+  ],
+  "6476c9b221adaa27": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "bc9e52bc7c3bec624d60121bc9d63d8fd402c1d1c387d86d011ec1312f359a69"
+  ],
+  "5f78d962b30a68b2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "f10834a28166e0517162d7b728c8a131c6e37a4809592d81720eadf7a2c05f97"
+  ],
+  "18fc9fc73194e34c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "cec46ffb32d0e680afd0ce5d22646eb3a76ecc3de1f51f73b0098d36cbc8e3ff"
+  ],
+  "95f6ffa8582b77ed": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ef431a9f130cc67d018dd700bbde047d7a76e500afe004f4ae10cd46aca028fa"
+  ],
+  "8a522e3fae077349": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ed3e1378636f6e6b1401fa9caf604cd08ab4fdf8f824b454c2791f9d92cdc571"
+  ],
+  "a6a4ab1bf6555f49": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "954817ce0a9dabe399831bf2e4cc5ad426580702d2ef025c6de4933f6ccb8868"
+  ],
+  "8b7ec83912b49fcc": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "947d0b0c325e4c0d17054d2bb23534c791cf5b656390ac17c4d731d8ad799ed4"
+  ],
+  "f50e916412a282e7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "9e5e22759fdc1cf11dec6fc129b4e63c90172f134f116464051f4ceeb1a424d2"
+  ],
+  "83a2c8608c0e63b3": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "15a4003bdb58d86ceeb9c9fd962b4a87e0b30f764782d8aa2df7d2fab05edb8e"
+  ],
+  "fda170a152a4578f": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a36fcfc617c1f9cd33b0026ccf88fe41e9cbb19a06be7b33b59a634924fc1579"
+  ],
+  "cd05f94397de82b1": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a3ee343e39805b4756d150480a5166537a04934c098037113b17cec4681fe8a9"
+  ],
+  "b332c6efa433fed5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b7bf8f360d64e25cb792c58cf10f2d25ca6fbdc6ee567b95e8bc25ffe419e60c"
+  ],
+  "54da0462e9712b4c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "225bbdbbca6ebc0a8820b199a92443b4617bcc16f35e11852fa7f74f00bce1a1"
+  ],
+  "dd7d3acf5e4957a2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "f347db179d31038a0d57f952cf7d9644e04d45b1366f7c3e2dd1f6cfe072eabf"
+  ],
+  "7a202d231d04af40": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "8cec719d0ccf565be32ecd0e74aff78c531104395817f4b01e2b9f6d8e2d1890"
+  ],
+  "4e7d321becd41c60": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "cad434fc7f25f3d77daef001467a0c550e57247b558e80bf0bb76fe194424d8c"
+  ],
+  "da666e741b1b9b92": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "92cc022f7a8cbc8768dd93e576b750cfac602e7f1f20fdd174aedae4e41884c0"
+  ],
+  "95cacf93c448fb5d": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "bfe518df00557a3f23c4e5d94982f11679c3a6f315f7dd18bd3816569c106879"
+  ],
+  "09f5113be4b4219f": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "3f1d1e0939a2ca7d9a96e0edebc63e46b4766ce90000b8879b7fa01517d2f482"
+  ],
+  "ceb47ac599a18887": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d61b97ba45344eb87d0f1e9eeedd4f06eb7bb8b73a9e9fddccedaa08dcc8e535"
+  ],
+  "f522822dfb493690": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "137ac89e34fbca8c338a0c3af90f3df009b2696c1f9e8b136eafc7c6ce34d1ff"
+  ],
+  "4d7fe5715f25f0c7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "26301bc12cd70df2cd3dd22eaf856067a3e82dfe0affe7f612208a802208660b"
+  ],
+  "01fdb0aa54e49b0b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c4edb56555e92677b8d612f4af7556f1969c4fbff7d6bae94396d77766efef89"
+  ],
+  "a8c8a495dcefb38c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a08475bfefd9e6186cb641001086164e6219de9c8dd0aa2bea69b02c67d92e39"
+  ],
+  "f3d1450477d1c264": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "e80ecdb84b937aa9ce5a246eaf9d25aa3f0a496edccd804a8aeacaff0c640044"
+  ],
+  "14924fcf12ea2616": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "2fba78e5717dcd5ecef22fbe94995024447a8a3b0d9d28a212e0bae917727bdb"
+  ],
+  "d75807e5856ea2b6": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "651c139a76ed39beeb16630040e121dce5cc57d4cc564ad01dc4e0705fb6796d"
+  ],
+  "012a837cef68d0c4": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "fcc8e2d3b50e741b42441a4b4a8fae81c2f25942d0c6603b3959ad26a2257303"
+  ],
+  "978240c20502f9da": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c1f74641d83b1572802f99d36e21196e93c2ef4e84df5e711c2afc6cf8c2c359"
+  ],
+  "fc867a284552b004": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "6c47f004fda847570a2ac53ec9fe22cd3a7ac0f0e1f69fd07d7cb2d13bcf1067"
+  ],
+  "2a5c0036f49bdcf5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "abf37c416008f462664f87148b471745b20a49804b8c5ff7fb6316010a8e74bb"
+  ],
+  "b0f555e2eb69cc52": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d4bb2456643103d92747399dc17c56c7441ae4a99f068b9c966ed4dd6c7ce760"
+  ],
+  "c941e710e4e213d9": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "23608cffe2c8b139a652183f4a189ae27d2b010254bfa5fd3b1cee63d6224ba5"
+  ],
+  "99d5981cc7a594f5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4122b54718d3f1883aad6be2ef59301b2db092763a96c1db55eb0478d498f917"
+  ],
+  "e3f7bf7515640950": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "102f7fc99fb675dcbfa98834475912ae7c7bbd7960a90cebd213745f5c382218"
+  ],
+  "37806985d18cdc85": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ac757deed3034c39916e803963ebc71b64cce218e451a9028321912c3fd1bca4"
+  ],
+  "94ad928f31b81363": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a781d6c37348706fb8258a6b17e7ceee56bdbe77695c607056d9d5cc2ad9e9f0"
+  ],
+  "fae4f327bd97d652": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7efc7cd5e742759f79024afc35d5a8280839d1058e1b784cd864aec8c17d189c"
+  ],
+  "a89c77229e6e51d2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "1e184a17ff4844dd1e0334fbbdf7a0ccfb378e7dfe38976836a8b325c419ea3a"
+  ],
+  "fc3c20bd1cdcc343": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "be8e78e65dd9656f1ac04bf1606e31a5a8df10baf417a1c4357029274a3975f1"
+  ],
+  "1a5ab12b9f6f94f7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "47bc22649b804e4d7042b6df9c0f5d3bb82fe645e0ff11282cb493a6797d5637"
+  ],
+  "ae63d034350e5bde": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "79d618412343b53c89b0c489d959b6da792eace8b74533fb44f366469fe7e4ad"
+  ],
+  "dbe61556a28bb5cd": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a1cfa88dc6477823e648a60e029ea789206dfe29f4b0c652225ca6145e95da2b"
+  ],
+  "1a5c41c950195307": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4cb251df1d1156a46fe0602b22dfcd081d6b73869c2c8b82c437f8d7a8769e7d"
+  ],
+  "b98c25836fcda191": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "e072757cbe7a4b0cf91c396651f8c32303b989f6789b26cc5f612f9432ebef9e"
+  ],
+  "07590b650178b8e4": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7ac8009f3bd1b528c8b0af719b8c7b426babc1474411d7ce0463957356aea479"
+  ],
+  "b4a590173a0bfe38": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "275bef9c618a4b54db9befa00a258a28d1fc4c0fe7a919c662f1be5a1b4eff6c"
+  ],
+  "46baeba06bda89df": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "095e7dc5cab309ece2308946742cc7b0f3e5e48472a42fbf3c20b22ac4a7bc40"
+  ],
+  "81b210f92d48204d": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7f2d14165c65b51b0fca58564899d7101f1e4f12f64e52b5da6294babfdb091b"
+  ],
+  "7b174ec71039f863": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "547b8b90ad6bbf6f537f3cc25ef537150b636557e38761bcb37367ef1fa4c2e5"
+  ],
+  "563cbaec825304fb": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "99af8d4d8d01727b7c04843ff22d3f570b266262bd821a0cdb988e34de42e9ec"
+  ],
+  "cdfcdfc68df3524c": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "b9c76e5e433e1803aba8c9d4d8cd51ff486e11d71749fc6490a13b3e44c2778a"
+  ],
+  "8e293ea54a1aeaff": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "042ad398954071f0f0eba5f2e8bcb9c30a60b16979bb7f063e9e70e3928691c8"
+  ],
+  "a6a50a460f2bab06": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "b06c638de00112a05b71a63132feeebf5ec12e5b26aaa1f2ce63ebb04e1704ce"
+  ],
+  "16c51cc8fdab06fb": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "3174ae25968c4ff69fcd52441dac50c75806fb44aae9c81eae75e89897a996da"
+  ],
+  "814dbe945d105bfe": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "46f64e32bc7b270392726852682b1b39e9afaad2a520f2952bd9aa422fbcced1"
+  ],
+  "557903bbca03675e": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "becabb146c24e071c1d8c0af14aadfc40c3966b8e23ddd170b41016d9dedfcbb"
+  ],
+  "5a08d2b114028315": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "e7550dea67e4af3f3245f0b5e02e6953ac0ca81a96b0a5043d234c6df42840c3"
+  ],
+  "e43dae1e0b96166a": [
+   "google/elephant-goldfish-model",
+   "3eeb6e990fce6b160e68811fb7534247c6a26a80",
+   "1dc5bca92d5f2a21ee8d22e5d1192b06e32594ae5b1262cd7ea908e16073f847"
+  ],
+  "838356e8e8207bda": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "9e9ce1c502bb0fc0c4374c4bb99b203f95627673ee7346c7ccd7e5cea989c1f9"
+  ],
+  "989f1037ee5babea": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "30d22aa8716b3405223cdc801c40b4422018887606a5840c62c9fe8cdd11cf1a"
+  ],
+  "e305a1d192d9ffa7": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "3d372cdcfb0ee86fa541b3ba72a20085c24f6a249052da41c63e04b18a369d07"
+  ],
+  "e2e7a62247e94df3": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "791017ba0ceceb3c3fbe05886750352f1ae2a1a844d5cf49c680f1ec898bfa75"
+  ],
+  "cf7c6b43aa201e34": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "4cf2d67be485ab61c9c88661be696eebeb4406bd6572adb1a058545453fec553"
+  ],
+  "5eb18490bbaaf2b3": [
+   "microsoft/SkillOpt",
+   "214f607d04b0791109b97b931f39f65a07b6f5b4",
+   "57de7c5970b83b29801e25596aaa0c4f6ea8b691ac7447ec20f370e2a1529156"
+  ],
+  "d7f15edf3dc8ccea": [
+   "microsoft/SkillOpt",
+   "214f607d04b0791109b97b931f39f65a07b6f5b4",
+   "c034e500ec492ebeb8b5c99fee767e1d8bd2cba2fe7780265d37dc64fa852f40"
+  ],
+  "35959058a4df7f78": [
+   "microsoft/SkillOpt",
+   "214f607d04b0791109b97b931f39f65a07b6f5b4",
+   "d9dd6d75a2de7486008f94459badf0fe368c40e47761209190b63bb40d463f01"
+  ],
+  "9b95affe8176021d": [
+   "microsoft/SkillOpt",
+   "214f607d04b0791109b97b931f39f65a07b6f5b4",
+   "976dc1ce7a069ae870bbc0e47404126efd2bd6b966722ff122f8266eb8d85f32"
+  ],
+  "93e3c81127ce8ce5": [
+   "microsoft/SkillOpt",
+   "214f607d04b0791109b97b931f39f65a07b6f5b4",
+   "4dd6dfe26b2bd63c5bcef9cd269e079a32a25e4cd613a914e3861db82997d41b"
+  ],
+  "dac1a9bbfaeec338": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "f6b8ec7d10f44b76ad3959b2f92f37e3ca4a8e7ffc55d865b65108d5adfc9ed3"
+  ],
+  "50419820b58d519c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "9bc7facf9108b7a3f301775a92d0643fcc19a35a1003d8f5d6f5a565e2cdd496"
+  ],
+  "a3110c9d48f67b52": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "9a6212260c5e5a7feb7f7486db40e0065bdf8df7fd450bcc4de4aadb5a21e49c"
+  ],
+  "f4dea2669c382152": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a8557d75802ec03d882d63ccb5464f654aa86a657a3722bc75a977fbdeff5bd9"
+  ],
+  "b77172a907427447": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a4e098bcace6e93db05c1a43df622fa566f05b8f05e8bdb6faff1a008b4fe4b1"
+  ],
+  "2dbc5fec114d438b": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a0c8620338ff95e0cf9c8881336a3da383198e6a600751e461ef0005ae4be391"
+  ],
+  "1669839f29e90f3f": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "7738ec376abc9b9e15d8034307cf94b508978a0a6d2262956f6c483ecd94341e"
+  ],
+  "e9e113c235b8130c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "873982233b4d025ba1660a1edaf0084e2eb3dfe48559edd58d8ed9b1ba0d2321"
+  ],
+  "a82294bb28725c57": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "4aea44d5dafdff1b3b4ef2ff9ac9b7b8bb8bc3a63cf845ac0f795f453280491d"
+  ],
+  "f51eacc184bb196d": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "57fbddc4b8b1aaed2a5ce277026c13adebf884885b09b521f2d6dd5e06cada48"
+  ],
+  "03639711bbe4e5f9": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "ce190592692d5a3c4b6dad618168169381c51b3bfb9325c7872ce332731fcd61"
+  ],
+  "e3e7d4406d2f5a7c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a2a271c7962bf495de6920518761b5c9853c59c06e558f9ba3de33732e21de0f"
+  ],
+  "17c3e9ec354e04fc": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "465decc52da56dfd9b7cc50c5027c6840a54cfa41c115ea8a8b20985d00167c5"
+  ],
+  "de76f735c49dfdee": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "487747d01000ca955fe980960d815f76aab4b1ee9a35d9bc58f97b6c6c6c394a"
+  ],
+  "c94baa4de67604db": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "afcc7d47b7c656ce8383c923d579cb8cea66592926a5622c329d02f8fcaa4e14"
+  ],
+  "b65eb5f83f9c2669": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "8508820a0cf2ae59dee504f5a6ecf3fbf7e7566bf9b950ca558ca4cb1eef02d8"
+  ],
+  "7feb310406d20162": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "b718bc7b2d32312621eeee8d4a723cc9afff01d1e6cb0ba835f3e9d877d77a71"
+  ],
+  "090f68a15d44ba05": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "6b248bde0e43acd39c9e39b5f139b2a8c41c0358b80e3b634f19b324f72cdb68"
+  ],
+  "21d222a9bb5c783e": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "7fa492e17820659770d5ee951c03378b33779485a547c6419d0b57561a8f821a"
+  ],
+  "b8bee0736c77a20d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "af9fcac19b797ab129d228090a789c9a7ad962402e3d4334bebf7e30537e2dfb"
+  ],
+  "b26fdf20f539c319": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "282e206503af5fa62bffeaf2bf9fa6620679455f550730b769c9463d2e8803ab"
+  ],
+  "b704b3b07585b584": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a4156989d150210ee082703aa733e36b022bba81e8338bcf53107e5b4017fd43"
+  ],
+  "7feb4580f98395a7": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9d0d9dd9e7b94378a086524c369f183bc33ac89f362097a86962b56576ca84d6"
+  ],
+  "432747bcd429bd43": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d78e95d3a082f640ab353001a678160a699be39808a85c23a24d51fe8e3d8600"
+  ],
+  "546e6498e7a1ced5": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "8c981efb1cd82645efcbb337305f2ec0d66def69742ea8cb185fc0ee65feef9d"
+  ],
+  "c53ec89546bd40f7": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "071799738ff645846b2e58972cda68d6f1a4eb76b391fdbf401d4754a19a08cc"
+  ],
+  "3ff0ca44b7c0ebfd": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d92c164aeb04b1a4c9d494ae3ba728b9f285d75a01f55dc5c9cc73a05759b856"
+  ],
+  "1a0845d1be9f7dda": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "20e6f4b79f9f583c6b670603482206da41b76b7b2661860d8950fc2230f2c5dc"
+  ],
+  "a0ad7b84bf8497cf": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c7c1976d3ec3fe85353b5aef7143a302e0498a35d49bc9df884b0dad19505166"
+  ],
+  "061f3aaa620e50b0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e13cbbf139e7ea309870dbbe1641f25b91c203d011b33b89d0e80a6ab94d5a86"
+  ],
+  "f66486c6e719b3f9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "653965d181b32e8956a5727fd81301271d09c5c38253d035991b2fdfd89e50da"
+  ],
+  "bcdb24fc41ddddf2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c8ba5972e0a4e67270c4a7d8abcdf0d75dbf87da394a7e370801d928267e4c95"
+  ],
+  "2cd7a42e03216ea2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7b2e85b9b74baaff48d4e5fce67442b1d6624ef37b9c2377a849c4e9604df79e"
+  ],
+  "70c74bbcbcb6dad2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a8ac6821eb40c9362b9f3787a510e4fce9ef2c814e4e9b6e08f8fe146306b727"
+  ],
+  "b371f0121f2d2f19": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "fd791005c5b730797ea22f9b5776d23c7a9e4d882243667cc45348d5212b5232"
+  ],
+  "1a0046ea6a9c7c67": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "51ba55a2182f2fbb97ec4558c85ddedb1e14ad11a5ae551b6f0af1472c90a354"
+  ],
+  "a5e8c91aba80efb9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e3254d95df350f970f2f26e891c38d60349b5dacc57d35c5896916dc2bcfc7ae"
+  ],
+  "9b31271552d84396": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d61d0fe861751d443e3947bcf2df4792497fc5a603b004157913faf00598e633"
+  ],
+  "e08ff0661f8db9c0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "40ac27adb972c368e2aacf9e501fe8125bb779d8a13700189bd0ff566cc0ec31"
+  ],
+  "4b0d1cc449058ea1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "2531bd5379e6d4686377d79c92dd307bd7095d2dc81671ad165fe83e685e4694"
+  ],
+  "06667b7d60dee01d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4363286601c3e511f53ba10e510f8a274b74c32fe42da8843c27c6adc77ebe65"
+  ],
+  "d357fd224c98639c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "243744162a7f98b0175a0f4c7673cb07d0b2d0387681c8cfec6bca04eaf30c98"
+  ],
+  "077c507ce220b772": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9ad30fc1d340b0ef35bdab771b2a2ecc12a7fd28a4fcf89ed36616c2f73305a4"
+  ],
+  "1c7b59f908aee09c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "934a0a273df35288ce29efaeec68e2e3d9f1d36723a2902a9f7da1c5ea6581a3"
+  ],
+  "2096b78738b64540": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "98375f35c7680a02f791afa0d2f4e49d86661514d7142ac86617dfd85e23f7df"
+  ],
+  "7e77b7aa4a88684c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "755aa51d5d222991c709b58bcc77c7222e972ce02fa950722f30b6d54411202e"
+  ],
+  "c8310b53cf55f57c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a70db8f55998133db088892856a0cf652c7d0a751f8f0d46e91d897ca0e2ab76"
+  ],
+  "d9b95c7489d79d67": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a3b25e46750e8ce52af7b521455fca8a12c1a99ac460e48700e131c64ddcb96c"
+  ],
+  "ed26b01e3bd0b76b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "2d598964d76d4a3e345c5ff8f9f069370c1ebe2a75151e886c0c9afe92369e02"
+  ],
+  "9b67f6b8be768195": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "279382e45d813d9893670a3e8d03c154fb21deb5501fe94f4f95573b147337c1"
+  ],
+  "aa02e07624a63bd9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "6b37e2f56025f0fdae1df9f15c11f2f0b684f69728c0ad7d8b86521c90c2a5dc"
+  ],
+  "0dbe4a8a91cd70a1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e52a653f0b43693437c4053a45e8a9e5d1c7a24d68bc204ad889fa59ecd2865c"
+  ],
+  "5103530fe996c45a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c8dc16edae10593d6c3ff7ef02387a1256ae342ae6104a628b438367b3b5c3bd"
+  ],
+  "1475a42d1cf059e1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "88950921437a80352432c54a8b6e4a2b9675b56d50b020956ec23c61b34c3caf"
+  ],
+  "8aa1651862c04a5a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4ae6425efc24497d1bf680b4b2a8b3fd02479bb4e5e1ebf0a144f401c2520f8f"
+  ],
+  "fd71e076006e7b68": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "66234d5170d65a0e204655cc8a09cfd9862ef7f9cbe5ad96feee0b58339bbaf5"
+  ],
+  "35596307a00d6cf5": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "eabe88871026d0413d71b3b51c3e4a2afbf7e26370c1c48cff3c96eef70c0a2a"
+  ],
+  "687f647c3f97c2b2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5b67a9d76d7202a20bb1c721837396daa78bd3c896fbe947222a49987d2d0e52"
+  ],
+  "c8959d4e91d77a4e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "094ae5f47c8ebb05294e7138ca88a8392b457e1491f6df2f84756f411cfee734"
+  ],
+  "8cffe4de36e4fc3d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5b17487624e890ab4b35793edf122a94b2067e20965ec230eef85831a2ae5746"
+  ],
+  "d26cb16eae045fbc": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "265745148c0fb8d94ae7cb347aa6128359aba636458d886d55f5355893f007f5"
+  ],
+  "a473949faf0ed9a1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "df5951a2afa60da9f1729cf3d078c8063f6af49bd0dd76f912e2f1bae7b76a3c"
+  ],
+  "39212b83ab6a7a7e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9268d9a8238708d0eda797e3bbacdb4d614e27e0eeb9a2f495dc1d88db6990c4"
+  ],
+  "bca99dfab1a8e8cf": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "3cdd0ff65bc33c46aeeb329d7426ed22101a3f312249eb85b66b87fc55f83eb3"
+  ],
+  "cf5a22b7b6fc1c1d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b129bd9b8053a3b5cc14bd770eefee9f156e161c79e52e3c9c4daf495ade5975"
+  ],
+  "312fa589b5525f22": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a63d0329944cf5bd932294c9f493bd44a961a9577029e06e7e2a1ff6ac57ae96"
+  ],
+  "95c620e33d0e153c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "25d0839f50b494ce5ab606041211b0ab5f75917c98f13fb054ab5c381da797b3"
+  ],
+  "8017eb39784bd185": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7bd93db63de27044827fac0c908bc80de1140f09e4ee2446339979f2bc3eb64c"
+  ],
+  "f1078d299a999b90": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a6f4a2a27bfef0ffa71fe6cda4c1506f74b89f84956d16fc301be527f12bcabe"
+  ],
+  "eb615895c2a3ad69": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e0f929230142bf66936ccf0db63c301f85713e0e0c2decae7c191def752d7737"
+  ],
+  "5c44fe71cbc8fced": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "11d20c3061ea48a25ad26cf99d5e018068ba8f581553d493e562304a7bdd3dd1"
+  ],
+  "4f8eeaca682d0518": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b643a3b85dce74c520ff53f96e4b40d3ffb5f815afea1e9fb7af8f2eda0be61b"
+  ],
+  "79e87b65f604dbac": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7b9f516043efe5fd8feba3b72b850045d1b6946225950183dc67f9a8fb6fcc75"
+  ],
+  "1b7ad1cf123fece3": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "cda455a4c26fdcd2081b2b506d10dd89a75b925a64da14f557b7156bf8613c8f"
+  ],
+  "30e3ec7a54f668a0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "ea61d5cb9a8853afe3be0e7c9ee81e8ac5c366cb4391269d3660ed7d090c7834"
+  ],
+  "5e9a4f90b1d83387": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "bf8b736dfbfcd59b876f22d0ffb76daf355758886130f517431a71fd85eaa6b6"
+  ],
+  "2dae9f70c59c9e6c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "0238c484504c35034d4c8a66b8f60edff3a45915f15dc5e3f1e6c230c219665d"
+  ],
+  "c8ef9118a943a1ea": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "f369cd286166534038d5c12c2fd9fc71c37c8c12d44b783b3290ed30bbf5055b"
+  ],
+  "d6bac760915d5a17": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "dec2b1fa30d8241a3c14258348ec985f2007d9f34f7fc41226eb51f2b858a07c"
+  ],
+  "6d34cdf68cabcd5e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "1ef419227c6bf8c0598b8eeaf6a698c268dfc2f696dd367ecc34a671810b0286"
+  ],
+  "84685232e6b675db": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "017fa335b594680b8ef48b324c98f09c283023613537b07d3bf17831c21f0a23"
+  ],
+  "360ee71083eb385b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "863a77769346df5807c362a52477056e378f7557130b54cac1c11a1a6b101031"
+  ],
+  "a96903a9fb558c14": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "230d90f090714baf1c7fa9886cc69e44d0c9fa6f7154e71c153b21075dcb9e63"
+  ],
+  "c3d224f7f7b86f24": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "8f15e3742dc6eb5a0695af87195c600ed367bbc12bb6555a93068f11bef7807c"
+  ],
+  "ac724420974a1c0d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a99a88660ad6a57115f4dad38b6d8f818b861f14e1b384985431a7a4ec45e87d"
+  ],
+  "d787c8dc6a54b4c0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "15dc0fcd84a0ed78c2ab805d245100c1ce1c18ba0606a88087926528f7f26fb1"
+  ],
+  "e165a19f6e0ff123": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "f3e15c80af9385c2d1785151025003613306738d3d38def6d70cd1a582ab2590"
+  ],
+  "639ed4bafaf0d113": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4704a4139f026339627ff169e9821983a2c386ade3e94ee1c7ecdcfdb4ec4151"
+  ],
+  "98f4b9eff6436ea1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e0807dff7089c79d0fa1d30bcaa95edc91b57ab0ad286d1e44ab5fe27c4ea2c6"
+  ],
+  "9d6f2dca11b3a62c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e68eba63bafe684926b5ae3f3e70ff5d6d15b91b144fa315c88e3fdb15a55627"
+  ],
+  "7b46425c3a52c538": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "1caf2cd74fffba494ab5b52c3947e7485f8bf2fca99c67cbf47bf080264237f0"
+  ],
+  "4a45eb3c7b7db503": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "51061ab5b38194b41539ef23341535554b5a5082846aeae0ce3cf47e7f3f8c49"
+  ],
+  "0ba873d6e2fffc14": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c6a8ebb82662f6486a73f4edafa50430b55e480b140ceacb10c0b341d0808e7c"
+  ],
+  "198b2a2f3d34b45a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b215d9088dee2c936ca55282709b5e1c4e840dbc16307b1df98319a51a33f716"
+  ],
+  "956d87aa2f7b384b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "53b08bbcd96f8f45b3f53c7f67871c83154e4317761d56002e52509b145d642d"
+  ],
+  "ab4f1d4a35671ce0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "62ed85600ee4659c997654ce9432b4ac012d8f83b8fb46034b0e28cacd889fa0"
+  ],
+  "25c31cb7855ab7f4": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e59c6f2fdf9331cf5610221411a78b6e8252659908ca71f10eb7d6477c121f5a"
+  ],
+  "bd84a8df44603ad6": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5db80a546c97c9c5fa0adc7c9b4bc7da58768cfde1f45f3d162f9bcee48094b5"
+  ],
+  "e2b61a186cc29f5b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b443ae0b2fe820e2cb4fcfeb352f830bc89c4be2db9db97c9458dd9a082db451"
+  ],
+  "4534773a78eb7f6e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "11a53e1355c4a1b2075aca705bca17338e89994700d9c23a52ca3bdaa5d676f8"
+  ],
+  "1931058a0d1a18c3": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b4ef076f9673e4e3d840e95110d81245bfe763690ea8342030f6ab520569016c"
+  ],
+  "ea120a90dfbc5f4c": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6c6a912995f38931e3d432d51eb86c927f6b8ab2869bd310874ddc374c88027b"
+  ],
+  "754419d4f9634295": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "48b54ac299e5ada856f698899e1497e699f1c43962058c5d2d4798270df6377d"
+  ],
+  "3551fd132a1f6367": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "d38893b8887843e050651828d298f0bbe07e69cd0eb34e083d8cd765e5d2bd7c"
+  ],
+  "7d710152437af58b": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "711f17b4267c6c7097e7320e1c97380a3dbf537362f8c61871906022747949c3"
+  ],
+  "c4f2e19f20a5a264": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "39a2a9ac562e8aa868270aa20a74b4749c593687544515c6ff6182b8b409cd8b"
+  ],
+  "a1e4aeac34f30276": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6d1848c2950525caf96893be3ff227221202e55b408d5e5598684978c72ab8eb"
+  ],
+  "4cb02383753a747e": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "3c644bbe205556dc01f37dc8d9d43f728b6af92c103133cf95251959c62163e8"
+  ],
+  "14f422135bf340f8": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6868ee70bf7321a80ea8cbc0f8cd9b9bcc3a9bab6daa197b4d39118ac19cea44"
+  ],
+  "9c12c3d91924fd44": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "1c1d3c2ece9955d8e96d8fde52cd8dca34feba9c59542b12d878145e4e219d50"
+  ],
+  "74fe35c0a34564b6": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6244a70d16646af8b1f5b5bcb94082b803cf8b9f43b54e4433ce42696d0d4135"
+  ],
+  "10760baa09bbe115": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "d65a5c29bf24fe461f5312a69effbd9128ba84f905aa43cf8f786ae3209ebf46"
+  ],
+  "570e67b75d92485c": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "e4b6b23bcd2ed957c2100b3dbec5874417b5d22f9b9f69deb4327a77bd710d87"
+  ],
+  "39d09c125efeb32f": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "1682a3f35f47ac0d58fbea1c766d9638b148b0923d184401fc0da19bf98498fe"
+  ],
+  "789ed9aeac078c89": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "fcd8065822478ae0994bab97b5336cd158dc7e08d4cf65ed4e76940170bf2a4a"
+  ],
+  "349a3053c0557dd2": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "6058900726df542c37e9ea3d275134b627b64edf129a1c7aac4d23b06154faac"
+  ],
+  "fad2a02d2379d0b5": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "e81125e9f412bf6160858012a6d408414b65b6f27f10ab07e21969fc55769178"
+  ],
+  "8fbd90be8e57696b": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "04bda006a5ff3bc7e7f662ad98713e2a8393602fd17acf0a96eb3b1f8ae552f8"
+  ],
+  "417a6a4744319d99": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "65e31d45ebec23063705b6e8405d06074ffde2e3a4a4b6aa72ff6365c6add675"
+  ],
+  "1a209570039ed0a9": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "4b7b02f34b328b58dca40d9fe4ec477bae655875ee6125df7e687b3a528f5964"
+  ],
+  "73d2020fcf759766": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "79336e8f477e0a41b88ea206d55f02eebd818c07e50865d6fba06092ff6c51c5"
+  ],
+  "a0f91a841ebc7a48": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "4c6f7f0a4d2a7b3869f8b0d1a04c3b8678521c218530cb11d9fc96d864002366"
+  ],
+  "0279c0cdf91054d4": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "e68bbc0afa490f616fbea52a7fa4ebfe0b17d069f046a42975c90360b8d90793"
+  ],
+  "c0b80eafc80696c4": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "cb00b9cc055c1a9536fd4e6db21b89ff9e0a3c39eeb87d8503ab02ca4e27b989"
+  ],
+  "27322d67f44d0ceb": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "5428e2eee24adb5112f46bc4c852167e590e87944928fcfaf8c4af6871def35e"
+  ],
+  "b0f26c3c84550896": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "985bcb4eed4347c31fe904e42ff9d930fd8bc05761567dc27a0bc966264368c9"
+  ],
+  "06f06d7a6f5fc855": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "4d4dc3ff9e5651241e0496af2f7df072f40fd2f2754e72eeb761e2af84f82352"
+  ],
+  "894a48772bd54a34": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "d209e68d4c1ca7d69bb6e8459eeb747a9ad7cd7f779e964eb4f9fbda43bc5cc5"
+  ],
+  "af3869460c43c7a8": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "69c364b7d18ebff292b4bee2b1d18f69f2744a44c6ff88a4ee5545110753ee9e"
+  ],
+  "835b1be27ee51fca": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "093e7018f61becf556518ffd36fbfc8034daf9a9979ae684cc9e514d6661f71f"
+  ],
+  "f653d881de636cf1": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "34c4c99cf986089ecc689a0ece0a4a5663386d7b9000c042238871b52234ccdf"
+  ],
+  "3ce2a2539e5e8b3a": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "02e071db8a200080d3cf4b4fc66ab56f89be3a7ded6af62a1e1c48fe01534294"
+  ],
+  "e82689d791f19676": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "2b372932da9966922f48797345b041704f484a77ce5e364196af7746087a8347"
+  ],
+  "c4b14890dafccfcf": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "8b966b86252a0c9d824e759df135b109edafd6f9fc74f665c7bfd72cd8e62a93"
+  ],
+  "e94c7aebab31637d": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "5a4d5c55a5bca6ce8a8cf98f1e63b8e577760d3a34cefd8798b6b8f2565a769a"
+  ],
+  "f67a7ccc9f755a07": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "b712f474131037dd1315cbf77c330c1dfece9bdeec2847c9c5ef215a8b025bcc"
+  ],
+  "56af01e9f01c03e1": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "ab6d6872ad92c3fcf15d903d8399482ab8b1100491c8badc4e4e587bc772185c"
+  ],
+  "ab6769f4ac2e2c9b": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "d0ee88a2b2318f15f2cc5df43c9e76739d022c4aec0343873e1de6a5ad103e10"
+  ],
+  "b7664c40ce6962bb": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "6e3f8b239241a5e64ec05b17f2d7fa55518d965da109579a0150b4312caeae10"
+  ],
+  "48a3788d34212541": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "726c893923886b60be534553d9d997a3aee46e2ea4e44ffade4e7d2abbad1c97"
+  ],
+  "4865ad88536b3465": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "30e669446eeba639824271cff9b0ea477b022801534c0f79bea135f2e4e5a960"
+  ],
+  "1cc78485a6fa846a": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "54546de8ba1a1c4afc54f9e23414bbf5b693d577735774fdeabacbd0b43112e7"
+  ],
+  "ad0ecad4aa9e5e41": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "3cfbde0015a3e6b36a76848b2e546789dd06c162508d683684ea07be715eb66c"
+  ],
+  "6e450ac74082a25b": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "47df3da5137d2621e068e0009cd423eebfc9609c136d2e197113f32fdda67255"
+  ],
+  "ff9aec9fd837a70c": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "b9dcbbc9214d1d690088c9ea23ecf991ee034b87d71ab03ace7fc928098e00ef"
+  ],
+  "dc30a559ed66721d": [
+   "AgriciDaniel/claude-ads",
+   "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+   "54391c569db8d02039c83d09e8184f0079f41240ea8e1a9ef76e57c97d58b208"
+  ],
+  "ecb46fbc1792f2c1": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "2ebecb5116d909d8aed1f61e926ca2394964d70648f9f07812c1140eddcfab49"
+  ],
+  "3d450c9a6560538c": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "a0d6db17157a18a3c58fb4a7ed78cab1904d8386f3335fb3a131db0cff55dd47"
+  ],
+  "3f6e811c6144e17b": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "ccf1853b193183b114a15df675a7da33b7c2114c0119be4fc559f86181daeb15"
+  ],
+  "6ae2ad410350c668": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "1ca76a3122bcb71ee3cf78fb448f4e7207564e12a5fc680e5fa82b2d00076fec"
+  ],
+  "80bc3af9691ef845": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "36678a7508ac1700678704abf5d506367351449f5d3b6538aeab9c11571d5271"
+  ],
+  "2015fae2fc0ba246": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "302514c556a4c071d3464c8a379d9bb48547e6c43a3d17c5e9ce5688cc26e4d7"
+  ],
+  "20b332f5a7e79c46": [
+   "miqdadbadjuber/anti-slop",
+   "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
+   "5b8e33ce1480963e7dbd55dbfad7b9977c0886b5ea2e8a0549239fac19f09b6c"
   ]
  },
  "skipped": {
@@ -1306,56 +1692,47 @@
    "addyosmani/agent-skills",
    "static_check"
   ],
-  "ab58cdc0f5c755bb": [
-   "emilkowalski/skills",
+  "30d6313e877bc4ad": [
+   "titanwings/distilly",
    "static_check"
   ],
-  "f489d62794a23d61": [
-   "emilkowalski/skills",
+  "5e9149fab50ee8fe": [
+   "KKKKhazix/khazix-skills",
    "static_check"
   ],
-  "3992f3050211a541": [
-   "emilkowalski/skills",
+  "7469bd1bf39976ef": [
+   "KKKKhazix/khazix-skills",
    "static_check"
   ],
-  "c8a79b500e5eb04e": [
-   "emilkowalski/skills",
+  "4279951b02a50cec": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
    "static_check"
   ],
-  "81e61a57ec70d4df": [
-   "emilkowalski/skills",
-   "static_check"
-  ],
-  "70a25c971a8d2d18": [
-   "emilkowalski/skills",
-   "static_check"
-  ],
-  "8c553d2aa59f2372": [
-   "virgiliojr94/book-to-skill",
-   "static_check"
-  ],
-  "cd2352c312fce7c5": [
-   "citrolabs/ego-lite",
-   "static_check"
-  ],
-  "4bfad74f59ae1491": [
-   "citrolabs/ego-lite",
+  "7c875cd23ae0ef47": [
+   "patch-gg/pixelfx",
    "static_check"
   ]
  },
  "retry": [],
- "configured": {
-  "accepted": 1
- },
+ "configured": {},
  "rotation": [
-  "DietrichGebert/ponytail",
-  "addyosmani/agent-skills",
-  "blader/humanizer",
   "coreyhaines31/marketingskills",
   "emilkowalski/skills",
   "googleworkspace/cli",
   "NVIDIA/SkillSpector",
-  "citrolabs/ego-lite"
+  "citrolabs/ego-lite",
+  "DietrichGebert/ponytail",
+  "addyosmani/agent-skills",
+  "blader/humanizer",
+  "phuryn/pm-skills",
+  "google/elephant-goldfish-model",
+  "KKKKhazix/khazix-skills",
+  "microsoft/SkillOpt",
+  "dreammis/social-auto-upload",
+  "gamedev-skills/awesome-gamedev-agent-skills",
+  "Jakeschincariol/replica-skill",
+  "AgriciDaniel/claude-ads",
+  "miqdadbadjuber/anti-slop"
  ],
- "new": 206
+ "new": 245
 }
