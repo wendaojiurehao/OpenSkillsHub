@@ -35,13 +35,13 @@
 
 <!-- generated -->
 
-<p align="center"><b>2,161</b>&nbsp;来源记录 &nbsp; · &nbsp; <b>2,094</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>19</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>27</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>
+<p align="center"><b>2,162</b>&nbsp;来源记录 &nbsp; · &nbsp; <b>2,095</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>19</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>27</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>
 
 ## 分类导航
 
 | 领域 | 分类与技能包数量 |
 |---|---|
-| **开发与运维** | [编程](categories/23-1.md)&nbsp;416 · [前端](categories/7-1.md)&nbsp;52 · [后端](categories/22-1.md)&nbsp;6 · [测试](categories/6-1.md)&nbsp;73 · [云与运维](categories/10-1.md)&nbsp;230 · [信息安全](categories/11-1.md)&nbsp;98 |
+| **开发与运维** | [编程](categories/23-1.md)&nbsp;417 · [前端](categories/7-1.md)&nbsp;52 · [后端](categories/22-1.md)&nbsp;6 · [测试](categories/6-1.md)&nbsp;73 · [云与运维](categories/10-1.md)&nbsp;230 · [信息安全](categories/11-1.md)&nbsp;98 |
 | **智能体与工具** | [智能体](categories/19-1.md)&nbsp;60 · [技能开发](categories/15-1.md)&nbsp;21 · [MCP与集成](categories/16-1.md)&nbsp;880 · [机器学习](categories/17-1.md)&nbsp;33 · [自动化浏览](categories/13-1.md)&nbsp;7 |
 | **研究与数据** | [研究工具](categories/4-1.md)&nbsp;149 · [论文写作](categories/1-1.md)&nbsp;7 · [数据分析](categories/5-1.md)&nbsp;8 · [数据库](categories/18-1.md)&nbsp;13 · [量化金融](categories/2-1.md)&nbsp;1 · [自然科学](categories/27-1.md)&nbsp;5 |
 | **办公与协作** | [办公自动化](categories/3-1.md)&nbsp;27 · [团队协作](categories/14-1.md)&nbsp;8 · [知识管理](categories/12-1.md)&nbsp;4 · [个人效率](categories/26-1.md)&nbsp;5 |
