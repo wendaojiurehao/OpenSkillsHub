@@ -176,28 +176,73 @@
   "ComposioHQ/awesome-claude-skills": {
    "id": 1078079172,
    "full_name": "ComposioHQ/awesome-claude-skills",
-   "stargazers_count": 81978,
+   "stargazers_count": 81979,
    "forks_count": 10446,
    "archived": false,
    "pushed_at": "2026-09-18T07:16:11Z",
    "default_branch": "master"
   },
+  "DietrichGebert/ponytail": {
+   "id": 1266797999,
+   "full_name": "DietrichGebert/ponytail",
+   "stargazers_count": 217215,
+   "forks_count": 12797,
+   "archived": false,
+   "pushed_at": "2026-12-14T17:44:57Z",
+   "default_branch": "main"
+  },
   "K-Dense-AI/claude-scientific-skills": {
    "id": 1079456184,
    "full_name": "K-Dense-AI/scientific-agent-skills",
-   "stargazers_count": 61117,
-   "forks_count": 5318,
+   "stargazers_count": 61121,
+   "forks_count": 5320,
    "archived": false,
    "pushed_at": "2026-12-14T09:21:10Z",
+   "default_branch": "main"
+  },
+  "NVIDIA/SkillSpector": {
+   "id": 1187630119,
+   "full_name": "NVIDIA/SkillSpector",
+   "stargazers_count": 30140,
+   "forks_count": 2775,
+   "archived": false,
+   "pushed_at": "2026-12-18T19:04:22Z",
+   "default_branch": "main"
+  },
+  "addyosmani/agent-skills": {
+   "id": 1158722119,
+   "full_name": "addyosmani/agent-skills",
+   "stargazers_count": 125940,
+   "forks_count": 13129,
+   "archived": false,
+   "pushed_at": "2026-12-19T18:46:25Z",
    "default_branch": "main"
   },
   "anthropics/skills": {
    "id": 1061953414,
    "full_name": "anthropics/skills",
-   "stargazers_count": 210246,
-   "forks_count": 24604,
+   "stargazers_count": 210262,
+   "forks_count": 24605,
    "archived": false,
    "pushed_at": "2026-12-17T21:38:31Z",
+   "default_branch": "main"
+  },
+  "blader/humanizer": {
+   "id": 1136666433,
+   "full_name": "blader/humanizer",
+   "stargazers_count": 82907,
+   "forks_count": 6619,
+   "archived": false,
+   "pushed_at": "2026-12-19T23:47:48Z",
+   "default_branch": "main"
+  },
+  "citrolabs/ego-lite": {
+   "id": 1212503250,
+   "full_name": "citrolabs/ego-lite",
+   "stargazers_count": 28902,
+   "forks_count": 1630,
+   "archived": false,
+   "pushed_at": "2026-12-20T04:22:37Z",
    "default_branch": "main"
   },
   "cloudflare/skills": {
@@ -207,6 +252,24 @@
    "forks_count": 395,
    "archived": false,
    "pushed_at": "2026-12-17T18:34:58Z",
+   "default_branch": "main"
+  },
+  "coreyhaines31/marketingskills": {
+   "id": 1135212071,
+   "full_name": "coreyhaines31/marketingskills",
+   "stargazers_count": 67454,
+   "forks_count": 10107,
+   "archived": false,
+   "pushed_at": "2026-12-17T20:00:15Z",
+   "default_branch": "main"
+  },
+  "emilkowalski/skills": {
+   "id": 1183325896,
+   "full_name": "emilkowalski/skills",
+   "stargazers_count": 67020,
+   "forks_count": 4082,
+   "archived": false,
+   "pushed_at": "2026-12-17T15:15:45Z",
    "default_branch": "main"
   },
   "expo/skills": {
@@ -239,10 +302,19 @@
   "google-labs-code/stitch-skills": {
    "id": 1135847870,
    "full_name": "google-labs-code/stitch-skills",
-   "stargazers_count": 18574,
+   "stargazers_count": 18576,
    "forks_count": 1812,
    "archived": false,
    "pushed_at": "2026-12-16T22:04:54Z",
+   "default_branch": "main"
+  },
+  "googleworkspace/cli": {
+   "id": 1171026502,
+   "full_name": "googleworkspace/cli",
+   "stargazers_count": 32849,
+   "forks_count": 2054,
+   "archived": false,
+   "pushed_at": "2026-12-15T16:08:39Z",
    "default_branch": "main"
   },
   "huggingface/skills": {
@@ -275,8 +347,8 @@
   "obra/superpowers": {
    "id": 1073224795,
    "full_name": "obra/superpowers",
-   "stargazers_count": 341329,
-   "forks_count": 30365,
+   "stargazers_count": 341343,
+   "forks_count": 30367,
    "archived": false,
    "pushed_at": "2026-12-18T17:52:18Z",
    "default_branch": "main"
@@ -284,7 +356,7 @@
   "openai/skills": {
    "id": 1103643573,
    "full_name": "openai/skills",
-   "stargazers_count": 30569,
+   "stargazers_count": 30573,
    "forks_count": 2194,
    "archived": false,
    "pushed_at": "2026-10-28T17:31:41Z",
@@ -293,8 +365,8 @@
   "remotion-dev/skills": {
    "id": 1137388347,
    "full_name": "remotion-dev/skills",
-   "stargazers_count": 9877,
-   "forks_count": 1130,
+   "stargazers_count": 9878,
+   "forks_count": 1131,
    "archived": false,
    "pushed_at": "2026-12-14T14:18:04Z",
    "default_branch": "main"
@@ -320,7 +392,7 @@
   "trailofbits/skills": {
    "id": 1134447175,
    "full_name": "trailofbits/skills",
-   "stargazers_count": 9064,
+   "stargazers_count": 9065,
    "forks_count": 805,
    "archived": false,
    "pushed_at": "2026-12-17T16:36:14Z",
@@ -329,7 +401,7 @@
   "vercel-labs/agent-skills": {
    "id": 1112540808,
    "full_name": "vercel-labs/agent-skills",
-   "stargazers_count": 36170,
+   "stargazers_count": 36171,
    "forks_count": 3180,
    "archived": false,
    "pushed_at": "2026-12-11T12:34:38Z",
@@ -338,10 +410,10 @@
   "vercel-labs/skills": {
    "id": 1134543109,
    "full_name": "vercel-labs/skills",
-   "stargazers_count": 44449,
+   "stargazers_count": 44452,
    "forks_count": 4018,
    "archived": false,
-   "pushed_at": "2026-12-21T00:16:22Z",
+   "pushed_at": "2026-12-21T01:31:33Z",
    "default_branch": "main"
   }
  }

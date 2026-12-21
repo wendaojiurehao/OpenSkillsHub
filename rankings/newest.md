@@ -6,43 +6,43 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
-| 2026-12-21 00:45:18 | [3d-printing](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/3d-printing/SKILL.md) | 编程与软件开发 | 待复核 |
-| 2026-12-20 13:27:05 | [threat-model-analyst](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/threat-model-analyst/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [tiny-stepping](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/tiny-stepping/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [tldr-prompt](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/tldr-prompt/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [tm7-threat-model](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/tm7-threat-model/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [transloadit-media-processing](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/transloadit-media-processing/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [tugboat](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/tugboat/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [typescript-mcp-server-generator](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/typescript-mcp-server-generator/SKILL.md) | MCP 与工具集成 | 未审核 |
-| 2026-12-20 13:27:05 | [typespec-api-operations](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/typespec-api-operations/SKILL.md) | MCP 与工具集成 | 未审核 |
-| 2026-12-20 13:27:05 | [typespec-create-agent](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/typespec-create-agent/SKILL.md) | Agent 与多智能体 | 未审核 |
-| 2026-12-20 13:27:05 | [typespec-create-api-plugin](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/typespec-create-api-plugin/SKILL.md) | MCP 与工具集成 | 未审核 |
-| 2026-12-20 13:27:05 | [ui-screenshots](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/ui-screenshots/SKILL.md) | 图片与多媒体 | 未审核 |
-| 2026-12-20 13:27:05 | [unit-test-vue-pinia](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/unit-test-vue-pinia/SKILL.md) | 软件测试与质量保障 | 未审核 |
-| 2026-12-20 13:27:05 | [update-avm-modules-in-bicep](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/update-avm-modules-in-bicep/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [update-implementation-plan](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/update-implementation-plan/SKILL.md) | Agent 与多智能体 | 未审核 |
-| 2026-12-20 13:27:05 | [update-llms](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/update-llms/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [update-markdown-file-index](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/update-markdown-file-index/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [update-specification](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/update-specification/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [upstash-redis](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/upstash-redis/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [v-development](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/v-development/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [vardoger-analyze](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/vardoger-analyze/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [vcpkg](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/vcpkg/SKILL.md) | 编程与软件开发 | 待复核 |
-| 2026-12-20 13:27:05 | [verify-agent-action](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/verify-agent-action/SKILL.md) | Agent 与多智能体 | 未审核 |
-| 2026-12-20 13:27:05 | [vscode-ext-commands](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/vscode-ext-commands/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [vscode-ext-localization](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/vscode-ext-localization/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [web-design-reviewer](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/web-design-reviewer/SKILL.md) | 软件测试与质量保障 | 未审核 |
-| 2026-12-20 13:27:05 | [web-performance-investigation](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/web-performance-investigation/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [webapp-testing](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/webapp-testing/SKILL.md) | 软件测试与质量保障 | 未审核 |
-| 2026-12-20 13:27:05 | [webmcpify](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/webmcpify/SKILL.md) | MCP 与工具集成 | 待复核 |
-| 2026-12-20 13:27:05 | [what-context-needed](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/what-context-needed/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [winmd-api-search](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/winmd-api-search/SKILL.md) | MCP 与工具集成 | 未审核 |
-| 2026-12-20 13:27:05 | [winui3-migration-guide](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/winui3-migration-guide/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [workiq-copilot](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/workiq-copilot/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [workshop-create](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/workshop-create/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [write-coding-standards-from-file](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/write-coding-standards-from-file/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:05 | [x-twitter-scraper](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/x-twitter-scraper/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:04 | [quality-playbook](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/quality-playbook/SKILL.md) | 编程与软件开发 | 待复核 |
-| 2026-12-20 13:27:04 | [quarkus-application-development](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/quarkus-application-development/SKILL.md) | 编程与软件开发 | 未审核 |
-| 2026-12-20 13:27:04 | [quarkus-dev-services-and-testing](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/quarkus-dev-services-and-testing/SKILL.md) | 软件测试与质量保障 | 未审核 |
-| 2026-12-20 13:27:04 | [quarkus-native-and-container](https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/skills/quarkus-native-and-container/SKILL.md) | 编程与软件开发 | 未审核 |
+| 2026-12-21 01:42:57 | [ego-lite-simplify](https://github.com/citrolabs/ego-lite/blob/2240a0a7920fd185bbd79394d5c7a804c9892349/.github/dev-skills/ego-lite-simplify/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:56 | [skill-inspector](https://github.com/NVIDIA/SkillSpector/blob/c41a67a6e4a1832d0af964e4880f3f930863f602/skills/skill-inspector/SKILL.md) | Skills 创建与管理 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-admin-reports](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-admin-reports/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-calendar-agenda](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-calendar-agenda/SKILL.md) | 个人效率与生活 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-calendar-insert](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-calendar-insert/SKILL.md) | 个人效率与生活 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-calendar](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-calendar/SKILL.md) | 个人效率与生活 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-chat-send](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-chat-send/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-chat](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-chat/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-classroom](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-classroom/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-docs-write](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-docs-write/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-docs](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-docs/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-drive-upload](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-drive-upload/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-drive](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-drive/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-events-renew](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-events-renew/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-events-subscribe](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-events-subscribe/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-events](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-events/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-forms](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-forms/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-forward](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-forward/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-read](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-read/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-reply-all](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-reply-all/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-reply](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-reply/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-send](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-send/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-triage](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-triage/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail-watch](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-watch/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-gmail](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-keep](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-keep/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-meet](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-meet/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-modelarmor-create-template](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-modelarmor-create-template/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-modelarmor-sanitize-prompt](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-modelarmor-sanitize-prompt/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-modelarmor-sanitize-response](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-modelarmor-sanitize-response/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-modelarmor](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-modelarmor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-people](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-people/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-script-push](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-script-push/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-script](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-script/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-shared](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-shared/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-sheets-append](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-sheets-append/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-sheets-read](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-sheets-read/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-sheets](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-sheets/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-slides](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-slides/SKILL.md) | 办公自动化 | 自动筛选通过 |
+| 2026-12-21 01:42:53 | [gws-tasks](https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-tasks/SKILL.md) | 其他与待分类 | 自动筛选通过 |
