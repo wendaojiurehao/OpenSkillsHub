@@ -6,43 +6,43 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
-| 2026-12-22 07:38:30 | [blast-radius](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/blast-radius/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [correct](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/correct/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [create-formal-verification-skill](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-formal-verification-skill/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [create-verification-skill](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-verification-skill/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [figure-it-out](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/figure-it-out/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [how](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/how/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [in-your-own-words](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/in-your-own-words/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [interrogate](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/interrogate/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [ketchup-video](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup-video/SKILL.md) | 图片与多媒体 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [ketchup](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [maintain-formal-verification-skill](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-formal-verification-skill/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [maintain-verification-skill](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-verification-skill/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [make-bot-ui](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/make-bot-ui/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [no-comments](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-comments/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [no-prose](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-prose/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [poteto-help](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-help/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [poteto-mode](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-mode/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-attack-the-premise](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-attack-the-premise/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-boundary-discipline](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-boundary-discipline/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-build-the-lever](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-build-the-lever/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-encode-lessons-in-structure](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-encode-lessons-in-structure/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-exhaust-the-design-space](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-exhaust-the-design-space/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-experience-first](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-experience-first/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-explain-the-number](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-explain-the-number/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-fix-root-causes](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-fix-root-causes/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-foundational-thinking](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-foundational-thinking/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-guard-the-context-window](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-guard-the-context-window/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-laziness-protocol](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-laziness-protocol/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-make-operations-idempotent](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-make-operations-idempotent/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-migrate-callers-then-delete-legacy-apis](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-minimize-reader-load](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-minimize-reader-load/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-model-the-domain](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-model-the-domain/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-outcome-oriented-execution](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-outcome-oriented-execution/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-prove-it-works](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-prove-it-works/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-redesign-from-first-principles](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-redesign-from-first-principles/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-separate-before-serializing-shared-state](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-separate-before-serializing-shared-state/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-sequence-verifiable-units](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-sequence-verifiable-units/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-subtract-before-you-add](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-subtract-before-you-add/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-test-behavior-not-implementation](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-test-behavior-not-implementation/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-22 07:38:30 | [principle-type-system-discipline](https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-type-system-discipline/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:33 | [preline-theme-generator](https://github.com/htmlstreamofficial/preline/blob/0dfbc35c10360c2608fd134021bc1dbc18d8c8eb/skills/theme-generator/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-23 07:23:32 | [scroll-craft](https://github.com/nateherkai/scroll-craft/blob/75d81f74e83692add18cd7a8a8e078b8a887a579/plugins/nateherk-design/skills/scroll-craft/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [install-anti-slop](https://github.com/dmmulroy/anti-slop/blob/63dbb09f73438e550a6991dc6d778f979ffbf183/skills/install-anti-slop/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-marketing](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-comment-drafter](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-content-planner](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-employee-advocacy](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-engager-analytics](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-hook-extractor](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-humanizer](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-interviewer](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-post-writer](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-profile-optimizer](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-reply-handler](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-repurposer](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:31 | [linkedin-thread-monitor](https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-addon-development](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-addon-development/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-animation](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-animation/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-asset-qa](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-asset-qa/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-camera-framing](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-camera-framing/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-character-rigging](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-character-rigging/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-clothing](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-clothing/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-compositing](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-compositing/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-core](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-core/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-environment-kits](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-environment-kits/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-export-pipelines](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-export-pipelines/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-facial-shapekeys](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-facial-shapekeys/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-game-optimization](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-game-optimization/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-gaussian-splats](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-gaussian-splats/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-geometry-nodes](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-geometry-nodes/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-hair-grooming](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-hair-grooming/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-hardsurface-modeling](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-hardsurface-modeling/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-lighting-lookdev](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-lighting-lookdev/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-pbr-materials](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-pbr-materials/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-pipeline-automation](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-pipeline-automation/SKILL.md) | MCP 与工具集成 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-rendering](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-rendering/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-retopology-uv](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-retopology-uv/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-scene-setup](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-scene-setup/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-sculpting](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-sculpting/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-23 07:23:30 | [blender-simulation](https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-simulation/SKILL.md) | 其他与待分类 | 自动筛选通过 |
