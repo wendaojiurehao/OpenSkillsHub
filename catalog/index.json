@@ -78902,8 +78902,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -78942,8 +78942,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -78982,8 +78982,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79022,8 +79022,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79062,8 +79062,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79103,8 +79103,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79143,8 +79143,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79189,8 +79189,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79229,8 +79229,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79269,8 +79269,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79355,8 +79355,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79395,8 +79395,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79435,8 +79435,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79475,8 +79475,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79555,8 +79555,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79595,8 +79595,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79641,8 +79641,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79681,8 +79681,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79721,8 +79721,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/antigravity/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/antigravity/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/antigravity/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79807,8 +79807,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79847,8 +79847,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79887,8 +79887,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -79927,8 +79927,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80007,8 +80007,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80047,8 +80047,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80093,8 +80093,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80133,8 +80133,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80173,8 +80173,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/claude/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/claude/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/claude/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80259,8 +80259,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80299,8 +80299,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80339,8 +80339,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80379,8 +80379,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80459,8 +80459,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80499,8 +80499,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80545,8 +80545,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80585,8 +80585,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80625,8 +80625,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/cursor/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/cursor/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/cursor/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80711,8 +80711,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80751,8 +80751,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80791,8 +80791,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80831,8 +80831,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80911,8 +80911,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80951,8 +80951,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -80997,8 +80997,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81037,8 +81037,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81077,8 +81077,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/gemini/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/gemini/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/gemini/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81163,8 +81163,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81203,8 +81203,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81243,8 +81243,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81283,8 +81283,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81363,8 +81363,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81403,8 +81403,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81449,8 +81449,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81489,8 +81489,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81529,8 +81529,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "providers/grok/plugin/skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/providers/grok/plugin/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/providers/grok/plugin/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81615,8 +81615,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/connect-recommend/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/connect-recommend/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/connect-recommend/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81655,8 +81655,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/connect-required-verification-information/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/connect-required-verification-information/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/connect-required-verification-information/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81695,8 +81695,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/metronome/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/metronome/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/metronome/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81735,8 +81735,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-apps/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-apps/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-apps/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81815,8 +81815,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-bfcm-dashboard/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-bfcm-dashboard/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-bfcm-dashboard/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81855,8 +81855,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-directory/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-directory/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-directory/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81901,8 +81901,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-docs/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-docs/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-docs/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81941,8 +81941,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-implementation-planner/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-implementation-planner/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-implementation-planner/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -81981,8 +81981,8 @@
   "author": "stripe",
   "repository": "stripe/ai",
   "source_path": "skills/stripe-pay/SKILL.md",
-  "source_url": "https://github.com/stripe/ai/blob/a5ce32a26dfa46cc41835fb33dbbf0b1d7443618/skills/stripe-pay/SKILL.md",
-  "commit_sha": "a5ce32a26dfa46cc41835fb33dbbf0b1d7443618",
+  "source_url": "https://github.com/stripe/ai/blob/e6d591ccdc74f8a303709bbec7484fb43a3b4d7d/skills/stripe-pay/SKILL.md",
+  "commit_sha": "e6d591ccdc74f8a303709bbec7484fb43a3b4d7d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87523,8 +87523,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/api-and-interface-design/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/api-and-interface-design/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87535,8 +87535,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0",
-  "package_hash": "8fada6da138d01124d05b2fb4d13365bdbffa29023ce40be40bd6c8d283ac7cc",
+  "content_hash": "4c26e25ed6bdb60001aba81d5f106751fccc8e5830343c0989c7a0d04f4250db",
+  "package_hash": "1a42a73e097df67c0724b392729b661f9449586048c1d5f8b5267ca8d74d3a54",
   "categories": [
    "UI 与设计",
    "MCP 与工具集成"
@@ -87565,8 +87565,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/browser-testing-with-devtools/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/browser-testing-with-devtools/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87607,8 +87607,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/ci-cd-and-automation/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/ci-cd-and-automation/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/ci-cd-and-automation/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87648,8 +87648,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/code-review-and-quality/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/code-review-and-quality/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87690,8 +87690,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/code-simplification/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/code-simplification/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87731,8 +87731,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/constraint-driven-development/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/constraint-driven-development/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/constraint-driven-development/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87772,8 +87772,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/context-engineering/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/context-engineering/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/context-engineering/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87813,8 +87813,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/debugging-and-error-recovery/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/debugging-and-error-recovery/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87854,8 +87854,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/deprecation-and-migration/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/deprecation-and-migration/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87866,8 +87866,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "fc2f6ecbd3d8e23bbbc9cee8f6d0041e0b6cfce8a13942f1f18a6ef61706dba7",
-  "package_hash": "ac0c457d19ba5f93e249135cbf4e6c029236a64fbb2465736ac0973187c31f6f",
+  "content_hash": "ba524b037560f03af732ee8ef3ea0bd803e9da68c6a1f22655c92bff41249f90",
+  "package_hash": "c3a25ddc6ebd41ce5e21b134134af60848b8f2d1d1c28d88f39fbe665b70e414",
   "categories": [
    "其他与待分类"
   ],
@@ -87895,8 +87895,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/documentation-and-adrs/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/documentation-and-adrs/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87936,8 +87936,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/doubt-driven-development/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/doubt-driven-development/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/doubt-driven-development/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87977,8 +87977,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/frontend-ui-engineering/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/frontend-ui-engineering/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/frontend-ui-engineering/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88018,8 +88018,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/git-workflow-and-versioning/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/git-workflow-and-versioning/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/git-workflow-and-versioning/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88059,8 +88059,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/idea-refine/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/idea-refine/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/idea-refine/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88100,8 +88100,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/incremental-implementation/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/incremental-implementation/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88141,8 +88141,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/interview-me/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/interview-me/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/interview-me/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88182,8 +88182,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/observability-and-instrumentation/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/observability-and-instrumentation/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/observability-and-instrumentation/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88223,8 +88223,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/performance-optimization/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/performance-optimization/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88236,7 +88236,7 @@
   "file_count": 3,
   "local_path": null,
   "content_hash": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
-  "package_hash": "7106ce4ff3004de7169d6455175e33ea29fb6d28871844cf14127f703d952561",
+  "package_hash": "a466ba6ab668cd28647e7f89c2bf68f48b9844bd32b4b6250f410fd9837719be",
   "categories": [
    "其他与待分类"
   ],
@@ -88264,8 +88264,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/planning-and-task-breakdown/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/planning-and-task-breakdown/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88305,8 +88305,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/shipping-and-launch/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/shipping-and-launch/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/shipping-and-launch/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88346,8 +88346,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/source-driven-development/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/source-driven-development/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/source-driven-development/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88387,8 +88387,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/spec-driven-development/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/spec-driven-development/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88399,8 +88399,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "516eaa5fbe8b1dd2e3a675f0a4361443d3828c41aec04750ae4b3143bb4f82ed",
-  "package_hash": "ea74f03d4d3b063221709595c1da63870bd5be7bf2ae2343daf27c88f728cd0e",
+  "content_hash": "fe96f4a4bfe091f82572e8d89c218e02497a6cc0768aa2c1c178206e842ef054",
+  "package_hash": "0638b927266293ceba1e125edc81c7d6ec4b561726d95efdd660225239e7e0f7",
   "categories": [
    "编程与软件开发"
   ],
@@ -88428,8 +88428,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/test-driven-development/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/test-driven-development/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -88440,8 +88440,8 @@
   "dependency_files": [],
   "file_count": 2,
   "local_path": null,
-  "content_hash": "e091e4569a448c03bce50e2eef565f10c04a24d58392b454ae625804132f2ac0",
-  "package_hash": "bcc01ab2404212fb2fa7dfcc8fd35c45a2fab0ac37e9a2a29a4efde36357e542",
+  "content_hash": "7e33f760594ae7e3488d83e294439338726e8b4612467e6a8fd31d34e1702cfb",
+  "package_hash": "9a487e985c6c76a2aa9e7eac10478f3a5fbf00c99bedb55475bc58e65fec6771",
   "categories": [
    "软件测试与质量保障",
    "编程与软件开发"
@@ -88470,8 +88470,8 @@
   "author": "addyosmani",
   "repository": "addyosmani/agent-skills",
   "source_path": "skills/using-agent-skills/SKILL.md",
-  "source_url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/using-agent-skills/SKILL.md",
-  "commit_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "source_url": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/using-agent-skills/SKILL.md",
+  "commit_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114252,6 +114252,3661 @@
   },
   "documentation_score": 65,
   "first_seen_at": "2026-12-23T07:23:33+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b42ae7745c4ab233",
+  "name": "appllama-app-design-skill",
+  "description": "Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived performance. Enforces Apple HIG fidelity, semantic colors, native controls, anti-slop discipline, navigation semantics (push vs replace, modal vs sheet vs overlay, the one-way doors where back must not exist), purposeful Reanimated motion, a full-motion simulator-verified iteration loop, and a study-real-apps-first workflow (pairs with the Appllama MCP). Trigger on \"build a screen\", \"make this screen better\", \"design the onboarding\", \"wire up this flow\", \"polish the UI\", \"make it feel native\", or any mobile design/implementation task.",
+  "author": "Appllama",
+  "repository": "Appllama/appllama-skills",
+  "source_path": "skills/appllama-app-design-skill/SKILL.md",
+  "source_url": "https://github.com/Appllama/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-app-design-skill/SKILL.md",
+  "commit_sha": "7682d2c38224e35366029dfac57e22d64d17f9f8",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "be47c957ad097be96916a088a803281c933513fd98a71aedca7cef25a967d7a5",
+  "package_hash": "6a160a6a093eda585c2d74cd34a41132aec52eac43c9f17439572acb3fc579a1",
+  "categories": [
+   "UI 与设计",
+   "编程与软件开发"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:56+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "81c785e300402fe3",
+  "name": "appllama-usage",
+  "description": "Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying onboarding/paywall/feature flows, improving an existing screen, or whenever an appllama_* / search_apps / list_app_screens tool is available. Covers the tool map, pagination, expiring media, and the full build-from-research playbooks.",
+  "author": "Appllama",
+  "repository": "Appllama/appllama-skills",
+  "source_path": "skills/appllama-usage/SKILL.md",
+  "source_url": "https://github.com/Appllama/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-usage/SKILL.md",
+  "commit_sha": "7682d2c38224e35366029dfac57e22d64d17f9f8",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "8a43b4f319d82aa94d4dff448899cbd6c3d9e641a3e9d4bf156a2d54a376575f",
+  "package_hash": "156851a8128c739aaee4e3d09c3e5a277c69246048e2591d78b37862d3ea95e0",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:56+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1a83450fe9acdba8",
+  "name": "antfu-create-pr",
+  "description": "Create a reviewable GitHub pull request from the current branch with a Conventional Commits title, a concise evidence-based body, and before/after screenshots for UI changes. Use when asked to open, create, publish, or prepare a PR.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-create-pr/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "5c1d716c81dacb58cba70b498cc41fc32d6759223644308bc80eb46d24a307bf",
+  "package_hash": "a3fcbc5bdfadd6685936fd2180ed401b26fa52ddfa3161eb7d8824dae707eaeb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "89de0094ef576373",
+  "name": "antfu-dispatcher",
+  "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-dispatcher/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-dispatcher/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8c12d7da57602c172a2a1e337c741992841b5677e9cab395c8ee09ce4d4bf9a1",
+  "package_hash": "7ea3a7c73e2095dfb86a65912952675e4161ef4baa71e6df429931e1cd165a2e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c76e8fa4c8ccdc05",
+  "name": "antfu-issue-triage",
+  "description": "Triage open issues and PRs of the current GitHub repo - find already-fixed, duplicate, and spam items, suggest labels, gauge demand from reactions and comments, then present a table of proposed actions and comments for confirmation before touching anything. Use when asked to triage, organize, clean up, or groom issues and PRs.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-issue-triage/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-issue-triage/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c5bd087c59c9d2309dedc46caad3ac24497323d1f29ffc3cd8bb69c61dc1d61f",
+  "package_hash": "3dad95123019dfb740934262178cd776c12418612a7435db3b5d20c84f8b2538",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "511cace3a7420a6f",
+  "name": "antfu-query",
+  "description": "Interview the user relentlessly about a plan, decision, or idea until reaching a shared understanding, using the agent's interactive question tool (not plain text). Use when the user wants to stress-test their thinking, clarify requirements, or says \"grill me\" or \"query me\".",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-query/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-query/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "407cbd79d146eb7f548cd8d693ab2e0928da7f02f49938d3aabb87918318d392",
+  "package_hash": "960ef98434b41bee591d4561afe2f4c651683bb7c4f66dd5e4bf342d7366a521",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3aed3592e951ca47",
+  "name": "antfu-repo-security",
+  "description": "Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents. Use when asked to audit or harden a repo or GitHub org, review GitHub Actions security, configure trusted publishing safely, or investigate suspicious CI runs.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-repo-security/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-repo-security/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c9f24cab83a84edc35fda58694066f535024d042c1141b4e44789aa79cbbfc75",
+  "package_hash": "fb7f718001e9c9070618a48fb8ee7775f2d9b15a3164962d32783112e416aff6",
+  "categories": [
+   "网络与信息安全"
+  ],
+  "primary_category": "网络与信息安全",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "539bd78faee442ea",
+  "name": "antfu-review",
+  "description": "Review single or batched GitHub PRs in isolated worktrees - close spam or malicious PRs, approve first-time contributor CI, resolve merge conflicts, review high-level maintenance surface strictly, push clear fixes and simplifications, normalize the PR title, raise open questions to the user instead of commenting, and add a bot:reviewed label when ready. Use when asked to review PRs or process the PR queue.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-review/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-review/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "dcf4c0417fafc51897b2d99467347e33a003d7ec0a8102b09be5a635c5bea4f0",
+  "package_hash": "fb44fbdf1608bdd2ad9bb5edf78a12cd479b96d5b6107034497206c32a79ac7c",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d966ae2ef214dbf2",
+  "name": "antfu-simplify",
+  "description": "Simplify the changes of the current PR or working tree with an ablation study - remove each piece of the diff and keep only what is proven needed - so the result has just-right abstraction, minimal clean code, and stays robust and universal. Use when asked to simplify, slim down, clean up, or reduce the current changes or PR.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-simplify/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-simplify/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "cd53a128ec14f15dd968e4f6ba8327df81f495b590791ba49cc5865c19b33e5a",
+  "package_hash": "e82484aac9d6088962a76ec070bcbf321afbb6aecd74fd83faf7ff79f6c07d37",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3465097960f6b5b8",
+  "name": "antfu-upgrade-deps",
+  "description": "Upgrade the dependencies of the current project with taze, migrate code for major versions by reading their changelogs, dedupe the lockfile, verify tests, lint, and typecheck, then open a PR. Use when asked to upgrade, update, or bump dependencies.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu-upgrade-deps/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-upgrade-deps/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "2ef212411e89e9d7c0f24224c12b48b6c60325451605df80539356d7434f8187",
+  "package_hash": "e2149c269552e23cc33df5bad64f1c1863eacd857e7a43b2a64b90d4bed0b65f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8d83acc3980e8456",
+  "name": "antfu",
+  "description": "Anthony Fu's opinionated tooling and conventions for JavaScript/TypeScript projects. Use when setting up new projects, configuring ESLint/Prettier alternatives, monorepos, library publishing, or when the user mentions Anthony Fu's preferences.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/antfu/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "2d6e33d9d0437fa8c626d875e725bf39a495501d092fb7ab62faa50088ac7dbb",
+  "package_hash": "6423e381ed1af136d530f0c7dd4b3458e97c17d7ef060891b210703206668896",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a3d92787993c41e5",
+  "name": "nitro",
+  "description": "Nitro is the framework-agnostic server toolkit (powering Nuxt) for building and deploying web servers anywhere. Use when working with nitro.config, server routes/event handlers, route rules, caching, storage, tasks, websockets, or deploying to Node/Bun/Deno/Cloudflare/Vercel.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/nitro/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nitro/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 15,
+  "local_path": null,
+  "content_hash": "d808edcda16776cf9b9772e818ab7bb0592d8ca09ea887de97178fa066c8d122",
+  "package_hash": "8be37b1241e121a7a60d8706f66824e528faba35ca50baa87e4e38e34068e80d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "74c64d91c7c66c4e",
+  "name": "nuxt",
+  "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps, server routes, useFetch, middleware, or hybrid rendering.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/nuxt/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nuxt/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 20,
+  "local_path": null,
+  "content_hash": "02d2bf98ac194ace290600e25fc6135bdb405dacf257f5a147312d90d16da8c2",
+  "package_hash": "ee4de9acd14358ea88faf269225e32fb7978981917d4f7cb9da5ab1d5cf324dc",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "19e22a78d7599479",
+  "name": "pinia",
+  "description": "Pinia official Vue state management library, type-safe and extensible. Use when defining stores, working with state/getters/actions, or implementing store patterns in Vue apps.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/pinia/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/pinia/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 11,
+  "local_path": null,
+  "content_hash": "4efb2e7d17717bd796082a52431b182708b68ce0c7ca6ca067eb5d63a7728ba8",
+  "package_hash": "723e3beb4421328773e54b4d26e1aa766eae7d995979275c249a7d9d07e70ad9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0d0684624f905820",
+  "name": "unocss",
+  "description": "UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, shortcuts, or working with presets like Wind, Icons, Attributify.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/unocss/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/unocss/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 26,
+  "local_path": null,
+  "content_hash": "ccf4a1e26e1c8df7fbfe899725beb361abaf7bd01d1fb9ebefc64b9224b030c7",
+  "package_hash": "f8ff21971af81f73cbc2f261a7d53bb9db635bb084d2779be214f185d0d13dc6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "89df2479ffef0f1e",
+  "name": "vite",
+  "description": "Vite build tool configuration, plugin API, SSR, and Vite 8 Rolldown migration. Use when working with Vite projects, vite.config.ts, Vite plugins, or building libraries/SSR apps with Vite.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/vite/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vite/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 8,
+  "local_path": null,
+  "content_hash": "311367ff6b95605d668bd6eb6a2914356d048fd66bd02699e5fedb4332e2a191",
+  "package_hash": "98d4a0ff82edd1dc94661eabf5efcbd67d5a477f5cd0472a860d5cfc21034aa4",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "37bfe7925feccc40",
+  "name": "vitepress",
+  "description": "VitePress static site generator powered by Vite and Vue. Use when building documentation sites, configuring themes, or writing Markdown with Vue components.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/vitepress/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitepress/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 16,
+  "local_path": null,
+  "content_hash": "42b9149a19483a73b04424b6a8e23b9f859805f459f329a6e3f30873efc8c584",
+  "package_hash": "b8874998086ba1ed04db84303ba1494c4b9e996b99c97c064ac9dfcc593721b0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "53d3c31d1503543a",
+  "name": "vitest",
+  "description": "Vitest fast unit testing framework powered by Vite with Jest-compatible API. Use when writing tests, mocking, configuring coverage, or working with test filtering and fixtures.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/vitest/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitest/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 21,
+  "local_path": null,
+  "content_hash": "01c2da913702dcc3f944b93fe92cdc67d594c9126a6c919653d3fb353a5b8e48",
+  "package_hash": "46a2cc9c73c667bb28c0be75fd44952387204479c6ab82c4791105776fff10ee",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "74709ed39d1fea0f",
+  "name": "vue",
+  "description": "Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs, defineProps/defineEmits/defineModel, watchers, or using Transition/Teleport/Suspense/KeepAlive.",
+  "author": "antfu",
+  "repository": "antfu/skills",
+  "source_path": "skills/vue/SKILL.md",
+  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vue/SKILL.md",
+  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "be148f51894085055710f424f7c8a6d5e6dade7045afcfa633b84629f19cc84f",
+  "package_hash": "f9d255ec8c8ee5ddd769b9e0c24b2d85db648adec35f9df970c15ea77ed9cd56",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:57+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "65fee06c5578f279",
+  "name": "pstack-routing",
+  "description": "On every task, read pstack's poteto-mode skill first and follow its routing instructions when applicable.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/grok/skills/pstack-routing/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/grok/skills/pstack-routing/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "244fdc2c05a6bdf9d0259bcc16a9db64f786209958d824ef500749164119eeed",
+  "package_hash": "48af62c5510f124b5f2ca180b27979f9fd97e33860ad0d70f4a4b5c206a70975",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 21,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 21,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "29213630d01367ab",
+  "name": "architect",
+  "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/architect/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/architect/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d2776cd664d47bf59ee62f310b8b810d35257518d8ca0d7d47bac16b8e4f297a",
+  "package_hash": "697bb39c878154f2ce6734d4f08a7096fa8fd1705a60c3e3d15fcbb8076a58f0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "66b106edad578049",
+  "name": "arena",
+  "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/arena/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/arena/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3b4097b46c28246ecd035d0d3c562553a4307e9fa2d963e540d15cf8f07fa2f2",
+  "package_hash": "5fd2a093dc23dd9c852c68dd35b48d295e15626b839b2fc606b2d1fb8df524df",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "176c958afb18b976",
+  "name": "automate-me",
+  "description": "Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via plugin-dev:skill-development + unslop, optionally pulling fresh evidence from recent transcripts.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/automate-me/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/automate-me/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "33c1455edae2f5849ad510e2c5fc7fc18df1e2cf649ac59f677fd71f58d4e7b1",
+  "package_hash": "5aa44fa008d29550ab7a81f0e2798751fb7d024f22a2ea2a672d2e617c8ddb6c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "403efcfd8bd17050",
+  "name": "babysit",
+  "description": "Watch an open PR — fix failing CI, handle the straightforward review comments, and drive it to a mergeable state. Claude Code analog of Cursor's built-in /babysit. Use after opening a PR when the user wants the agent to shepherd it without re-prompting.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/babysit/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/babysit/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "350b02f82062d920139ca4994b05712b875f730171b7ec124fff0f2bf814bb80",
+  "package_hash": "0659ff078b535a42f9dd50ea5d3c35902acebf7e8574bb4ee1bdf2e035f6ca8c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "90f23a3dbf4419cd",
+  "name": "benchmark-checklist",
+  "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured, and when you relay a perf number or ratio that a subagent or anyone else measured or argue a plan from one.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/benchmark-checklist/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/benchmark-checklist/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "90b581195bd903fba5662897e01e08021deb5c67271ed5b604120135ff2842af",
+  "package_hash": "753aa664ff7151bc256b7298bd79f381bb0f34ed53e4dd83120991c818c565e7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "33f9b681aa57e50d",
+  "name": "blast-radius",
+  "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', reviewing a small diff you don't trust, or a brief that asserts something about existing code ('make X public', 'X already handles Y') before you design against that assertion.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/blast-radius/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/blast-radius/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "66e2978e7bdc24402d2524a5081531e41c4cda1525af1ea2080838adc8da4332",
+  "package_hash": "9475100190d72f54564377c7a2fdd72c2a183d4596453c36063e1d572e981c59",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "55aef7962e4abd48",
+  "name": "bro",
+  "description": "Restate the last message in plain human language, with no jargon. Use for /bro or when asked to say it plainly.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/bro/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/bro/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "18acb10aae040eb78058cb07f2f1e0ae607886b64c692082fc804cc6ce86f469",
+  "package_hash": "f5cab94e9a64681760fa81dfdc85fc702964592d8e4d70bd741873267d84c8a2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 22,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 22,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "608ba16849d2e37d",
+  "name": "correct",
+  "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/correct/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/correct/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "7df667ae327c76c958b1bcbcad9759a70c8ad5cdacf5f8d2e3af46a5a7e5f85c",
+  "package_hash": "1fa9d20a9eff246d926d042661a19e067548ec7ac24d3d204585d9620c06b655",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "82550ab15db275dc",
+  "name": "create-formal-verification-skill",
+  "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \"model-check this race\", \"prove this invariant\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "669f78d2c04bf800d15d7584b12a150197e68e557cb40ee0d0f7e85906fcf546",
+  "package_hash": "aae2d14aa7b6c227017b346eb8e06ce2b792d88934b46c4e6807f0b1a74addb4",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "738587a56f4ae58e",
+  "name": "create-verification-skill",
+  "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", \"make a driver skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/create-verification-skill/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/create-verification-skill/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "15ceb6a6f154f7d6ea688282e68ba2afd99c93decdea8cf07d11e0fca9935d26",
+  "package_hash": "8e90c993b288a1505d032d7f994f20105b127b8adf953e81f09eb12bc1a640ca",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5357b6e5e4818769",
+  "name": "deslop",
+  "description": "Remove AI-generated code slop and clean up code style",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/deslop/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/deslop/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3abe24e49bb1d42ccbac549557a29f58b381721e1ad7ccebbca434750269e619",
+  "package_hash": "4c7e52d1cbd3cbbc72644f10758599d983dee29c39f24a244bfbeb314e28845f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 10,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7425dda019afea31",
+  "name": "figure-it-out",
+  "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/figure-it-out/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/figure-it-out/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8d823651c89192ac839dc0615372790826b1efaf1f55d6ff85b212492c9f9dda",
+  "package_hash": "1fdb0198030a2b4d9fa0cb77d76d621cfe843380727dc420f9e8f9eea9275e4d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "061cc6edf5ba2741",
+  "name": "fix-ci",
+  "description": "Find failing PR checks, inspect logs or external check links, and apply focused fixes",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/fix-ci/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/fix-ci/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "11c18c13ff6dfc7ae7a9ff15a3991b0e4f77d020e865f9901d40f24b2fcc6b09",
+  "package_hash": "e3cf7e1bf6fb7c02745dd258f3433dd1893219a6699ab24c643e4f281504fa56",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 17,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 37,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "be90da8a2a54e4dc",
+  "name": "fix-merge-conflicts",
+  "description": "Resolve merge conflicts non-interactively, validate build and tests, and finalize conflict resolution",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "738b251281b30fd33e3892d0679cf94249e9c9e29e1bed40bcdde4a6aca98a76",
+  "package_hash": "4104c7da375b9bae635917b66d0411efbf429119e4600a2d93fb634d92b8919d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 20,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 40,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "169da788f16c5a38",
+  "name": "get-pr-comments",
+  "description": "Fetch and summarize review comments from the active pull request",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/get-pr-comments/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/get-pr-comments/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8bf292736cab922276feb4d8377edc2fc4102a7beb62bcd1f3f5cf72a79b16cc",
+  "package_hash": "39b199f4828711d11cc70119907bf2093854e8f4f11b6fa3410c158b557097e6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 12,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 32,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a9d4c35bb6718328",
+  "name": "how",
+  "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/how/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/how/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b6f17d4743a2e2c66c3c19d1762218086f97ddd244409b4d8f58789f404bf5f8",
+  "package_hash": "0daa7cbf2ebbfe00ecd1e38ac4606de7d36db1dfd4f5c44594f0c32fdf3bd24b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4c4cc6e41c62855c",
+  "name": "in-your-own-words",
+  "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/in-your-own-words/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/in-your-own-words/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "292b1f5b008a78be49830f02f8bc04be7bf0df50e66d0143138f244f2b47a38a",
+  "package_hash": "991efba98222e98a8fa053a22cefcca94ff5a56d3d1d39121ff63c1aba36f550",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 26,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 26,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0b710538daeeea2b",
+  "name": "interrogate",
+  "description": "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/interrogate/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/interrogate/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0c6b701ae08ac72184107e80cd376079b6c81bb88c50a5eeacd614eebfb1eb66",
+  "package_hash": "b69d220b471776ef062687097106e02d14f88602294add08e2e831b2615241c4",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "57b7ca8c990ec429",
+  "name": "ketchup-video",
+  "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/ketchup-video/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/ketchup-video/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "fa032bece48c7255575179e6d002425dc303cc2e2f23c45b476bcdb12fc8da5b",
+  "package_hash": "f7246f9e3c702bcad5b3f7640ba5637badf3d935cd3344fd6760838408ff2a28",
+  "categories": [
+   "图片与多媒体"
+  ],
+  "primary_category": "图片与多媒体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "20a4975ecf7203a4",
+  "name": "ketchup",
+  "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/ketchup/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/ketchup/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "65e08d735b3e34eb6114e5b8fc99f825fcf06c0c644651497f15685db61e4eaa",
+  "package_hash": "8ddaf794e0b98a87f165f1f07e0f52563c71c3b6f1fadbeb07f607ec998b485c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ad860b54a217dcbf",
+  "name": "maintain-formal-verification-skill",
+  "description": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for /maintain-formal-verification-skill, \"is the model still true to the code\", or after merges and refactors that touched verified code without rechecking it.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "5bace56bbcdd2481a2d33010fc747fd9166b17c7e16b7d46a13a39cb1ef378e2",
+  "package_hash": "5d09e2f94a808896a8c8dcec96f8107eda5a918a135201f666ddc22955719a4c",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f25bdf933802217b",
+  "name": "maintain-verification-skill",
+  "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \"audit the verify skill\".",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/maintain-verification-skill/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/maintain-verification-skill/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0c76b9fea97a44c2ca3281bf43c9b48d0cdd8034fcb3ca5168fe0180a53b4130",
+  "package_hash": "d85bbb3f4ec08e24564cac54d0e12ecfa2e63f2bdc696ab593ec2e64ce64902f",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d42f70c6c357df0f",
+  "name": "make-pr-easy-to-review",
+  "description": "Prepare PRs for review by cleaning noisy history, improving PR descriptions, and adding reviewer guidance without changing code behavior. Use for \"make this easy to review\", \"tidy this PR\", \"clean up commits\", or \"annotate the diff\".",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "e8da0d4a85b7c04823698f539251617389f827fd9137100ef7eaea5dcc992fe7",
+  "package_hash": "46c8ed8fb301d75963fff112e25c711824584f0bf0c6a2936267ebd528aafeed",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "203762abac8982f2",
+  "name": "no-comments",
+  "description": "Spawn the comment-sicko subagent, fix accepted findings, and offer encodings for claimed constraints.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/no-comments/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/no-comments/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3cf100f164e34711e1bbb17162b07449a62881548d959ec94122935a97e51f5d",
+  "package_hash": "ed2ecacabe3c47f1a642184017b618001dff0f5a1b36d4ac84c3a724e7da1122",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 20,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 40,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5694ac738bb12778",
+  "name": "no-prose",
+  "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/no-prose/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/no-prose/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "579e89883a3bd2a26c6a6e38e438b34cfef4ad374fef7a0635cfa52c2ecd4007",
+  "package_hash": "113bc9c4178a4781a7be5cec5db399781a60fb1abc8587a7a81491f64c02545a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "526daf31c2a2e048",
+  "name": "poteto-help",
+  "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/poteto-help/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/poteto-help/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "e2af9049bea71c2b5aca263eb5b4aafa91beff4b5939747e6165f6ec50128d4c",
+  "package_hash": "6dd7cc20ade5402af360f2c9db71ab612163068d14c35e1bfb316eddee7cfb77",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 63,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b0106366b28dcfd7",
+  "name": "poteto-mode",
+  "description": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/poteto-mode/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/poteto-mode/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [
+   "scripts/package.json"
+  ],
+  "file_count": 112,
+  "local_path": null,
+  "content_hash": "5edd86c418e61301673c18a549e6da2f1faec9a0c41d348b9db126c7b5717ac2",
+  "package_hash": "47b035c14f2707077d99d1478ea014d3268d21b44b9b6086fb59cd22f3899be6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f133a47d0eee5944",
+  "name": "principle-attack-the-premise",
+  "description": "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "7fe33f64147dea2c897eec0bdef4aea3878b1408450b8e5dae9b3e7ce2a0a900",
+  "package_hash": "b61f770757ba609a56c0c54a4d7977a2fdb2746e198465fc9c0be435420f9aaf",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "86971d0a35ec22c1",
+  "name": "principle-boundary-discipline",
+  "description": "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "48757a017361dbbae116bd8925f5a0e9b0724483d8856bf7afdb920d363123c3",
+  "package_hash": "badcb673ebddd5e3e9aebaa169186a53c2a96d768f44996d567b0b83dc4590a0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e65c46124e934b1a",
+  "name": "principle-build-the-lever",
+  "description": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-build-the-lever/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-build-the-lever/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "11f06ac3bb68fe30a008e6756a9587a521869b0c3f8f115fbcf420b54e61126d",
+  "package_hash": "67b33cffd82fefcea2b9aec00a8897d9b47375fbe19348d13ad95c406694d142",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "518f6a80fd39ee28",
+  "name": "principle-encode-lessons-in-structure",
+  "description": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "1568ece8b96017b6e244530f96d937317d0ac602a58f25415d9f90073b378d6c",
+  "package_hash": "183096520d6d015326e5ac6393968e26e13f3d4bc4adfcbaca818d2e424c5455",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 45,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e4ffd024a17b6838",
+  "name": "principle-exhaust-the-design-space",
+  "description": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "4abd4aaca2527af82dba58d908c7d91c33a0fe0f2145aa46a19bcf7fb5525db9",
+  "package_hash": "a155b8367befeaea3894dcba8ab83a58f4e51b05a0a891cbebc8c66393f4b830",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "01020af1015f76a3",
+  "name": "principle-experience-first",
+  "description": "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-experience-first/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-experience-first/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "688917387e19da6a343fe657c726eb65998937da69ed7d29f1dfaadb53516a10",
+  "package_hash": "fa014a76f8525ca740f0caf2adaeda68f7643793686582f8dbd3e5154284e1c8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c38ab92feb5f5ecc",
+  "name": "principle-explain-the-number",
+  "description": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-explain-the-number/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-explain-the-number/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "18bc469bf01589d5087e7383860992c597204f9f2177ddad3060bb786965cc34",
+  "package_hash": "beba2636182021b72e65017df380896fe233dcf46c439b5e6f6bb303da8ad3e5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4276cd99325dc057",
+  "name": "principle-fix-root-causes",
+  "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "95a541d87351d407462f528d71fa45a3cf678d2672ed10eea81cda89a3ef248d",
+  "package_hash": "3f19304a594bf1145c229c26206eba9253c235a68e73c2a82ea8cc7cf2c60325",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9e27da505547b395",
+  "name": "principle-foundational-thinking",
+  "description": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "98a7a507b06cd90282df6b69205f7a99e4207c75b034856b63a0e16d8e0ce644",
+  "package_hash": "91bcb93646ec06ddd2b44d623e453f50a435d51ef43f3ea3c94e85c20ac7209f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5b9dc0e049920909",
+  "name": "principle-guard-the-context-window",
+  "description": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "6db84b7d5e67fb4e2e6a260605f2c2e34fbeaa1bc0e49645eef6f00a17543778",
+  "package_hash": "c8092d42ea3d3af180d1e6ff56a482d7ee263e7567798df050ef0e64b3f8ff83",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "53f7cdc27db96ba0",
+  "name": "principle-laziness-protocol",
+  "description": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "4c1514611a4d85f58a8d31403d6541aacbd1254bd981667adf6111b08295c539",
+  "package_hash": "7ed2371d95e5a858ee0790165ef351716a651bb4df9bdeebd6397a15581aef73",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a36a9463ae97cba5",
+  "name": "principle-make-operations-idempotent",
+  "description": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "d28f2a264625961da96fdd368dfe7289d487f44381d5ce6031d7e98feb9eb535",
+  "package_hash": "8a59957c73268af2195facb84a411c67769ee4440d5cbceb35119682d746b5db",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "adf4655830ce0ae2",
+  "name": "principle-migrate-callers-then-delete-legacy-apis",
+  "description": "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "7a4af874d91f91fd0c1dea1204e0d46a2e42cf6eb8b5e1a58479fd461cb0dcf4",
+  "package_hash": "802f844376d4a9f884ff9196576b5531b271248ea557c0809e3d0b7d49cef744",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4c7ad9c6db43a492",
+  "name": "principle-minimize-reader-load",
+  "description": "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "803e39da3135bbb3734a9d3f0c370f05c5e2c125cf063f216080c15c2d31c697",
+  "package_hash": "a0d6033e86ae9fb0ceeaad55adc801d772a664b2000a42574c590efb641c5a7b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9b4f907bf4cf658b",
+  "name": "principle-model-the-domain",
+  "description": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-model-the-domain/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-model-the-domain/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "6d516916d6b51610c317b4b1185e9bc64ccd871aff6c43604a299ff2fef2ef56",
+  "package_hash": "a81393625ecae45a441bba2e337433d952f85f82d979c840ff7e7ddf182f3ae9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 21,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 21,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a77a3c3d33e992d0",
+  "name": "principle-outcome-oriented-execution",
+  "description": "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "55f1baeb9951f8584399bf82042e78f623e1f1dd560cb9b6413302bde43fd439",
+  "package_hash": "95f00d89bc3bdd1c79b243de349e8040db093d73f01331de9a33648420ac72cc",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "828bfd2a01fc3d9f",
+  "name": "principle-prove-it-works",
+  "description": "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-prove-it-works/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-prove-it-works/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "ce9314234195c4c1ac563cebd3f0bdcfb87cb7bbf44c0d509f889c265716207a",
+  "package_hash": "40e851750f9d57eeb42238c10bb3e7a45524c7d99a9779986bdc509c6072fe62",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "51af7c8c9ea86bd8",
+  "name": "principle-redesign-from-first-principles",
+  "description": "Apply when integrating a new requirement into an existing design.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "e54d6d205206261850eb5eb28026f0820773e01001485c97b4b423bab18b2c05",
+  "package_hash": "7565707509e347ea580c18abd6344c09a789c78c7183f16dfabc18909fe8fa3a",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 13,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 28,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "059196c219f98903",
+  "name": "principle-separate-before-serializing-shared-state",
+  "description": "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "879c79fd05b2549c44d05d69f600e92127c67ee432fd700bfc8be177bcc55ef4",
+  "package_hash": "566f7d05dcf4e5c916cccbb79c90ea760c27b88729e211ad40585e28e11c3b5e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d2c4f1c8951f2554",
+  "name": "principle-sequence-verifiable-units",
+  "description": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "148d5fe9d053220886b71eacc06f9f3aaee079f754e06e7f7dddfca322a954a0",
+  "package_hash": "92abcd17772e08c19d73c5048bbcaeab307cf45037cef569129ce789c8cc8b04",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c8162f2103dd03d9",
+  "name": "principle-subtract-before-you-add",
+  "description": "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "af2dfa66022e7a27e05fddf17ad8d8e450ebd4150ca3d037ccf25a8191ac0882",
+  "package_hash": "1a6a4abd525f5f031e6e9c6e872e723dfce193f2ee8e09bfeb22166b688fbfeb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "48caa366de140dc3",
+  "name": "principle-test-behavior-not-implementation",
+  "description": "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "7dcfba3b31248ebddf46e4910349235409b191bf2e9496696e963e45f6afe1db",
+  "package_hash": "00f510af8403f70915eaa55e387a02680fc17d15f6c03b46188acad0869863a0",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "28d0dcc97f4251f5",
+  "name": "principle-type-system-discipline",
+  "description": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "b84b2b4f6cf135c8810d90349a5006d64a6e7a0f299ff15e2b104d0931046981",
+  "package_hash": "7a430f999091905e050a9820fbfdab854bb9cbfe16f2c1011b7387896484a432",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4e3d19fdf27db53a",
+  "name": "recall",
+  "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work, and before telling the user that something was never recorded.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/recall/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/recall/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "40396805b76d8cfa120a9e8c786480d432b36d7221bb406755e9af9d69cb1c19",
+  "package_hash": "151aff13427bb690ae68f4ca7240b906f482ee194acc2c7e21a8def054d5555e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "615697bb49b0c73a",
+  "name": "reflect",
+  "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/reflect/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/reflect/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "4b401c86d3833ce6c824c3ee2d61dc6e0b06eab5f5e558d66267376a968936c8",
+  "package_hash": "e5e2d3cf6fc6ec12205fd06d8f91d0a00493ae6c8cefa2468860b0118ffe58bb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 27,
+   "sections": 0,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 47,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7f1db515e58875f4",
+  "name": "reframe",
+  "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/reframe/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/reframe/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "889d63ecd9a93b6b211f2036b18b03e24e60f25baa14ca411f1e2dbf2c65fa29",
+  "package_hash": "91bc12bff9b75231417b2ee496da87b46ed86a7b6e008438b86549fced1a3c6a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a71b5c4b471c688b",
+  "name": "setup-pstack",
+  "description": "Configure which models pstack uses per role. Detects available models and writes the current runtime's override sheet. Use for /setup-pstack, \"configure pstack models\", changing pstack's model choices, or turning the SessionStart hook on or off.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/setup-pstack/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/setup-pstack/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 7,
+  "local_path": null,
+  "content_hash": "7f8e5b2d3895d47065c847eaf93ac8db9c7cf03edc9de073c54448f4871770c1",
+  "package_hash": "95f670d31fe0238f40132aae7bbf268f921376d36a4f08e377af465a337dd746",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0ad97926e3874580",
+  "name": "show-me-your-work",
+  "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/show-me-your-work/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/show-me-your-work/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "3fdaccf0220b363f98e0e5643b491f6919423042c0d96f42ec7ddc0fcca0afb8",
+  "package_hash": "db5b7f95e32aa76919ceccaedd3c87a6119fb96cfb7d0e5961968bcf518d9dad",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "835ba01ceeccfab9",
+  "name": "statechart",
+  "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/statechart/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/statechart/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [
+   "scripts/package.json"
+  ],
+  "file_count": 505,
+  "local_path": null,
+  "content_hash": "e2c4f44cc615836e78f66213589b27e66154a0eeab197e07d0dd2a51dda476b6",
+  "package_hash": "37ecab8c4d3d5f07810d87e23bcf43ffbf9a42b6f8908371705100e72fa45165",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "019acad79a7df929",
+  "name": "swarm",
+  "description": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/swarm/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/swarm/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "80457c79c8e87c6011f2f95ddb7428b524ee2c1b956227b43fc9d30198a71694",
+  "package_hash": "b21a8753ac9b89e98d59bf59ea3013d1404806be96c14ee7af26fa2b2e7648da",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 29,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 49,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cf280bd4b6be2ac4",
+  "name": "tdd",
+  "description": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/tdd/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/tdd/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "276f883002b7a0b9be4ec982d0752fc68eaceed8e6db502316a87aa4600d152e",
+  "package_hash": "79a476bf3ca341680a5f250748f648f0ab5d1b892b78aa97b0d9aa2b004aa05c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "246ce13d46e276c8",
+  "name": "teach",
+  "description": "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/teach/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/teach/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8ac31e0e01561831dc101c1ad10164a3746164a066d7c7687f2ee1854f359365",
+  "package_hash": "b74c3383c94b8f916a6b2a3822b0a2d88183be6779a2243cd238a19fbb29e00d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5d451f6587ae153e",
+  "name": "technical-writing",
+  "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/technical-writing/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/technical-writing/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "ed976064e4fa0838c7d476a34df71027e16da47b4aee491c44004401f3c8f4cd",
+  "package_hash": "f1dc026fe0e3c3b9e80144094209e04f5411d0dc6ea2b0706b9fa8eead834d5c",
+  "categories": [
+   "写作与内容创作"
+  ],
+  "primary_category": "写作与内容创作",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "17d0fb2880c917da",
+  "name": "thermo-nuclear-code-quality-review",
+  "description": "Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a thermo-nuclear code quality review, thermonuclear review, deep code quality audit, or especially harsh maintainability review.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "35f68c89a24f690eaba7f77c637d3b7dc1cb0fc7bf17670606ffd83f074fa626",
+  "package_hash": "3878963422d6cd802b0825047eda13e8e8e643c6046969fffdc032e74fc7f808",
+  "categories": [
+   "软件测试与质量保障",
+   "编程与软件开发"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a4ebc5abe0917aab",
+  "name": "thermo-nuclear-review",
+  "description": "Comprehensive security and correctness audit of a branch's changes. Use for thermo nuclear, thermonuclear, or deep review requests, or branch/PR diff audits focused on bugs, breaking changes, security issues, devex regressions, and feature-gate leaks.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/thermo-nuclear-review/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermo-nuclear-review/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8e285b67eb7457715d44b1be8294c9a1aeae069242cb10a92903ad87f019c76a",
+  "package_hash": "7ebee5ed8457d237b1be89dfbd4cc081bb67b80cbf38572eb15d502f57ff2357",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9adc6f7345612217",
+  "name": "thermos",
+  "description": "Launch both thermo-nuclear review subagents in parallel, then synthesize their findings. Use for thermos, double thermo review, or combined bug/security and code-quality branch audits.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/thermos/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermos/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "54ad7cade9a8e44f7e102ef27b4e78143ec9578eba8c06f722ee8f2861dbef02",
+  "package_hash": "e58fddc9e1b05ccb3dbdd998f06fe367619f08f7d539bfbf91b6ddcf2ef10b8e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "90389ac310791a2a",
+  "name": "typescript-best-practices",
+  "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/typescript-best-practices/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/typescript-best-practices/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "e7ad9cfd6e32e57ee05f591dc9ff028778874e45b5ed52e642f461f2a19d7890",
+  "package_hash": "34face27ca9d6936a849acebd75bfedf621ae3623b17ebd34a1c4a4ce984f361",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0fe6f20bb5368278",
+  "name": "unslop",
+  "description": "Cut AI tells from any writing.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/unslop/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/unslop/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9c0399ffe9081b5f415234bb94990f48f3b83e80935e1fe337ab929a49800818",
+  "package_hash": "8121616ac0a0ff9fc3dc1e6c24bdf3215b10e0e85e2acf0396c75115c08c5ebb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 6,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 21,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d37ca484f1d01cb4",
+  "name": "what-did-i-get-done",
+  "description": "Summarize authored commits over a user-specified time period into a concise update",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/what-did-i-get-done/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/what-did-i-get-done/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "479813c9abaacb5b6b0531f1de7dc5eb2f3bd9673707a992d1073335836e82f8",
+  "package_hash": "743c54a20604c91a24229a146cfbb8b62310dd0bdb4e820f2a5ef18275937bc5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 16,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 51,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fd36d11d5c06e8d9",
+  "name": "why",
+  "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+  "author": "michael-denyer",
+  "repository": "michael-denyer/pstack-claude",
+  "source_path": "plugins/pstack/skills/why/SKILL.md",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/why/SKILL.md",
+  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/pstack/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "e983db0b32bc1ae87bafbf937b54d166f4f99687e7e20e3dfbce1fa97d6de109",
+  "package_hash": "4acd8ce77d4c5893d7e1d0909e6b1280dc7f80847adfc553f3502d140020e01d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-24T07:30:59+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c31e80fc5936e8c3",
+  "name": "human-writing",
+  "description": "活人感写作，中文写作与改稿，也用于给中文稿去 AI 味。写或改知乎回答、论坛长帖、公众号文章、博客、评论、人物故事、历史叙事、新闻与行业解读、科普、教程、评测、个人叙事、小说、故事、对白、口播和演讲稿时使用。成稿要像一个见过事、查过材料、愿意把来龙去脉讲清楚的人在说话，去掉机构腔、营销腔、演说腔和模型腔。非虚构长文先查材料够不够，不够就研究、追问或缩短，不靠重复解释凑字数。公文、合同、技术文档等格式化文体，代码，翻译和列表式短回复不使用本 Skill。",
+  "author": "KKKKhazix",
+  "repository": "KKKKhazix/human-writing",
+  "source_path": "human-writing/SKILL.md",
+  "source_url": "https://github.com/KKKKhazix/human-writing/blob/288297b6c2d9b6df23e0ceb64888443f15cfbcc3/human-writing/SKILL.md",
+  "commit_sha": "288297b6c2d9b6df23e0ceb64888443f15cfbcc3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "human-writing/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 11,
+  "local_path": null,
+  "content_hash": "a34f487817a5036a76ed181aea8f36ebe628a8bbb816abfdd628241d937cf626",
+  "package_hash": "50035b0015ecaa5c6b84c8d02d03b195cb88010d7365213ba42ee6199e7f6681",
+  "categories": [
+   "写作与内容创作"
+  ],
+  "primary_category": "写作与内容创作",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-24T07:31:01+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9bb85a61a6e4917d",
+  "name": "motion-design",
+  "description": "Applies motion design principles to create emotionally-driven, technically sound animations and transitions. Provides timing, easing, choreography, and Disney animation principles adapted for UI. Use when creating animations, transitions, micro-interactions, loading states, page transitions, scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring, or any animation system.",
+  "author": "LottieFiles",
+  "repository": "LottieFiles/motion-design-skill",
+  "source_path": "skills/motion-design/SKILL.md",
+  "source_url": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/SKILL.md",
+  "commit_sha": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 18,
+  "local_path": null,
+  "content_hash": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7",
+  "package_hash": "6c0c36f6fa86053afbd94fb029e389b1a2fa58a74493b2a720087c4bdc5ea2b9",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-24T07:31:01+00:00",
   "duplicate_of": null,
   "auto_indexed": true,
   "description_zh": null,
