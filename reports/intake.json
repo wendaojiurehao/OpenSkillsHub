@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T07:30:53+00:00",
+ "time": "2026-12-25T07:45:37+00:00",
  "channels": {},
  "cursors": {
   "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
@@ -7,18 +7,6 @@
   "events:": 2
  },
  "pending": [
-  "oil-oil/oil-ui",
-  "erkamyaman/unslop-anything",
-  "Jakeschincariol/linkedin-agent-skill",
-  "plannotator/effective-html",
-  "dembrandt/dembrandt",
-  "lennney/stop-that-shit",
-  "rebelytics/one-skill-to-rule-them-all",
-  "muxuuu/serenity-skill",
-  "Vincentwei1021/anything2explainer",
-  "samber/cc-skills-golang",
-  "Nanako0129/sepia",
-  "bergside/awesome-design-skills",
   "Ar9av/obsidian-wiki",
   "gnekt/My-Brain-Is-Full-Crew",
   "ljagiello/ctf-skills",
@@ -132,1030 +120,893 @@
  ],
  "reviewed": [
   {
-   "repository": "addyosmani/agent-skills",
+   "repository": "google/elephant-goldfish-model",
    "counts": {
-    "static_check": 2,
-    "accepted": 24
+    "accepted": 10
    }
   },
   {
-   "repository": "blader/humanizer",
+   "repository": "KKKKhazix/khazix-skills",
+   "counts": {
+    "static_check": 2,
+    "accepted": 5
+   }
+  },
+  {
+   "repository": "microsoft/SkillOpt",
+   "counts": {
+    "accepted": 5
+   }
+  },
+  {
+   "repository": "oil-oil/oil-ui",
+   "counts": {
+    "static_check": 2,
+    "accepted": 1
+   }
+  },
+  {
+   "repository": "erkamyaman/unslop-anything",
+   "counts": {
+    "invalid_package": 8,
+    "accepted": 2,
+    "duplicate": 26
+   }
+  },
+  {
+   "repository": "Jakeschincariol/linkedin-agent-skill",
+   "counts": {
+    "accepted": 11
+   }
+  },
+  {
+   "repository": "plannotator/effective-html",
+   "counts": {
+    "accepted": 8
+   }
+  },
+  {
+   "repository": "dembrandt/dembrandt",
+   "counts": {
+    "no_skill": 1
+   }
+  },
+  {
+   "repository": "lennney/stop-that-shit",
+   "counts": {
+    "accepted": 2,
+    "duplicate": 2
+   }
+  },
+  {
+   "repository": "rebelytics/one-skill-to-rule-them-all",
+   "counts": {
+    "static_check": 1
+   }
+  },
+  {
+   "repository": "muxuuu/serenity-skill",
    "counts": {
     "accepted": 1
    }
   },
   {
-   "repository": "phuryn/pm-skills",
+   "repository": "Vincentwei1021/anything2explainer",
    "counts": {
-    "accepted": 72
-   }
-  },
-  {
-   "repository": "heilcheng/awesome-agent-skills",
-   "counts": {
-    "no_skill": 1
-   }
-  },
-  {
-   "repository": "ikaijua/Awesome-AITools",
-   "counts": {
-    "no_skill": 1
-   }
-  },
-  {
-   "repository": "Appllama/appllama-skills",
-   "counts": {
-    "accepted": 2
-   }
-  },
-  {
-   "repository": "0xNyk/awesome-hermes-agent",
-   "counts": {
-    "no_skill": 1
-   }
-  },
-  {
-   "repository": "antfu/skills",
-   "counts": {
-    "accepted": 17,
     "static_check": 1
    }
   },
   {
-   "repository": "microsoft/skill-recorder",
+   "repository": "samber/cc-skills-golang",
    "counts": {
-    "no_skill": 1
-   }
-  },
-  {
-   "repository": "NousResearch/hermes-agent-self-evolution",
-   "counts": {
-    "metadata": 1
-   }
-  },
-  {
-   "repository": "michael-denyer/pstack-claude",
-   "counts": {
-    "accepted": 68,
-    "metadata": 2
-   }
-  },
-  {
-   "repository": "mcncarl/yichen-skills",
-   "counts": {
-    "license_unclear": 8,
+    "accepted": 44,
     "static_check": 2
    }
   },
   {
-   "repository": "liustack/modlens",
+   "repository": "Nanako0129/sepia",
    "counts": {
-    "static_check": 1
+    "accepted": 2,
+    "metadata": 4
    }
   },
   {
-   "repository": "KKKKhazix/human-writing",
+   "repository": "bergside/awesome-design-skills",
    "counts": {
-    "accepted": 1
-   }
-  },
-  {
-   "repository": "LottieFiles/motion-design-skill",
-   "counts": {
-    "accepted": 1
+    "accepted": 67
    }
   }
  ],
  "admitted": {
-  "638a8354d352f280": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "1a42a73e097df67c0724b392729b661f9449586048c1d5f8b5267ca8d74d3a54"
-  ],
-  "04e2b674a28deb1c": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "13532f47c25caae8b23525304c2cab144fafe90a78f0a9ea42f47a622f6d7656"
-  ],
-  "7a7b684693db54b3": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "5e838c69168314cf96e8b62be996cb6d9b95f0afdc8307e57be585c11c545424"
-  ],
-  "f0a48d5c922f835f": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "48410e1a8e3e4a8d3929141bb51d66fdf7a1df28ea350c0cf117ebd84c95a0ea"
-  ],
-  "4e8ec9e9e1f6763e": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "393d49e36e8e74fa3bf4d3901bc75f6b863d4886470175b92b10c7a537ef3c06"
-  ],
-  "7117ba924d0d0521": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "8737f96e66216b89b7a82abed1cf549e9d869c3f5c90632b820b71c0669e245a"
-  ],
-  "5eb6ebdf4ebcc27e": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "322ef7ef6f774b5487ed9230b161b75ea86158b3bd3bb5a5dd06a2c00e23e0ca"
-  ],
-  "bbdb7d7779c2c386": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "3132de16df12267c36bbc9037109d694f66bb2cbb58356e5c5630bb73a748d95"
-  ],
-  "24d5dfd556d0cab0": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "c3a25ddc6ebd41ce5e21b134134af60848b8f2d1d1c28d88f39fbe665b70e414"
-  ],
-  "955024726a80b8c1": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "77bb95ef7deee52cd7e53c87fe07d7fa4de3ab4532dcb3c28aee7cce545927ee"
-  ],
-  "ccada43482c3268a": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "9e94f2ea52bfe98985bfe5cf81dc5cda87b91a09dab8a6d289ce5b6ab692f0ac"
-  ],
-  "4760bf48ca4629eb": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "e209d90d0795205a319954773c00690c82b8a66ee84f4e588c3665f8d55896eb"
-  ],
-  "258cc6d8d327e6c2": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "0f9af3fa97dedad2dcdd6294a1281e24ae0148090ade2ba9e27179165a2b1002"
-  ],
-  "ab38ca74db1be367": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "1e2ce80b2a62c2a48e12b5e25042c516e6317ccfbfe9b06d5ef4d84adb1a1b80"
-  ],
-  "e1ba2f2463d84a6f": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "4cf0c193c96083a539b92f45ec2c91de17e6df655c3e86abdd363082eeadc532"
-  ],
-  "1a2c99b4035eb3e5": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "ab1447acc027655c880a25b35497d729a93bebe4f877603bcfc9ec828133e201"
-  ],
-  "ac01b45ee642d5ba": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "63f1ef62321a671e3fef191d0e01671be67df8e55d83c0fe18a7f03bd6a49676"
-  ],
-  "f1457d70e27a52a5": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "a466ba6ab668cd28647e7f89c2bf68f48b9844bd32b4b6250f410fd9837719be"
-  ],
-  "69b836b4bec51db6": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "048ec28be28d9b1de8d8bf0d557e346d5527a9a28d1c4692a1a1b08405cb3f4a"
-  ],
-  "638fa5dfd0b119b8": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "5716731050f365cdd9dfa70c3c1c11d8c82b214785cb3522f7426e5e2936ae42"
-  ],
-  "1dd8beb7513bcfdc": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "33fb7228e81b90e226292adec5edd830c0049ea85385e8a891f1ef6ae4865c9b"
-  ],
-  "4881f34362bab703": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "0638b927266293ceba1e125edc81c7d6ec4b561726d95efdd660225239e7e0f7"
-  ],
-  "c3f6a9a414a830b6": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "9a487e985c6c76a2aa9e7eac10478f3a5fbf00c99bedb55475bc58e65fec6771"
-  ],
-  "85816ca1048f06c2": [
-   "addyosmani/agent-skills",
-   "702dac3bb2282d8c88c003acb15070e21331cd08",
-   "7e96e12d4e6d1325c5ac4e65dfdc6b26c0f5cf967720b20981ac34376693b1a8"
-  ],
-  "2452c3c49ed7e099": [
-   "blader/humanizer",
-   "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
-   "7cbec06941eef70a141d86f86b93ccbbcd33724feb653aa1a845e429fa4042b3"
-  ],
-  "363abf97d4539dde": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "60b629e8cc58f8263606b6676307d4f5ff72d2cf331dc97fca47112b42fda4f4"
-  ],
-  "1996bf9b862e7397": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "68c14d27cd15630cf45c4d4ef2b6ad592492e9b25e35b30160408e0d44e20072"
-  ],
-  "25d7c6a68778009a": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "757d91837ac564c7e187cb76ff514adbd1fdcc7c857d338f650885cced66b04a"
-  ],
-  "ae0c2c3dabc0aa92": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "b83496ad8752e986ae6c2d5c799a512d25059949eb040161030fc92ebe26fc85"
-  ],
-  "7720b45da6c90c14": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "d0ab9020347ffbc90fd5c15f9a7cf5fe9be138f66d8e86416c8caba0db0e0af8"
-  ],
-  "abbce270fbcfd3f5": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "be904edf047ac23a9998483ba03e3786842a8f70c4b38e11cc43ed76f2d25b3e"
-  ],
-  "3e59a6f86f812c9b": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "c27bddfc0283287ec2c7f5e5bf19d1d91fe360cf4f7385e20aea673d0316f71a"
-  ],
-  "401d6b1002e41893": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "ee6a0051922ac2f68e73474d3cb84affc529a03313b11dae5fbc4c661ee615a0"
-  ],
-  "300fe533665127fb": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "43fe16d2d30ee76b7ec415560d4da07665545253daf3fbd118ed15647ba99d64"
-  ],
-  "7d81af1ea1ed31f1": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "0b26af8b2605448ea6a9a3bdb2793873afaed26169a3a6342b051f38db05e119"
-  ],
-  "311f5af74b83b637": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "236a1ee10c4058ca74df3441064231a5045c184f9ad1e0edcc801414ebf86c4d"
-  ],
-  "9dfe3fa4bb32e61b": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "2ef8c4c3cc22b047d2f5a78a05324c14bb6d8d2074f71fdd33bf2ed97f2e19cc"
-  ],
-  "56c96dfa1d417f51": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "4a8d4635158dd3ea3fe7f7210cb4768cc8d253513005902fb4bbcd574c1ea95f"
-  ],
-  "a28d59c22171f37a": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "db9d67a741172ea08ddae1c3d1b84f66ef5d87d938917cd40a62c804b997847a"
-  ],
-  "52e9d98c241c9260": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "b39267a0216fb6936d75c22cbd6d4709ee3d0c6ed79b5e22c500cd9aab453624"
-  ],
-  "5c0f128a2f04e37c": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "57645dbc8bc66228858f5fb613288faa910cde0b1dae544a0f2568f36083d154"
-  ],
-  "974b32fcab5cdeaa": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "990f50c7e9af7baeb8c33e74a5a13f862c5904b4517490a4f94e90f010b4f674"
-  ],
-  "04d41130479f1b00": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "783e6e0c790ec585463d18b557b64cfc68c08bef7d4b85e62ba8254479191f42"
-  ],
-  "4786de9a9a632739": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "d1a08bb15ccd779ec6e15b678c0c55eec6ddfb6bf5c7a6c8e23364d747e3a252"
-  ],
-  "6669054731da00f7": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "ded9c92809ba91d4210e8d09197603093523f0ae26d15648a7acf2593c0a54eb"
-  ],
-  "c6eb2c184c5147ac": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "58a1c60adbed0ba4653c5655aa453205a0b0bda9a4bd5d56a8ae17705b65c75c"
-  ],
-  "e78299b49e950783": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "6e60f955b64cf3cfc8e8bb59d17a4232ae8abbd94fa6a371538febad09dd6ae6"
-  ],
-  "211eb68b33a0ab2a": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "80f4c38530deb091486193938b73bd3b2f5f1480de1c25a9a595798de3e82983"
-  ],
-  "6476c9b221adaa27": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "bc9e52bc7c3bec624d60121bc9d63d8fd402c1d1c387d86d011ec1312f359a69"
-  ],
-  "5f78d962b30a68b2": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "f10834a28166e0517162d7b728c8a131c6e37a4809592d81720eadf7a2c05f97"
-  ],
-  "18fc9fc73194e34c": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "cec46ffb32d0e680afd0ce5d22646eb3a76ecc3de1f51f73b0098d36cbc8e3ff"
-  ],
-  "95f6ffa8582b77ed": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "ef431a9f130cc67d018dd700bbde047d7a76e500afe004f4ae10cd46aca028fa"
-  ],
-  "8a522e3fae077349": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "ed3e1378636f6e6b1401fa9caf604cd08ab4fdf8f824b454c2791f9d92cdc571"
-  ],
-  "a6a4ab1bf6555f49": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "954817ce0a9dabe399831bf2e4cc5ad426580702d2ef025c6de4933f6ccb8868"
-  ],
-  "8b7ec83912b49fcc": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "947d0b0c325e4c0d17054d2bb23534c791cf5b656390ac17c4d731d8ad799ed4"
-  ],
-  "f50e916412a282e7": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "9e5e22759fdc1cf11dec6fc129b4e63c90172f134f116464051f4ceeb1a424d2"
-  ],
-  "83a2c8608c0e63b3": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "15a4003bdb58d86ceeb9c9fd962b4a87e0b30f764782d8aa2df7d2fab05edb8e"
-  ],
-  "fda170a152a4578f": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "a36fcfc617c1f9cd33b0026ccf88fe41e9cbb19a06be7b33b59a634924fc1579"
-  ],
-  "cd05f94397de82b1": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "a3ee343e39805b4756d150480a5166537a04934c098037113b17cec4681fe8a9"
-  ],
-  "b332c6efa433fed5": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "b7bf8f360d64e25cb792c58cf10f2d25ca6fbdc6ee567b95e8bc25ffe419e60c"
-  ],
-  "54da0462e9712b4c": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "225bbdbbca6ebc0a8820b199a92443b4617bcc16f35e11852fa7f74f00bce1a1"
-  ],
-  "dd7d3acf5e4957a2": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "f347db179d31038a0d57f952cf7d9644e04d45b1366f7c3e2dd1f6cfe072eabf"
-  ],
-  "7a202d231d04af40": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "8cec719d0ccf565be32ecd0e74aff78c531104395817f4b01e2b9f6d8e2d1890"
-  ],
-  "4e7d321becd41c60": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "cad434fc7f25f3d77daef001467a0c550e57247b558e80bf0bb76fe194424d8c"
-  ],
-  "da666e741b1b9b92": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "92cc022f7a8cbc8768dd93e576b750cfac602e7f1f20fdd174aedae4e41884c0"
-  ],
-  "95cacf93c448fb5d": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "bfe518df00557a3f23c4e5d94982f11679c3a6f315f7dd18bd3816569c106879"
-  ],
-  "09f5113be4b4219f": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "3f1d1e0939a2ca7d9a96e0edebc63e46b4766ce90000b8879b7fa01517d2f482"
-  ],
-  "ceb47ac599a18887": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "d61b97ba45344eb87d0f1e9eeedd4f06eb7bb8b73a9e9fddccedaa08dcc8e535"
-  ],
-  "f522822dfb493690": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "137ac89e34fbca8c338a0c3af90f3df009b2696c1f9e8b136eafc7c6ce34d1ff"
-  ],
-  "4d7fe5715f25f0c7": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "26301bc12cd70df2cd3dd22eaf856067a3e82dfe0affe7f612208a802208660b"
-  ],
-  "01fdb0aa54e49b0b": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "c4edb56555e92677b8d612f4af7556f1969c4fbff7d6bae94396d77766efef89"
-  ],
-  "a8c8a495dcefb38c": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "a08475bfefd9e6186cb641001086164e6219de9c8dd0aa2bea69b02c67d92e39"
-  ],
-  "f3d1450477d1c264": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "e80ecdb84b937aa9ce5a246eaf9d25aa3f0a496edccd804a8aeacaff0c640044"
-  ],
-  "14924fcf12ea2616": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "2fba78e5717dcd5ecef22fbe94995024447a8a3b0d9d28a212e0bae917727bdb"
-  ],
-  "d75807e5856ea2b6": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "651c139a76ed39beeb16630040e121dce5cc57d4cc564ad01dc4e0705fb6796d"
-  ],
-  "012a837cef68d0c4": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "fcc8e2d3b50e741b42441a4b4a8fae81c2f25942d0c6603b3959ad26a2257303"
-  ],
-  "978240c20502f9da": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "c1f74641d83b1572802f99d36e21196e93c2ef4e84df5e711c2afc6cf8c2c359"
-  ],
-  "fc867a284552b004": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "6c47f004fda847570a2ac53ec9fe22cd3a7ac0f0e1f69fd07d7cb2d13bcf1067"
-  ],
-  "2a5c0036f49bdcf5": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "abf37c416008f462664f87148b471745b20a49804b8c5ff7fb6316010a8e74bb"
-  ],
-  "b0f555e2eb69cc52": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "d4bb2456643103d92747399dc17c56c7441ae4a99f068b9c966ed4dd6c7ce760"
-  ],
-  "c941e710e4e213d9": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "23608cffe2c8b139a652183f4a189ae27d2b010254bfa5fd3b1cee63d6224ba5"
-  ],
-  "99d5981cc7a594f5": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "4122b54718d3f1883aad6be2ef59301b2db092763a96c1db55eb0478d498f917"
-  ],
-  "e3f7bf7515640950": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "102f7fc99fb675dcbfa98834475912ae7c7bbd7960a90cebd213745f5c382218"
-  ],
-  "37806985d18cdc85": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "ac757deed3034c39916e803963ebc71b64cce218e451a9028321912c3fd1bca4"
-  ],
-  "94ad928f31b81363": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "a781d6c37348706fb8258a6b17e7ceee56bdbe77695c607056d9d5cc2ad9e9f0"
-  ],
-  "fae4f327bd97d652": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "7efc7cd5e742759f79024afc35d5a8280839d1058e1b784cd864aec8c17d189c"
-  ],
-  "a89c77229e6e51d2": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "1e184a17ff4844dd1e0334fbbdf7a0ccfb378e7dfe38976836a8b325c419ea3a"
-  ],
-  "fc3c20bd1cdcc343": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "be8e78e65dd9656f1ac04bf1606e31a5a8df10baf417a1c4357029274a3975f1"
-  ],
-  "1a5ab12b9f6f94f7": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "47bc22649b804e4d7042b6df9c0f5d3bb82fe645e0ff11282cb493a6797d5637"
-  ],
-  "ae63d034350e5bde": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "79d618412343b53c89b0c489d959b6da792eace8b74533fb44f366469fe7e4ad"
-  ],
-  "dbe61556a28bb5cd": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "a1cfa88dc6477823e648a60e029ea789206dfe29f4b0c652225ca6145e95da2b"
-  ],
-  "1a5c41c950195307": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "4cb251df1d1156a46fe0602b22dfcd081d6b73869c2c8b82c437f8d7a8769e7d"
-  ],
-  "b98c25836fcda191": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "e072757cbe7a4b0cf91c396651f8c32303b989f6789b26cc5f612f9432ebef9e"
-  ],
-  "07590b650178b8e4": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "7ac8009f3bd1b528c8b0af719b8c7b426babc1474411d7ce0463957356aea479"
-  ],
-  "b4a590173a0bfe38": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "275bef9c618a4b54db9befa00a258a28d1fc4c0fe7a919c662f1be5a1b4eff6c"
-  ],
-  "46baeba06bda89df": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "095e7dc5cab309ece2308946742cc7b0f3e5e48472a42fbf3c20b22ac4a7bc40"
-  ],
-  "81b210f92d48204d": [
-   "phuryn/pm-skills",
-   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
-   "7f2d14165c65b51b0fca58564899d7101f1e4f12f64e52b5da6294babfdb091b"
-  ],
-  "b42ae7745c4ab233": [
-   "Appllama/appllama-skills",
-   "7682d2c38224e35366029dfac57e22d64d17f9f8",
-   "6a160a6a093eda585c2d74cd34a41132aec52eac43c9f17439572acb3fc579a1"
-  ],
-  "81c785e300402fe3": [
-   "Appllama/appllama-skills",
-   "7682d2c38224e35366029dfac57e22d64d17f9f8",
-   "156851a8128c739aaee4e3d09c3e5a277c69246048e2591d78b37862d3ea95e0"
-  ],
-  "1a83450fe9acdba8": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "a3fcbc5bdfadd6685936fd2180ed401b26fa52ddfa3161eb7d8824dae707eaeb"
-  ],
-  "89de0094ef576373": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "7ea3a7c73e2095dfb86a65912952675e4161ef4baa71e6df429931e1cd165a2e"
-  ],
-  "c76e8fa4c8ccdc05": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "3dad95123019dfb740934262178cd776c12418612a7435db3b5d20c84f8b2538"
-  ],
-  "511cace3a7420a6f": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "960ef98434b41bee591d4561afe2f4c651683bb7c4f66dd5e4bf342d7366a521"
-  ],
-  "3aed3592e951ca47": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "fb7f718001e9c9070618a48fb8ee7775f2d9b15a3164962d32783112e416aff6"
-  ],
-  "539bd78faee442ea": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "fb44fbdf1608bdd2ad9bb5edf78a12cd479b96d5b6107034497206c32a79ac7c"
-  ],
-  "d966ae2ef214dbf2": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "e82484aac9d6088962a76ec070bcbf321afbb6aecd74fd83faf7ff79f6c07d37"
-  ],
-  "3465097960f6b5b8": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "e2149c269552e23cc33df5bad64f1c1863eacd857e7a43b2a64b90d4bed0b65f"
-  ],
-  "8d83acc3980e8456": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "6423e381ed1af136d530f0c7dd4b3458e97c17d7ef060891b210703206668896"
-  ],
-  "a3d92787993c41e5": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "8be37b1241e121a7a60d8706f66824e528faba35ca50baa87e4e38e34068e80d"
-  ],
-  "74c64d91c7c66c4e": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "ee4de9acd14358ea88faf269225e32fb7978981917d4f7cb9da5ab1d5cf324dc"
-  ],
-  "19e22a78d7599479": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "723e3beb4421328773e54b4d26e1aa766eae7d995979275c249a7d9d07e70ad9"
-  ],
-  "0d0684624f905820": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "f8ff21971af81f73cbc2f261a7d53bb9db635bb084d2779be214f185d0d13dc6"
-  ],
-  "89df2479ffef0f1e": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "98d4a0ff82edd1dc94661eabf5efcbd67d5a477f5cd0472a860d5cfc21034aa4"
-  ],
-  "37bfe7925feccc40": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "b8874998086ba1ed04db84303ba1494c4b9e996b99c97c064ac9dfcc593721b0"
-  ],
-  "53d3c31d1503543a": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "46a2cc9c73c667bb28c0be75fd44952387204479c6ab82c4791105776fff10ee"
-  ],
-  "74709ed39d1fea0f": [
-   "antfu/skills",
-   "33347c73b1227a4e15ee653fc4d617ac2e820b86",
-   "f9d255ec8c8ee5ddd769b9e0c24b2d85db648adec35f9df970c15ea77ed9cd56"
-  ],
-  "65fee06c5578f279": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "48af62c5510f124b5f2ca180b27979f9fd97e33860ad0d70f4a4b5c206a70975"
-  ],
-  "29213630d01367ab": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "697bb39c878154f2ce6734d4f08a7096fa8fd1705a60c3e3d15fcbb8076a58f0"
-  ],
-  "66b106edad578049": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "5fd2a093dc23dd9c852c68dd35b48d295e15626b839b2fc606b2d1fb8df524df"
-  ],
-  "176c958afb18b976": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "5aa44fa008d29550ab7a81f0e2798751fb7d024f22a2ea2a672d2e617c8ddb6c"
-  ],
-  "403efcfd8bd17050": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "0659ff078b535a42f9dd50ea5d3c35902acebf7e8574bb4ee1bdf2e035f6ca8c"
-  ],
-  "90f23a3dbf4419cd": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "753aa664ff7151bc256b7298bd79f381bb0f34ed53e4dd83120991c818c565e7"
-  ],
-  "33f9b681aa57e50d": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "9475100190d72f54564377c7a2fdd72c2a183d4596453c36063e1d572e981c59"
-  ],
-  "55aef7962e4abd48": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "f5cab94e9a64681760fa81dfdc85fc702964592d8e4d70bd741873267d84c8a2"
-  ],
-  "608ba16849d2e37d": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "1fa9d20a9eff246d926d042661a19e067548ec7ac24d3d204585d9620c06b655"
-  ],
-  "82550ab15db275dc": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "aae2d14aa7b6c227017b346eb8e06ce2b792d88934b46c4e6807f0b1a74addb4"
-  ],
-  "738587a56f4ae58e": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "8e90c993b288a1505d032d7f994f20105b127b8adf953e81f09eb12bc1a640ca"
-  ],
-  "5357b6e5e4818769": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "4c7e52d1cbd3cbbc72644f10758599d983dee29c39f24a244bfbeb314e28845f"
-  ],
-  "7425dda019afea31": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "1fdb0198030a2b4d9fa0cb77d76d621cfe843380727dc420f9e8f9eea9275e4d"
-  ],
-  "061cc6edf5ba2741": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "e3cf7e1bf6fb7c02745dd258f3433dd1893219a6699ab24c643e4f281504fa56"
-  ],
-  "be90da8a2a54e4dc": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "4104c7da375b9bae635917b66d0411efbf429119e4600a2d93fb634d92b8919d"
-  ],
-  "169da788f16c5a38": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "39b199f4828711d11cc70119907bf2093854e8f4f11b6fa3410c158b557097e6"
-  ],
-  "a9d4c35bb6718328": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "0daa7cbf2ebbfe00ecd1e38ac4606de7d36db1dfd4f5c44594f0c32fdf3bd24b"
-  ],
-  "4c4cc6e41c62855c": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "991efba98222e98a8fa053a22cefcca94ff5a56d3d1d39121ff63c1aba36f550"
-  ],
-  "0b710538daeeea2b": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "b69d220b471776ef062687097106e02d14f88602294add08e2e831b2615241c4"
-  ],
-  "57b7ca8c990ec429": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "f7246f9e3c702bcad5b3f7640ba5637badf3d935cd3344fd6760838408ff2a28"
-  ],
-  "20a4975ecf7203a4": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "8ddaf794e0b98a87f165f1f07e0f52563c71c3b6f1fadbeb07f607ec998b485c"
-  ],
-  "ad860b54a217dcbf": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "5d09e2f94a808896a8c8dcec96f8107eda5a918a135201f666ddc22955719a4c"
-  ],
-  "f25bdf933802217b": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "d85bbb3f4ec08e24564cac54d0e12ecfa2e63f2bdc696ab593ec2e64ce64902f"
-  ],
-  "d42f70c6c357df0f": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "46c8ed8fb301d75963fff112e25c711824584f0bf0c6a2936267ebd528aafeed"
-  ],
-  "203762abac8982f2": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "ed2ecacabe3c47f1a642184017b618001dff0f5a1b36d4ac84c3a724e7da1122"
-  ],
-  "5694ac738bb12778": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "113bc9c4178a4781a7be5cec5db399781a60fb1abc8587a7a81491f64c02545a"
-  ],
-  "526daf31c2a2e048": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "6dd7cc20ade5402af360f2c9db71ab612163068d14c35e1bfb316eddee7cfb77"
-  ],
-  "b0106366b28dcfd7": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "47b035c14f2707077d99d1478ea014d3268d21b44b9b6086fb59cd22f3899be6"
-  ],
-  "f133a47d0eee5944": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "b61f770757ba609a56c0c54a4d7977a2fdb2746e198465fc9c0be435420f9aaf"
-  ],
-  "86971d0a35ec22c1": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "badcb673ebddd5e3e9aebaa169186a53c2a96d768f44996d567b0b83dc4590a0"
-  ],
-  "e65c46124e934b1a": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "67b33cffd82fefcea2b9aec00a8897d9b47375fbe19348d13ad95c406694d142"
-  ],
-  "518f6a80fd39ee28": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "183096520d6d015326e5ac6393968e26e13f3d4bc4adfcbaca818d2e424c5455"
-  ],
-  "e4ffd024a17b6838": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "a155b8367befeaea3894dcba8ab83a58f4e51b05a0a891cbebc8c66393f4b830"
-  ],
-  "01020af1015f76a3": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "fa014a76f8525ca740f0caf2adaeda68f7643793686582f8dbd3e5154284e1c8"
-  ],
-  "c38ab92feb5f5ecc": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "beba2636182021b72e65017df380896fe233dcf46c439b5e6f6bb303da8ad3e5"
-  ],
-  "4276cd99325dc057": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "3f19304a594bf1145c229c26206eba9253c235a68e73c2a82ea8cc7cf2c60325"
-  ],
-  "9e27da505547b395": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "91bcb93646ec06ddd2b44d623e453f50a435d51ef43f3ea3c94e85c20ac7209f"
-  ],
-  "5b9dc0e049920909": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "c8092d42ea3d3af180d1e6ff56a482d7ee263e7567798df050ef0e64b3f8ff83"
-  ],
-  "53f7cdc27db96ba0": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "7ed2371d95e5a858ee0790165ef351716a651bb4df9bdeebd6397a15581aef73"
-  ],
-  "a36a9463ae97cba5": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "8a59957c73268af2195facb84a411c67769ee4440d5cbceb35119682d746b5db"
-  ],
-  "adf4655830ce0ae2": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "802f844376d4a9f884ff9196576b5531b271248ea557c0809e3d0b7d49cef744"
-  ],
-  "4c7ad9c6db43a492": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "a0d6033e86ae9fb0ceeaad55adc801d772a664b2000a42574c590efb641c5a7b"
-  ],
-  "9b4f907bf4cf658b": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "a81393625ecae45a441bba2e337433d952f85f82d979c840ff7e7ddf182f3ae9"
-  ],
-  "a77a3c3d33e992d0": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "95f00d89bc3bdd1c79b243de349e8040db093d73f01331de9a33648420ac72cc"
-  ],
-  "828bfd2a01fc3d9f": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "40e851750f9d57eeb42238c10bb3e7a45524c7d99a9779986bdc509c6072fe62"
-  ],
-  "51af7c8c9ea86bd8": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "7565707509e347ea580c18abd6344c09a789c78c7183f16dfabc18909fe8fa3a"
-  ],
-  "059196c219f98903": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "566f7d05dcf4e5c916cccbb79c90ea760c27b88729e211ad40585e28e11c3b5e"
-  ],
-  "d2c4f1c8951f2554": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "92abcd17772e08c19d73c5048bbcaeab307cf45037cef569129ce789c8cc8b04"
-  ],
-  "c8162f2103dd03d9": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "1a6a4abd525f5f031e6e9c6e872e723dfce193f2ee8e09bfeb22166b688fbfeb"
-  ],
-  "48caa366de140dc3": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "00f510af8403f70915eaa55e387a02680fc17d15f6c03b46188acad0869863a0"
-  ],
-  "28d0dcc97f4251f5": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "7a430f999091905e050a9820fbfdab854bb9cbfe16f2c1011b7387896484a432"
-  ],
-  "4e3d19fdf27db53a": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "151aff13427bb690ae68f4ca7240b906f482ee194acc2c7e21a8def054d5555e"
-  ],
-  "615697bb49b0c73a": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "e5e2d3cf6fc6ec12205fd06d8f91d0a00493ae6c8cefa2468860b0118ffe58bb"
-  ],
-  "7f1db515e58875f4": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "91bc12bff9b75231417b2ee496da87b46ed86a7b6e008438b86549fced1a3c6a"
-  ],
-  "a71b5c4b471c688b": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "95f670d31fe0238f40132aae7bbf268f921376d36a4f08e377af465a337dd746"
-  ],
-  "0ad97926e3874580": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "db5b7f95e32aa76919ceccaedd3c87a6119fb96cfb7d0e5961968bcf518d9dad"
-  ],
-  "835ba01ceeccfab9": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "37ecab8c4d3d5f07810d87e23bcf43ffbf9a42b6f8908371705100e72fa45165"
-  ],
-  "019acad79a7df929": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "b21a8753ac9b89e98d59bf59ea3013d1404806be96c14ee7af26fa2b2e7648da"
-  ],
-  "cf280bd4b6be2ac4": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "79a476bf3ca341680a5f250748f648f0ab5d1b892b78aa97b0d9aa2b004aa05c"
-  ],
-  "246ce13d46e276c8": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "b74c3383c94b8f916a6b2a3822b0a2d88183be6779a2243cd238a19fbb29e00d"
-  ],
-  "5d451f6587ae153e": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "f1dc026fe0e3c3b9e80144094209e04f5411d0dc6ea2b0706b9fa8eead834d5c"
-  ],
-  "17d0fb2880c917da": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "3878963422d6cd802b0825047eda13e8e8e643c6046969fffdc032e74fc7f808"
-  ],
-  "a4ebc5abe0917aab": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "7ebee5ed8457d237b1be89dfbd4cc081bb67b80cbf38572eb15d502f57ff2357"
-  ],
-  "9adc6f7345612217": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "e58fddc9e1b05ccb3dbdd998f06fe367619f08f7d539bfbf91b6ddcf2ef10b8e"
-  ],
-  "90389ac310791a2a": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "34face27ca9d6936a849acebd75bfedf621ae3623b17ebd34a1c4a4ce984f361"
-  ],
-  "0fe6f20bb5368278": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "8121616ac0a0ff9fc3dc1e6c24bdf3215b10e0e85e2acf0396c75115c08c5ebb"
-  ],
-  "d37ca484f1d01cb4": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "743c54a20604c91a24229a146cfbb8b62310dd0bdb4e820f2a5ef18275937bc5"
-  ],
-  "fd36d11d5c06e8d9": [
-   "michael-denyer/pstack-claude",
-   "8c884415949b760d67671f030ee275be78cf7dbd",
-   "4acd8ce77d4c5893d7e1d0909e6b1280dc7f80847adfc553f3502d140020e01d"
-  ],
-  "c31e80fc5936e8c3": [
-   "KKKKhazix/human-writing",
-   "288297b6c2d9b6df23e0ceb64888443f15cfbcc3",
-   "50035b0015ecaa5c6b84c8d02d03b195cb88010d7365213ba42ee6199e7f6681"
-  ],
-  "9bb85a61a6e4917d": [
-   "LottieFiles/motion-design-skill",
-   "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
-   "6c0c36f6fa86053afbd94fb029e389b1a2fa58a74493b2a720087c4bdc5ea2b9"
+  "7b174ec71039f863": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "547b8b90ad6bbf6f537f3cc25ef537150b636557e38761bcb37367ef1fa4c2e5"
+  ],
+  "563cbaec825304fb": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "99af8d4d8d01727b7c04843ff22d3f570b266262bd821a0cdb988e34de42e9ec"
+  ],
+  "cdfcdfc68df3524c": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "c39577fdeaedbcac7545303cf84c03ada2b5d765317bd6a78dbffc6de110de66"
+  ],
+  "8e293ea54a1aeaff": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "8ba42c354e4d6730cdf974f1f8fd66bac8e1007b083993290a93e329c100a051"
+  ],
+  "a6a50a460f2bab06": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "2c1f029dde78de7305a0140a70187eb445c8e8a18aebfbd3d620918c25fdacc9"
+  ],
+  "16c51cc8fdab06fb": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "3174ae25968c4ff69fcd52441dac50c75806fb44aae9c81eae75e89897a996da"
+  ],
+  "814dbe945d105bfe": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "7085e544e62fec57bd82f5e704f74496a3997f48fa8d1ce296ffe6557f7e5e0b"
+  ],
+  "557903bbca03675e": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "d9983f7db49d2eb9c6b84c7e657638881be060365bacc0dc1b045d0b5b6ea085"
+  ],
+  "5a08d2b114028315": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "14be868fed469b63f956d59b06a82e8d1191c0051339daceb54150496dcd7a8e"
+  ],
+  "e43dae1e0b96166a": [
+   "google/elephant-goldfish-model",
+   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+   "1dc5bca92d5f2a21ee8d22e5d1192b06e32594ae5b1262cd7ea908e16073f847"
+  ],
+  "838356e8e8207bda": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "9e9ce1c502bb0fc0c4374c4bb99b203f95627673ee7346c7ccd7e5cea989c1f9"
+  ],
+  "989f1037ee5babea": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "30d22aa8716b3405223cdc801c40b4422018887606a5840c62c9fe8cdd11cf1a"
+  ],
+  "e305a1d192d9ffa7": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "3d372cdcfb0ee86fa541b3ba72a20085c24f6a249052da41c63e04b18a369d07"
+  ],
+  "e2e7a62247e94df3": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "791017ba0ceceb3c3fbe05886750352f1ae2a1a844d5cf49c680f1ec898bfa75"
+  ],
+  "cf7c6b43aa201e34": [
+   "KKKKhazix/khazix-skills",
+   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+   "4cf2d67be485ab61c9c88661be696eebeb4406bd6572adb1a058545453fec553"
+  ],
+  "5eb18490bbaaf2b3": [
+   "microsoft/SkillOpt",
+   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
+   "57de7c5970b83b29801e25596aaa0c4f6ea8b691ac7447ec20f370e2a1529156"
+  ],
+  "d7f15edf3dc8ccea": [
+   "microsoft/SkillOpt",
+   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
+   "c034e500ec492ebeb8b5c99fee767e1d8bd2cba2fe7780265d37dc64fa852f40"
+  ],
+  "35959058a4df7f78": [
+   "microsoft/SkillOpt",
+   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
+   "d9dd6d75a2de7486008f94459badf0fe368c40e47761209190b63bb40d463f01"
+  ],
+  "9b95affe8176021d": [
+   "microsoft/SkillOpt",
+   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
+   "976dc1ce7a069ae870bbc0e47404126efd2bd6b966722ff122f8266eb8d85f32"
+  ],
+  "93e3c81127ce8ce5": [
+   "microsoft/SkillOpt",
+   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
+   "4dd6dfe26b2bd63c5bcef9cd269e079a32a25e4cd613a914e3861db82997d41b"
+  ],
+  "5310e2a37baca33b": [
+   "oil-oil/oil-ui",
+   "5c8578209764900df93fba6762cd74ba88e23cab",
+   "cadb6cf1ee0fda54d6d767ba6a82aa0bd57c6b9e7f435cce8d7475c87854e0bb"
+  ],
+  "bbe78f4c10a30e20": [
+   "erkamyaman/unslop-anything",
+   "5c8aebe7aaebf969d330429d0495ee28d3b15683",
+   "890fa9015cdae7e59bec4f5cbc2cf7d0ec8c14e2822b9607fa8b57ac11b46cae"
+  ],
+  "4616150ae37acffd": [
+   "erkamyaman/unslop-anything",
+   "5c8aebe7aaebf969d330429d0495ee28d3b15683",
+   "76196ae149cdb60d1677c6e024cbd6d4ad9941a40227af9036cf9c361f40a569"
+  ],
+  "3fed5ffa2edd08d5": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "36b1fcb288f8228bde807007a4eccf3d0e8eb36036cbd7b1ac059cec73f3f165"
+  ],
+  "e65e237a00aa2641": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "d8e10fba246af670d55285a26f11c54b4adeea2bf526c2a7a19e94045797f2db"
+  ],
+  "e8b29062053ccc14": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "f28e93d2f2b8161bf4c78784ed9c34c977f63ca39c391b5965909e45bee65d9c"
+  ],
+  "0fd02d6d8b950c26": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "324d4acd4aaf9f4fb2c74e48cd1d5b37d1e6583fbd9fd685012ec858e96e026c"
+  ],
+  "00d0ab6c7e8c3daa": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "1e7a5d155cca0aa7fe449a4f7ca98082cb614c78775528bc2691e4d989b12417"
+  ],
+  "3b28041db74434b3": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "5d6520e2514e4d0cd2b6ca9fed4a18ea66d997d5dc4f8b84f120476b7cfeb1fc"
+  ],
+  "8080f44daa0cdce0": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "aa2af291ee15f5f89c2a9e98e5f9ba48a5a940a08ea8455d4d37a65750e67fb0"
+  ],
+  "c67ec269e689d296": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "1880404f66c12d6fa9d657f02e4bf1976c64f94e1349425e7dc115d2cb51017b"
+  ],
+  "34b4a4fe95e29bce": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "93f16435048280a118831816ca7685c648b8deeed20d2bae85534df82c0cf626"
+  ],
+  "38ebd07d8a34fe7d": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "b2ecd2d0485149962f8f0cacd24fbf138bc7db4ac4564a2a1d89a2557d0959eb"
+  ],
+  "282faae39ec96587": [
+   "Jakeschincariol/linkedin-agent-skill",
+   "add2c23882fe79180737d242ff80a5da205eda6a",
+   "c70d7da1ab465db9203da92ff42dafa236b2726431aa1cab92433b196d0124ea"
+  ],
+  "d143bd3d2e1acbf8": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "c39cf113627a39e0e0952c510d823494784996dcf64c77214f61b35a2c0e8378"
+  ],
+  "6384f067ea1b150f": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "6d1d130e11b9f6948c32484429c1e24f2030c08cfc07d26c87e59c4a63c9c113"
+  ],
+  "911166ecec1b337a": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "3c56ef8393e429750ab32b1c0c408873281cd873ef1ff8dbbcb33f75df3fcc9d"
+  ],
+  "ecf35c05cc5be2a6": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "ddd33da7e91d6ac095b920dc5fd9a1c7d18bb6e342d341508e82dcaf3763031b"
+  ],
+  "2ade433edda21e8d": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "9a6bb83b987076dbda7d6b2f159c89c6a9e15a524ab4439a36f217353d7e3a98"
+  ],
+  "b35198e65b061641": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "f210eb4920080289aa106ca1c7430b1564f06c5ac385e54428b2f0aa0a66c0b5"
+  ],
+  "1e206f36ccceeda2": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "713e5eb85ac45096308ae7b4e8570c21b0b59cfafde244efd739e9e838600662"
+  ],
+  "85f69a05d5ce439a": [
+   "plannotator/effective-html",
+   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
+   "e532ddda2b936fcf55a2fa3cb271200aba6767f1f81f9c942da4194eff287a9b"
+  ],
+  "8f9e961a5fe98be7": [
+   "lennney/stop-that-shit",
+   "ad878aba51b228db8d5053d2c8616448d50ec1b2",
+   "5cc8edb86eb68eba5a6afdb6170e21b8ad67055f875b608e576b8c736ef1e37b"
+  ],
+  "43a91201b421875a": [
+   "lennney/stop-that-shit",
+   "ad878aba51b228db8d5053d2c8616448d50ec1b2",
+   "ebdc42a5f6560b4dd7765a40cb93e734101e8b4f785d1bdb7e14678091f0c45c"
+  ],
+  "7c2c022d7f8deebf": [
+   "muxuuu/serenity-skill",
+   "193e409c6ec6acad8e52c29c0570470ed83e3eae",
+   "f5192eb5dc5b270abcdb4905ade65ad50d99ec94d4df46550a623560f62942a9"
+  ],
+  "5845ff0ce4514658": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "15c381160994f9fed2fb41b348078cd01007929d38c4ab664eece6d8075cbf7e"
+  ],
+  "6470951c5ec23d55": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "568ec4351c17f777ebf6c186868f58244dd0f501f5e57f2ddcc5685de6412bf5"
+  ],
+  "130ed8644848fe0b": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "471f020a22596d015bd1ba98e5837a83ca65a19f4db6bc3adda1f91a2f685888"
+  ],
+  "a668ab5b44232d39": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "a592e965c610b10029239653dd099e703693fa6bb91e72420234cc63450bf32e"
+  ],
+  "0b0456d19fdd0879": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "8869a3103270b979691f3d2f21d0b83d6127181ef900bdf75f19c12a260981a8"
+  ],
+  "1b8c9ba1fe2e3ee8": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "8d2cbda91db8cc05a3eeb531934cb2470cf3914fd27b157f74fe0bafd80ff0f8"
+  ],
+  "0cd9588867e4b1bb": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "92432f6c62976b47de6a09ed15b0cf5259275102934b0273359d66789b41e995"
+  ],
+  "8ebf68e592c6408e": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "632209618b12b5258671145598300af36bf7d70b8ecff4eb1bf498b791de0d1c"
+  ],
+  "d681e5f535f810c3": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "3a4ef88ec2a12c4ea2cb07dc05f4d05606e405543f61f41bbb5e141329c091df"
+  ],
+  "00f01dcd22d49a0b": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "d3e687713adae0bce95586d6dad7497ccb6ac079d7dcec5ad203ec5ec967097e"
+  ],
+  "c690d7330c812b1e": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "0e45a29737357d98e47a46027c30c4d3ff190a9eac9f573b2e545a3416c9fb47"
+  ],
+  "c73af6aed4de9822": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "e40cb6f11b89046679abcd2b7d60ee6cb38bb91216897d345c39b9fd10d90baa"
+  ],
+  "cf43bfcacd23e23c": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "22bb90b2ea3447b3583f4a573aba1d7f9235f9cd7ab2a5e4265957ab94dd8a54"
+  ],
+  "46cfe00ee06dc71d": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "b1952f25b9e3125c515ad724d25a397a23a4687d77624e666b4ab3aec6fd9e94"
+  ],
+  "d1efe757756c6413": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "51b66c3cbfe8bb26205671cc26113fa1dd7b661a23e8348e0031664359cb3f0a"
+  ],
+  "171815641d99c031": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "b51e82db6b70138c41df9af38b1fea8e9e04d31f2ea5e1e03cd504c87d7fdf18"
+  ],
+  "eeed13949dd58578": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "e87aa1fb33a6737a247c3ea34f421692ad28ecf5869d0c6b63b2c76031ec7d53"
+  ],
+  "b2510aa524cd4108": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "269488777bce5510cf0343c2d88e9f2197bb3b03a582a6b3ae6d5b3f5e40bc64"
+  ],
+  "9417f7cecc0cf8b5": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "e98219555b52b36955c254a7fab6f7d61a4760c9c0d33fb24c9066c59f5765f7"
+  ],
+  "97578984458bebbf": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "fcc20b249d92d2f033a4c750f583b4eb0ca6d200842d85b55726f663cbf64832"
+  ],
+  "a8a0555dbba93449": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "77bfa8bf0b688151b2e15ec4f3a25f9bd7fe380201cfa38682c61b6cce829925"
+  ],
+  "aa638fd6aacd6e6d": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "bc059545db4031c6ed5ebb5f4589c7ed03e8a8efc0282513255ce59b504bcf14"
+  ],
+  "baec477b006c9292": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "322ed2861dd2f4452e0a4113a4aa824cc1bfdd9e1b0befbe00b205b667146be7"
+  ],
+  "1a9949a66cf77c27": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "659f51b59022c289e060e008bca84a364ab83b421ce15d464c3eb6ca27d642e6"
+  ],
+  "d29ccaf9dabf047c": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "6cc63eefd0831bce28d9de9f62bdfab3c36b566754d656c6b68241bb7bdd9c4b"
+  ],
+  "be6e8d1a8c77a0e7": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "1fd45ec5e2bc3f5254be67ceee427f47a4ce8df531bf88b777204d63ef3a6627"
+  ],
+  "ef5bdf7ef56572ed": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "9c94109268bdf6c7cb98e3b6d3ab7c5cc57eee1c8e037a35649903f7ba438641"
+  ],
+  "ad16d64322d8f99f": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "038aff4d47363b2a408d958340b77fd907cdbb9b25fbc8077f6d81d86dfd1897"
+  ],
+  "daf474eb5b2a3916": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "4949ea9fadef6e975d322e4d1f0e62f9a1653032515a6b79d7f81a9050e2e9f5"
+  ],
+  "067fb67c621e17e6": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "21ebb44b78276461dd28a2ffa1aae11fbd1cf679d5100fabf808e30482a01129"
+  ],
+  "9529dc685325b240": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "7e7a09ac85fe24c061cb0e4662a37c3f2c35bc33c611039df4717ad4abf93d97"
+  ],
+  "2cf7fba3bc7c7f1b": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "1aeb57a7a25f6fff0eef8bd401eb2a7f7088d8f1d8a474f867a1d5a8b266621d"
+  ],
+  "fbdae355d3f8df4d": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "4386553111019f3360622bce164e0514cd50d22bd1f5078fa9c314ba5053055a"
+  ],
+  "903c6714b04dccf6": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "e88cd632bce6e3ab584ccc00a82edbe3004eba670089d64ea6cdc02443dd4404"
+  ],
+  "93dd14c7a176f0ec": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "0c8d70600effc799d930dfe6139112bc56f63e606b6d412a55551b65a29e85c1"
+  ],
+  "64b1e4983b38d77a": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "1c1ddb9a74dd90d0c5d513522ebe184e0eb82919d5746168c9a3dfb932ae7755"
+  ],
+  "4642094c2b16a487": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "98d0915f22c44c0f215f361717f1977d7e9f56eb14a7e61f37bbbdd75c6b4af0"
+  ],
+  "346d0ef094fb50e4": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "68c6cbd59c4dad11e09bdbbe674ffcde5305fda857f938040ea6c508d51af42b"
+  ],
+  "24700b38a3f4db2a": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "2b3cfe5c7eb08ec3e3549c2a0d3324b11106c5ecf0ac02b68e8c193c03fcc185"
+  ],
+  "6b0aaf8127af7b28": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "dd505a87a5825ded798db5ca632882413274c45115d7457fdb110275cb246442"
+  ],
+  "df0cc5de72275dd4": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "d09e1a6fd8c93dc87db14e3d9515ca2d0ced3d2fb4d1bffcf7bf957f54acfa6a"
+  ],
+  "ef1d3d030c937a99": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "b3734f8911df6577d39dd86abb82b5e76b085052de51280993d32a83c91673dd"
+  ],
+  "3134b097d31bc4ad": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "c3807924398762a3965d9595f21e1d9e9b3bcffab05a60229185462228ad8584"
+  ],
+  "2da691c22065c47f": [
+   "samber/cc-skills-golang",
+   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+   "622128d2aa9d9df947a777470c03db39f06277a682b9a64f2784fe6d3e5ff813"
+  ],
+  "7a645e36765ea274": [
+   "Nanako0129/sepia",
+   "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+   "7f96bf5ae876b3190a0e61702e047570f4c65067d50b4063969d66879afcf088"
+  ],
+  "5d039d823c762a71": [
+   "Nanako0129/sepia",
+   "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+   "05e676beaaaa793ec272f9e362ccfddadb3c6b3e49de41d02c39056baa77b207"
+  ],
+  "d5b9c0f08195ac62": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "14ac01569171cf7ddca37e44a9158ea564206e41c0360c022bd29a2ad3268b37"
+  ],
+  "c2553f059bb8a4ce": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "631afc1c7ae2e282862bd1df75ec8f80545f18526f265b8ae99b14879c8c6066"
+  ],
+  "0029117e5ddb6f9e": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "9fb08978b76abc6fb6f845c1625ab5072f806f43d70b19b83cc9684382d31f95"
+  ],
+  "775e1bba101efb8e": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "da2b54601bf8284417386f969fea409d4ca4887d58e5b2357c3761d59ac1ca12"
+  ],
+  "5e085bf89cf72239": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "1660ae5725b91b44507c4e69db98c9d7daa4287edce56e872948b5fd42de951d"
+  ],
+  "f1f1a0655ca4bfef": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "beb29ea74975f2da6dce67b8df868b6c6f304533201c47597427c45be3a8413a"
+  ],
+  "9bdd39fcc14baf04": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e906746a92e9acbc69ff2d75ef51605d6ef30998fe79b286965f35de0b0a2521"
+  ],
+  "59e279466ae585e0": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "a310e6b8178d54196fd626db69561f430010c3df4eed40e58ac5c0ca231291c0"
+  ],
+  "1f3ed33202ddbcf9": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e39d8066561375a90a2cadfa5dd6d8fb00eeb120435072c19b9f8009bc828718"
+  ],
+  "3169d7a1f4b31203": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "6a4a3690cc052ee1173abadce251bfee9f34e3b962c81b7bc2ebbebb249ca803"
+  ],
+  "494b19ee75073c92": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e32b24babaa64317840aa1910a8b36d8605a042821d82775f3e5dc3284c19aaf"
+  ],
+  "bb5af21ff163bf96": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "12a35b650906c1eb7f06b939c23edc07badd099db086c16ec4cee139b51abaa6"
+  ],
+  "d621acaf54645caf": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "890a83c920726e29771024ea3dbd8354c800f0edd7a32cc4a61fdf3517f654b5"
+  ],
+  "69e7a0ef951b282d": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "a8b50da7cfcd0e64274b2555ef3e6532b4a57c01a437f85aa6a9c4f7406fc7cd"
+  ],
+  "9315f26f144517b4": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "a9353fedd1286979ad482ce6b068a04683fb651ec0852abe05ce6943058df5aa"
+  ],
+  "e392574de8198078": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "25db543fb71e016881d741b10e87e880c6d68458fa82e1fe000dd975bd58b75b"
+  ],
+  "26ca18bb7052eb15": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "06e279d105275789c9a6fbcd056ea0d8033b21bc66fce1ffa2b878dc96479855"
+  ],
+  "f15fb14b4427cdab": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "3964ad2535bef451936431989d95f892267dd3b1f3451d98ad437bcc5d23ca43"
+  ],
+  "171f81902167737c": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "093bd51d4a2127e892fd9ee0cb702eaab2094bfbf889dcb95b5afa25a1d47821"
+  ],
+  "e5e9d7579a237984": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "10a206573472021c654dd6b19973ecd9174eea4e2c6e5a35713b58a68c5289b5"
+  ],
+  "21014e7640b49678": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "1b4bafa3c55c1c2b08f8dd7da1fef5548fcb39e9764e3b73f5fc19d1e13aab0f"
+  ],
+  "595f628f89bb6ffb": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e9a03c68e0a650d7f0aa55c7a658d3819dd9af4f3a186b779da5b006353cd631"
+  ],
+  "7b67a1ab174bdeab": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "b0b26e450d538ae372ca2d208baf50e5afd0892f7a0659736458fe515aa345f6"
+  ],
+  "fcc57075494732ff": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "1960fbc528e89a201dec40261e51424d924854af76ba4208c69375350128041c"
+  ],
+  "f0017176c755e613": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "1d5372622fa61c8140bfef82d6d9eba733331596b6816b2e63cca0094ae95882"
+  ],
+  "74722f0c396db075": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "98edcc799a0e4b3c06e2fe95306e8e9c14ed98ff2cd2cc93dceebc6f133ee1ed"
+  ],
+  "a0565265ab6913b7": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "d06b95ade17c9b9a2c979eb18068657b90b6ca4cfea205a26693fe358091c146"
+  ],
+  "3a8872fb1321f912": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "39fd6f7f61bd8ba3cb5189a58665bc58cb01b4cfc90afe9204e83e1d7d854232"
+  ],
+  "22fd69110c21d887": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "b0744857750d05523f08d058b7ade0ea24b60dfb6b6b3a91cd99ce6adb08e4b4"
+  ],
+  "feb88ae8a3c9ef3d": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "572ee328405ce702d7b30bb32c7d2506b95446ce6bb62a2859a15f09d47dd5be"
+  ],
+  "0bfc8535daa51355": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "cdae92ffff1111c7bfac6f16026cd2bdba87193591eebcd5d7c7b5080595bd03"
+  ],
+  "859df0a511ed3176": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "dc50820e3c819e7e1495fe3bdb5d486fa1e71db400fb9d00debff1f2272fdf86"
+  ],
+  "3911c8a08fac7eb4": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "4075db79837ea4eb0853cf798002f67aec7f1bacfcad3e2410eb7aa1220e5fc2"
+  ],
+  "110e27d8d866ee37": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "c7c83be9e9691cbb29d16aa843538225caa41aab6b65ed26eaaada9c46e9b0b0"
+  ],
+  "b1b09e0d32b9c1e8": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "f81eddfcaf557c4442fa928b33db38918c41b05ec2a1002ae5bde82efdcee750"
+  ],
+  "19e9be3cbbdb4a8f": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "5480ac6f24e08cf564d1ab2a4cd9105aede1798ba180234ca61a63804088c1a9"
+  ],
+  "861183ac3fb37933": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "9755cbd2b13b2cfadc11ca65980c9530ba061013c354e96543b3f36fe4876436"
+  ],
+  "6ecfb411bc2c6628": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "899494a0f41fae5cd8b5da6f7cf440c07fc52ff532296fdbc538511ebcfe6086"
+  ],
+  "3a3295032153e497": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "505e1af3a26b7e80e6c23b89aeba73dd56e808e0eb0079331c54e6773d216231"
+  ],
+  "ee487630fc20ed5e": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "924d11f7516b42892f4a91455f204a29821cc3b16ed503086fff285dd8964bfb"
+  ],
+  "f1b00db39494f535": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "6837ad22412f5eb8b1b395a75b2ac76c4eae657b2b66489d050a4d37ce58937d"
+  ],
+  "729265ce3beb79ea": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "3a0b1d630c9a5c81ec12e1693502255cdf52421cb6a3618b011f26709f4bb0b5"
+  ],
+  "7cf2cb3cca0b2e31": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "8fdd2d4c62012dc92fb201b62b39511de8ea333303487f492a5abdf32544f594"
+  ],
+  "74b2900294bab23f": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "41525d60ad3cda7edad415047cf1c38884a600c0c11d35b3f0a185d8ccb90c20"
+  ],
+  "34d04be80a8f640b": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "a891fccbbb62f5e059dd1fa39b6f8f3cf03cd687580ee2acd92e6e7947f05f8b"
+  ],
+  "f5df053d5fb7f540": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "d644464464eb67763127dbff76a424089b3746db5922b39890251ebda933a973"
+  ],
+  "22cc889145b20362": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e0fa0a34403b48ec86bb8b4eefb757c845a82e4838a4575ab91f52866f7c46ff"
+  ],
+  "b401bc185c2d9fdd": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "d18a84a2bc1952b2f39f4acf84c20d67fe1d945563574b176f9610886c9879d6"
+  ],
+  "a02d7fd5e4935898": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "c15ce698fcfdde74d78bb7850272e383bed7dae67db106460ca3365f988c1112"
+  ],
+  "b1a6dcc50c26c9b9": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "7b09b2d1d6f7eb797ef56cb82b8b40d5483a7a819a04b330042416c54dda4b6b"
+  ],
+  "177d7f194cfb855b": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "90e668413cd5bccf60b35a45b4672319d47c404e5ce18913cb9be5cb09678384"
+  ],
+  "ead76fb18585c817": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "21af2ac5eca6d19e64842892f710683ce19e6f8edb4aa5341319b6c448fbd2da"
+  ],
+  "db5b7951781ef5d0": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "22cbd830f58de54466b3f62a2a2d5ec40850c8c02774bced38f76bc94f4b5c8b"
+  ],
+  "66039406f603899e": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "255d1caed679633fdadabe5b7af263faa8409650957e90806d2ad0a5a2f30b19"
+  ],
+  "873e3a0c98e9f526": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "e9ff2a61067e6f754746ed6d97edf37078a7330e0fe1df5d6d28594127a14fb2"
+  ],
+  "612b15d5b181bab6": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "ea374c0b02c017660b13ced254ee8386a9b06269b2e81153eac1b0af8235285d"
+  ],
+  "acfdca3b71809dd2": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "dab45cfadc5b1b8ff269110a9031b9e9a6b3e2dd41a12c3a47bef6c66b50bfe2"
+  ],
+  "b987eb670ae56ece": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "6ab8d1e4917c95eb652154cd4240c49578ca87c642ca926f7604ee360153eade"
+  ],
+  "74d8f5cef9271a2c": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "767b8f73fe66ecc96b7ca18e61a50f99b50787b5f48d338f0d376f1d0c028554"
+  ],
+  "e9b2e56dc9bfe764": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "252ef0791bd4a2af08fb525902eb2c87c0b04bc4737a5997cdf93d840c09af60"
+  ],
+  "ebbc0ea45bda9ace": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "cac780402887747a205502bb44a677973265ccc017248cdd27f89bd4257fbcfe"
+  ],
+  "c18a852f219b4541": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "372f27b612c1031d666d4d5afcb3bed5537f84afb59a5151408ffa34ea4b3e97"
+  ],
+  "5adc2613f3dc0233": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "0d086c052c68e1475f9f36991252a07dc6a5d6c83271cc15d276b37df8e3985f"
+  ],
+  "a9ed7a56edc37a1e": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "7a6c3e9b131293f9e65cb297e0c6f97a12e57422d2aa9e08fbcfa3bb1e0f6ca8"
+  ],
+  "de63daff0bbf1638": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "a3b69a470be0942f42aba2502bbe9e40d16fd9cc8883691f69e96c9cf269a573"
+  ],
+  "65eda7ffa92a70a8": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "b3ea50d396c90cfd8c646c1736defdb8e397ac96303f1dd03d460ef00fd0b008"
+  ],
+  "dec2f2fc6af6d5e7": [
+   "bergside/awesome-design-skills",
+   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
+   "d072efce831c05e908f26cea36ccf19e1579f12549c16c9841f474819cd61742"
   ]
  },
  "skipped": {
@@ -1231,6 +1082,10 @@
    "remotion-dev/skills",
    "license_unclear"
   ],
+  "d8fdf1a9428b4ce6": [
+   "stripe/ai",
+   "static_check"
+  ],
   "7d62913986f2b325": [
    "stripe/ai",
    "static_check"
@@ -1238,6 +1093,10 @@
   "21423de14f58a83d": [
    "stripe/ai",
    "duplicate"
+  ],
+  "e575f7f1f1bc82ec": [
+   "stripe/ai",
+   "static_check"
   ],
   "2c4599ebc41c7994": [
    "stripe/ai",
@@ -1247,6 +1106,10 @@
    "stripe/ai",
    "duplicate"
   ],
+  "5705caeaa5dd8891": [
+   "stripe/ai",
+   "static_check"
+  ],
   "7813ce1df5def314": [
    "stripe/ai",
    "static_check"
@@ -1254,6 +1117,10 @@
   "e2032659e8c7bf71": [
    "stripe/ai",
    "duplicate"
+  ],
+  "a05ecd5b7d58266a": [
+   "stripe/ai",
+   "static_check"
   ],
   "63d11f90f7cf4c6e": [
    "stripe/ai",
@@ -1263,6 +1130,10 @@
    "stripe/ai",
    "duplicate"
   ],
+  "41df40ac8e398146": [
+   "stripe/ai",
+   "static_check"
+  ],
   "1af21b7b1e9b6a0c": [
    "stripe/ai",
    "static_check"
@@ -1270,6 +1141,10 @@
   "7cda623b18d539ef": [
    "stripe/ai",
    "duplicate"
+  ],
+  "37adc2d7420ffc64": [
+   "stripe/ai",
+   "static_check"
   ],
   "9d6f5ddce7a5b3a5": [
    "stripe/ai",
@@ -1279,90 +1154,183 @@
    "stripe/ai",
    "duplicate"
   ],
+  "e5945cdc95d63a92": [
+   "stripe/ai",
+   "static_check"
+  ],
   "fd3a83c477a090e8": [
    "stripe/ai",
    "static_check"
   ],
-  "f893b15f701368f0": [
-   "addyosmani/agent-skills",
+  "5e9149fab50ee8fe": [
+   "KKKKhazix/khazix-skills",
    "static_check"
   ],
-  "f0d3a3b8ca136b4b": [
-   "addyosmani/agent-skills",
+  "7469bd1bf39976ef": [
+   "KKKKhazix/khazix-skills",
    "static_check"
   ],
-  "7bdcf4f1f28bab3f": [
-   "antfu/skills",
+  "e9cc3a637ee6c052": [
+   "oil-oil/oil-ui",
    "static_check"
   ],
-  "baaeb94bd3f221e8": [
-   "NousResearch/hermes-agent-self-evolution",
+  "7216af8f6c419ad3": [
+   "oil-oil/oil-ui",
+   "static_check"
+  ],
+  "5a655c4572aadc5f": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "13173f61c6bdbe7c": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "5f206af5579dc303": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "80d2889395bff9af": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "a1daef430237d220": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "e1e2b0d97c74ae4a": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "679e9a6a77df0248": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "023b91e5894a15e4": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "7da94116ac75453f": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "f51c480a798c2c9c": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "baeca059b31203a0": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "94adeddfc4d63112": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "da738c0b99fd76ec": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "dc64e6b2f46bac3b": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "b777727971d862c9": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "862f3b236caf478b": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "406fff8054e0c97b": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "ef1f0b0189c169d2": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "66fa40402760fbfe": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "3befc461881d2886": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "0c6bd56e70a84c85": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "7106f2d3952a706e": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "a160b1ed4a5e1ad1": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "494df18f14b0beea": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "840a028a72d273a6": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "c5d1cb981d999cae": [
+   "erkamyaman/unslop-anything",
+   "duplicate"
+  ],
+  "9d1d217ddff2c4ac": [
+   "lennney/stop-that-shit",
+   "duplicate"
+  ],
+  "57a28ae17c1562ea": [
+   "lennney/stop-that-shit",
+   "duplicate"
+  ],
+  "69ebc8122d425846": [
+   "rebelytics/one-skill-to-rule-them-all",
+   "static_check"
+  ],
+  "41d79b4de3a5ff8f": [
+   "Vincentwei1021/anything2explainer",
+   "static_check"
+  ],
+  "8d2379bb7b30f5c8": [
+   "samber/cc-skills-golang",
+   "static_check"
+  ],
+  "43d41afbf94fdbe0": [
+   "samber/cc-skills-golang",
+   "static_check"
+  ],
+  "e3c42761b62fbe32": [
+   "Nanako0129/sepia",
    "metadata"
   ],
-  "19f9f90f66977e3f": [
-   "michael-denyer/pstack-claude",
+  "f04de3d174616616": [
+   "Nanako0129/sepia",
    "metadata"
   ],
-  "110f6c2bf6cffa07": [
-   "michael-denyer/pstack-claude",
+  "1295d27664314390": [
+   "Nanako0129/sepia",
    "metadata"
   ],
-  "fc7b75281a0e1d41": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "ffd1d2ab150f5127": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "eb3b7349fbd5186c": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "906e7e60c0075e57": [
-   "mcncarl/yichen-skills",
-   "static_check"
-  ],
-  "c9badcabd4cd6939": [
-   "mcncarl/yichen-skills",
-   "static_check"
-  ],
-  "b3e53c691aba4974": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "56f7e58e3d199d5e": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "f2d80a9dbd9cc5e9": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "32024da512f21d83": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "fcb7c05baac9025e": [
-   "mcncarl/yichen-skills",
-   "license_unclear"
-  ],
-  "c287ff1524cdc39c": [
-   "liustack/modlens",
-   "static_check"
+  "6f65208dded49ec5": [
+   "Nanako0129/sepia",
+   "metadata"
   ]
  },
  "retry": [],
  "configured": {
-  "static_check": 8,
+  "static_check": 15,
   "metadata": 3,
   "license_unclear": 14,
   "duplicate": 6
  },
  "rotation": [
-  "google/elephant-goldfish-model",
-  "KKKKhazix/khazix-skills",
-  "microsoft/SkillOpt",
   "dreammis/social-auto-upload",
   "gamedev-skills/awesome-gamedev-agent-skills",
   "Jakeschincariol/replica-skill",
@@ -1396,7 +1364,19 @@
   "antfu/skills",
   "michael-denyer/pstack-claude",
   "KKKKhazix/human-writing",
-  "LottieFiles/motion-design-skill"
+  "LottieFiles/motion-design-skill",
+  "google/elephant-goldfish-model",
+  "KKKKhazix/khazix-skills",
+  "microsoft/SkillOpt",
+  "oil-oil/oil-ui",
+  "erkamyaman/unslop-anything",
+  "Jakeschincariol/linkedin-agent-skill",
+  "plannotator/effective-html",
+  "lennney/stop-that-shit",
+  "muxuuu/serenity-skill",
+  "samber/cc-skills-golang",
+  "Nanako0129/sepia",
+  "bergside/awesome-design-skills"
  ],
- "new": 89
+ "new": 138
 }

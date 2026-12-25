@@ -35,19 +35,19 @@
 
 <!-- generated -->
 
-<p align="center"><b>2,926</b>&nbsp;Records &nbsp; · &nbsp; <b>2,860</b>&nbsp;Distinct packages &nbsp; · &nbsp; <b>56</b>&nbsp;Repositories &nbsp; · &nbsp; <b>28</b>&nbsp;Topics &nbsp; · &nbsp; <b>8</b>&nbsp;Archives</p>
+<p align="center"><b>3,064</b>&nbsp;Records &nbsp; · &nbsp; <b>2,998</b>&nbsp;Distinct packages &nbsp; · &nbsp; <b>65</b>&nbsp;Repositories &nbsp; · &nbsp; <b>28</b>&nbsp;Topics &nbsp; · &nbsp; <b>8</b>&nbsp;Archives</p>
 
 ## Browse by topic
 
 | Area | Topics · package count |
 |---|---|
-| **Development** | [Programming](categories/23-1.md)&nbsp;450 · [Frontend](categories/7-1.md)&nbsp;53 · [Backend](categories/22-1.md)&nbsp;7 · [Testing](categories/6-1.md)&nbsp;117 · [DevOps](categories/10-1.md)&nbsp;238 · [Security](categories/11-1.md)&nbsp;103 |
-| **Agents & tools** | [Agents](categories/19-1.md)&nbsp;74 · [Skill authoring](categories/15-1.md)&nbsp;26 · [MCP & integrations](categories/16-1.md)&nbsp;889 · [AI & ML](categories/17-1.md)&nbsp;33 · [Automation](categories/13-1.md)&nbsp;8 |
-| **Research & data** | [Research](categories/4-1.md)&nbsp;157 · [Academic writing](categories/1-1.md)&nbsp;7 · [Analytics](categories/5-1.md)&nbsp;8 · [Databases](categories/18-1.md)&nbsp;14 · [Finance](categories/2-1.md)&nbsp;1 · [Science](categories/27-1.md)&nbsp;11 |
+| **Development** | [Programming](categories/23-1.md)&nbsp;452 · [Frontend](categories/7-1.md)&nbsp;53 · [Backend](categories/22-1.md)&nbsp;7 · [Testing](categories/6-1.md)&nbsp;119 · [DevOps](categories/10-1.md)&nbsp;238 · [Security](categories/11-1.md)&nbsp;104 |
+| **Agents & tools** | [Agents](categories/19-1.md)&nbsp;77 · [Skill authoring](categories/15-1.md)&nbsp;26 · [MCP & integrations](categories/16-1.md)&nbsp;889 · [AI & ML](categories/17-1.md)&nbsp;33 · [Automation](categories/13-1.md)&nbsp;8 |
+| **Research & data** | [Research](categories/4-1.md)&nbsp;157 · [Academic writing](categories/1-1.md)&nbsp;8 · [Analytics](categories/5-1.md)&nbsp;8 · [Databases](categories/18-1.md)&nbsp;15 · [Finance](categories/2-1.md)&nbsp;1 · [Science](categories/27-1.md)&nbsp;11 |
 | **Productivity** | [Office](categories/3-1.md)&nbsp;29 · [Collaboration](categories/14-1.md)&nbsp;8 · [Knowledge bases](categories/12-1.md)&nbsp;4 · [Personal tools](categories/26-1.md)&nbsp;8 |
-| **Design & media** | [UI design](categories/8-1.md)&nbsp;64 · [Multimedia](categories/9-1.md)&nbsp;50 · [Writing](categories/21-1.md)&nbsp;32 |
+| **Design & media** | [UI design](categories/8-1.md)&nbsp;67 · [Multimedia](categories/9-1.md)&nbsp;50 · [Writing](categories/21-1.md)&nbsp;32 |
 | **Learning & business** | [Education](categories/24-1.md)&nbsp;9 · [Search](categories/20-1.md)&nbsp;37 · [Products](categories/25-1.md)&nbsp;15 |
-| **Other** | [其他与待分类](categories/28-1.md) 600 |
+| **Other** | [其他与待分类](categories/28-1.md) 725 |
 
 Identical packages from multiple sources count once. One package may appear in several topics. Detail pages include Chinese annotations.
 
