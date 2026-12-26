@@ -82,6 +82,8 @@ def test_only_validated_main_refresh_can_publish():
     assert "check.yml/runs?event=pull_request&head_sha=$HEAD_SHA" in checks
     assert ".head_branch == env.EXPECTED_BRANCH" in checks
     assert 'success) echo "passed=true"' in checks
+    assert "action_required|waiting)" in checks
+    assert "sleep 10" in checks.split("action_required|waiting)", 1)[1].split(";;", 1)[0]
     assert "steps.checks.outputs.passed == 'true'" in steps["merge"]["if"]
     assert 'sha="$HEAD_SHA"' in steps["merge"]["run"]
     assert ".base.sha == env.GITHUB_SHA" in steps["merge"]["run"]
