@@ -3,7 +3,7 @@ requires=["setuptools>=77.0.3"]
 build-backend="setuptools.build_meta"
 [project]
 name="openskillshub-local"
-version="0.3.0"
+version="0.4.0"
 description="Bilingual Agent Skills catalog with offline search, a local Web UI and read-only MCP"
 license-files=["LICENSE","THIRD_PARTY_NOTICES.md"]
 requires-python=">=3.11"
