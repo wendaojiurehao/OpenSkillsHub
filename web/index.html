@@ -44,7 +44,7 @@
           <input
             id="q"
             aria-label="搜索技能"
-            placeholder="搜索技能名称、功能、作者或 ID"
+            placeholder="搜索中英文名称、用途、仓库或 ID"
             autocomplete="off"
             spellcheck="false"
           />
@@ -94,12 +94,21 @@
             </div>
           </div>
         </div>
+        <div id="shortcuts" role="group" aria-label="快捷筛选">
+          <button data-select="archive" data-value="yes">已归档</button>
+          <button data-select="risk" data-value="review">待复核</button>
+          <button data-select="risk" data-value="high">优先复核</button>
+          <button data-select="licenseState" data-value="unknown">许可未确认</button>
+          <button data-select="licenseState" data-value="custom">专门条款</button>
+        </div>
         <div id="filters" hidden>
           <label
             >审核状态<select id="risk">
               <option value="">全部状态</option>
               <option value="review">待复核</option>
-              <option value="unreviewed">未审核</option>
+              <option value="high">优先复核 · 含非文档命中</option>
+              <option value="normal">常规复核 · 仅文档命中</option>
+              <option value="unreviewed">无静态命中</option>
             </select></label
           >
           <label
@@ -109,6 +118,13 @@
               <option value="no">仅索引</option>
             </select></label
           >
+          <label>许可依据<select id="licenseState">
+            <option value="">全部依据</option>
+            <option value="archived">归档许可已核验</option>
+            <option value="standard">标准许可线索</option>
+            <option value="custom">专门条款或局部声明</option>
+            <option value="unknown">许可未确认</option>
+          </select></label>
           <label
             >许可线索<select id="license">
               <option value="">全部许可</option>

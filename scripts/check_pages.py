@@ -60,6 +60,8 @@ def verify(url):
         path = sample["source_path"].removesuffix("SKILL.md") + file
         assert base + quote(path) + f"#L{line}" in links
         page.keyboard.press("Escape")
+        find("#q").fill("前端设计 anthropics/skills")
+        expect(find(".open").first).to_have_text("frontend-design")
         find("#q").fill("frontend-design")
         expect(find(".open").first).to_have_text("frontend-design")
         find(".save").first.click()

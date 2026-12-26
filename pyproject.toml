@@ -16,7 +16,7 @@ semantic=["numpy>=1.26"]
 [project.scripts]
 skillhub="skillhub:main"
 [tool.setuptools]
-py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake"]
+py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake","catalog_view"]
 packages=["openskillshub_data.catalog","openskillshub_data.web"]
 include-package-data=false
 [tool.setuptools.package-dir]

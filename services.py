@@ -4,6 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from catalog_view import ALIASES, describe, normalize
 from registry import read
 
 
@@ -18,13 +19,14 @@ def search(rows, q, *, unique=False):
 
 
 def _rank(rows, q):
-    phrase = q.strip().casefold()
+    phrase = normalize(q)
     if not phrase:
         return sorted(rows, key=lambda r: -r["documentation_score"])
     terms = phrase.split()
     ranked = []
     for row in rows:
-        name = row["name"].casefold()
+        name = normalize(row["name"])
+        aliases = [normalize(a) for a in ALIASES.get(name, ())]
         fields = [
             row["id"],
             name,
@@ -33,13 +35,16 @@ def _rank(rows, q):
             row.get("description_zh") or "",
             row.get("translation_zh") or "",
             *row["categories"],
+            *aliases,
         ]
-        text = " ".join(fields).casefold()
+        text = normalize(" ".join(fields))
         if not all(term in text for term in terms):
             continue
         priority = (
             phrase == row["id"],
             phrase == name,
+            phrase in aliases,
+            sum(term in name or term in aliases for term in terms),
             phrase in name,
             phrase in (row.get("description_zh") or "").casefold(),
             phrase in text,
@@ -73,7 +78,11 @@ def serve(port, dest=None, *, root=Path(".")):
             if path not in assets:
                 return self.send_error(404)
             filename, mime = assets[path]
-            b = (root / filename).read_bytes()
+            if path == "/api/skills":
+                rows = read(root / filename)
+                b = json.dumps([describe(r) for r in rows], ensure_ascii=False).encode()
+            else:
+                b = (root / filename).read_bytes()
             self.send_response(200)
             self.send_header(
                 "Content-Type",
@@ -189,6 +198,8 @@ def rpc(m, root=Path(".")):
             ):
                 return invalid
             out = [by_id[k] for k in dict.fromkeys(ids) if k in by_id][:2]
+        if name == "get_security_report":
+            out = [describe(r) for r in out]
         v = {"content": [{"type": "text", "text": json.dumps(out, ensure_ascii=False)}]}
     else:
         return _error(mid, -32601, "Unknown method")

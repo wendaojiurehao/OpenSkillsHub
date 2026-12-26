@@ -36,6 +36,8 @@
 - **稳定标识** 来自仓库名和技能路径。相同文件包按完整内容哈希归组，仍保留不同来源。
 - **授权与归档** 许可识别只提供线索。归档固定提交并按 [已核实包哈希](../config/archives.json) 核对。构建过程不重新写入第三方目录。
 - **许可复核** [固定版本复核记录](review.md)列出已核对的声明、适用范围与待确认来源。`license_evidence.notice_sha256` 是可选字段，仅供比对原始声明，不参与自动准入。旧索引无需迁移，重新采集时自动识别。
+- **本机复核记录** `data/reviews/` 按技能 ID 单独保存，首次写入时创建，无需迁移。请单独备份，不要多人并发写入同一条目的记录。更新索引后通过 `review ID` 核对 `current`，对过期结论重新复核。该目录为明文记录，不提供身份认证或防篡改保证。
+- **筛选与检索** `catalog_view.py` 维护别名、许可分类和复核顺序。派生字段在读取或生成静态页面时计算，原始索引结构不变。用 `python -m pytest -q tests/test_catalog_view.py` 检查回归用例。
 - **重建数据库** 运行 `python skillhub.py init` 后执行 `python skillhub.py validate`。缺少缓存时保留既有记录。`classify`、`score`、`deduplicate` 走完整构建路径。
 - **升级前备份** 保留 `catalog/`、`skills/`、`config/`、`data/installed/` 和对应的隐藏备份目录。旧版无需转换索引。旧备份未记录的版本锁无法推断，必要时请显式指定。
 

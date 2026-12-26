@@ -59,10 +59,41 @@ python skillhub.py audit --limit 10 --json
 python skillhub.py export --format csv
 ```
 
-- **关键词搜索** 支持中文单字、英文、仓库、分类和技能 ID。空格分隔的词需要全部命中。斜杠、加号等保留原义。CLI 和 MCP 搜索先匹配再按内容包去重，指定来源或 ID 时可查到同一包的不同记录。
+- **关键词搜索** 支持中文单字、英文、仓库、分类和技能 ID。空格分隔的词需要全部命中。统一全半角和大小写，斜杠、加号等保留原义。CLI 和 MCP 搜索先匹配再按内容包去重，指定来源或 ID 时可查到同一包的不同记录。
+- **中英文别名** 试试 `前端设计 anthropics/skills`、`Ｅｘｃｅｌ表格` 或 `文献综述`。名称和别名优先。网页和 CLI 文本搜索无结果时，对长度 4 到 64 的英文名称提示一次增删、替换或相邻交换的候选；不会自动替换查询。CLI 提示写入标准错误，JSON 输出保持原格式。
 - **比较** `compare` 和 MCP 的 `compare_skills` 接受两个不同的有效 ID，按输入顺序返回结果。
 - **推荐与组合** 使用已有记录和预设的任务步骤，排除静态检查命中项。空缺步骤返回 `null`。没有自动安装操作。
 - **导出** 支持 `json`、`jsonl`、`csv`，结果写入标准输出。导出保留不同来源的重复记录。
+
+### 许可与静态复核
+
+网页快捷按钮显示当前搜索和其他筛选条件下的记录数。点击同一按钮可以取消该条件。详情页提供固定版本的许可文件和命中行链接。CLI 可组合筛选：
+
+```bash
+python skillhub.py list --license-state unknown --limit 10
+python skillhub.py audit --priority high --json
+python skillhub.py search PDF --license-state standard
+```
+
+| 筛选参数 | 含义 |
+|---|---|
+| `--license-state archived` | 已核验归档许可，仍须遵守具体条款 |
+| `standard` | 找到标准许可线索，适用范围仍需确认 |
+| `custom` | 专门条款、局部声明或未分类的声明 |
+| `unknown` | 许可未确认 |
+| `--priority high` | 至少一处命中位于文档扩展名以外的文件 |
+| `normal` | 仅在 `.md`、`.mdx`、`.rst` 或 `.txt` 中命中 |
+| `none` | 无静态命中，可用于 `list`、`search` 和 `recommend` |
+
+优先级只安排复核顺序。文档可能包含实际操作指令，无命中也不代表安全。`audit` 保留全部命中来源，优先列出 `high`。MCP 的 `get_security_report` 提供相同的 `review_priority` 和 `license_state` 字段。
+
+在仓库根目录执行 `python skillhub.py review ID` 查看本机记录。将下方的 `ID`、复核人和理由替换为实际内容后再记录：
+
+```bash
+python skillhub.py review ID --decision follow-up --reviewer "复核人" --reason "需核对调用路径"
+```
+
+`follow-up` 表示待跟进，`confirmed` 表示确认问题，`false-positive` 表示判断为误报。记录追加到 `data/reviews/`，包含时间、署名、理由、固定来源、提交、包哈希、命中项和许可线索。`current` 仅表示证据与当前索引一致。记录不会改变原有警告、自动准入或安装权限，也不会通过 Web、MCP、导出或安装包公开。命令行可能保留输入历史，请勿写入密钥和隐私信息。
 
 ### 可选语义检索
 
