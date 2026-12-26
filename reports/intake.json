@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T07:45:37+00:00",
+ "time": "2026-12-26T07:23:33+00:00",
  "channels": {},
  "cursors": {
   "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
@@ -7,18 +7,6 @@
   "events:": 2
  },
  "pending": [
-  "Ar9av/obsidian-wiki",
-  "gnekt/My-Brain-Is-Full-Crew",
-  "ljagiello/ctf-skills",
-  "foryourhealth111-pixel/Vibe-Skills",
-  "nanaism/yomiyasu",
-  "gotalab/cc-sdd",
-  "himself65/finance-skills",
-  "wondelai/skills",
-  "maxrave-dev/kotlin-footguns",
-  "ciembor/agent-rules-books",
-  "NarratorAI-Studio/narrator-ai-cli-skill",
-  "AlphaGBM/skills",
   "iart-ai/motion-skills",
   "oil-oil/oil-motion",
   "lackeyjb/playwright-skill",
@@ -120,893 +108,1290 @@
  ],
  "reviewed": [
   {
-   "repository": "google/elephant-goldfish-model",
+   "repository": "dreammis/social-auto-upload",
    "counts": {
-    "accepted": 10
+    "accepted": 19
    }
   },
   {
-   "repository": "KKKKhazix/khazix-skills",
+   "repository": "gamedev-skills/awesome-gamedev-agent-skills",
    "counts": {
-    "static_check": 2,
-    "accepted": 5
+    "accepted": 82,
+    "static_check": 1
    }
   },
   {
-   "repository": "microsoft/SkillOpt",
-   "counts": {
-    "accepted": 5
-   }
-  },
-  {
-   "repository": "oil-oil/oil-ui",
-   "counts": {
-    "static_check": 2,
-    "accepted": 1
-   }
-  },
-  {
-   "repository": "erkamyaman/unslop-anything",
-   "counts": {
-    "invalid_package": 8,
-    "accepted": 2,
-    "duplicate": 26
-   }
-  },
-  {
-   "repository": "Jakeschincariol/linkedin-agent-skill",
+   "repository": "Jakeschincariol/replica-skill",
    "counts": {
     "accepted": 11
    }
   },
   {
-   "repository": "plannotator/effective-html",
+   "repository": "Ar9av/obsidian-wiki",
    "counts": {
-    "accepted": 8
+    "accepted": 40,
+    "static_check": 2
    }
   },
   {
-   "repository": "dembrandt/dembrandt",
+   "repository": "gnekt/My-Brain-Is-Full-Crew",
    "counts": {
-    "no_skill": 1
+    "accepted": 11,
+    "static_check": 3
    }
   },
   {
-   "repository": "lennney/stop-that-shit",
+   "repository": "ljagiello/ctf-skills",
    "counts": {
-    "accepted": 2,
-    "duplicate": 2
+    "static_check": 8,
+    "accepted": 4
    }
   },
   {
-   "repository": "rebelytics/one-skill-to-rule-them-all",
+   "repository": "foryourhealth111-pixel/Vibe-Skills",
    "counts": {
-    "static_check": 1
+    "ValueError": 1
    }
   },
   {
-   "repository": "muxuuu/serenity-skill",
+   "repository": "nanaism/yomiyasu",
    "counts": {
     "accepted": 1
    }
   },
   {
-   "repository": "Vincentwei1021/anything2explainer",
+   "repository": "gotalab/cc-sdd",
    "counts": {
-    "static_check": 1
+    "ValueError": 1
    }
   },
   {
-   "repository": "samber/cc-skills-golang",
+   "repository": "himself65/finance-skills",
    "counts": {
-    "accepted": 44,
-    "static_check": 2
+    "accepted": 26
    }
   },
   {
-   "repository": "Nanako0129/sepia",
+   "repository": "wondelai/skills",
    "counts": {
-    "accepted": 2,
-    "metadata": 4
+    "ValueError": 1
    }
   },
   {
-   "repository": "bergside/awesome-design-skills",
+   "repository": "maxrave-dev/kotlin-footguns",
    "counts": {
-    "accepted": 67
+    "license_unclear": 11
+   }
+  },
+  {
+   "repository": "ciembor/agent-rules-books",
+   "counts": {
+    "accepted": 14
+   }
+  },
+  {
+   "repository": "NarratorAI-Studio/narrator-ai-cli-skill",
+   "counts": {
+    "accepted": 1
+   }
+  },
+  {
+   "repository": "AlphaGBM/skills",
+   "counts": {
+    "accepted": 29
    }
   }
  ],
  "admitted": {
-  "7b174ec71039f863": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "547b8b90ad6bbf6f537f3cc25ef537150b636557e38761bcb37367ef1fa4c2e5"
-  ],
-  "563cbaec825304fb": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "99af8d4d8d01727b7c04843ff22d3f570b266262bd821a0cdb988e34de42e9ec"
-  ],
-  "cdfcdfc68df3524c": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "c39577fdeaedbcac7545303cf84c03ada2b5d765317bd6a78dbffc6de110de66"
-  ],
-  "8e293ea54a1aeaff": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "8ba42c354e4d6730cdf974f1f8fd66bac8e1007b083993290a93e329c100a051"
-  ],
-  "a6a50a460f2bab06": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "2c1f029dde78de7305a0140a70187eb445c8e8a18aebfbd3d620918c25fdacc9"
-  ],
-  "16c51cc8fdab06fb": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "3174ae25968c4ff69fcd52441dac50c75806fb44aae9c81eae75e89897a996da"
-  ],
-  "814dbe945d105bfe": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "7085e544e62fec57bd82f5e704f74496a3997f48fa8d1ce296ffe6557f7e5e0b"
-  ],
-  "557903bbca03675e": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "d9983f7db49d2eb9c6b84c7e657638881be060365bacc0dc1b045d0b5b6ea085"
-  ],
-  "5a08d2b114028315": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "14be868fed469b63f956d59b06a82e8d1191c0051339daceb54150496dcd7a8e"
-  ],
-  "e43dae1e0b96166a": [
-   "google/elephant-goldfish-model",
-   "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
-   "1dc5bca92d5f2a21ee8d22e5d1192b06e32594ae5b1262cd7ea908e16073f847"
-  ],
-  "838356e8e8207bda": [
-   "KKKKhazix/khazix-skills",
-   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-   "9e9ce1c502bb0fc0c4374c4bb99b203f95627673ee7346c7ccd7e5cea989c1f9"
-  ],
-  "989f1037ee5babea": [
-   "KKKKhazix/khazix-skills",
-   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-   "30d22aa8716b3405223cdc801c40b4422018887606a5840c62c9fe8cdd11cf1a"
-  ],
-  "e305a1d192d9ffa7": [
-   "KKKKhazix/khazix-skills",
-   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-   "3d372cdcfb0ee86fa541b3ba72a20085c24f6a249052da41c63e04b18a369d07"
-  ],
-  "e2e7a62247e94df3": [
-   "KKKKhazix/khazix-skills",
-   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-   "791017ba0ceceb3c3fbe05886750352f1ae2a1a844d5cf49c680f1ec898bfa75"
-  ],
-  "cf7c6b43aa201e34": [
-   "KKKKhazix/khazix-skills",
-   "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
-   "4cf2d67be485ab61c9c88661be696eebeb4406bd6572adb1a058545453fec553"
-  ],
-  "5eb18490bbaaf2b3": [
-   "microsoft/SkillOpt",
-   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
-   "57de7c5970b83b29801e25596aaa0c4f6ea8b691ac7447ec20f370e2a1529156"
-  ],
-  "d7f15edf3dc8ccea": [
-   "microsoft/SkillOpt",
-   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
-   "c034e500ec492ebeb8b5c99fee767e1d8bd2cba2fe7780265d37dc64fa852f40"
-  ],
-  "35959058a4df7f78": [
-   "microsoft/SkillOpt",
-   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
-   "d9dd6d75a2de7486008f94459badf0fe368c40e47761209190b63bb40d463f01"
-  ],
-  "9b95affe8176021d": [
-   "microsoft/SkillOpt",
-   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
-   "976dc1ce7a069ae870bbc0e47404126efd2bd6b966722ff122f8266eb8d85f32"
-  ],
-  "93e3c81127ce8ce5": [
-   "microsoft/SkillOpt",
-   "6f3f8ca3fb1bd87834ca15a254ba92dc2934cbc0",
-   "4dd6dfe26b2bd63c5bcef9cd269e079a32a25e4cd613a914e3861db82997d41b"
-  ],
-  "5310e2a37baca33b": [
-   "oil-oil/oil-ui",
-   "5c8578209764900df93fba6762cd74ba88e23cab",
-   "cadb6cf1ee0fda54d6d767ba6a82aa0bd57c6b9e7f435cce8d7475c87854e0bb"
-  ],
-  "bbe78f4c10a30e20": [
-   "erkamyaman/unslop-anything",
-   "5c8aebe7aaebf969d330429d0495ee28d3b15683",
-   "890fa9015cdae7e59bec4f5cbc2cf7d0ec8c14e2822b9607fa8b57ac11b46cae"
-  ],
-  "4616150ae37acffd": [
-   "erkamyaman/unslop-anything",
-   "5c8aebe7aaebf969d330429d0495ee28d3b15683",
-   "76196ae149cdb60d1677c6e024cbd6d4ad9941a40227af9036cf9c361f40a569"
-  ],
-  "3fed5ffa2edd08d5": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "36b1fcb288f8228bde807007a4eccf3d0e8eb36036cbd7b1ac059cec73f3f165"
-  ],
-  "e65e237a00aa2641": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "d8e10fba246af670d55285a26f11c54b4adeea2bf526c2a7a19e94045797f2db"
-  ],
-  "e8b29062053ccc14": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "f28e93d2f2b8161bf4c78784ed9c34c977f63ca39c391b5965909e45bee65d9c"
-  ],
-  "0fd02d6d8b950c26": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "324d4acd4aaf9f4fb2c74e48cd1d5b37d1e6583fbd9fd685012ec858e96e026c"
-  ],
-  "00d0ab6c7e8c3daa": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "1e7a5d155cca0aa7fe449a4f7ca98082cb614c78775528bc2691e4d989b12417"
-  ],
-  "3b28041db74434b3": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "5d6520e2514e4d0cd2b6ca9fed4a18ea66d997d5dc4f8b84f120476b7cfeb1fc"
-  ],
-  "8080f44daa0cdce0": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "aa2af291ee15f5f89c2a9e98e5f9ba48a5a940a08ea8455d4d37a65750e67fb0"
-  ],
-  "c67ec269e689d296": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "1880404f66c12d6fa9d657f02e4bf1976c64f94e1349425e7dc115d2cb51017b"
-  ],
-  "34b4a4fe95e29bce": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "93f16435048280a118831816ca7685c648b8deeed20d2bae85534df82c0cf626"
-  ],
-  "38ebd07d8a34fe7d": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "b2ecd2d0485149962f8f0cacd24fbf138bc7db4ac4564a2a1d89a2557d0959eb"
-  ],
-  "282faae39ec96587": [
-   "Jakeschincariol/linkedin-agent-skill",
-   "add2c23882fe79180737d242ff80a5da205eda6a",
-   "c70d7da1ab465db9203da92ff42dafa236b2726431aa1cab92433b196d0124ea"
-  ],
-  "d143bd3d2e1acbf8": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "c39cf113627a39e0e0952c510d823494784996dcf64c77214f61b35a2c0e8378"
-  ],
-  "6384f067ea1b150f": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "6d1d130e11b9f6948c32484429c1e24f2030c08cfc07d26c87e59c4a63c9c113"
-  ],
-  "911166ecec1b337a": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "3c56ef8393e429750ab32b1c0c408873281cd873ef1ff8dbbcb33f75df3fcc9d"
-  ],
-  "ecf35c05cc5be2a6": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "ddd33da7e91d6ac095b920dc5fd9a1c7d18bb6e342d341508e82dcaf3763031b"
-  ],
-  "2ade433edda21e8d": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "9a6bb83b987076dbda7d6b2f159c89c6a9e15a524ab4439a36f217353d7e3a98"
-  ],
-  "b35198e65b061641": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "f210eb4920080289aa106ca1c7430b1564f06c5ac385e54428b2f0aa0a66c0b5"
-  ],
-  "1e206f36ccceeda2": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "713e5eb85ac45096308ae7b4e8570c21b0b59cfafde244efd739e9e838600662"
-  ],
-  "85f69a05d5ce439a": [
-   "plannotator/effective-html",
-   "f285e00857e393b07c3f7bdfddc811161c36d1ec",
-   "e532ddda2b936fcf55a2fa3cb271200aba6767f1f81f9c942da4194eff287a9b"
-  ],
-  "8f9e961a5fe98be7": [
-   "lennney/stop-that-shit",
-   "ad878aba51b228db8d5053d2c8616448d50ec1b2",
-   "5cc8edb86eb68eba5a6afdb6170e21b8ad67055f875b608e576b8c736ef1e37b"
-  ],
-  "43a91201b421875a": [
-   "lennney/stop-that-shit",
-   "ad878aba51b228db8d5053d2c8616448d50ec1b2",
-   "ebdc42a5f6560b4dd7765a40cb93e734101e8b4f785d1bdb7e14678091f0c45c"
-  ],
-  "7c2c022d7f8deebf": [
-   "muxuuu/serenity-skill",
-   "193e409c6ec6acad8e52c29c0570470ed83e3eae",
-   "f5192eb5dc5b270abcdb4905ade65ad50d99ec94d4df46550a623560f62942a9"
-  ],
-  "5845ff0ce4514658": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "15c381160994f9fed2fb41b348078cd01007929d38c4ab664eece6d8075cbf7e"
-  ],
-  "6470951c5ec23d55": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "568ec4351c17f777ebf6c186868f58244dd0f501f5e57f2ddcc5685de6412bf5"
-  ],
-  "130ed8644848fe0b": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "471f020a22596d015bd1ba98e5837a83ca65a19f4db6bc3adda1f91a2f685888"
-  ],
-  "a668ab5b44232d39": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "a592e965c610b10029239653dd099e703693fa6bb91e72420234cc63450bf32e"
-  ],
-  "0b0456d19fdd0879": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "8869a3103270b979691f3d2f21d0b83d6127181ef900bdf75f19c12a260981a8"
-  ],
-  "1b8c9ba1fe2e3ee8": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "8d2cbda91db8cc05a3eeb531934cb2470cf3914fd27b157f74fe0bafd80ff0f8"
-  ],
-  "0cd9588867e4b1bb": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "92432f6c62976b47de6a09ed15b0cf5259275102934b0273359d66789b41e995"
-  ],
-  "8ebf68e592c6408e": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "632209618b12b5258671145598300af36bf7d70b8ecff4eb1bf498b791de0d1c"
-  ],
-  "d681e5f535f810c3": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "3a4ef88ec2a12c4ea2cb07dc05f4d05606e405543f61f41bbb5e141329c091df"
-  ],
-  "00f01dcd22d49a0b": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "d3e687713adae0bce95586d6dad7497ccb6ac079d7dcec5ad203ec5ec967097e"
-  ],
-  "c690d7330c812b1e": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "0e45a29737357d98e47a46027c30c4d3ff190a9eac9f573b2e545a3416c9fb47"
-  ],
-  "c73af6aed4de9822": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "e40cb6f11b89046679abcd2b7d60ee6cb38bb91216897d345c39b9fd10d90baa"
-  ],
-  "cf43bfcacd23e23c": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "22bb90b2ea3447b3583f4a573aba1d7f9235f9cd7ab2a5e4265957ab94dd8a54"
-  ],
-  "46cfe00ee06dc71d": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "b1952f25b9e3125c515ad724d25a397a23a4687d77624e666b4ab3aec6fd9e94"
-  ],
-  "d1efe757756c6413": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "51b66c3cbfe8bb26205671cc26113fa1dd7b661a23e8348e0031664359cb3f0a"
-  ],
-  "171815641d99c031": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "b51e82db6b70138c41df9af38b1fea8e9e04d31f2ea5e1e03cd504c87d7fdf18"
-  ],
-  "eeed13949dd58578": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "e87aa1fb33a6737a247c3ea34f421692ad28ecf5869d0c6b63b2c76031ec7d53"
-  ],
-  "b2510aa524cd4108": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "269488777bce5510cf0343c2d88e9f2197bb3b03a582a6b3ae6d5b3f5e40bc64"
-  ],
-  "9417f7cecc0cf8b5": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "e98219555b52b36955c254a7fab6f7d61a4760c9c0d33fb24c9066c59f5765f7"
-  ],
-  "97578984458bebbf": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "fcc20b249d92d2f033a4c750f583b4eb0ca6d200842d85b55726f663cbf64832"
-  ],
-  "a8a0555dbba93449": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "77bfa8bf0b688151b2e15ec4f3a25f9bd7fe380201cfa38682c61b6cce829925"
-  ],
-  "aa638fd6aacd6e6d": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "bc059545db4031c6ed5ebb5f4589c7ed03e8a8efc0282513255ce59b504bcf14"
-  ],
-  "baec477b006c9292": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "322ed2861dd2f4452e0a4113a4aa824cc1bfdd9e1b0befbe00b205b667146be7"
-  ],
-  "1a9949a66cf77c27": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "659f51b59022c289e060e008bca84a364ab83b421ce15d464c3eb6ca27d642e6"
-  ],
-  "d29ccaf9dabf047c": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "6cc63eefd0831bce28d9de9f62bdfab3c36b566754d656c6b68241bb7bdd9c4b"
-  ],
-  "be6e8d1a8c77a0e7": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "1fd45ec5e2bc3f5254be67ceee427f47a4ce8df531bf88b777204d63ef3a6627"
-  ],
-  "ef5bdf7ef56572ed": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "9c94109268bdf6c7cb98e3b6d3ab7c5cc57eee1c8e037a35649903f7ba438641"
-  ],
-  "ad16d64322d8f99f": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "038aff4d47363b2a408d958340b77fd907cdbb9b25fbc8077f6d81d86dfd1897"
-  ],
-  "daf474eb5b2a3916": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "4949ea9fadef6e975d322e4d1f0e62f9a1653032515a6b79d7f81a9050e2e9f5"
-  ],
-  "067fb67c621e17e6": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "21ebb44b78276461dd28a2ffa1aae11fbd1cf679d5100fabf808e30482a01129"
-  ],
-  "9529dc685325b240": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "7e7a09ac85fe24c061cb0e4662a37c3f2c35bc33c611039df4717ad4abf93d97"
-  ],
-  "2cf7fba3bc7c7f1b": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "1aeb57a7a25f6fff0eef8bd401eb2a7f7088d8f1d8a474f867a1d5a8b266621d"
-  ],
-  "fbdae355d3f8df4d": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "4386553111019f3360622bce164e0514cd50d22bd1f5078fa9c314ba5053055a"
-  ],
-  "903c6714b04dccf6": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "e88cd632bce6e3ab584ccc00a82edbe3004eba670089d64ea6cdc02443dd4404"
-  ],
-  "93dd14c7a176f0ec": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "0c8d70600effc799d930dfe6139112bc56f63e606b6d412a55551b65a29e85c1"
-  ],
-  "64b1e4983b38d77a": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "1c1ddb9a74dd90d0c5d513522ebe184e0eb82919d5746168c9a3dfb932ae7755"
-  ],
-  "4642094c2b16a487": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "98d0915f22c44c0f215f361717f1977d7e9f56eb14a7e61f37bbbdd75c6b4af0"
-  ],
-  "346d0ef094fb50e4": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "68c6cbd59c4dad11e09bdbbe674ffcde5305fda857f938040ea6c508d51af42b"
-  ],
-  "24700b38a3f4db2a": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "2b3cfe5c7eb08ec3e3549c2a0d3324b11106c5ecf0ac02b68e8c193c03fcc185"
-  ],
-  "6b0aaf8127af7b28": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "dd505a87a5825ded798db5ca632882413274c45115d7457fdb110275cb246442"
-  ],
-  "df0cc5de72275dd4": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "d09e1a6fd8c93dc87db14e3d9515ca2d0ced3d2fb4d1bffcf7bf957f54acfa6a"
-  ],
-  "ef1d3d030c937a99": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "b3734f8911df6577d39dd86abb82b5e76b085052de51280993d32a83c91673dd"
-  ],
-  "3134b097d31bc4ad": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "c3807924398762a3965d9595f21e1d9e9b3bcffab05a60229185462228ad8584"
-  ],
-  "2da691c22065c47f": [
-   "samber/cc-skills-golang",
-   "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
-   "622128d2aa9d9df947a777470c03db39f06277a682b9a64f2784fe6d3e5ff813"
-  ],
-  "7a645e36765ea274": [
-   "Nanako0129/sepia",
-   "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
-   "7f96bf5ae876b3190a0e61702e047570f4c65067d50b4063969d66879afcf088"
-  ],
-  "5d039d823c762a71": [
-   "Nanako0129/sepia",
-   "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
-   "05e676beaaaa793ec272f9e362ccfddadb3c6b3e49de41d02c39056baa77b207"
-  ],
-  "d5b9c0f08195ac62": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "14ac01569171cf7ddca37e44a9158ea564206e41c0360c022bd29a2ad3268b37"
-  ],
-  "c2553f059bb8a4ce": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "631afc1c7ae2e282862bd1df75ec8f80545f18526f265b8ae99b14879c8c6066"
-  ],
-  "0029117e5ddb6f9e": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "9fb08978b76abc6fb6f845c1625ab5072f806f43d70b19b83cc9684382d31f95"
-  ],
-  "775e1bba101efb8e": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "da2b54601bf8284417386f969fea409d4ca4887d58e5b2357c3761d59ac1ca12"
-  ],
-  "5e085bf89cf72239": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "1660ae5725b91b44507c4e69db98c9d7daa4287edce56e872948b5fd42de951d"
-  ],
-  "f1f1a0655ca4bfef": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "beb29ea74975f2da6dce67b8df868b6c6f304533201c47597427c45be3a8413a"
-  ],
-  "9bdd39fcc14baf04": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e906746a92e9acbc69ff2d75ef51605d6ef30998fe79b286965f35de0b0a2521"
-  ],
-  "59e279466ae585e0": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "a310e6b8178d54196fd626db69561f430010c3df4eed40e58ac5c0ca231291c0"
-  ],
-  "1f3ed33202ddbcf9": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e39d8066561375a90a2cadfa5dd6d8fb00eeb120435072c19b9f8009bc828718"
-  ],
-  "3169d7a1f4b31203": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "6a4a3690cc052ee1173abadce251bfee9f34e3b962c81b7bc2ebbebb249ca803"
-  ],
-  "494b19ee75073c92": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e32b24babaa64317840aa1910a8b36d8605a042821d82775f3e5dc3284c19aaf"
-  ],
-  "bb5af21ff163bf96": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "12a35b650906c1eb7f06b939c23edc07badd099db086c16ec4cee139b51abaa6"
-  ],
-  "d621acaf54645caf": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "890a83c920726e29771024ea3dbd8354c800f0edd7a32cc4a61fdf3517f654b5"
-  ],
-  "69e7a0ef951b282d": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "a8b50da7cfcd0e64274b2555ef3e6532b4a57c01a437f85aa6a9c4f7406fc7cd"
-  ],
-  "9315f26f144517b4": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "a9353fedd1286979ad482ce6b068a04683fb651ec0852abe05ce6943058df5aa"
-  ],
-  "e392574de8198078": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "25db543fb71e016881d741b10e87e880c6d68458fa82e1fe000dd975bd58b75b"
-  ],
-  "26ca18bb7052eb15": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "06e279d105275789c9a6fbcd056ea0d8033b21bc66fce1ffa2b878dc96479855"
-  ],
-  "f15fb14b4427cdab": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "3964ad2535bef451936431989d95f892267dd3b1f3451d98ad437bcc5d23ca43"
-  ],
-  "171f81902167737c": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "093bd51d4a2127e892fd9ee0cb702eaab2094bfbf889dcb95b5afa25a1d47821"
-  ],
-  "e5e9d7579a237984": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "10a206573472021c654dd6b19973ecd9174eea4e2c6e5a35713b58a68c5289b5"
-  ],
-  "21014e7640b49678": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "1b4bafa3c55c1c2b08f8dd7da1fef5548fcb39e9764e3b73f5fc19d1e13aab0f"
-  ],
-  "595f628f89bb6ffb": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e9a03c68e0a650d7f0aa55c7a658d3819dd9af4f3a186b779da5b006353cd631"
-  ],
-  "7b67a1ab174bdeab": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "b0b26e450d538ae372ca2d208baf50e5afd0892f7a0659736458fe515aa345f6"
-  ],
-  "fcc57075494732ff": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "1960fbc528e89a201dec40261e51424d924854af76ba4208c69375350128041c"
-  ],
-  "f0017176c755e613": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "1d5372622fa61c8140bfef82d6d9eba733331596b6816b2e63cca0094ae95882"
-  ],
-  "74722f0c396db075": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "98edcc799a0e4b3c06e2fe95306e8e9c14ed98ff2cd2cc93dceebc6f133ee1ed"
-  ],
-  "a0565265ab6913b7": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "d06b95ade17c9b9a2c979eb18068657b90b6ca4cfea205a26693fe358091c146"
-  ],
-  "3a8872fb1321f912": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "39fd6f7f61bd8ba3cb5189a58665bc58cb01b4cfc90afe9204e83e1d7d854232"
-  ],
-  "22fd69110c21d887": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "b0744857750d05523f08d058b7ade0ea24b60dfb6b6b3a91cd99ce6adb08e4b4"
-  ],
-  "feb88ae8a3c9ef3d": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "572ee328405ce702d7b30bb32c7d2506b95446ce6bb62a2859a15f09d47dd5be"
-  ],
-  "0bfc8535daa51355": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "cdae92ffff1111c7bfac6f16026cd2bdba87193591eebcd5d7c7b5080595bd03"
-  ],
-  "859df0a511ed3176": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "dc50820e3c819e7e1495fe3bdb5d486fa1e71db400fb9d00debff1f2272fdf86"
-  ],
-  "3911c8a08fac7eb4": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "4075db79837ea4eb0853cf798002f67aec7f1bacfcad3e2410eb7aa1220e5fc2"
-  ],
-  "110e27d8d866ee37": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "c7c83be9e9691cbb29d16aa843538225caa41aab6b65ed26eaaada9c46e9b0b0"
-  ],
-  "b1b09e0d32b9c1e8": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "f81eddfcaf557c4442fa928b33db38918c41b05ec2a1002ae5bde82efdcee750"
-  ],
-  "19e9be3cbbdb4a8f": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "5480ac6f24e08cf564d1ab2a4cd9105aede1798ba180234ca61a63804088c1a9"
-  ],
-  "861183ac3fb37933": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "9755cbd2b13b2cfadc11ca65980c9530ba061013c354e96543b3f36fe4876436"
-  ],
-  "6ecfb411bc2c6628": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "899494a0f41fae5cd8b5da6f7cf440c07fc52ff532296fdbc538511ebcfe6086"
-  ],
-  "3a3295032153e497": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "505e1af3a26b7e80e6c23b89aeba73dd56e808e0eb0079331c54e6773d216231"
-  ],
-  "ee487630fc20ed5e": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "924d11f7516b42892f4a91455f204a29821cc3b16ed503086fff285dd8964bfb"
-  ],
-  "f1b00db39494f535": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "6837ad22412f5eb8b1b395a75b2ac76c4eae657b2b66489d050a4d37ce58937d"
-  ],
-  "729265ce3beb79ea": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "3a0b1d630c9a5c81ec12e1693502255cdf52421cb6a3618b011f26709f4bb0b5"
-  ],
-  "7cf2cb3cca0b2e31": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "8fdd2d4c62012dc92fb201b62b39511de8ea333303487f492a5abdf32544f594"
-  ],
-  "74b2900294bab23f": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "41525d60ad3cda7edad415047cf1c38884a600c0c11d35b3f0a185d8ccb90c20"
-  ],
-  "34d04be80a8f640b": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "a891fccbbb62f5e059dd1fa39b6f8f3cf03cd687580ee2acd92e6e7947f05f8b"
-  ],
-  "f5df053d5fb7f540": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "d644464464eb67763127dbff76a424089b3746db5922b39890251ebda933a973"
-  ],
-  "22cc889145b20362": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e0fa0a34403b48ec86bb8b4eefb757c845a82e4838a4575ab91f52866f7c46ff"
-  ],
-  "b401bc185c2d9fdd": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "d18a84a2bc1952b2f39f4acf84c20d67fe1d945563574b176f9610886c9879d6"
-  ],
-  "a02d7fd5e4935898": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "c15ce698fcfdde74d78bb7850272e383bed7dae67db106460ca3365f988c1112"
-  ],
-  "b1a6dcc50c26c9b9": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "7b09b2d1d6f7eb797ef56cb82b8b40d5483a7a819a04b330042416c54dda4b6b"
-  ],
-  "177d7f194cfb855b": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "90e668413cd5bccf60b35a45b4672319d47c404e5ce18913cb9be5cb09678384"
-  ],
-  "ead76fb18585c817": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "21af2ac5eca6d19e64842892f710683ce19e6f8edb4aa5341319b6c448fbd2da"
-  ],
-  "db5b7951781ef5d0": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "22cbd830f58de54466b3f62a2a2d5ec40850c8c02774bced38f76bc94f4b5c8b"
-  ],
-  "66039406f603899e": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "255d1caed679633fdadabe5b7af263faa8409650957e90806d2ad0a5a2f30b19"
-  ],
-  "873e3a0c98e9f526": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "e9ff2a61067e6f754746ed6d97edf37078a7330e0fe1df5d6d28594127a14fb2"
-  ],
-  "612b15d5b181bab6": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "ea374c0b02c017660b13ced254ee8386a9b06269b2e81153eac1b0af8235285d"
-  ],
-  "acfdca3b71809dd2": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "dab45cfadc5b1b8ff269110a9031b9e9a6b3e2dd41a12c3a47bef6c66b50bfe2"
-  ],
-  "b987eb670ae56ece": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "6ab8d1e4917c95eb652154cd4240c49578ca87c642ca926f7604ee360153eade"
-  ],
-  "74d8f5cef9271a2c": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "767b8f73fe66ecc96b7ca18e61a50f99b50787b5f48d338f0d376f1d0c028554"
-  ],
-  "e9b2e56dc9bfe764": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "252ef0791bd4a2af08fb525902eb2c87c0b04bc4737a5997cdf93d840c09af60"
-  ],
-  "ebbc0ea45bda9ace": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "cac780402887747a205502bb44a677973265ccc017248cdd27f89bd4257fbcfe"
-  ],
-  "c18a852f219b4541": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "372f27b612c1031d666d4d5afcb3bed5537f84afb59a5151408ffa34ea4b3e97"
-  ],
-  "5adc2613f3dc0233": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "0d086c052c68e1475f9f36991252a07dc6a5d6c83271cc15d276b37df8e3985f"
-  ],
-  "a9ed7a56edc37a1e": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "7a6c3e9b131293f9e65cb297e0c6f97a12e57422d2aa9e08fbcfa3bb1e0f6ca8"
-  ],
-  "de63daff0bbf1638": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "a3b69a470be0942f42aba2502bbe9e40d16fd9cc8883691f69e96c9cf269a573"
-  ],
-  "65eda7ffa92a70a8": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "b3ea50d396c90cfd8c646c1736defdb8e397ac96303f1dd03d460ef00fd0b008"
-  ],
-  "dec2f2fc6af6d5e7": [
-   "bergside/awesome-design-skills",
-   "f631a09b4fcc0166f2e2c1a8c81906ef680c57e8",
-   "d072efce831c05e908f26cea36ccf19e1579f12549c16c9841f474819cd61742"
+  "dac1a9bbfaeec338": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "f6b8ec7d10f44b76ad3959b2f92f37e3ca4a8e7ffc55d865b65108d5adfc9ed3"
+  ],
+  "50419820b58d519c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "9bc7facf9108b7a3f301775a92d0643fcc19a35a1003d8f5d6f5a565e2cdd496"
+  ],
+  "a3110c9d48f67b52": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "9a6212260c5e5a7feb7f7486db40e0065bdf8df7fd450bcc4de4aadb5a21e49c"
+  ],
+  "f4dea2669c382152": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a8557d75802ec03d882d63ccb5464f654aa86a657a3722bc75a977fbdeff5bd9"
+  ],
+  "b77172a907427447": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a4e098bcace6e93db05c1a43df622fa566f05b8f05e8bdb6faff1a008b4fe4b1"
+  ],
+  "2dbc5fec114d438b": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a0c8620338ff95e0cf9c8881336a3da383198e6a600751e461ef0005ae4be391"
+  ],
+  "1669839f29e90f3f": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "7738ec376abc9b9e15d8034307cf94b508978a0a6d2262956f6c483ecd94341e"
+  ],
+  "e9e113c235b8130c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "873982233b4d025ba1660a1edaf0084e2eb3dfe48559edd58d8ed9b1ba0d2321"
+  ],
+  "a82294bb28725c57": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "4aea44d5dafdff1b3b4ef2ff9ac9b7b8bb8bc3a63cf845ac0f795f453280491d"
+  ],
+  "f51eacc184bb196d": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "57fbddc4b8b1aaed2a5ce277026c13adebf884885b09b521f2d6dd5e06cada48"
+  ],
+  "03639711bbe4e5f9": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "ce190592692d5a3c4b6dad618168169381c51b3bfb9325c7872ce332731fcd61"
+  ],
+  "e3e7d4406d2f5a7c": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "a2a271c7962bf495de6920518761b5c9853c59c06e558f9ba3de33732e21de0f"
+  ],
+  "17c3e9ec354e04fc": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "465decc52da56dfd9b7cc50c5027c6840a54cfa41c115ea8a8b20985d00167c5"
+  ],
+  "de76f735c49dfdee": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "487747d01000ca955fe980960d815f76aab4b1ee9a35d9bc58f97b6c6c6c394a"
+  ],
+  "c94baa4de67604db": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "afcc7d47b7c656ce8383c923d579cb8cea66592926a5622c329d02f8fcaa4e14"
+  ],
+  "b65eb5f83f9c2669": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "8508820a0cf2ae59dee504f5a6ecf3fbf7e7566bf9b950ca558ca4cb1eef02d8"
+  ],
+  "7feb310406d20162": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "b718bc7b2d32312621eeee8d4a723cc9afff01d1e6cb0ba835f3e9d877d77a71"
+  ],
+  "090f68a15d44ba05": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "6b248bde0e43acd39c9e39b5f139b2a8c41c0358b80e3b634f19b324f72cdb68"
+  ],
+  "21d222a9bb5c783e": [
+   "dreammis/social-auto-upload",
+   "ea113097bd14956975129f0008ecccd221d02218",
+   "7fa492e17820659770d5ee951c03378b33779485a547c6419d0b57561a8f821a"
+  ],
+  "b8bee0736c77a20d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "af9fcac19b797ab129d228090a789c9a7ad962402e3d4334bebf7e30537e2dfb"
+  ],
+  "b26fdf20f539c319": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "282e206503af5fa62bffeaf2bf9fa6620679455f550730b769c9463d2e8803ab"
+  ],
+  "b704b3b07585b584": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a4156989d150210ee082703aa733e36b022bba81e8338bcf53107e5b4017fd43"
+  ],
+  "7feb4580f98395a7": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9d0d9dd9e7b94378a086524c369f183bc33ac89f362097a86962b56576ca84d6"
+  ],
+  "432747bcd429bd43": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d78e95d3a082f640ab353001a678160a699be39808a85c23a24d51fe8e3d8600"
+  ],
+  "546e6498e7a1ced5": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "8c981efb1cd82645efcbb337305f2ec0d66def69742ea8cb185fc0ee65feef9d"
+  ],
+  "c53ec89546bd40f7": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "071799738ff645846b2e58972cda68d6f1a4eb76b391fdbf401d4754a19a08cc"
+  ],
+  "3ff0ca44b7c0ebfd": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d92c164aeb04b1a4c9d494ae3ba728b9f285d75a01f55dc5c9cc73a05759b856"
+  ],
+  "1a0845d1be9f7dda": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "20e6f4b79f9f583c6b670603482206da41b76b7b2661860d8950fc2230f2c5dc"
+  ],
+  "a0ad7b84bf8497cf": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c7c1976d3ec3fe85353b5aef7143a302e0498a35d49bc9df884b0dad19505166"
+  ],
+  "061f3aaa620e50b0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e13cbbf139e7ea309870dbbe1641f25b91c203d011b33b89d0e80a6ab94d5a86"
+  ],
+  "f66486c6e719b3f9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "653965d181b32e8956a5727fd81301271d09c5c38253d035991b2fdfd89e50da"
+  ],
+  "bcdb24fc41ddddf2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c8ba5972e0a4e67270c4a7d8abcdf0d75dbf87da394a7e370801d928267e4c95"
+  ],
+  "2cd7a42e03216ea2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7b2e85b9b74baaff48d4e5fce67442b1d6624ef37b9c2377a849c4e9604df79e"
+  ],
+  "70c74bbcbcb6dad2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a8ac6821eb40c9362b9f3787a510e4fce9ef2c814e4e9b6e08f8fe146306b727"
+  ],
+  "b371f0121f2d2f19": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "fd791005c5b730797ea22f9b5776d23c7a9e4d882243667cc45348d5212b5232"
+  ],
+  "1a0046ea6a9c7c67": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "51ba55a2182f2fbb97ec4558c85ddedb1e14ad11a5ae551b6f0af1472c90a354"
+  ],
+  "a5e8c91aba80efb9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e3254d95df350f970f2f26e891c38d60349b5dacc57d35c5896916dc2bcfc7ae"
+  ],
+  "9b31271552d84396": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "d61d0fe861751d443e3947bcf2df4792497fc5a603b004157913faf00598e633"
+  ],
+  "e08ff0661f8db9c0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "40ac27adb972c368e2aacf9e501fe8125bb779d8a13700189bd0ff566cc0ec31"
+  ],
+  "4b0d1cc449058ea1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "2531bd5379e6d4686377d79c92dd307bd7095d2dc81671ad165fe83e685e4694"
+  ],
+  "06667b7d60dee01d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4363286601c3e511f53ba10e510f8a274b74c32fe42da8843c27c6adc77ebe65"
+  ],
+  "d357fd224c98639c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "243744162a7f98b0175a0f4c7673cb07d0b2d0387681c8cfec6bca04eaf30c98"
+  ],
+  "077c507ce220b772": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9ad30fc1d340b0ef35bdab771b2a2ecc12a7fd28a4fcf89ed36616c2f73305a4"
+  ],
+  "1c7b59f908aee09c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "934a0a273df35288ce29efaeec68e2e3d9f1d36723a2902a9f7da1c5ea6581a3"
+  ],
+  "2096b78738b64540": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "98375f35c7680a02f791afa0d2f4e49d86661514d7142ac86617dfd85e23f7df"
+  ],
+  "7e77b7aa4a88684c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "755aa51d5d222991c709b58bcc77c7222e972ce02fa950722f30b6d54411202e"
+  ],
+  "c8310b53cf55f57c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a70db8f55998133db088892856a0cf652c7d0a751f8f0d46e91d897ca0e2ab76"
+  ],
+  "d9b95c7489d79d67": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a3b25e46750e8ce52af7b521455fca8a12c1a99ac460e48700e131c64ddcb96c"
+  ],
+  "ed26b01e3bd0b76b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "2d598964d76d4a3e345c5ff8f9f069370c1ebe2a75151e886c0c9afe92369e02"
+  ],
+  "9b67f6b8be768195": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "279382e45d813d9893670a3e8d03c154fb21deb5501fe94f4f95573b147337c1"
+  ],
+  "aa02e07624a63bd9": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "6b37e2f56025f0fdae1df9f15c11f2f0b684f69728c0ad7d8b86521c90c2a5dc"
+  ],
+  "0dbe4a8a91cd70a1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e52a653f0b43693437c4053a45e8a9e5d1c7a24d68bc204ad889fa59ecd2865c"
+  ],
+  "5103530fe996c45a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c8dc16edae10593d6c3ff7ef02387a1256ae342ae6104a628b438367b3b5c3bd"
+  ],
+  "1475a42d1cf059e1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "88950921437a80352432c54a8b6e4a2b9675b56d50b020956ec23c61b34c3caf"
+  ],
+  "8aa1651862c04a5a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4ae6425efc24497d1bf680b4b2a8b3fd02479bb4e5e1ebf0a144f401c2520f8f"
+  ],
+  "fd71e076006e7b68": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "66234d5170d65a0e204655cc8a09cfd9862ef7f9cbe5ad96feee0b58339bbaf5"
+  ],
+  "35596307a00d6cf5": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "eabe88871026d0413d71b3b51c3e4a2afbf7e26370c1c48cff3c96eef70c0a2a"
+  ],
+  "687f647c3f97c2b2": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5b67a9d76d7202a20bb1c721837396daa78bd3c896fbe947222a49987d2d0e52"
+  ],
+  "c8959d4e91d77a4e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "094ae5f47c8ebb05294e7138ca88a8392b457e1491f6df2f84756f411cfee734"
+  ],
+  "8cffe4de36e4fc3d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5b17487624e890ab4b35793edf122a94b2067e20965ec230eef85831a2ae5746"
+  ],
+  "d26cb16eae045fbc": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "265745148c0fb8d94ae7cb347aa6128359aba636458d886d55f5355893f007f5"
+  ],
+  "a473949faf0ed9a1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "df5951a2afa60da9f1729cf3d078c8063f6af49bd0dd76f912e2f1bae7b76a3c"
+  ],
+  "39212b83ab6a7a7e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "9268d9a8238708d0eda797e3bbacdb4d614e27e0eeb9a2f495dc1d88db6990c4"
+  ],
+  "bca99dfab1a8e8cf": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "3cdd0ff65bc33c46aeeb329d7426ed22101a3f312249eb85b66b87fc55f83eb3"
+  ],
+  "cf5a22b7b6fc1c1d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b129bd9b8053a3b5cc14bd770eefee9f156e161c79e52e3c9c4daf495ade5975"
+  ],
+  "312fa589b5525f22": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a63d0329944cf5bd932294c9f493bd44a961a9577029e06e7e2a1ff6ac57ae96"
+  ],
+  "95c620e33d0e153c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "25d0839f50b494ce5ab606041211b0ab5f75917c98f13fb054ab5c381da797b3"
+  ],
+  "8017eb39784bd185": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7bd93db63de27044827fac0c908bc80de1140f09e4ee2446339979f2bc3eb64c"
+  ],
+  "f1078d299a999b90": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a6f4a2a27bfef0ffa71fe6cda4c1506f74b89f84956d16fc301be527f12bcabe"
+  ],
+  "eb615895c2a3ad69": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e0f929230142bf66936ccf0db63c301f85713e0e0c2decae7c191def752d7737"
+  ],
+  "5c44fe71cbc8fced": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "11d20c3061ea48a25ad26cf99d5e018068ba8f581553d493e562304a7bdd3dd1"
+  ],
+  "4f8eeaca682d0518": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b643a3b85dce74c520ff53f96e4b40d3ffb5f815afea1e9fb7af8f2eda0be61b"
+  ],
+  "79e87b65f604dbac": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "7b9f516043efe5fd8feba3b72b850045d1b6946225950183dc67f9a8fb6fcc75"
+  ],
+  "1b7ad1cf123fece3": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "cda455a4c26fdcd2081b2b506d10dd89a75b925a64da14f557b7156bf8613c8f"
+  ],
+  "30e3ec7a54f668a0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "ea61d5cb9a8853afe3be0e7c9ee81e8ac5c366cb4391269d3660ed7d090c7834"
+  ],
+  "5e9a4f90b1d83387": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "bf8b736dfbfcd59b876f22d0ffb76daf355758886130f517431a71fd85eaa6b6"
+  ],
+  "2dae9f70c59c9e6c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "0238c484504c35034d4c8a66b8f60edff3a45915f15dc5e3f1e6c230c219665d"
+  ],
+  "c8ef9118a943a1ea": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "f369cd286166534038d5c12c2fd9fc71c37c8c12d44b783b3290ed30bbf5055b"
+  ],
+  "d6bac760915d5a17": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "dec2b1fa30d8241a3c14258348ec985f2007d9f34f7fc41226eb51f2b858a07c"
+  ],
+  "6d34cdf68cabcd5e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "1ef419227c6bf8c0598b8eeaf6a698c268dfc2f696dd367ecc34a671810b0286"
+  ],
+  "84685232e6b675db": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "017fa335b594680b8ef48b324c98f09c283023613537b07d3bf17831c21f0a23"
+  ],
+  "360ee71083eb385b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "863a77769346df5807c362a52477056e378f7557130b54cac1c11a1a6b101031"
+  ],
+  "a96903a9fb558c14": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "230d90f090714baf1c7fa9886cc69e44d0c9fa6f7154e71c153b21075dcb9e63"
+  ],
+  "c3d224f7f7b86f24": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "8f15e3742dc6eb5a0695af87195c600ed367bbc12bb6555a93068f11bef7807c"
+  ],
+  "ac724420974a1c0d": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "a99a88660ad6a57115f4dad38b6d8f818b861f14e1b384985431a7a4ec45e87d"
+  ],
+  "d787c8dc6a54b4c0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "15dc0fcd84a0ed78c2ab805d245100c1ce1c18ba0606a88087926528f7f26fb1"
+  ],
+  "e165a19f6e0ff123": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "f3e15c80af9385c2d1785151025003613306738d3d38def6d70cd1a582ab2590"
+  ],
+  "639ed4bafaf0d113": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "4704a4139f026339627ff169e9821983a2c386ade3e94ee1c7ecdcfdb4ec4151"
+  ],
+  "98f4b9eff6436ea1": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e0807dff7089c79d0fa1d30bcaa95edc91b57ab0ad286d1e44ab5fe27c4ea2c6"
+  ],
+  "9d6f2dca11b3a62c": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e68eba63bafe684926b5ae3f3e70ff5d6d15b91b144fa315c88e3fdb15a55627"
+  ],
+  "7b46425c3a52c538": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "1caf2cd74fffba494ab5b52c3947e7485f8bf2fca99c67cbf47bf080264237f0"
+  ],
+  "4a45eb3c7b7db503": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "51061ab5b38194b41539ef23341535554b5a5082846aeae0ce3cf47e7f3f8c49"
+  ],
+  "0ba873d6e2fffc14": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "c6a8ebb82662f6486a73f4edafa50430b55e480b140ceacb10c0b341d0808e7c"
+  ],
+  "198b2a2f3d34b45a": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b215d9088dee2c936ca55282709b5e1c4e840dbc16307b1df98319a51a33f716"
+  ],
+  "956d87aa2f7b384b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "53b08bbcd96f8f45b3f53c7f67871c83154e4317761d56002e52509b145d642d"
+  ],
+  "ab4f1d4a35671ce0": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "62ed85600ee4659c997654ce9432b4ac012d8f83b8fb46034b0e28cacd889fa0"
+  ],
+  "25c31cb7855ab7f4": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "e59c6f2fdf9331cf5610221411a78b6e8252659908ca71f10eb7d6477c121f5a"
+  ],
+  "bd84a8df44603ad6": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "5db80a546c97c9c5fa0adc7c9b4bc7da58768cfde1f45f3d162f9bcee48094b5"
+  ],
+  "e2b61a186cc29f5b": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b443ae0b2fe820e2cb4fcfeb352f830bc89c4be2db9db97c9458dd9a082db451"
+  ],
+  "4534773a78eb7f6e": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "11a53e1355c4a1b2075aca705bca17338e89994700d9c23a52ca3bdaa5d676f8"
+  ],
+  "1931058a0d1a18c3": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
+   "2edd54a2af7234030770e862b155057df79988be",
+   "b4ef076f9673e4e3d840e95110d81245bfe763690ea8342030f6ab520569016c"
+  ],
+  "ea120a90dfbc5f4c": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6c6a912995f38931e3d432d51eb86c927f6b8ab2869bd310874ddc374c88027b"
+  ],
+  "754419d4f9634295": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "48b54ac299e5ada856f698899e1497e699f1c43962058c5d2d4798270df6377d"
+  ],
+  "3551fd132a1f6367": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "d38893b8887843e050651828d298f0bbe07e69cd0eb34e083d8cd765e5d2bd7c"
+  ],
+  "7d710152437af58b": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "711f17b4267c6c7097e7320e1c97380a3dbf537362f8c61871906022747949c3"
+  ],
+  "c4f2e19f20a5a264": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "39a2a9ac562e8aa868270aa20a74b4749c593687544515c6ff6182b8b409cd8b"
+  ],
+  "a1e4aeac34f30276": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6d1848c2950525caf96893be3ff227221202e55b408d5e5598684978c72ab8eb"
+  ],
+  "4cb02383753a747e": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "3c644bbe205556dc01f37dc8d9d43f728b6af92c103133cf95251959c62163e8"
+  ],
+  "14f422135bf340f8": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6868ee70bf7321a80ea8cbc0f8cd9b9bcc3a9bab6daa197b4d39118ac19cea44"
+  ],
+  "9c12c3d91924fd44": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "1c1d3c2ece9955d8e96d8fde52cd8dca34feba9c59542b12d878145e4e219d50"
+  ],
+  "74fe35c0a34564b6": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "6244a70d16646af8b1f5b5bcb94082b803cf8b9f43b54e4433ce42696d0d4135"
+  ],
+  "10760baa09bbe115": [
+   "Jakeschincariol/replica-skill",
+   "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+   "d65a5c29bf24fe461f5312a69effbd9128ba84f905aa43cf8f786ae3209ebf46"
+  ],
+  "c9db8753914e2eea": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "fb9c758c189ad09b3c698c95f826223826ae1f94bdc764e1f389ea2aca306d10"
+  ],
+  "6e53bd18b0267e2c": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "5b13ced2c6b8aa7eb7195ce17a38bedbb223e2bd9a80e28f8fbf08e8a5a6270a"
+  ],
+  "5e6511feecc421b6": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "c689360c05050eaa2f7024239a3db16be195a7a59e29a20a2b3c5368996a777f"
+  ],
+  "35922df2bdbaba5f": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "c994401fe5086652566bfa0ba8dd6ddbf4fbe49b832bbc0df03e9324f847fb26"
+  ],
+  "690792f78d241008": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "6ad52f08292b5a416222a335a6332ff6db3e0aab4f8f1ffb2f60287a92a62a83"
+  ],
+  "4a68966983836d1b": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "f5d9bbe4977e8f01fdd6dd6ca279f3a1bbd33d4a7232893ecc6ef56cc86ab09a"
+  ],
+  "baa723d50ee50c74": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "e60f4e4be97f7bef1fcf6b101bd83bbae40403f11fae1737196a4ad6175c4234"
+  ],
+  "f7f09ea60225b15b": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "ee5d65aa685344e0bece3be88f87425a43f5db063c02fb56201d05141e4abe8c"
+  ],
+  "d57b9572f245c4d5": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "8d3e7ce576820ce2b34e3c2e45cb62a1134d52dfc027f586708b184abdbb5c1e"
+  ],
+  "7a88cf3b5aa02281": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "dc36ea6a9ccfd11d7131eec1997620c56e434a618d1009e3e16503e678ebcc20"
+  ],
+  "75133ee357d5be1b": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "d28ea9f463bef8224c87cb20923b39d1de9c10fd31b093f4fc50c865ffcf5302"
+  ],
+  "7d09f9ca456d3804": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "3dd4222c65b5db08e977dbabb6a4059467b8a002942ab2468d43f184569e38c2"
+  ],
+  "513d0ec3403f6242": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "e7502514fac555f7fe3412100d55e923c43f83fbd5f718302afbbf7d209afe8a"
+  ],
+  "219d89f8bbb1eb0f": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "d714dfc1c8fd16f34ce29506b0218afb9bff4cafce3183a2d6f04d7b15774c15"
+  ],
+  "9ff3f344a4f21b4d": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "1b60b962d426ef83344be1d9aacb07aa4d9a0a3a3464bbff58db3c95343fd054"
+  ],
+  "6779cf2853036fb8": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "58f2dc0a2a5136172fa04668cce24f49b331dabbbfd55e8c257e853197244294"
+  ],
+  "53ddc3c0e6c0ae9d": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "a6ea7571166b328103f75c61d22a9d27e0d302a33ac541ae6967e3943971bc02"
+  ],
+  "3cf20f262b051558": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "a47bd418ff3b8eae006540367d612985c8aec1de9f2c08510b3f51ad64c10474"
+  ],
+  "8696f37107c9b2f4": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "ebaf70ff17f70b73df82a525759513658cb5f2fb8a02fc8da81cbf53c3200d83"
+  ],
+  "ad9c108c89238fca": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "ce8262cd8991bf86b7e8c0ea5fc28342dedb9ec89c9852bc70e03a9653d2f9d2"
+  ],
+  "66ba145e8a33fae0": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "0eebebd94b4653c1d1458ff4a280fc6caada6541b97c1a4c660b2417538b9183"
+  ],
+  "9fac03db4c28bdb8": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "197397799f1cd006c957548a27f30cff7dd0c59d5ff338643b2c3443e8a132bf"
+  ],
+  "13383d27ab17b3c5": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "2f01c6a013e3f13b0c8979ac559f574f741388ce76be00544384a25fad22feff"
+  ],
+  "f028e0fbadf95d36": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "39efab2d5c60c68f43a7bcd55a9684a530ce2ed536079367a4ffee43e8852e3c"
+  ],
+  "333d387cbd34675e": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "c8d203633cbab5cb7cbc1e70934e8be88da4c6cb6b29b2da75b02c170ea61251"
+  ],
+  "9cec402474e4fa91": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "001dc025b55a5f104976a10d984af582d175d00abd5c9cfeb5e112994d1a2da7"
+  ],
+  "c4bcd26f0eb2c1da": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "7c1dea02123b9239569489003ee65668c27a01908bb74c7f27aaec08b2a36458"
+  ],
+  "038168697933bb58": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "b240a9d831281341a830655bc671c18863d4e7dfd7c72c77c9329b0159b88c92"
+  ],
+  "2260baf90f04993f": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "3746b96e08c1973e77af0929f714f33d23ca13b3b65875877d41e0a9bdff1976"
+  ],
+  "7adf4dbc71def913": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "9ea54be142dac2336a5bcda7d1e6e3cef3a0aab5cc4223cfbfa5ec344459dd16"
+  ],
+  "5642e6b37fe99724": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "c46c58f94e9a9da0fd06821d5f2058037286ba8af48824185ba4ab76eccbca63"
+  ],
+  "878b38c2f9919181": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "65b5d9001778a378179231caee0c3592076eab6a07b874970511046de23cd259"
+  ],
+  "f0f568c04aeaf8ec": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "9e12cc6790c18fe11bec5cd1ac7ff9feb871df981f67d68f663072be484dd64c"
+  ],
+  "543ff653f5353686": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "0b21faeae6dcb9cb0c3f6ec4408c3804ef90c3f524a75f803a4368a6a56e5505"
+  ],
+  "d6f2b51ab19b0448": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "3ec18d433094b0e05b6d44cfd0c3d6ef155f75d7b6913c5ae448d936cf36444b"
+  ],
+  "f4180c98ed47fd46": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "31811aef42cb81f3a2430b5daa2c85cb871d01e0eb4ebd8b76cf8135f59f7811"
+  ],
+  "3ce756fb46e238da": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "116c94f31f6fe63e52d898eab69d2d9666004d33fcccf445c62306a300c79272"
+  ],
+  "f3e86b25de6674f9": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "0d4085c68bb2560d30b8f565357f633d1d8df62d4726c11695184e8d903c9baf"
+  ],
+  "b4e929386d4143e7": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "54b455f1b812680f798fcb03a9795afa06845531d064b32dc257b0af042389d7"
+  ],
+  "35a9cfab04252192": [
+   "Ar9av/obsidian-wiki",
+   "07eda3588cc168dd72df5e55256af35ee27c950e",
+   "690038136734622fd551a85bf1decb6651b0aed4bcb9615bd86bfd45fa26b941"
+  ],
+  "8c8d3d4d1276dbb6": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "8d5fb9306f66b3273efd09786bb990c209e2053a9fb77a1b3e5dc5fa96aeb731"
+  ],
+  "4a05259c00f1d233": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "c72591359f5bbca01c3865ce2da92e6df5e513ca8d4ea50b05934ac17c4a1532"
+  ],
+  "edf907709a3c5bea": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "5043e12270f1103acf33f29dbba0c0bb85984aa949011bd8cfe10285187d071d"
+  ],
+  "3c84753c33c94c55": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "2243c4b7b87fd0f8156d21127708e2d7d30745374a3fb964f5617ca1a61c650f"
+  ],
+  "6c1d45cc382b224d": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "d8a5242bd85596f500f0553c07f064b6e0291a3fb4110f355995e6a29c9dc46f"
+  ],
+  "c085ecbb66bebc6b": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "f1dca838142306f9a19cd4914821f7ff5494e1b43393f5cd0af9460a06372357"
+  ],
+  "c9b377706d3c6cab": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "29de2ca9da1a603551071d429eb339db7524da9a53a54a14acfa1722c098c589"
+  ],
+  "f722658dae161231": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "f3383027b1b5aa748ada5a6b111b15e1dcef8e6753cc9497078994919f89a051"
+  ],
+  "4b44c138457fc903": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "52fab78ec4d07cbd6e6d50ab7176ecd2063b1d17e132d1ef9df173e8db635c82"
+  ],
+  "bf8e7edf98b3eb59": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "6c57c7ae722168749cd050c01e9e7be240152d076967780baaf8dbbf85787d08"
+  ],
+  "f987dcc30f065ab5": [
+   "gnekt/My-Brain-Is-Full-Crew",
+   "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+   "c8da302d5ef953130f43dfbdd7a1f4d183e0233c526762eb65955a4c41902f4a"
+  ],
+  "700ac338370935c2": [
+   "ljagiello/ctf-skills",
+   "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+   "3054a6b3c0c2f57dcadc98de5db9f79a353e685c6d873bbe4c0af0b5006c0246"
+  ],
+  "dd0560adc94f8491": [
+   "ljagiello/ctf-skills",
+   "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+   "b9df3255c3a3ff97e355a631059069bb6b4e4598b3af2dde5fa572f65f2b63d7"
+  ],
+  "df47ae55db7845a6": [
+   "ljagiello/ctf-skills",
+   "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+   "bb060c7f3e78af14575438fe1e63f1f1fc246d0cbd17bb39738307614aef1812"
+  ],
+  "3c8f58205ee1ff90": [
+   "ljagiello/ctf-skills",
+   "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+   "ffdd1a6820edce16f8e0477d84849b895692bf71f8654b41fd0c733eb340470f"
+  ],
+  "cfc75cffa3053269": [
+   "nanaism/yomiyasu",
+   "c39bffbcac7461f8d93c4f7c0c379d691ad947bc",
+   "6d24b538b78c6c7a93bb3ff5c0e01644ff8c58c1c11c5b3c4c53f8f13542a39b"
+  ],
+  "ad3558ef32921143": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "bdd47789f4376ff498b23984075a39f951c455314cf25df9d7c305f571ba01f6"
+  ],
+  "02f57512163d57fa": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "c4ec836b4b8f0830c0803ede16c7955e5bdceb68393e08bc1343c08c5622f8fc"
+  ],
+  "6e9a8bbc0ac63135": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "4a8a1ad05e942bdc4465560c6d6ce1b6ce01ffac0908c85da3f623463da82a7c"
+  ],
+  "2a185f6488e88745": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "2e225d74c066ce04886d2a5888c14a62562475083512689ff6a6abc9d9b0f014"
+  ],
+  "0e7920357266a139": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "50412b9898e3a9bbf5ae8e2bf36473df2cf8c37c0051875e7b81149d3498319d"
+  ],
+  "ac2834d2bbb5f1ba": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "d4cc6069d04727a99739882ed8a55bc64b142efc7adff26c44f6127046eaacd9"
+  ],
+  "b0961a1efeab7c89": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "3b42c3dfe63b6e4de819e15853f604972eb343db1dce55349fe62ad989db9e4e"
+  ],
+  "a28650ee622f3bf9": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "00075e36c89960a96cf8cf6c0c3b87a3c6f2ae0a1379f382687fb89f12d5267b"
+  ],
+  "bb393fa46f42183c": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "0b78cefc7025cc35af82f3310bbc86435f63181bb37f5bb31a20c242a3ef86b4"
+  ],
+  "21c72ee87e5a101f": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "cd113f3336e8ea0ecb0fb1a08f9e06ef3e4e6863806cd3137fa034792e6f30f3"
+  ],
+  "8b2bf1676c6ac2f2": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "03c500120dd3d78447ad64b6a369ba47ee2e62ae72cf9832e15e4fd6bd63e8b8"
+  ],
+  "30995298f8862a53": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "a85c02785303ffe83a82f8a8de1fec0565eda537484834ec84b506b618d5de95"
+  ],
+  "8529d3f91b899df9": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "d429044fed75bd2d3ee3a1872b671270603734ec17b3ecc84c6ee49394cb38a7"
+  ],
+  "78c3c1b56066d7b1": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "9c794b70e5fbe2884135114aecd95091668ed41d8423ec77e5f1efb99f203ff6"
+  ],
+  "a567580b8129e715": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "4e09393a8d163db350c5a7be443196ea41cfe97d25541f22ba1cf71b683e238c"
+  ],
+  "6f4f55a4175452a7": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "e03888dd337fba5160dd63bfd03fbfc6bc70d82a08a7c18d0413d65249c036ae"
+  ],
+  "ff98ea6af08a991d": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "0f379d44b26c30d06c4ea75b1184829f8d4856566535391da9f63b1b5cbd4a49"
+  ],
+  "fed084bc6cd23892": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "47fd749f3dadd10398ec13d0263dee167bf31b940144dc187300a52202276188"
+  ],
+  "5ce866f0e81f77a0": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "affe143e8daeabeb9183ef0bfb84ed97170a6765e895917e378b29c75857747f"
+  ],
+  "6a2985cf69a4f8d8": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "537695addee66349be43bfaff9832bace989d8adb029b0f32b1cb0b5ce761850"
+  ],
+  "5f16a16ea0255c1c": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "5b4c1b54acf5a04a10512dabd12108cc40104aabc5870aebfe33de813fc3dc47"
+  ],
+  "da052618a68205be": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "8e0662c8ffd097c11138a115ced8d095bfaf84457269aa2ad06a1ef1e7cfbf42"
+  ],
+  "ca2001f0218f9e4a": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "cd99966bd60199b4bdd806b4c40c0735e5bf37d71f475f6a1b8ee8d569fd0cfa"
+  ],
+  "1e42429b200d29dc": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "6264d9b0c13ec973e9d4c8d27608ae3d5f25f856046095ee2201fd47e4955b12"
+  ],
+  "8e5a61b636209b67": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "e4074850f8fbf336706361e5966c2e1927731fdfe88bc0641329b17b8fc87b52"
+  ],
+  "74fb140b20733694": [
+   "himself65/finance-skills",
+   "a0850786e72aa23b92862f9f1635b0de506fe206",
+   "a402051b29f96c2a4b695e4aa1930a7243afa000497f6e83c6941efdb72dde9e"
+  ],
+  "032b8bcf940a7036": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "39bb2e40f92d9aa42bd9accaaa73bdd3010afb86453c269513ef836aad26f8bd"
+  ],
+  "f8a7e508f71377cb": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "7a0a5e8dbe12c29253d3b6ac6ed0cd64845c4424ecf1e1934e03b0acba047fb3"
+  ],
+  "05e8ce25f5bb227a": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "0f7f4dbc452b0316c399d5ec9dc172e777e8a08875ba05c3d3abd740cc685be6"
+  ],
+  "7fe6f2c31a6149a6": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "a8ce8b9e0dc46126670edda45b2af24e4448d1a9ab1fb8c5840f503735716a0d"
+  ],
+  "240c28a64b753e9e": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "ab14d1b0ae28d320f90d29d709ed7bcc7106d48b79c9ae70bc1d161c7aaf7124"
+  ],
+  "7acc58c67e19d698": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "38440dfde95b55c9c8a371db639bb6342a569828b68b51b3e0a5e11e061907c5"
+  ],
+  "6c7b03139ca947c5": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "e7a80437025f700b030ef845463ebdce5c0850956fd36ac10a3fbd8cae2f10d8"
+  ],
+  "0ee29486cfede287": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "a7af8a6129f1e5f2a6c9b463da8c87843d6672d9bf4b99e92d071f61e41c5b81"
+  ],
+  "0ec17891e5b92a27": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "2b30c49fe08dcea221bf86c5cb0ee3ec99c23c5c594d8177851295a2d4053ec2"
+  ],
+  "b19d6d21fea047a9": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "9a180f466d84550f0d80e1b3fe13a1d21b56b81e8be0faa7131055f880ffaa79"
+  ],
+  "a7c49f25c660cfef": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "a149844d7e4e0610810bc39d9e6c5ec82b5e86081ead22264ec40c71e7d0f1b1"
+  ],
+  "7aee51d566b2a35d": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "11564cb31a40fb0ec4e315c34ce8739c946fdf04b7c6d0059e0ef5aaa8fc0e64"
+  ],
+  "e07a795c4c642cc0": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "423ffdb8c187f803fbea80fa4123611d03634db0f50c608da6755f341deeece0"
+  ],
+  "4aa82623a6dd4bf3": [
+   "ciembor/agent-rules-books",
+   "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "ca5026a364455045bf6457d3e26db0297b006e9a2f82a3cf6663336ad361d3e7"
+  ],
+  "18bfbc38faba8cce": [
+   "NarratorAI-Studio/narrator-ai-cli-skill",
+   "4b17c6f2175bd532c92db778a847f8fb6bdd3177",
+   "25927622fef3f1201a304f93b340f63dc79b04b4cb939fe38a80aaf5d6d5fe6c"
+  ],
+  "20645fa781c16107": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "14ef71a4cfa782d40e7c2357c71129f02acc744a665cd8d67677c57cb9d1a1d0"
+  ],
+  "b345d010204f385b": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "383639b9341ed8ad372238b63cc4c0db19befbf3c0ad8441ced77fde6ae9a9fd"
+  ],
+  "e2f6e7cb20e056cc": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "9bc6db0d66d63eb374e305a6493b30c9bb75d1779d4b716972d7c6f4226afeb9"
+  ],
+  "02f9c1b0139ea35a": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "8a9ab82611521ddda8e67efea54299af987ec1b470083f51c03975a6228120c4"
+  ],
+  "bd5ba3a01017ff19": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "36f6e3bfcc5e624e6405cd2ccb881c7b68dccf1e6bb84fd17dc6f9b926303637"
+  ],
+  "445efd7655478e57": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "437ebbe7019722f91ed86b195a7cd81b9680f3b955d01fac7e0515f288ba9d67"
+  ],
+  "e599e69d8f974fc5": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "aeb1dfadf3c69f815b1b3e76db2c0df37e73b0dcece03f9791b0dc91043fd73d"
+  ],
+  "3f9a341bc67c7cf9": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "2091aa45f1c7ea5c0c1cc29f6348cb4fb08ea74764b435ac1446cee2d2d96c83"
+  ],
+  "3ad40c3433aeac48": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "e920138ad25287234af474b2d643292f3f524375637b49f5beacee310f14df68"
+  ],
+  "6339fe78b00506c7": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "2b7f1987e3c8a498474881fd34a1721533e98be655d5f22e1a21480f9a26029b"
+  ],
+  "3c51388e14b28110": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "c5f96d14cde503762986a446c51baf89bb7c990140cf9202b60934f67c1f2532"
+  ],
+  "60db3b1eac288788": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "391f6d998cfe83eef9979cfbe9dd91f519bd3253ec833304d0d7eaa603856ec8"
+  ],
+  "370082846698ebdc": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "64250330c3b8443f3a516eca8e75ce061ab1bdcdd22599384a56f1a2a9752a60"
+  ],
+  "1fe02532c0bd75ec": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "58f1e89d7f25e426ee8528732633ff85b027e6fa9b937fbca126fa9c550f6571"
+  ],
+  "0b9294fc5f4b4531": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "4fb2c7f8888c6f66b9451aab6e0a07177cee0cec385350717d0697fc7bf4424e"
+  ],
+  "461b1d4e70e16a51": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "35f6ecafaa7c06f12c7e7c4c1acc6888d1b3dd622eea4ccf14c9be9bf482b88d"
+  ],
+  "7aae8472e6747887": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "19718cf8cd15962d802d4c26613ac6518957c37e83f254028472263231e1fd1a"
+  ],
+  "fe23569754fa475d": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "d5b22cd7e33d94cd9d239eb780f1222e95cfd20357103fc7a4ba96cbd8025abc"
+  ],
+  "9e22dd6a0be9707f": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "1f0d4cdd8e9474bdd4ac271fc552f351e454b3a46169b7e0ae1ca0db0ce33afe"
+  ],
+  "5abeae23808d192e": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "b7935becf0a55a7a922f4db2a8bade3a594f4625ea946e1e41299f10568ea14e"
+  ],
+  "9d4cce1bf5fe2633": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "92fe784e4a11cd03662bd29da014af8096e2559b51b7e4516f6676de8ef590cf"
+  ],
+  "cc80b4f1572e6ce2": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "de9ae1ad9fb929e39ad5dd1a145785794ffeea88fa4765daeb6c7656d46d63ce"
+  ],
+  "7e7afcb1d23df82d": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "22dee0b93f1b9dee537ae9d4ad9288947a352049bb566bfb98e0fef69605c743"
+  ],
+  "1ba86973afb0d949": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "307407a2bcfa8b268f939ff286eec4471f35a04cf78baf206eeb35775909bba5"
+  ],
+  "b18f65468e08e73d": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "495e2a6fae66df7d1cc35411fe77f020b5c842fe2d15f31ee32758326742d780"
+  ],
+  "a80a65d956633ff6": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "233dd117781cd49e96b89a9f2f56e05e1f50cbf8300a72616c9fe2f06af5d1f5"
+  ],
+  "277803d149bcf824": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "d3c23383ee942f3a3b4927906e7c4838b1a96b047d70b6f9e21b80d38cd5b8c0"
+  ],
+  "55c7e030633ff918": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "f07d96d899e7ca59fc245355348eeeda80d89326041918dcad56f1b084a7de13"
+  ],
+  "8054ed37778aefcb": [
+   "AlphaGBM/skills",
+   "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "1d6c7e2b8b671a928a23a8b03b917960fe97f49d77da687d32806c293a9e6dea"
   ]
  },
  "skipped": {
@@ -1162,165 +1547,105 @@
    "stripe/ai",
    "static_check"
   ],
-  "5e9149fab50ee8fe": [
-   "KKKKhazix/khazix-skills",
+  "4279951b02a50cec": [
+   "gamedev-skills/awesome-gamedev-agent-skills",
    "static_check"
   ],
-  "7469bd1bf39976ef": [
-   "KKKKhazix/khazix-skills",
+  "cdfae7a36abc51e5": [
+   "Ar9av/obsidian-wiki",
    "static_check"
   ],
-  "e9cc3a637ee6c052": [
-   "oil-oil/oil-ui",
+  "3363452e46b79520": [
+   "Ar9av/obsidian-wiki",
    "static_check"
   ],
-  "7216af8f6c419ad3": [
-   "oil-oil/oil-ui",
+  "feadacebd79a1080": [
+   "gnekt/My-Brain-Is-Full-Crew",
    "static_check"
   ],
-  "5a655c4572aadc5f": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "13173f61c6bdbe7c": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "5f206af5579dc303": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "80d2889395bff9af": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "a1daef430237d220": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "e1e2b0d97c74ae4a": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "679e9a6a77df0248": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "023b91e5894a15e4": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "7da94116ac75453f": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "f51c480a798c2c9c": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "baeca059b31203a0": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "94adeddfc4d63112": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "da738c0b99fd76ec": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "dc64e6b2f46bac3b": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "b777727971d862c9": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "862f3b236caf478b": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "406fff8054e0c97b": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "ef1f0b0189c169d2": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "66fa40402760fbfe": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "3befc461881d2886": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "0c6bd56e70a84c85": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "7106f2d3952a706e": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "a160b1ed4a5e1ad1": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "494df18f14b0beea": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "840a028a72d273a6": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "c5d1cb981d999cae": [
-   "erkamyaman/unslop-anything",
-   "duplicate"
-  ],
-  "9d1d217ddff2c4ac": [
-   "lennney/stop-that-shit",
-   "duplicate"
-  ],
-  "57a28ae17c1562ea": [
-   "lennney/stop-that-shit",
-   "duplicate"
-  ],
-  "69ebc8122d425846": [
-   "rebelytics/one-skill-to-rule-them-all",
+  "7b35ea67b2848cdf": [
+   "gnekt/My-Brain-Is-Full-Crew",
    "static_check"
   ],
-  "41d79b4de3a5ff8f": [
-   "Vincentwei1021/anything2explainer",
+  "e698e1721ee4502c": [
+   "gnekt/My-Brain-Is-Full-Crew",
    "static_check"
   ],
-  "8d2379bb7b30f5c8": [
-   "samber/cc-skills-golang",
+  "4e4757bd28652535": [
+   "ljagiello/ctf-skills",
    "static_check"
   ],
-  "43d41afbf94fdbe0": [
-   "samber/cc-skills-golang",
+  "5489e3020eaa164a": [
+   "ljagiello/ctf-skills",
    "static_check"
   ],
-  "e3c42761b62fbe32": [
-   "Nanako0129/sepia",
-   "metadata"
+  "dff980b0cc0400c8": [
+   "ljagiello/ctf-skills",
+   "static_check"
   ],
-  "f04de3d174616616": [
-   "Nanako0129/sepia",
-   "metadata"
+  "5ff0a89df31150a5": [
+   "ljagiello/ctf-skills",
+   "static_check"
   ],
-  "1295d27664314390": [
-   "Nanako0129/sepia",
-   "metadata"
+  "96d92419c025d9bb": [
+   "ljagiello/ctf-skills",
+   "static_check"
   ],
-  "6f65208dded49ec5": [
-   "Nanako0129/sepia",
-   "metadata"
+  "e4fe490368711b3a": [
+   "ljagiello/ctf-skills",
+   "static_check"
+  ],
+  "1f310ace624275a7": [
+   "ljagiello/ctf-skills",
+   "static_check"
+  ],
+  "1e6a81a6eebb954e": [
+   "ljagiello/ctf-skills",
+   "static_check"
+  ],
+  "aed6da8556ef816d": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "8058c869126d88f2": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "f02e8ae4d9fa0dc2": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "69614b91aedee65b": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "279bd13eb3009afc": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "2cfdf3851747f7db": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "4f7ecfd42f274f7d": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "2ceb9f7fb69bd6cc": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "962c7fc05b5e5fe7": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "8168e0a731c44d82": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
+  ],
+  "2b17922f98f6f00d": [
+   "maxrave-dev/kotlin-footguns",
+   "license_unclear"
   ]
  },
  "retry": [],
@@ -1331,9 +1656,6 @@
   "duplicate": 6
  },
  "rotation": [
-  "dreammis/social-auto-upload",
-  "gamedev-skills/awesome-gamedev-agent-skills",
-  "Jakeschincariol/replica-skill",
   "AgriciDaniel/claude-ads",
   "miqdadbadjuber/anti-slop",
   "coreyhaines31/marketingskills",
@@ -1376,7 +1698,18 @@
   "muxuuu/serenity-skill",
   "samber/cc-skills-golang",
   "Nanako0129/sepia",
-  "bergside/awesome-design-skills"
+  "bergside/awesome-design-skills",
+  "dreammis/social-auto-upload",
+  "gamedev-skills/awesome-gamedev-agent-skills",
+  "Jakeschincariol/replica-skill",
+  "Ar9av/obsidian-wiki",
+  "gnekt/My-Brain-Is-Full-Crew",
+  "ljagiello/ctf-skills",
+  "nanaism/yomiyasu",
+  "himself65/finance-skills",
+  "ciembor/agent-rules-books",
+  "NarratorAI-Studio/narrator-ai-cli-skill",
+  "AlphaGBM/skills"
  ],
- "new": 138
+ "new": 126
 }

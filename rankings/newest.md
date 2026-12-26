@@ -6,43 +6,43 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
-| 2026-12-25 07:45:55 | [sepia-hemingway](https://github.com/Nanako0129/sepia/blob/c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37/skills/sepia-hemingway/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [sepia](https://github.com/Nanako0129/sepia/blob/c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37/skills/sepia/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [agentic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/agentic/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [ant](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/ant/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [artistic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/artistic/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [basic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/basic/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [bento](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/bento/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [bold](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/bold/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [brutalism](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/brutalism/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [cafe](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/cafe/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [claude](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/claude/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [claymorphism](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/claymorphism/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [clean](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/clean/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [codex](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/codex/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [colorful](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/colorful/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [contemporary](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/contemporary/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [corporate](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/corporate/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [cosmic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/cosmic/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [creative](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/creative/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [dithered](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/dithered/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [doodle](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/doodle/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [dramatic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/dramatic/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [editorial](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/editorial/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [enterprise](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/enterprise/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [expressive](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/expressive/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [fantasy](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/fantasy/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [fiction](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/fiction/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [flat](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/flat/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [friendly](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/friendly/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [futuristic](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/futuristic/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [geometric](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/geometric/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [glassmorphism](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/glassmorphism/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [gradient](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/gradient/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [immersive](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/immersive/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [impeccable](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/impeccable/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [levels](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/levels/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [lingo](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/lingo/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [material](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/material/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [matrix](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/matrix/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-25 07:45:55 | [minimal](https://github.com/bergside/awesome-design-skills/blob/f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/minimal/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [investment-masters](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-investing-methods/skills/investment-masters/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-news](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-published-news/skills/alphagbm-data-news/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [gbm-event-attribution](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-research-review/skills/gbm-event-attribution/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [gbm-trade](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-research-review/skills/gbm-trade/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-ashare-filings](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-ashare-filings/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-commodities](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-commodities/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-compute](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-compute/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-earnings-calendar](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-earnings-calendar/SKILL.md) | 个人效率与生活 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-hk-filings](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-hk-filings/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-hynix](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-hynix/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-macro](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-macro/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-ndx-history](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-ndx-history/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-news](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-news/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-options-activity](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-options-activity/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-options-chain](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-options-chain/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-predictions](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-predictions/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-reports](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-reports/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-sentiment](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-sentiment/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-social](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-social/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-stocks](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-stocks/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-data-supply-chain](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-supply-chain/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-guide](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-guide/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-opportunities](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-opportunities/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-option-analysis](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-option-analysis/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-option-strategies](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-option-strategies/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-options-course](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-options-course/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-prediction-research](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-prediction-research/SKILL.md) | 学术研究 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-stock-research](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-stock-research/SKILL.md) | 学术研究 | 自动筛选通过 |
+| 2026-12-26 07:23:45 | [alphagbm-stocks-course](https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-stocks-course/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [a-philosophy-of-software-design](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/a-philosophy-of-software-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [clean-architecture](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/clean-architecture/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [clean-code](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/clean-code/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [code-complete](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/code-complete/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [designing-data-intensive-applications](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/designing-data-intensive-applications/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [domain-driven-design-distilled](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/domain-driven-design-distilled/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/domain-driven-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [implementing-domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/implementing-domain-driven-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [patterns-of-enterprise-application-architecture](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/patterns-of-enterprise-application-architecture/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [refactoring-guru](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/refactoring-guru/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 07:23:44 | [refactoring](https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/refactoring/SKILL.md) | 其他与待分类 | 自动筛选通过 |
