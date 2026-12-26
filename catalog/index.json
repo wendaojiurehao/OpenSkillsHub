@@ -32047,7 +32047,8 @@
    "paths": [
     "document-skills/docx/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Anthropic-Terms",
+   "notice_sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
   },
   "dependency_files": [],
   "file_count": 59,
@@ -32087,7 +32088,8 @@
    "paths": [
     "document-skills/pdf/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Anthropic-Terms",
+   "notice_sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
   },
   "dependency_files": [],
   "file_count": 12,
@@ -32127,7 +32129,8 @@
    "paths": [
     "document-skills/pptx/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Anthropic-Terms",
+   "notice_sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
   },
   "dependency_files": [],
   "file_count": 56,
@@ -32167,7 +32170,8 @@
    "paths": [
     "document-skills/xlsx/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Anthropic-Terms",
+   "notice_sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -43514,7 +43518,8 @@
    "paths": [
     "skills/django-perf-review/LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "Apache-2.0",
+   "notice_sha256": "6498709ced00a7f52d527da0af674d5c83ac4f6364e2197ecdc0057834f6151a"
   },
   "dependency_files": [],
   "file_count": 2,
@@ -44182,7 +44187,8 @@
    "paths": [
     "skills/security-review/LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-OWASP-References",
+   "notice_sha256": "0fc858d87f467971ee612fc183896257a1c160a1610a443896b33ae4d2a44ef7"
   },
   "dependency_files": [],
   "file_count": 23,
@@ -75893,7 +75899,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "Apache-2.0",
+   "notice_sha256": "de2ac0c423151b1c93e6f34ec501c169996de6673980d5481348240571980744"
   },
   "dependency_files": [],
   "file_count": 2,
@@ -76759,8 +76766,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-code-connect-components/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -76798,8 +76808,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-create-design-system-rules/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -76836,8 +76849,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-create-new-file/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -76874,8 +76890,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-generate-design/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -76912,8 +76931,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-generate-library/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 23,
@@ -76953,7 +76975,8 @@
    "paths": [
     "skills/.curated/figma-implement-design/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -76990,8 +77013,11 @@
   "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
   "license": "unknown",
   "license_evidence": {
-   "paths": [],
-   "candidate": "unknown"
+   "paths": [
+    "skills/.curated/figma-use/LICENSE.TXT"
+   ],
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 29,
@@ -77031,7 +77057,8 @@
    "paths": [
     "skills/.curated/figma/LICENSE.txt"
    ],
-   "candidate": "unknown"
+   "candidate": "LicenseRef-Figma-Developer-Terms",
+   "notice_sha256": "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -82154,7 +82181,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 15,
@@ -82201,7 +82229,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -82241,7 +82270,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82281,7 +82311,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -82321,7 +82352,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82361,7 +82393,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -82401,7 +82434,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 11,
@@ -82441,7 +82475,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -82481,7 +82516,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -82521,7 +82557,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82561,7 +82598,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82601,7 +82639,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -82641,7 +82680,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82681,7 +82721,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -82721,7 +82762,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -82761,7 +82803,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -82807,7 +82850,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -82847,7 +82891,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -82887,7 +82932,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -82927,7 +82973,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 12,
@@ -82978,7 +83025,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -83031,7 +83079,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -83071,7 +83120,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 10,
@@ -83167,7 +83217,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -83207,7 +83258,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 12,
@@ -83247,7 +83299,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -83287,7 +83340,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 10,
@@ -83327,7 +83381,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -83378,7 +83433,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 9,
@@ -83418,7 +83474,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -83458,7 +83515,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -83498,7 +83556,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -83538,7 +83597,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -83580,7 +83640,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83620,7 +83681,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -83660,7 +83722,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 14,
@@ -83716,7 +83779,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 12,
@@ -83756,7 +83820,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 11,
@@ -83796,7 +83861,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83836,7 +83902,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83876,7 +83943,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83916,7 +83984,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83956,7 +84025,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -83996,7 +84066,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -84038,7 +84109,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 9,
@@ -84078,7 +84150,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84118,7 +84191,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84158,7 +84232,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84198,7 +84273,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 2,
@@ -84238,7 +84314,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84278,7 +84355,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84318,7 +84396,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84358,7 +84437,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -84400,7 +84480,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 1,
@@ -84441,7 +84522,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -84481,7 +84563,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -84557,7 +84640,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -84608,7 +84692,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 19,
@@ -84744,7 +84829,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -84784,7 +84870,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -84837,7 +84924,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -84877,7 +84965,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 9,
@@ -84943,7 +85032,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -84985,7 +85075,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85025,7 +85116,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85065,7 +85157,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -85116,7 +85209,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85156,7 +85250,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85196,7 +85291,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85236,7 +85332,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85276,7 +85373,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85316,7 +85414,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85356,7 +85455,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85402,7 +85502,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85442,7 +85543,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85482,7 +85584,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85522,7 +85625,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 10,
@@ -85562,7 +85666,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -85602,7 +85707,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 4,
@@ -85642,7 +85748,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 11,
@@ -85682,7 +85789,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 7,
@@ -85722,7 +85830,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -85762,7 +85871,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -85802,7 +85912,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 9,
@@ -85842,7 +85953,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -85884,7 +85996,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -85926,7 +86039,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -85972,7 +86086,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -86012,7 +86127,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -86052,7 +86168,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 3,
@@ -86092,7 +86209,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 6,
@@ -86132,7 +86250,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 5,
@@ -86172,7 +86291,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 8,
@@ -86212,7 +86332,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 18,
@@ -86283,7 +86404,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 2,
@@ -86323,7 +86445,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 9,
@@ -86363,7 +86486,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [
    "scripts/pyproject.toml"
@@ -86416,7 +86540,8 @@
    "paths": [
     "LICENSE"
    ],
-   "candidate": "unknown"
+   "candidate": "CC-BY-SA-4.0",
+   "notice_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
   },
   "dependency_files": [],
   "file_count": 50,

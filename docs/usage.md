@@ -18,7 +18,7 @@
 
 ## 本机启动
 
-需要 Git 和 Python 3.11 或更新版本。在终端运行以下命令，后续命令均从项目根目录执行。可选的 `python -m pip install .` 提供 `skillhub` 命令；配置、索引、归档和网页资源随仓库提供，安装后仍需从仓库根目录运行。
+需要 Git 和 Python 3.11 或更新版本。在终端运行以下命令，使用 `python skillhub.py` 时从项目根目录执行。
 
 ```bash
 git clone https://github.com/wendaojiurehao/OpenSkillsHub.git
@@ -39,6 +39,12 @@ python skillhub.py serve
 ```
 
 打开 [127.0.0.1:8765](http://127.0.0.1:8765)，按 `Ctrl+C` 停止服务。若 PowerShell 限制脚本执行，可跳过激活，直接用 `.venv\Scripts\python.exe` 替换命令中的 `python`。也可执行 `python -m pip install -e .`，在项目内用 `skillhub` 代替 `python skillhub.py`。
+
+### 在仓库外使用离线目录
+
+在项目根目录运行 `python -m pip install .`，然后从任意目录执行 `skillhub doctor`。`catalog` 为 `bundled` 时使用安装时打包的只读索引和网页，支持 `skillhub search PDF`、`skillhub serve`、`skillhub mcp`、比较、推荐、审查和导出。可选的本地语义检索需安装 `".[semantic]"`。安装包不包含技能源码、安装记录或私有缓存。
+
+在仓库根目录运行时，`catalog` 为 `workspace`，优先使用工作区索引。更新仓库后重新执行 `python -m pip install .` 可刷新打包快照。同步、校验、安装管理、`serve --dest` 和使用 Ollama 的向量缓存仍需在仓库内操作。可编辑安装适合仓库内开发。
 
 ## 检索与导出
 

@@ -192,6 +192,7 @@ def collect(s, old, errors, *, candidate=None):
         budget = 64_000_000
         import pipeline
 
+        licenses = pipeline.license_paths(names)
         for f in names:
             if not f.endswith("/SKILL.md"):
                 continue
@@ -288,7 +289,7 @@ def collect(s, old, errors, *, candidate=None):
                         + urllib.parse.quote(path),
                         "commit_sha": rev,
                         "license": license,
-                        "license_evidence": pipeline.license_evidence(z, f, paths),
+                        "license_evidence": pipeline.find_license(z, f, licenses),
                         "dependency_files": sorted(
                             k
                             for k in files

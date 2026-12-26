@@ -49,7 +49,7 @@ def _rank(rows, q):
     return [row for _, row in sorted(ranked, key=lambda pair: pair[0], reverse=True)]
 
 
-def serve(port, dest=None):
+def serve(port, dest=None, *, root=Path(".")):
     from management import Manager, endpoint
 
     manager = Manager(dest)
@@ -73,7 +73,7 @@ def serve(port, dest=None):
             if path not in assets:
                 return self.send_error(404)
             filename, mime = assets[path]
-            b = Path(filename).read_bytes()
+            b = (root / filename).read_bytes()
             self.send_response(200)
             self.send_header(
                 "Content-Type",
@@ -94,7 +94,7 @@ def _error(mid, code, message):
     return {"jsonrpc": "2.0", "id": mid, "error": {"code": code, "message": message}}
 
 
-def rpc(m):
+def rpc(m, root=Path(".")):
     if not isinstance(m, dict) or not isinstance(m.get("method"), str):
         return _error(None, -32600, "Invalid request")
     mid = m.get("id")
@@ -148,7 +148,7 @@ def rpc(m):
         q = args.get("query", "")
         if not isinstance(q, str):
             return invalid
-        rows = read("catalog/index.json", [])
+        rows = read(root / "catalog/index.json", [])
         if name == "plan_workflow":
             from retrieval import workflow
 
@@ -163,7 +163,7 @@ def rpc(m):
                     "revision": x.get("revision"),
                     "catalog": revisions.get(x["id"]),
                 }
-                for x in installed()
+                for x in (installed() if root == Path(".") else [])
                 if name == "list_installed_skills"
                 or x.get("revision") != revisions.get(x["id"])
             ]
@@ -171,7 +171,7 @@ def rpc(m):
             out = [
                 "skillhub install " + r["id"] + " --agent codex --dry-run"
                 for r in rows
-                if r["id"] == q and r["local_path"] and not r["findings"]
+                if root == Path(".") and r["id"] == q and r["local_path"] and not r["findings"]
             ]
         elif name == "list_categories":
             out = sorted({k for r in rows for k in r["categories"]})
@@ -195,7 +195,7 @@ def rpc(m):
     return dict(result, result=v)
 
 
-def mcp():
+def mcp(root=Path(".")):
     for line in sys.stdin.buffer:
         try:
             message = json.loads(line)
@@ -203,7 +203,7 @@ def mcp():
             r = _error(None, -32700, "Parse error")
         else:
             try:
-                r = rpc(message)
+                r = rpc(message, root)
             except (OSError, ValueError, KeyError, TypeError, AttributeError):
                 r = _error(message.get("id"), -32603, "Internal error")
         if r:

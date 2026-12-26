@@ -10,6 +10,11 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m pip install -r requirements.txt ".[semantic]"
+      - name: Check installed catalog outside the checkout
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 -m skillhub doctor | jq -e '.catalog == "bundled" and .records > 0'
+          python3 -m skillhub list --limit 1 --json | jq -e 'length == 1'
       - run: python3 -m pytest -q
       - run: python3 skillhub.py validate
       - run: ruff check --isolated *.py scripts tests

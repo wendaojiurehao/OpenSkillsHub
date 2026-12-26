@@ -379,19 +379,30 @@ def main():
     if o.intake and (c != "sync" or o.limit > 30):
         a.error("--intake 仅用于 sync，每轮新来源上限为 30")
     q = " ".join(o.args)
+    root = P(".")
     if not P("config/sources.yaml").is_file() or not P("catalog/schema.json").is_file():
-        a.error("请从 OpenSkillsHub 仓库根目录运行，需包含 config 和 catalog 目录")
+        bundled = P(__file__).resolve().parent / "openskillshub_data"
+        readable = {
+            "list", "search", "recommend", "workflow", "info", "compare", "audit",
+            "doctor", "export", "serve", "dashboard", "mcp", "semantic",
+        }
+        if (
+            c not in readable or o.dest or o.agent or (c == "semantic" and o.model != "lsa")
+            or not (bundled / "catalog/index.json").is_file()
+        ):
+            a.error("请从 OpenSkillsHub 仓库根目录运行此操作，需包含 config 和 catalog 目录")
+        root = bundled
     rebuild = {"import", "build", "classify", "score", "deduplicate", "sync", "add"}
     needs_index = c not in rebuild | {"config", "doctor", "discover", "installed", "stats"}
-    if needs_index and not P("catalog/index.json").is_file():
+    if needs_index and not (root / "catalog/index.json").is_file():
         a.error("缺少 catalog/index.json，请恢复索引后重试")
     if c in {"serve", "dashboard"} and not 1 <= o.port <= 65535:
         a.error("--port 应在 1 到 65535 之间")
     if c == "mcp":
-        return mcp()
+        return mcp(root)
     if c in ["serve", "dashboard"]:
-        return serve(o.port, o.dest)
-    rows = reg.read("catalog/index.json", [])
+        return serve(o.port, o.dest, root=root)
+    rows = reg.read(root / "catalog/index.json", [])
     if c in rebuild | {"discover", "config"}:
         sources = reg.config("sources") + reg.read("data/extra.json", [])
     if c == "observe":
@@ -476,6 +487,7 @@ def main():
     elif c == "doctor":
         result = {
             "python": sys.version,
+            "catalog": "workspace" if root == P(".") else "bundled",
             "token": bool(os.getenv("GITHUB_TOKEN")),
             "records": len(rows),
         }
