@@ -38,6 +38,7 @@
 - **许可复核** [固定版本复核记录](review.md)列出已核对的声明、适用范围与待确认来源。`license_evidence.notice_sha256` 是可选字段，仅供比对原始声明，不参与自动准入。旧索引无需迁移，重新采集时自动识别。
 - **本机复核记录** `data/reviews/` 按技能 ID 单独保存，首次写入时创建，无需迁移。请单独备份，不要多人并发写入同一条目的记录。更新索引后通过 `review ID` 核对 `current`，对过期结论重新复核。该目录为明文记录，不提供身份认证或防篡改保证。
 - **筛选与检索** `catalog_view.py` 维护别名、许可分类和复核顺序。派生字段在读取或生成静态页面时计算，原始索引结构不变。用 `python -m pytest -q tests/test_catalog_view.py` 检查回归用例。
+- **搜索性能** `python tests/test_search_performance.py` 在同一索引上对比逐次读取和进程内缓存，检查八个查询的输出是否一致，并报告首次查询和三轮重复查询的耗时。不会修改索引。缓存依据路径与文件元数据失效；若外部文件系统不更新元数据，重启 MCP 进程即可清空缓存。
 - **重建数据库** 运行 `python skillhub.py init` 后执行 `python skillhub.py validate`。缺少缓存时保留既有记录。`classify`、`score`、`deduplicate` 走完整构建路径。
 - **升级前备份** 保留 `catalog/`、`skills/`、`config/`、`data/installed/` 和对应的隐藏备份目录。旧版无需转换索引。旧备份未记录的版本锁无法推断，必要时请显式指定。
 
@@ -63,6 +64,15 @@ python skillhub.py report --period monthly
 | [代码检查](../.github/workflows/check.yml) | 推送、PR、手动 | 离线测试、索引校验和代码检查 |
 | [来源维护](../.github/workflows/sync.yml) | 每日 UTC 01:23、手动 | 发现、同步、报告和补丁，周一与每月首日增加相应报告 |
 | [网站部署](../.github/workflows/pages.yml) | main 的网站、索引或构建配置更新 | 校验后发布静态目录 |
+| [发布预览](../.github/workflows/release.yml) | 手动 | 测试、构建、隔离安装和校验，可选创建 GitHub Release 草稿 |
+
+### 版本发布预览
+
+先在发布分支更新 `pyproject.toml`、MCP 版本和 `CHANGELOG.md`。在 Actions 中手动运行 `release-preview`，默认仅上传 `release-files` 构建产物（wheel、源码包和 SHA-256 清单）。在 `main` 合并并通过该提交的推送检查后，可再次运行并勾选 `create_draft`。仅当分支仍指向本次提交、同版本尚无标签和发布记录时才创建草稿。已发布版本不会被覆盖。维护者需核对说明和附件后手动发布。
+
+### 安装清单与恢复
+
+批量命令沿用 `data/installed/` 和同级备份目录，不需要转换现有记录。清单格式版本为 1，最大 64 KiB，安装文件哈希含许可副本。确认值用于发现计划变化，不是密码或授权凭证。清单不保存历史备份，请在操作前单独备份托管目录和安装记录。进程异常中断时请先检查 `installed`、目标文件及备份，再恢复匹配的记录和文件。
 
 ### 自动更新与发布
 

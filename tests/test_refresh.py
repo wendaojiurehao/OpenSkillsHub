@@ -98,3 +98,18 @@ def test_both_workflows_install_semantic_dependencies():
         assert any(
             'pip install -r requirements.txt ".[semantic]"' in step.get("run", "") for step in steps
         )
+
+
+def test_release_preview_is_manual_and_draft_only():
+    workflow = yaml.safe_load(Path(".github/workflows/release.yml").read_text(encoding="utf8"))
+    triggers = workflow.get("on", workflow.get(True))
+    assert set(triggers) == {"workflow_dispatch"}
+    assert triggers["workflow_dispatch"]["inputs"]["create_draft"]["default"] is False
+    assert workflow["permissions"] == {"contents": "read"}
+    draft = workflow["jobs"]["draft"]
+    assert draft["needs"] == "build"
+    assert "refs/heads/main" in draft["if"] and "inputs.create_draft" in draft["if"]
+    code = draft["steps"][-1]["run"]
+    assert 'gh release create "v$VERSION" --draft' in code
+    assert '.head_sha == env.GITHUB_SHA and .conclusion == "success"' in code
+    assert "sha256sum --check" in code

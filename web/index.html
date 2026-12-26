@@ -68,7 +68,7 @@
               aria-expanded="false"
               aria-controls="filters"
             >
-              筛选
+              筛选<span id="filter-count" hidden></span>
             </button>
             <label class="select" data-icon="sort"
               ><select id="sort" aria-label="排序">
@@ -101,6 +101,12 @@
           <button data-select="licenseState" data-value="unknown">许可未确认</button>
           <button data-select="licenseState" data-value="custom">专门条款</button>
         </div>
+        <div
+          id="active-filters"
+          role="group"
+          aria-label="已启用的筛选"
+          hidden
+        ></div>
         <div id="filters" hidden>
           <label
             >审核状态<select id="risk">
@@ -138,6 +144,18 @@
           <button id="reset" data-icon="refresh">重置筛选</button>
         </div>
         <div id="hint" hidden></div>
+        <section id="manage" aria-label="本机版本概览" hidden>
+          <div class="manage-head">
+            <h3>本机版本概览</h3>
+            <span id="manage-total"></span>
+          </div>
+          <div
+            id="manage-summary"
+            role="group"
+            aria-label="按版本状态筛选"
+          ></div>
+          <p id="manage-note"></p>
+        </section>
         <section id="list" aria-label="技能列表"></section>
         <footer id="pager" hidden>
           <button id="prev" data-icon="left" aria-label="上一页"></button>
