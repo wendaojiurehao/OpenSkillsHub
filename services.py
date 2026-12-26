@@ -1,11 +1,54 @@
 import json
 import sys
+from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from catalog_view import ALIASES, describe, normalize
 from registry import read
+
+_DEFAULT_READ = read
+_SEARCH_NORMALIZE = normalize
+_ALIASES_SNAPSHOT = tuple((key, tuple(value)) for key, value in ALIASES.items())
+
+
+@lru_cache(maxsize=2)
+def _load_catalog(path, signature):
+    return read(path, [])
+
+
+def _catalog_rows(path):
+    """Cache parsed catalog rows only when the index file identity is unchanged."""
+    if read is not _DEFAULT_READ:
+        return read(path, [])
+    path = path.absolute()
+    try:
+        st = path.stat()
+    except OSError:
+        return read(path, [])
+    signature = (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
+    return _load_catalog(path, signature)
+
+
+def _search_view(row):
+    return _normalized_fields(
+        row["id"],
+        row["name"],
+        row["repository"],
+        row["description"],
+        row.get("description_zh") or "",
+        row.get("translation_zh") or "",
+        tuple(row["categories"]),
+    )
+
+
+@lru_cache(maxsize=10000)
+def _normalized_fields(uid, name, repository, description, zh, translation, categories):
+    name = normalize(name)
+    aliases = tuple(normalize(a) for a in ALIASES.get(name, ()))
+    fields = [uid, name, repository, description, zh, translation, *categories, *aliases]
+    return name, aliases, normalize(" ".join(fields)), zh.casefold()
 
 
 def search(rows, q, *, unique=False):
@@ -19,25 +62,20 @@ def search(rows, q, *, unique=False):
 
 
 def _rank(rows, q):
+    global _ALIASES_SNAPSHOT, _SEARCH_NORMALIZE
+
     phrase = normalize(q)
     if not phrase:
         return sorted(rows, key=lambda r: -r["documentation_score"])
+    aliases_snapshot = tuple((key, tuple(value)) for key, value in ALIASES.items())
+    if normalize is not _SEARCH_NORMALIZE or aliases_snapshot != _ALIASES_SNAPSHOT:
+        _normalized_fields.cache_clear()
+        _SEARCH_NORMALIZE = normalize
+        _ALIASES_SNAPSHOT = aliases_snapshot
     terms = phrase.split()
     ranked = []
     for row in rows:
-        name = normalize(row["name"])
-        aliases = [normalize(a) for a in ALIASES.get(name, ())]
-        fields = [
-            row["id"],
-            name,
-            row["repository"],
-            row["description"],
-            row.get("description_zh") or "",
-            row.get("translation_zh") or "",
-            *row["categories"],
-            *aliases,
-        ]
-        text = normalize(" ".join(fields))
+        name, aliases, text, description_zh = _search_view(row)
         if not all(term in text for term in terms):
             continue
         priority = (
@@ -46,7 +84,7 @@ def _rank(rows, q):
             phrase in aliases,
             sum(term in name or term in aliases for term in terms),
             phrase in name,
-            phrase in (row.get("description_zh") or "").casefold(),
+            phrase in description_zh,
             phrase in text,
             row["documentation_score"],
         )
@@ -127,7 +165,7 @@ def rpc(m, root=Path(".")):
         v = {
             "protocolVersion": "2025-03-26",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "skillhub", "version": "0.4.0"},
+            "serverInfo": {"name": "skillhub", "version": "0.5.0"},
         }
     elif method == "ping":
         v = {}
@@ -157,7 +195,7 @@ def rpc(m, root=Path(".")):
         q = args.get("query", "")
         if not isinstance(q, str):
             return invalid
-        rows = read(root / "catalog/index.json", [])
+        rows = _catalog_rows(root / "catalog/index.json")
         if name == "plan_workflow":
             from retrieval import workflow
 

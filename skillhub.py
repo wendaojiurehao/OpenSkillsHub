@@ -368,6 +368,9 @@ def main():
             "install",
             "uninstall",
             "installed",
+            "batch-install",
+            "batch-uninstall",
+            "export-manifest",
             "serve",
             "dashboard",
             "mcp",
@@ -385,6 +388,8 @@ def main():
     a.add_argument("--reviewer")
     a.add_argument("--reason")
     a.add_argument("--dest")
+    a.add_argument("--manifest", help="从已导出的 JSON 清单预览批量安装")
+    a.add_argument("--confirm", help="应用已核对的批量操作预览")
     a.add_argument("--dry-run", action="store_true")
     a.add_argument("--json", action="store_true")
     a.add_argument("--resume", action="store_true")
@@ -409,6 +414,15 @@ def main():
     )
     o = a.parse_args()
     c = o.cmd
+    batch_commands = {"batch-install", "batch-uninstall"}
+    if o.confirm is not None and (c not in batch_commands or o.dry_run):
+        a.error("--confirm 仅用于批量操作，不能与 --dry-run 同时使用")
+    if o.manifest is not None and c != "batch-install":
+        a.error("--manifest 仅用于 batch-install")
+    if c in batch_commands | {"export-manifest"} and (
+        not o.dest or o.agent or o.pin or o.scope != "project" or (c == "export-manifest" and o.args)
+    ):
+        a.error("请显式指定 --dest，清单导出不接受 ID，批量操作不接受平台或版本覆盖")
     if (o.priority or o.license_state) and c not in {"audit", "list", "search", "recommend"}:
         a.error("--priority 和 --license-state 仅适用于 audit、list、search、recommend")
     if c == "audit" and o.priority == "none":
@@ -452,7 +466,20 @@ def main():
     rows = reg.read(root / "catalog/index.json", [])
     if c in rebuild | {"discover", "config"}:
         sources = reg.config("sources") + reg.read("data/extra.json", [])
-    if c == "observe":
+    if c in batch_commands | {"export-manifest"}:
+        import skill_batch
+
+        try:
+            if c == "export-manifest":
+                result = skill_batch.export_manifest(o.dest)
+            else:
+                result = skill_batch.run(
+                    rows, o.dest, c.removeprefix("batch-"), o.args, package,
+                    manifest=o.manifest, confirm=o.confirm,
+                )
+        except (ValueError, OSError, KeyError, TypeError, RecursionError) as exc:
+            a.error(str(exc))
+    elif c == "observe":
         import insights
 
         result = insights.observe(rows)

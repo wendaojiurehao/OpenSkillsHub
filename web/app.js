@@ -170,16 +170,65 @@ const licenseLabels = {
   custom: "专门条款或局部声明 · 请查看原文",
   unknown: "许可未确认",
 };
+const licenseShort = {
+  archived: "归档许可已核验",
+  standard: "标准许可线索",
+  custom: "专门条款",
+  unknown: "许可未确认",
+};
+const stateLabels = {
+  same: "版本一致",
+  different: "版本不同",
+  locked: "已锁定",
+  unknown: "无法比较",
+};
+const stateHints = {
+  same: "已安装提交与当前索引一致",
+  different: "已安装提交与当前索引不同，不代表存在可安装的新版本",
+  locked: "本地已锁定版本，切换需显式指定新的固定提交",
+  unknown: "缺少索引、索引记录或安装提交，无法比较",
+};
+const reasonLabels = {
+  missing_index: "当前缺少技能索引",
+  missing_entry: "当前索引中没有该技能的记录",
+  missing_revision: "安装记录缺少提交版本",
+};
+const filterLabels = {
+  cat: ["分类", (v) => v],
+  risk: [
+    "审核状态",
+    (v) =>
+      ({
+        review: "待复核",
+        high: "优先复核",
+        normal: "常规复核",
+        unreviewed: "无静态命中",
+      })[v] || v,
+  ],
+  archive: ["本地归档", (v) => ({ yes: "已归档", no: "仅索引" })[v] || v],
+  license: ["许可线索", (v) => (v === "unknown" ? "未识别" : v)],
+  repo: ["来源仓库", (v) => v],
+  licenseState: ["许可依据", (v) => licenseShort[v] || v],
+};
 const norm = (s) => s.normalize("NFKC").trim().toLowerCase();
+function emptyLocal() {
+  return {
+    token: null,
+    installed: [],
+    summary: { same: 0, different: 0, locked: 0, unknown: 0, total: 0 },
+    index_available: false,
+  };
+}
 let data = [],
-  local = { installed: [] },
+  local = emptyLocal(),
   view = "all",
   page = 0,
+  localState = "",
   layout = pref("layout", "grid"),
   busy = false,
   ready = false;
 const saved = new Set(pref("saved", []));
-const installed = (r) => local.installed.find((x) => x.id === r.id);
+const installed = (r) => (local.installed || []).find((x) => x.id === r.id);
 const license = (r) => r.license_evidence?.candidate || r.license || "unknown";
 const categoryIcons = [
   [/论文|研究|教育|知识|科学/, "orange", "book"],
@@ -199,6 +248,67 @@ function glyph(el, r) {
   add(el, "span", "glyph " + (featuredItem?.[2] || color)).append(
     icon(featuredItem?.[3] || shape),
   );
+}
+function prepare(r) {
+  r.normalName = norm(r.name);
+  r.terms = (r.aliases || []).map(norm);
+  r.rank = featured.findIndex(
+    ([repo, name]) => repo === r.repository && name === r.name,
+  );
+  r.search = [
+    r.id,
+    r.name,
+    r.repository,
+    r.description,
+    r.description_zh,
+    r.translation_zh,
+    ...r.terms,
+    featured[r.rank]?.[4],
+    ...r.categories,
+  ]
+    .join(" ")
+    .normalize("NFKC")
+    .toLowerCase();
+  return r;
+}
+function localRow(meta) {
+  return prepare({
+    id: meta.id,
+    name: meta.id,
+    repository: "本机安装记录",
+    source_url: "",
+    source_path: "",
+    commit_sha: meta.catalog || "",
+    package_hash: "",
+    first_seen_at: "",
+    categories: [],
+    primary_category: "本机",
+    description: "当前索引中没有该技能的记录，无法比较版本。",
+    description_zh: "当前索引中没有该技能的记录，无法比较版本。",
+    translation_zh: null,
+    findings: [],
+    license_evidence: {},
+    license: "unknown",
+    license_state: "unknown",
+    review_priority: "none",
+    auto_indexed: false,
+    documentation_score: 0,
+    dependency_files: [],
+    local_path: null,
+    aliases: [],
+    _localOnly: true,
+  });
+}
+function syncLocalRows() {
+  const manage = !staticCatalog && !!local.token;
+  data = data.filter(
+    (r) =>
+      !r._localOnly ||
+      (manage && (local.installed || []).some((meta) => meta.id === r.id)),
+  );
+  if (!manage) return;
+  for (const meta of local.installed || [])
+    if (!data.some((r) => r.id === meta.id)) data.push(localRow(meta));
 }
 function card(r) {
   const entry = add($("list"), "article");
@@ -238,14 +348,24 @@ function card(r) {
     (summary === r.translation_zh ? "机译 · " : "") + summary,
   );
   const foot = add(entry, "div", "cardfoot");
-  add(foot, "span", "tag", r.primary_category);
+  const meta = installed(r);
+  add(foot, "span", "tag", r._localOnly ? "本机记录" : r.primary_category);
   if (r.findings.length)
     add(foot, "span", "flag warn", r.review_priority === "high" ? "优先复核" : "待复核");
-  else if (r.local_path)
-    add(foot, "span", "flag", installed(r) ? "已安装" : "已归档");
-  const score = add(foot, "span", "score", "文档 " + r.documentation_score);
-  score.title = "文档结构评分，满分 100";
-  score.prepend(icon("check"));
+  else if (meta) {
+    const flag = add(
+      foot,
+      "span",
+      "flag state-" + meta.state,
+      stateLabels[meta.state] || "无法比较",
+    );
+    flag.title = stateHints[meta.state] || "";
+  } else if (r.local_path) add(foot, "span", "flag", "已归档");
+  if (!r._localOnly) {
+    const score = add(foot, "span", "score", "文档 " + r.documentation_score);
+    score.title = "文档结构评分，满分 100";
+    score.prepend(icon("check"));
+  }
 }
 function jump(n) {
   page = n;
@@ -290,13 +410,64 @@ for (const chip of shortcuts) {
   };
   add(chip, "b");
 }
+function renderManage() {
+  const summary = local.summary || {};
+  const total = (local.installed || []).length;
+  const chips = [
+    ["all", "全部", null],
+    ["installed", "已安装", total],
+    ["same", "版本一致", summary.same || 0],
+    ["different", "版本不同", summary.different || 0],
+    ["locked", "已锁定", summary.locked || 0],
+    ["unknown", "无法比较", summary.unknown || 0],
+  ];
+  $("manage-total").textContent =
+    "已安装 " + total + " 个技能" + (local.index_available ? "" : " · 索引不可用");
+  const box = $("manage-summary");
+  box.replaceChildren();
+  for (const [value, label, count] of chips) {
+    const key = value === "all" ? "" : value;
+    const b = button(box, label, () => {
+      localState = localState === key ? "" : key;
+      page = 0;
+      render();
+    });
+    if (count !== null) add(b, "b", "", fmt(count));
+    b.dataset.state = value;
+    b.setAttribute("aria-pressed", localState === key);
+  }
+  const notes = [];
+  if (!local.index_available)
+    notes.push("当前缺少技能索引，无法比较已安装版本。");
+  if (summary.locked)
+    notes.push(
+      "已锁定版本不会自动切换；如需切换，请在命令行使用 --pin 指定新的固定提交。",
+    );
+  if (summary.different)
+    notes.push(
+      "版本不同仅表示已安装提交与当前索引记录不一致，不代表存在可安装的新版本；升级前请打开详情预览确认。",
+    );
+  if (summary.unknown && local.index_available)
+    notes.push("部分安装记录缺少提交版本或当前索引中没有对应记录，无法比较。");
+  $("manage-note").textContent =
+    notes.join(" ") ||
+    "版本比较基于已安装记录中的提交与当前索引的 commit_sha。";
+}
 function render() {
   if (!ready) return;
   const query = norm($("q").value),
     words = query.split(/\s+/);
   const active = filters.filter((key) => $(key).value).map((key) => [key, $(key).value]);
-  const scope = data.filter((r) => view === "all" ||
-    (view === "saved" ? saved.has(r.id) : r.local_path || installed(r)));
+  const manage = !staticCatalog && !!local.token;
+  const stateFilter = view === "local" && manage ? localState : "";
+  const scope = data.filter((r) => {
+    if (view === "all") return !r._localOnly;
+    if (view === "saved") return !r._localOnly && saved.has(r.id);
+    if (!manage) return !!r.local_path;
+    if (!stateFilter) return !!r.local_path || !!installed(r);
+    const meta = installed(r);
+    return !!meta && (stateFilter === "installed" || meta.state === stateFilter);
+  });
   const matches = scope.filter((r) => words.every((w) => r.search.includes(w)));
   for (const chip of shortcuts) {
     const {select, value} = chip.dataset;
@@ -336,12 +507,46 @@ function render() {
     "active",
     active.length > 0 || !$("filters").hidden,
   );
+  const filterCount = $("filter-count");
+  filterCount.textContent = active.length ? String(active.length) : "";
+  filterCount.hidden = !active.length;
+  const activeBox = $("active-filters");
+  activeBox.replaceChildren();
+  activeBox.hidden = !active.length;
+  for (const [key, value] of active) {
+    const [label, format] = filterLabels[key] || [key, (v) => v];
+    const chip = button(
+      activeBox,
+      label + "：" + format(value) + " ×",
+      () => {
+        $(key).value = "";
+        page = 0;
+        render();
+      },
+      "filter-chip",
+    );
+    chip.title = "移除该筛选";
+    chip.setAttribute("aria-label", "移除筛选 " + label + " " + format(value));
+  }
+  if (active.length)
+    button(
+      activeBox,
+      "清除全部",
+      () => {
+        for (const key of filters) $(key).value = "";
+        page = 0;
+        render();
+      },
+      "clear-filters",
+    );
+  $("manage").hidden = !(view === "local" && manage);
+  if (view === "local" && manage) renderManage();
   $("hint").hidden = view !== "local";
   $("hint").textContent = staticCatalog
     ? "这些技能在 GitHub 仓库中提供完整归档。在线目录仅供查阅，安装和版本管理需在自己的电脑上运行。"
     : local.token
       ? "当前目录已安装 " +
-        local.installed.length +
+        (local.installed || []).length +
         " 个技能。打开技能详情，预览文件与目标路径后再确认操作。"
       : "当前为只读模式。如需管理本地归档，请在项目根目录运行 python skillhub.py serve --dest ./data/managed。";
   $("list").replaceChildren();
@@ -392,6 +597,7 @@ function render() {
 }
 function reset() {
   for (const key of [...filters, "sort", "q"]) $(key).value = "";
+  localState = "";
   page = 0;
   render();
 }
@@ -450,8 +656,13 @@ function modal(r, caption) {
   glyph(head, r);
   const title = add(head, "div");
   add(title, "h2", "", r.name).id = "title";
-  const link = add(title, "a", "", r.repository + " ↗");
-  if (r.source_url.startsWith("https://github.com/")) {
+  const link = add(
+    title,
+    "a",
+    "",
+    r._localOnly ? "本机安装记录" : r.repository + " ↗",
+  );
+  if (!r._localOnly && r.source_url.startsWith("https://github.com/")) {
     link.href = r.source_url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -490,8 +701,40 @@ function evidenceLink(r, path, label, line) {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
 }
+function installedFields(meta) {
+  return {
+    已安装版本: meta.revision || "未知",
+    当前索引版本:
+      meta.catalog || (local.index_available ? "索引中无记录" : "索引不可用"),
+    版本状态: stateLabels[meta.state] || "无法比较",
+    本地锁: meta.pin || "未锁定",
+  };
+}
+function installedNotice(meta) {
+  if (meta.state === "same") return "已安装版本与当前索引一致。";
+  if (meta.state === "different")
+    return "版本不同：已安装提交与当前索引记录不一致，不代表存在可安装的新版本。升级前请预览文件与目标路径，确认后才会写入。";
+  if (meta.state === "locked") {
+    const same = meta.revision && meta.catalog && meta.revision === meta.catalog;
+    return (
+      "已锁定版本：本地锁定提交 " +
+      (meta.pin || meta.revision || "未知") +
+      "。" +
+      (same
+        ? "锁定版本与当前索引一致。"
+        : "锁定版本与当前索引不同，网页不会自动切换锁定版本；如需切换，请在命令行使用 --pin 指定新的固定提交。")
+    );
+  }
+  let text =
+    "无法比较版本：" +
+    (reasonLabels[meta.reason] || "缺少比较所需的信息") +
+    "。";
+  if (meta.pin) text += " 本地已锁定提交 " + meta.pin + "。";
+  return text;
+}
 function details(r) {
   modal(r, "技能详情");
+  const meta = installed(r);
   const brief = featured[r.rank]?.[4] || r.description_zh;
   if (brief)
     add(
@@ -500,41 +743,55 @@ function details(r) {
       "",
       (brief === r.translation_zh ? "机器翻译 · " : "") + brief,
     );
-  const original = add($("body"), "details");
-  add(original, "summary", "", "查看原文");
-  add(original, "p", "", r.description);
-  if (r.translation_zh && r.translation_zh !== brief)
-    add(original, "p", "", "机器翻译 · " + r.translation_zh);
-  fields({
-    "技能 ID": r.id,
-    分类: r.categories.join(" · "),
-    文档评分: r.documentation_score + " / 100",
-    提交版本: r.commit_sha,
-    许可依据: licenseLabels[r.license_state],
-    许可线索: license(r) === "unknown" ? "未确认，请核对上游授权" : license(r),
-    依赖声明: r.dependency_files?.join("\n") || "未识别",
-    归档状态: r.local_path || "仅索引",
-    收录方式: r.auto_indexed ? "自动筛选通过 · 未经人工安全审核" : "已有目录记录",
-    首次收录: r.first_seen_at.slice(0, 10),
-  });
-  for (const path of r.license_evidence?.paths || [])
-    evidenceLink(r, path, "许可文件 · " + path);
-  if (r.findings.length) {
+  if (r._localOnly) {
+    fields({
+      "技能 ID": r.id,
+      ...installedFields(meta),
+      说明: "当前索引中没有该技能的记录，无法比较版本。仍可预览卸载或回滚。",
+    });
+  } else {
+    const original = add($("body"), "details");
+    add(original, "summary", "", "查看原文");
+    add(original, "p", "", r.description);
+    if (r.translation_zh && r.translation_zh !== brief)
+      add(original, "p", "", "机器翻译 · " + r.translation_zh);
+    const info = {
+      "技能 ID": r.id,
+      分类: r.categories.join(" · "),
+      文档评分: r.documentation_score + " / 100",
+      提交版本: r.commit_sha,
+      许可依据: licenseLabels[r.license_state],
+      许可线索: license(r) === "unknown" ? "未确认，请核对上游授权" : license(r),
+      依赖声明: r.dependency_files?.join("\n") || "未识别",
+      归档状态: r.local_path || "仅索引",
+      收录方式: r.auto_indexed ? "自动筛选通过 · 未经人工安全审核" : "已有目录记录",
+      首次收录: r.first_seen_at.slice(0, 10),
+    };
+    if (meta) Object.assign(info, installedFields(meta));
+    fields(info);
+    for (const path of r.license_evidence?.paths || [])
+      evidenceLink(r, path, "许可文件 · " + path);
+    if (r.findings.length) {
+      add(
+        $("body"),
+        "p",
+        "warn",
+        (r.review_priority === "high" ? "优先复核 · 存在非文档命中" : "常规复核 · 仅文档命中") +
+        "，共 " + r.findings.length + " 项。请结合上下文判断实际行为。",
+      );
+      const folder = r.source_path?.replace(/[^/]+$/, "") || "";
+      for (const [file, line, reason] of r.findings)
+        evidenceLink(r, folder + file, file + " · 第 " + line + " 行 · " + reason, line);
+    } else
+      add($("body"), "p", "", "未经人工安全审核，使用前请检查原始文件和许可证。");
+  }
+  if (meta)
     add(
       $("body"),
       "p",
-      "warn",
-      (r.review_priority === "high" ? "优先复核 · 存在非文档命中" : "常规复核 · 仅文档命中") +
-      "，共 " + r.findings.length + " 项。请结合上下文判断实际行为。",
+      meta.state === "different" ? "warn" : "",
+      installedNotice(meta),
     );
-    const folder = r.source_path?.replace(/[^/]+$/, "") || "";
-    for (const [file, line, reason] of r.findings)
-      evidenceLink(r, folder + file, file + " · 第 " + line + " 行 · " + reason, line);
-  } else
-    add($("body"), "p", "", "未经人工安全审核，使用前请检查原始文件和许可证。");
-  const meta = installed(r);
-  if (meta)
-    add($("body"), "p", "", "已安装版本 · " + (meta.revision || "未知"));
   button($("actions"), "复制 ID", async (e) => {
     try {
       await navigator.clipboard.writeText(r.id);
@@ -547,7 +804,7 @@ function details(r) {
     const ops = meta ? ["update", "rollback", "uninstall"] : ["install"];
     for (const action of ops) {
       if (action === "rollback" && !meta?.history) continue;
-      if (action !== "uninstall" && (!r.local_path || r.findings.length))
+      if (["install", "update"].includes(action) && (!r.local_path || r.findings.length))
         continue;
       button(
         $("actions"),
@@ -569,9 +826,21 @@ async function refresh() {
     return;
   }
   try {
-    local = await json("/api/manage");
+    const status = await json("/api/manage");
+    local = {
+      token: status.token || null,
+      installed: Array.isArray(status.installed) ? status.installed : [],
+      summary: status.summary || {
+        same: 0,
+        different: 0,
+        locked: 0,
+        unknown: 0,
+        total: 0,
+      },
+      index_available: !!status.index_available,
+    };
   } catch {
-    local = { installed: [] };
+    local = emptyLocal();
   }
   $("mode").textContent = local.token ? "管理模式" : "只读模式";
 }
@@ -596,18 +865,26 @@ async function manage(r, action, confirm) {
     if (!confirm) {
       if (!plan.confirm) throw Error("预览失败，请重新打开详情");
       modal(r, labels[action] + "预览");
-      fields({
+      const meta = installed(r);
+      const preview = {
         目标路径: plan.target,
         文件清单: plan.files.join("\n"),
         版本: plan.revision,
         许可证: plan.license,
         内容哈希: plan.hash,
-      });
+      };
+      if (action === "update" && meta) {
+        preview["当前已安装版本"] = meta.revision || "未知";
+        preview["版本状态"] = stateLabels[meta.state] || "无法比较";
+      }
+      fields(preview);
       add(
         $("body"),
         "p",
         "warn",
-        "请核对文件和路径。技能未经安全审核，预览在 90 秒内有效。",
+        action === "update" && meta?.state === "locked"
+          ? "该技能已锁定版本，网页不会自动切换锁定版本。请核对文件和路径，预览在 90 秒内有效。"
+          : "请核对文件和路径。技能未经安全审核，预览在 90 秒内有效。",
       );
       button($("actions"), "返回", () => details(r));
       button(
@@ -618,6 +895,7 @@ async function manage(r, action, confirm) {
       );
     } else {
       await refresh();
+      syncLocalRows();
       dialog.close();
       render();
       notify(labels[action] + "完成");
@@ -636,61 +914,20 @@ $("detail").oncancel = (e) => {
 };
 $("close").onclick = () => $("detail").close();
 async function init() {
-  try {
-    const [rows] = await Promise.all([
-      json(staticCatalog || "/api/skills"),
-      refresh(),
-    ]);
-    data = rows;
-    for (const r of data) {
-      r.normalName = norm(r.name);
-      r.terms = (r.aliases || []).map(norm);
-      r.rank = featured.findIndex(
-        ([repo, name]) => repo === r.repository && name === r.name,
-      );
-      r.search = [
-        r.id,
-        r.name,
-        r.repository,
-        r.description,
-        r.description_zh,
-        r.translation_zh,
-        ...r.terms,
-        featured[r.rank]?.[4],
-        ...r.categories,
-      ]
-        .join(" ")
-        .normalize("NFKC")
-        .toLowerCase();
+  const [rowsResult] = await Promise.allSettled([
+    json(staticCatalog || "/api/skills"),
+    refresh(),
+  ]);
+  const rows = rowsResult.status === "fulfilled" ? rowsResult.value : null;
+  if (!Array.isArray(rows)) {
+    if (!staticCatalog && local.token) {
+      data = [];
+      syncLocalRows();
+      ready = true;
+      $("stats").textContent = "技能索引不可用，仅显示本机安装记录";
+      switchTo("local");
+      return;
     }
-    data.sort(
-      (a, b) =>
-        (a.rank < 0 ? Infinity : a.rank) - (b.rank < 0 ? Infinity : b.rank),
-    );
-    const cats = new Set(data.flatMap((r) => r.categories)),
-      repos = new Set(data.map((r) => r.repository));
-    for (const [key, values] of [
-      ["cat", cats],
-      ["repo", repos],
-      ["license", new Set(data.map(license))],
-    ]) {
-      for (const v of [...values].sort((a, b) => a.localeCompare(b, "zh-CN")))
-        add($(key), "option", "", v === "unknown" ? "未识别" : v).value = v;
-    }
-    $("stats").replaceChildren();
-    for (const [value, label] of [
-      [new Set(data.map((r) => r.package_hash)).size, "技能包"],
-      [repos.size, "来源仓库"],
-      [cats.size, "分类"],
-    ]) {
-      const item = add($("stats"), "span", "", label);
-      const b = document.createElement("b");
-      b.textContent = fmt(value);
-      item.prepend(b);
-    }
-    ready = true;
-    render();
-  } catch {
     $("stats").textContent = "无法加载技能目录";
     $("mode").textContent = "连接失败";
     button(
@@ -699,6 +936,36 @@ async function init() {
       () => location.reload(),
       "btn",
     );
+    return;
   }
+  data = rows.map(prepare);
+  data.sort(
+    (a, b) =>
+      (a.rank < 0 ? Infinity : a.rank) - (b.rank < 0 ? Infinity : b.rank),
+  );
+  const cats = new Set(data.flatMap((r) => r.categories)),
+    repos = new Set(data.map((r) => r.repository));
+  for (const [key, values] of [
+    ["cat", cats],
+    ["repo", repos],
+    ["license", new Set(data.map(license))],
+  ]) {
+    for (const v of [...values].sort((a, b) => a.localeCompare(b, "zh-CN")))
+      add($(key), "option", "", v === "unknown" ? "未识别" : v).value = v;
+  }
+  $("stats").replaceChildren();
+  for (const [value, label] of [
+    [new Set(data.map((r) => r.package_hash)).size, "技能包"],
+    [repos.size, "来源仓库"],
+    [cats.size, "分类"],
+  ]) {
+    const item = add($("stats"), "span", "", label);
+    const b = document.createElement("b");
+    b.textContent = fmt(value);
+    item.prepend(b);
+  }
+  syncLocalRows();
+  ready = true;
+  render();
 }
 init();

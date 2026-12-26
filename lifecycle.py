@@ -3,6 +3,7 @@
 import os
 import re
 import tempfile
+from contextlib import ExitStack
 from pathlib import Path
 
 import registry as reg
@@ -43,7 +44,11 @@ def contents(folder):
     return {x.name: x.read_bytes() for x in folder.iterdir()}
 
 
-def change(row, dest, cmd, preview, load, pin=None):
+def record_path(target):
+    return Path("data/installed") / (reg.sha(str(target).encode()) + ".json")
+
+
+def change(row, dest, cmd, preview, load, pin=None, *, batch=None, expected=None):
     if cmd not in {"install", "update", "uninstall", "rollback"}:
         raise ValueError("不支持的安装操作")
     name = row["name"]
@@ -68,7 +73,7 @@ def change(row, dest, cmd, preview, load, pin=None):
     ):
         raise ValueError("安装目标与项目文件重叠，请指定独立目录")
     key = reg.sha(str(target).encode())
-    record = Path("data/installed") / (key + ".json")
+    record = record_path(target)
     state = reg.read(record, {})
     if cmd == "install" and (target.exists() or target.is_symlink() or state):
         raise FileExistsError(target)
@@ -114,6 +119,10 @@ def change(row, dest, cmd, preview, load, pin=None):
         "status": row["security_status"],
         "license": row["license"],
     }
+    if expected is not None and (
+        dict(plan, preview=True) != expected["plan"] or state != expected["state"]
+    ):
+        raise ValueError("目标状态已变更，请重新预览")
     if preview or (
         cmd == "update"
         and digest == state["hash"]
@@ -125,7 +134,9 @@ def change(row, dest, cmd, preview, load, pin=None):
     backups = root.parent / (".skillhub-backups-" + key)
     if backups.resolve() != backups:
         raise ValueError("unsafe backup path")
-    with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
+    with ExitStack() as local:
+        resources = local if batch is None else batch[0]
+        tmp = resources.enter_context(tempfile.TemporaryDirectory(dir=root.parent))
         stage = Path(tmp) / "incoming"
         stage.mkdir()
         for filename, b in files.items():
@@ -175,4 +186,12 @@ def change(row, dest, cmd, preview, load, pin=None):
             if old.exists():
                 old.rename(target)
             raise
+        if batch is not None:
+            undo = batch[1]
+            if cmd == "install":
+                undo.callback(record.unlink)
+                undo.callback(target.rename, stage)
+            elif cmd == "uninstall":
+                undo.callback(reg.dump, record, state)
+                undo.callback(old.rename, target)
     return plan

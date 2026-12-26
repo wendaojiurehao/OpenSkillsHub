@@ -3,7 +3,7 @@ requires=["setuptools>=77.0.3"]
 build-backend="setuptools.build_meta"
 [project]
 name="openskillshub-local"
-version="0.4.0"
+version="0.5.0"
 description="Bilingual Agent Skills catalog with offline search, a local Web UI and read-only MCP"
 license-files=["LICENSE","THIRD_PARTY_NOTICES.md"]
 requires-python=">=3.11"
@@ -16,7 +16,7 @@ semantic=["numpy>=1.26"]
 [project.scripts]
 skillhub="skillhub:main"
 [tool.setuptools]
-py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake","catalog_view"]
+py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake","catalog_view","skill_batch"]
 packages=["openskillshub_data.catalog","openskillshub_data.web"]
 include-package-data=false
 [tool.setuptools.package-dir]
