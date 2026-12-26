@@ -17,9 +17,11 @@
 | **85** | [a2a-protocol](https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/vendored/terminalskills/a2a-protocol/SKILL.md) | 其他与待分类 | internet-court/internet-court-skill |
 | **85** | [ab-test-analysis](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/ab-test-analysis/SKILL.md) | 软件测试与质量保障 | phuryn/pm-skills |
 | **85** | [ab-testing](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ab-testing/SKILL.md) | 软件测试与质量保障 | coreyhaines31/marketingskills |
+| **85** | [accessibility](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility/SKILL.md) | 其他与待分类 | addyosmani/web-quality-skills |
 | **85** | [acquire-codebase-knowledge](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/acquire-codebase-knowledge/SKILL.md) | 编程与软件开发 | github/awesome-copilot |
 | **85** | [acreadiness-generate-instructions](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/acreadiness-generate-instructions/SKILL.md) | 编程与软件开发 | github/awesome-copilot |
 | **85** | [acreadiness-policy](https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/acreadiness-policy/SKILL.md) | 编程与软件开发 | github/awesome-copilot |
+| **85** | [ad-account-auditor](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/5e32feeb791610ce6ac643d4e0b8c4f673ef18fc/ad/activate/ad-account-auditor/SKILL.md) | 网络与信息安全 | aaron-he-zhu/aaron-marketing-skills |
 | **85** | [ad-creative](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ad-creative/SKILL.md) | 其他与待分类 | coreyhaines31/marketingskills |
 | **85** | [ad-library-teardown](https://github.com/ScrapeCreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/ad-library-teardown/SKILL.md) | 其他与待分类 | ScrapeCreators/social-media-research-skills |
 | **85** | [adaptyv](https://github.com/K-Dense-AI/claude-scientific-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/adaptyv/SKILL.md) | 学术研究 | K-Dense-AI/claude-scientific-skills |
@@ -36,5 +38,3 @@
 | **85** | [Ahrefs Automation](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/ahrefs-automation/SKILL.md) | MCP 与工具集成 | ComposioHQ/awesome-claude-skills |
 | **85** | [ai-behavior-trees-utility-ai](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md) | 其他与待分类 | gamedev-skills/awesome-gamedev-agent-skills |
 | **85** | [ai-seo](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ai-seo/SKILL.md) | 其他与待分类 | coreyhaines31/marketingskills |
-| **85** | [algorand-vulnerability-scanner](https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/building-secure-contracts/skills/algorand-vulnerability-scanner/SKILL.md) | 网络与信息安全 | trailofbits/skills |
-| **85** | [algorithmic-art](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/algorithmic-art/SKILL.md) | 图片与多媒体 | anthropics/skills |
