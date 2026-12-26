@@ -35,19 +35,19 @@
 
 <!-- generated -->
 
-<p align="center"><b>3,415</b>&nbsp;来源记录 &nbsp; · &nbsp; <b>3,349</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>84</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>28</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>
+<p align="center"><b>3,500</b>&nbsp;来源记录 &nbsp; · &nbsp; <b>3,434</b>&nbsp;去重技能包 &nbsp; · &nbsp; <b>85</b>&nbsp;来源仓库 &nbsp; · &nbsp; <b>28</b>&nbsp;收录分类 &nbsp; · &nbsp; <b>8</b>&nbsp;本地归档</p>
 
 ## 分类导航
 
 | 领域 | 分类与技能包数量 |
 |---|---|
-| **开发与运维** | [编程](categories/23-1.md)&nbsp;466 · [前端](categories/7-1.md)&nbsp;54 · [后端](categories/22-1.md)&nbsp;8 · [测试](categories/6-1.md)&nbsp;127 · [云与运维](categories/10-1.md)&nbsp;242 · [信息安全](categories/11-1.md)&nbsp;117 |
-| **智能体与工具** | [智能体](categories/19-1.md)&nbsp;97 · [技能开发](categories/15-1.md)&nbsp;31 · [MCP与集成](categories/16-1.md)&nbsp;890 · [机器学习](categories/17-1.md)&nbsp;33 · [自动化浏览](categories/13-1.md)&nbsp;8 |
-| **研究与数据** | [研究工具](categories/4-1.md)&nbsp;163 · [论文写作](categories/1-1.md)&nbsp;9 · [数据分析](categories/5-1.md)&nbsp;8 · [数据库](categories/18-1.md)&nbsp;15 · [量化金融](categories/2-1.md)&nbsp;3 · [自然科学](categories/27-1.md)&nbsp;11 |
-| **办公与协作** | [办公自动化](categories/3-1.md)&nbsp;29 · [团队协作](categories/14-1.md)&nbsp;8 · [知识管理](categories/12-1.md)&nbsp;5 · [个人效率](categories/26-1.md)&nbsp;11 |
-| **设计与创作** | [UI设计](categories/8-1.md)&nbsp;83 · [多媒体](categories/9-1.md)&nbsp;59 · [写作](categories/21-1.md)&nbsp;40 |
+| **开发与运维** | [编程](categories/23-1.md)&nbsp;476 · [前端](categories/7-1.md)&nbsp;55 · [后端](categories/22-1.md)&nbsp;8 · [测试](categories/6-1.md)&nbsp;130 · [云与运维](categories/10-1.md)&nbsp;247 · [信息安全](categories/11-1.md)&nbsp;121 |
+| **智能体与工具** | [智能体](categories/19-1.md)&nbsp;100 · [技能开发](categories/15-1.md)&nbsp;32 · [MCP与集成](categories/16-1.md)&nbsp;892 · [机器学习](categories/17-1.md)&nbsp;33 · [自动化浏览](categories/13-1.md)&nbsp;8 |
+| **研究与数据** | [研究工具](categories/4-1.md)&nbsp;163 · [论文写作](categories/1-1.md)&nbsp;9 · [数据分析](categories/5-1.md)&nbsp;8 · [数据库](categories/18-1.md)&nbsp;16 · [量化金融](categories/2-1.md)&nbsp;3 · [自然科学](categories/27-1.md)&nbsp;11 |
+| **办公与协作** | [办公自动化](categories/3-1.md)&nbsp;29 · [团队协作](categories/14-1.md)&nbsp;8 · [知识管理](categories/12-1.md)&nbsp;5 · [个人效率](categories/26-1.md)&nbsp;12 |
+| **设计与创作** | [UI设计](categories/8-1.md)&nbsp;83 · [多媒体](categories/9-1.md)&nbsp;60 · [写作](categories/21-1.md)&nbsp;41 |
 | **学习与商业** | [教育](categories/24-1.md)&nbsp;9 · [搜索](categories/20-1.md)&nbsp;50 · [产品管理](categories/25-1.md)&nbsp;17 |
-| **其他** | [其他与待分类](categories/28-1.md) 964 |
+| **其他** | [其他与待分类](categories/28-1.md) 1,018 |
 
 来源记录保留不同仓库和路径。相同内容包只计一次，一个包可以出现在多个分类中。点击技能名查看对应提交的源码。
 
