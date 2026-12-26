@@ -12,13 +12,13 @@
 
 ## 在线目录更新
 
-每天北京时间 09:23 计划启动同步。系统发现候选仓库，逐包检查新技能，校验目录和统计后自动创建并合并更新 PR，然后发布 GitHub Pages。可在[维护记录](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)查看结果。
+每天北京时间 09:23 计划启动同步。系统发现候选仓库，逐包检查新技能，校验目录和统计后按配置创建更新 PR。只有对应提交的 `offline-checks` 成功后，才会尝试自动合并并发布 GitHub Pages。等待审批超时或检查失败时，PR 留给维护者处理。可在[维护记录](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)查看结果。
 
 网页详情中的“自动筛选通过”表示该版本满足[索引收录规则](maintenance.md#自动收录)。使用前仍需检查原始文件、依赖和许可。自动收录只公开目录信息与固定版本链接，不会安装、激活或执行技能。
 
 ## 本机启动
 
-需要 Git 和 Python 3.11 或更新版本。在终端运行以下命令，后续命令均从项目根目录执行。
+需要 Git 和 Python 3.11 或更新版本。在终端运行以下命令，后续命令均从项目根目录执行。可选的 `python -m pip install .` 提供 `skillhub` 命令；配置、索引、归档和网页资源随仓库提供，安装后仍需从仓库根目录运行。
 
 ```bash
 git clone https://github.com/wendaojiurehao/OpenSkillsHub.git
@@ -53,7 +53,8 @@ python skillhub.py audit --limit 10 --json
 python skillhub.py export --format csv
 ```
 
-- **关键词搜索** 支持中文单字、英文、仓库、分类和技能 ID。空格分隔的词需要全部命中。斜杠、加号等保留原义。搜索和列表默认去重。
+- **关键词搜索** 支持中文单字、英文、仓库、分类和技能 ID。空格分隔的词需要全部命中。斜杠、加号等保留原义。CLI 和 MCP 搜索先匹配再按内容包去重，指定来源或 ID 时可查到同一包的不同记录。
+- **比较** `compare` 和 MCP 的 `compare_skills` 接受两个不同的有效 ID，按输入顺序返回结果。
 - **推荐与组合** 使用已有记录和预设的任务步骤，排除静态检查命中项。空缺步骤返回 `null`。没有自动安装操作。
 - **导出** 支持 `json`、`jsonl`、`csv`，结果写入标准输出。导出保留不同来源的重复记录。
 

@@ -77,7 +77,22 @@ def test_only_validated_main_refresh_can_publish():
     assert 'test "$(git write-tree)" = "$CHECKED_TREE"' in steps["pr"]["run"]
     assert "steps.pr.outputs.number" in steps["merge"]["if"]
     assert "AUTO_INDEX_MERGE" in steps["merge"]["if"]
+    assert propose["permissions"]["actions"] == "read"
+    checks = steps["checks"]["run"]
+    assert "check.yml/runs?event=pull_request&head_sha=$HEAD_SHA" in checks
+    assert ".head_branch == env.EXPECTED_BRANCH" in checks
+    assert 'success) echo "passed=true"' in checks
+    assert "steps.checks.outputs.passed == 'true'" in steps["merge"]["if"]
     assert 'sha="$HEAD_SHA"' in steps["merge"]["run"]
     assert ".base.sha == env.GITHUB_SHA" in steps["merge"]["run"]
     assert jobs["publish"]["if"] == "needs.propose.outputs.merged == 'true'"
     assert jobs["publish"]["permissions"] == {"actions": "write"}
+
+
+def test_both_workflows_install_semantic_dependencies():
+    for workflow, job in [("sync", "collect"), ("check", "test")]:
+        path = Path(f".github/workflows/{workflow}.yml")
+        steps = yaml.safe_load(path.read_text(encoding="utf8"))["jobs"][job]["steps"]
+        assert any(
+            'pip install -r requirements.txt ".[semantic]"' in step.get("run", "") for step in steps
+        )

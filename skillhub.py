@@ -379,12 +379,21 @@ def main():
     if o.intake and (c != "sync" or o.limit > 30):
         a.error("--intake 仅用于 sync，每轮新来源上限为 30")
     q = " ".join(o.args)
-    rows = reg.read("catalog/index.json", [])
-    sources = reg.config("sources") + reg.read("data/extra.json", [])
+    if not P("config/sources.yaml").is_file() or not P("catalog/schema.json").is_file():
+        a.error("请从 OpenSkillsHub 仓库根目录运行，需包含 config 和 catalog 目录")
+    rebuild = {"import", "build", "classify", "score", "deduplicate", "sync", "add"}
+    needs_index = c not in rebuild | {"config", "doctor", "discover", "installed", "stats"}
+    if needs_index and not P("catalog/index.json").is_file():
+        a.error("缺少 catalog/index.json，请恢复索引后重试")
+    if c in {"serve", "dashboard"} and not 1 <= o.port <= 65535:
+        a.error("--port 应在 1 到 65535 之间")
     if c == "mcp":
         return mcp()
     if c in ["serve", "dashboard"]:
         return serve(o.port, o.dest)
+    rows = reg.read("catalog/index.json", [])
+    if c in rebuild | {"discover", "config"}:
+        sources = reg.config("sources") + reg.read("data/extra.json", [])
     if c == "observe":
         import insights
 
@@ -419,7 +428,7 @@ def main():
         pages(rows)
     elif c == "discover":
         result = pipeline.discover(o.mode, q, o.resume, o.limit, sources)
-    elif c in ["build", "classify", "score", "deduplicate", "sync", "add"]:
+    elif c in rebuild:
         failures = []
         if c == "add":
             s = reg.repo(q)
@@ -478,9 +487,11 @@ def main():
     elif c == "installed":
         result = [reg.read(p) for p in P("data/installed").glob("*.json")]
     elif c in ["install", "uninstall", "update", "rollback", "info", "compare"]:
-        found = [x for x in rows if x["id"] in o.args]
-        if len(found) != len(o.args) or not found:
-            a.error("请指定有效 ID")
+        by_id = {x["id"]: x for x in rows}
+        count = 2 if c == "compare" else 1
+        if len(o.args) != count or len(set(o.args)) != count or any(k not in by_id for k in o.args):
+            a.error(f"{c} 需要 {count} 个有效且不重复的 ID")
+        found = [by_id[k] for k in o.args]
         if c in ["install", "uninstall", "update", "rollback"]:
             if o.agent and o.dest:
                 a.error("指定 --agent 或 --dest 之一")
@@ -499,9 +510,9 @@ def main():
                 if (not o.category or o.category in r["categories"])
                 and (c != "audit" or r["findings"])
                 and (c != "recommend" or not r["findings"])
-                and (c == "audit" or not r["duplicate_of"])
             ],
             q,
+            unique=c != "audit",
         )[: o.limit]
         if not o.json:
             for r in result:
