@@ -7,7 +7,17 @@ from urllib.parse import urlsplit
 from registry import read
 
 
-def search(rows, q):
+def search(rows, q, *, unique=False):
+    matches = _rank(rows, q)
+    if not unique:
+        return matches
+    packages = {}
+    for row in matches:
+        packages.setdefault(row["package_hash"], row)
+    return list(packages.values())
+
+
+def _rank(rows, q):
     phrase = q.strip().casefold()
     if not phrase:
         return sorted(rows, key=lambda r: -r["documentation_score"])
@@ -80,7 +90,13 @@ def serve(port, dest=None):
         server.serve_forever()
 
 
+def _error(mid, code, message):
+    return {"jsonrpc": "2.0", "id": mid, "error": {"code": code, "message": message}}
+
+
 def rpc(m):
+    if not isinstance(m, dict) or not isinstance(m.get("method"), str):
+        return _error(None, -32600, "Invalid request")
     mid = m.get("id")
     method = m.get("method")
     if mid is None:
@@ -120,10 +136,18 @@ def rpc(m):
                 for k, d in tools.items()
             ]
         }
-    elif method == "tools/call" and m["params"]["name"] in tools:
-        p = m["params"]
-        name = p["name"]
-        q = p.get("arguments", {}).get("query", "")
+    elif method == "tools/call":
+        p = m.get("params")
+        invalid = _error(mid, -32602, "Invalid tool or arguments")
+        if not isinstance(p, dict):
+            return invalid
+        name = p.get("name")
+        args = p.get("arguments", {})
+        if not isinstance(name, str) or name not in tools or not isinstance(args, dict):
+            return invalid
+        q = args.get("query", "")
+        if not isinstance(q, str):
+            return invalid
         rows = read("catalog/index.json", [])
         if name == "plan_workflow":
             from retrieval import workflow
@@ -153,25 +177,34 @@ def rpc(m):
             out = sorted({k for r in rows for k in r["categories"]})
         elif name in ["search_skills", "recommend_skills"]:
             out = search(
-                [r for r in rows if name == "search_skills" or not r["findings"]], q
+                [r for r in rows if name == "search_skills" or not r["findings"]],
+                q,
+                unique=True,
             )[:8]
         else:
-            out = [r for r in rows if r["id"] in q.split()][:2]
+            ids = q.split()
+            by_id = {r["id"]: r for r in rows}
+            if name == "compare_skills" and (
+                len(ids) != 2 or len(set(ids)) != 2 or not all(k in by_id for k in ids)
+            ):
+                return invalid
+            out = [by_id[k] for k in dict.fromkeys(ids) if k in by_id][:2]
         v = {"content": [{"type": "text", "text": json.dumps(out, ensure_ascii=False)}]}
     else:
-        return dict(result, error={"code": -32601, "message": "Unknown method"})
+        return _error(mid, -32601, "Unknown method")
     return dict(result, result=v)
 
 
 def mcp():
     for line in sys.stdin.buffer:
         try:
-            r = rpc(json.loads(line))
-        except (ValueError, KeyError, TypeError, AttributeError):
-            r = {
-                "jsonrpc": "2.0",
-                "id": None,
-                "error": {"code": -32600, "message": "Invalid request"},
-            }
+            message = json.loads(line)
+        except (ValueError, RecursionError):
+            r = _error(None, -32700, "Parse error")
+        else:
+            try:
+                r = rpc(message)
+            except (OSError, ValueError, KeyError, TypeError, AttributeError):
+                r = _error(message.get("id"), -32603, "Internal error")
         if r:
             print(json.dumps(r), flush=True)

@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - run: python3 -m pip install -r requirements.txt numpy
+      - run: python3 -m pip install -r requirements.txt ".[semantic]"
       - run: python3 -m pytest -q
       - run: python3 skillhub.py validate
       - run: ruff check --isolated *.py scripts tests
