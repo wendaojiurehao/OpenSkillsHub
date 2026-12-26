@@ -118,7 +118,7 @@ def rpc(m, root=Path(".")):
         v = {
             "protocolVersion": "2025-03-26",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "skillhub", "version": "0.2.0"},
+            "serverInfo": {"name": "skillhub", "version": "0.3.0"},
         }
     elif method == "ping":
         v = {}

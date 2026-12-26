@@ -1,6 +1,8 @@
 import json
 import sys
+import tomllib
 import zipfile
+from pathlib import Path
 
 import pytest
 
@@ -9,6 +11,12 @@ import pipeline
 import registry
 import services
 import skillhub
+
+
+def test_mcp_reports_package_version():
+    project = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf8"))["project"]
+    response = services.rpc({"id": 1, "method": "initialize"})
+    assert response["result"]["serverInfo"]["version"] == project["version"]
 
 
 def test_notice_is_scoped_to_exact_content(tmp_path, monkeypatch):
