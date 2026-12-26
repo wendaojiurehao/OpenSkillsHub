@@ -123575,5 +123575,5175 @@
   "auto_indexed": true,
   "description_zh": null,
   "translation_zh": null
+ },
+ {
+  "id": "c9db8753914e2eea",
+  "name": "claude-history-ingest",
+  "description": "Ingest Claude Code conversation/session history into Obsidian as distilled knowledge. Use for importing or mining past Claude sessions, .claude data, project/session history, or audit logs.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/claude-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/claude-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "fea2f237a2ef01bbb6afe89f227d1ad19c6b1ba670f80150956367027afdcb31",
+  "package_hash": "fb9c758c189ad09b3c698c95f826223826ae1f94bdc764e1f389ea2aca306d10",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6e53bd18b0267e2c",
+  "name": "code-understand",
+  "description": "Map the load-bearing files, symbols, callers, and dependencies of an unfamiliar codebase before making changes. Use for architecture orientation, impact analysis, what-would-break questions, or finding callers. Uses CodeGraph when available and a dependency-free builtin fallback.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/code-understand/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/code-understand/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6dfb7252a43d33b8468b1a57d9c474ff5f83b75811994f04175f0087181a2cd0",
+  "package_hash": "5b13ced2c6b8aa7eb7195ce17a38bedbb223e2bd9a80e28f8fbf08e8a5a6270a",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5e6511feecc421b6",
+  "name": "codex-history-ingest",
+  "description": "Ingest Codex CLI conversation/session history into Obsidian as distilled knowledge. Use for importing or mining ~/.codex sessions, rollout files, indexes, or transcript logs; use wiki-agent for targeted topic-only recall.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/codex-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/codex-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "1203be4974df0218f2fc574fd3c5428c428c60103d7fb2ff0457e9ecb38ec005",
+  "package_hash": "c689360c05050eaa2f7024239a3db16be195a7a59e29a20a2b3c5368996a777f",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "35922df2bdbaba5f",
+  "name": "copilot-history-ingest",
+  "description": "Ingest GitHub Copilot CLI/session history into Obsidian as distilled knowledge. Use for importing or mining Copilot history; not for general Copilot help, simple session search, or backup.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/copilot-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/copilot-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "fe45216dd7ab8d366761559dadf1a68f958a368fa39ff4415acbbd0a28f6f502",
+  "package_hash": "c994401fe5086652566bfa0ba8dd6ddbf4fbe49b832bbc0df03e9324f847fb26",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "690792f78d241008",
+  "name": "cross-linker",
+  "description": "Find and add missing cross-references between wiki pages. Use when pages are disconnected or after large ingestion. This modifies pages to add links; use wiki-lint for report-oriented structural auditing.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/cross-linker/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/cross-linker/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "35c6995f0b2138de762e1d1adcee08fa240ebe403dfb4d7ba11bedd3aebb2c0c",
+  "package_hash": "6ad52f08292b5a416222a335a6332ff6db3e0aab4f8f1ffb2f60287a92a62a83",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4a68966983836d1b",
+  "name": "daily-update",
+  "description": "Run or configure the daily wiki maintenance cycle: check source freshness, refresh the index and hot.md, and manage its scheduled 9 AM launchd/systemd/cron reminder. Use for daily or morning wiki refresh or scheduler setup and verification.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/daily-update/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/daily-update/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3bdaa87f8e134face9fa6653292ebe1ecfab5db4e8145216303177a41ef11ea3",
+  "package_hash": "f5d9bbe4977e8f01fdd6dd6ca279f3a1bbd33d4a7232893ecc6ef56cc86ab09a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "baa723d50ee50c74",
+  "name": "graph-colorize",
+  "description": "Configure Obsidian graph colors by tag, folder, category, or visibility by updating .obsidian/graph.json. Use for graph colorization; preserve other graph settings and back up before changes.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/graph-colorize/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/graph-colorize/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "11ee5be4e8479d0332ca66a847684abdb63b536977e7c51c674f1eef6be9c10c",
+  "package_hash": "e60f4e4be97f7bef1fcf6b101bd83bbae40403f11fae1737196a4ad6175c4234",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f7f09ea60225b15b",
+  "name": "hermes-history-ingest",
+  "description": "Ingest Hermes agent history into Obsidian as distilled knowledge. Use for importing or mining ~/.hermes sessions, memories, or logs; use wiki-agent for targeted topic-only cross-agent recall.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/hermes-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/hermes-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "bc0bb5d9cfaa9be0e90cb61220c2dfb276333e7cdec5adacab86cb89d71f393c",
+  "package_hash": "ee5d65aa685344e0bece3be88f87425a43f5db063c02fb56201d05141e4abe8c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d57b9572f245c4d5",
+  "name": "impl-validator",
+  "description": "Independently check whether an implementation matches its stated goal and return PASS/WARN/FAIL with actionable issues. Use for second-opinion validation of an implementation or generated output.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/impl-validator/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/impl-validator/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "5868b37574add74cb94ff1c7a1b3c2086dcec53853e53c5e9a7a4eecbad4b065",
+  "package_hash": "8d3e7ce576820ce2b34e3c2e45cb62a1134d52dfc027f586708b184abdbb5c1e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7a88cf3b5aa02281",
+  "name": "llm-wiki",
+  "description": "Explain and apply the foundational LLM Wiki architecture and knowledge-management strategy. Use for setup, architecture, schema, or organization decisions; operational ingest/query/lint work uses dedicated skills.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/llm-wiki/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/llm-wiki/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "beacf85a28269c8a7aadb851184cc37d905fa70b0a9c61503a9663bc2dc0b64e",
+  "package_hash": "dc36ea6a9ccfd11d7131eec1997620c56e434a618d1009e3e16503e678ebcc20",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "75133ee357d5be1b",
+  "name": "memory-bridge",
+  "description": "Browse or compare wiki knowledge by originating AI tool. Use for cross-tool memory questions, tool-specific knowledge, or gap/diff analysis between Codex, Claude, Hermes, and other agents.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/memory-bridge/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/memory-bridge/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "4e15202bddaa7144bfb9b751ee1c7937132b23b4d9c4143f58b6c620c371544a",
+  "package_hash": "d28ea9f463bef8224c87cb20923b39d1de9c10fd31b093f4fc50c865ffcf5302",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7d09f9ca456d3804",
+  "name": "obsidian-layout-adjustment",
+  "description": "Adjust the user's Obsidian visual layout with CSS snippets. Use for restyling tabs, sidebars, note surfaces, properties, backlinks, graph or file-explorer UI, or diagnosing CSS changes that did not take effect.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/obsidian-layout-adjustment/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/obsidian-layout-adjustment/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "07da9bfa8d2a7c24e442338b9ec0d453b0f854098568af7be37a5951fd8dae6a",
+  "package_hash": "3dd4222c65b5db08e977dbabb6a4059467b8a002942ab2468d43f184569e38c2",
+  "categories": [
+   "知识管理"
+  ],
+  "primary_category": "知识管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "513d0ec3403f6242",
+  "name": "openclaw-history-ingest",
+  "description": "Ingest OpenClaw session/history data into Obsidian as distilled knowledge. Use for importing or mining ~/.openclaw sessions, memory files, or logs; use wiki-agent for targeted topic-only cross-agent recall.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/openclaw-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/openclaw-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "7835e777e8350ee9a47b72670e2b9f30070f68332a6e50a5f8fa62351fe396cb",
+  "package_hash": "e7502514fac555f7fe3412100d55e923c43f83fbd5f718302afbbf7d209afe8a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "219d89f8bbb1eb0f",
+  "name": "pi-history-ingest",
+  "description": "Ingest Pi coding-agent session history into Obsidian as distilled knowledge. Use for importing or mining ~/.pi/agent/sessions or Pi conversation logs; use wiki-agent for targeted topic-only recall.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/pi-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/pi-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0264e3aa2682c7d5de258f803599bb892191503edc096065876feb64e3b64d0d",
+  "package_hash": "d714dfc1c8fd16f34ce29506b0218afb9bff4cafce3183a2d6f04d7b15774c15",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9ff3f344a4f21b4d",
+  "name": "session-brain",
+  "description": "Build or refresh a browser-viewable topic graph over Claude session history using local clustering. Use for mapping or clustering sessions, recent or stale topic analysis, or rebuilding/showing the session graph. Unlike wiki-history-ingest, it indexes raw sessions and never writes to the vault.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/session-brain/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/session-brain/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "f1239b7635fe80972f8ced36e572df319e8ba63354533efe5cdd57436763feae",
+  "package_hash": "1b60b962d426ef83344be1d9aacb07aa4d9a0a3a3464bbff58db3c95343fd054",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6779cf2853036fb8",
+  "name": "session-search",
+  "description": "Search the session-brain graph for a past agent session by topic and load the winning transcript into the current conversation. Use for finding which session handled X, when Y was last worked on, or whether this was done before. Read-only; requires a session-brain graph.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/session-search/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/session-search/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "577fa5601160441202300406ae42376cb8b16e6202878207878234830629e33e",
+  "package_hash": "58f2dc0a2a5136172fa04668cce24f49b331dabbbfd55e8c257e853197244294",
+  "categories": [
+   "搜索与信息收集"
+  ],
+  "primary_category": "搜索与信息收集",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "53ddc3c0e6c0ae9d",
+  "name": "tag-taxonomy",
+  "description": "Apply and maintain the wiki's controlled tag vocabulary. Use for choosing, normalizing, auditing, or extending tags when creating or updating wiki pages; consult the taxonomy before assigning tags.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/tag-taxonomy/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/tag-taxonomy/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "fca46e6ec29aab53f6aa0b9906988edb2d56bac66554802288c84a70263a44be",
+  "package_hash": "a6ea7571166b328103f75c61d22a9d27e0d302a33ac541ae6967e3943971bc02",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3cf20f262b051558",
+  "name": "vault-skill-factory",
+  "description": "Create a reviewable Agent Skill package from mature curated wiki pages, or from one recorded walkthrough of a job (a narrated screen recording, a call, a voice note: \"turn this recording into a skill\", \"I did it once out loud, make it a skill\"). Use when turning verified vault knowledge or a recorded workflow into a reusable skill. Reads the vault and writes only to a review directory; it does not install skills.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/vault-skill-factory/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/vault-skill-factory/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "4c3a54beb2683f547a758474eddaf361a9e6c0d27fcfa236c2e28529db402254",
+  "package_hash": "a47bd418ff3b8eae006540367d612985c8aec1de9f2c08510b3f51ad64c10474",
+  "categories": [
+   "Skills 创建与管理"
+  ],
+  "primary_category": "Skills 创建与管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8696f37107c9b2f4",
+  "name": "wiki-agent",
+  "description": "Search one AI agent's raw history for a specific topic, ingest only matching sessions, and return a synthesized answer. Use for targeted cross-agent recall; use wiki-history-ingest for bulk archival ingestion.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-agent/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-agent/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "1ecffff627ce592b41ab06b8e6cd3bfad105e1aa795e30496e0f190eef6185e4",
+  "package_hash": "ebaf70ff17f70b73df82a525759513658cb5f2fb8a02fc8da81cbf53c3200d83",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ad9c108c89238fca",
+  "name": "wiki-capture",
+  "description": "Turn the current conversation or finding into a structured permanent wiki note. Use for save/capture/preserve requests; QUICK MODE writes a fast _raw/ note. Supports named-vault routing such as @research save this. This captures current discussion, not external source ingestion.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-capture/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-capture/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "bbcf6e630d98ac85c317389558295a12173f538c80b606c6e4aa6d126f7392c7",
+  "package_hash": "ce8262cd8991bf86b7e8c0ea5fc28342dedb9ec89c9852bc70e03a9653d2f9d2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "66ba145e8a33fae0",
+  "name": "wiki-context-pack",
+  "description": "Produce a token-bounded, citation-ready context slice from an existing Obsidian vault for a downstream agent or task. Use for \"/wiki-context-pack\", \"use my vault as context\", \"context slice for X\", \"pack the wiki for my agent\", or \"bounded context for Y\".",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-context-pack/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-context-pack/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "23c7c372f2f39be30c80dc6345c870af72ed182d6f18b874599a57594c3dc832",
+  "package_hash": "0eebebd94b4653c1d1458ff4a280fc6caada6541b97c1a4c660b2417538b9183",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9fac03db4c28bdb8",
+  "name": "wiki-dashboard",
+  "description": "Create dynamic, queryable Obsidian dashboard views using Bases or Dataview. Use for auto-updating tables, indexes, or structured views of vault content; not for ordinary question answering.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-dashboard/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-dashboard/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9727caf3c77e17246600df816f178ef1485e2660666863d8b41e1143b1f26e8e",
+  "package_hash": "197397799f1cd006c957548a27f30cff7dd0c59d5ff338643b2c3443e8a132bf",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "13383d27ab17b3c5",
+  "name": "wiki-decisions",
+  "description": "Optional decision layer: hand small closed judgments (is this page relevant, does this source update or duplicate that page, do these two sections conflict) to a System One decision model (TypeSafe Jev) instead of reading pages to decide. Off by default. Use when the user says \"/wiki-decisions\", \"enable the decision layer\", \"use Jev\", \"gate my search results\", \"triage this ingest\", \"screen for contradictions\", or asks how the decision layer works or what it sends. Not a writer: it never answers questions, writes, merges or deletes pages. For the answering itself use wiki-query, wiki-ingest, wiki-dedup or wiki-lint.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-decisions/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-decisions/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c6e4e7896155ce21e257cf3c0cd5f315055eb6e1f2bd88df1af4c3c3185757e2",
+  "package_hash": "2f01c6a013e3f13b0c8979ac559f574f741388ce76be00544384a25fad22feff",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f028e0fbadf95d36",
+  "name": "wiki-dedup",
+  "description": "Detect and merge wiki pages representing the same concept under different names. Use for page-identity deduplication and consolidation. Destructive merges require confirmation; not for link repair or general linting.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-dedup/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-dedup/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6a0a1560080fbabf6202717e7d8c15050ca539fab5ce5ceaf41f455ca7b00bef",
+  "package_hash": "39efab2d5c60c68f43a7bcd55a9684a530ce2ed536079367a4ffee43e8852e3c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "333d387cbd34675e",
+  "name": "wiki-digest",
+  "description": "Produce a day/week/month knowledge digest summarizing what was learned, updated, and connected in the wiki. Use for readable recent-learning summaries; wiki-status reports source and ingestion state instead.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-digest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-digest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3ec389239953ba8a75c69641075274d1c69daa7b7c9ae544e1122bf19bad0fb1",
+  "package_hash": "c8d203633cbab5cb7cbc1e70934e8be88da4c6cb6b29b2da75b02c170ea61251",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9cec402474e4fa91",
+  "name": "wiki-export",
+  "description": "Export the Obsidian wiki graph to JSON, GraphML, Neo4j Cypher, Postgres/SQL, HTML, or OKF bundles. Use when transferring or visualizing wiki data in external tools; wiki-import handles the reverse direction.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-export/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-export/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "276fa0e819fffba6d84cafbb8f5482ebe5107309798247c2a58a1b2460b459f9",
+  "package_hash": "001dc025b55a5f104976a10d984af582d175d00abd5c9cfeb5e112994d1a2da7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c4bcd26f0eb2c1da",
+  "name": "wiki-history-ingest",
+  "description": "Route generic agent-history ingestion requests to the appropriate specialized history-ingest skill. Use when the user asks to ingest AI-agent history without directly selecting the underlying agent-specific skill.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-history-ingest/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-history-ingest/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "7c78d88a942b20629aa3159520b70ed8c8075c53d6402310c2862034f58cac4e",
+  "package_hash": "7c1dea02123b9239569489003ee65668c27a01908bb74c7f27aaec08b2a36458",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "038168697933bb58",
+  "name": "wiki-import",
+  "description": "Import a wiki graph into the current vault from graph.json or an OKF/markdown bundle. Use for transferring previously exported wiki content between vaults; pair with wiki-export for the reverse direction.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-import/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-import/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c346d832afe3f0b91eca96927dafb7194af15ed96167a8368c0a680b8e852356",
+  "package_hash": "b240a9d831281341a830655bc671c18863d4e7dfd7c72c77c9329b0159b88c92",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "2260baf90f04993f",
+  "name": "wiki-lint",
+  "description": "Audit wiki health: broken links, orphans, contradictions, stale content, lifecycle and tag issues. Use for maintenance or health checks. Default is report-only; use wiki-dedup for page-identity merges.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-lint/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-lint/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "5ad832b10c09bcfc191aad061c4cb48f55646c974ec42d00e30438f2c1749d70",
+  "package_hash": "3746b96e08c1973e77af0929f714f33d23ca13b3b65875877d41e0a9bdff1976",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7adf4dbc71def913",
+  "name": "wiki-narrate",
+  "description": "Turn a wiki topic into a cited Markdown briefing, plain-language explanation, or progressive lecture. Use this skill for topic-based briefing, explanation, and lecture requests that must stay within the evidence compiled in an Obsidian vault.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-narrate/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-narrate/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "a1fb8f6f54b8e5f906996c8b18dc729d016f15a8177cb3e6c4ad76bed230b9eb",
+  "package_hash": "9ea54be142dac2336a5bcda7d1e6e3cef3a0aab5cc4223cfbfa5ec344459dd16",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5642e6b37fe99724",
+  "name": "wiki-playbook-review",
+  "description": "Weekly playbook review: rewrite the vault's how-to pages (skills/ playbooks, runbooks) from the week's evidence (meetings, journals, postmortems, new pages) and stage every revision for the owner to approve as a diff. Use for \"review my playbooks\", \"/wiki-playbook-review\", \"update the playbooks from this week\", \"friday playbook rewrite\", \"what should we stop doing\". Not for a summary of what was learned (wiki-digest) or for creating a new agent skill (skill-creator).",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-playbook-review/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-playbook-review/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "69e972e55d6e02b8835883f46b28741a31c9c636ec34b3edc26e68fbd179cca4",
+  "package_hash": "c46c58f94e9a9da0fd06821d5f2058037286ba8af48824185ba4ab76eccbca63",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "878b38c2f9919181",
+  "name": "wiki-query",
+  "description": "Search and synthesize answers from the compiled Obsidian wiki, including cited and multi-hop answers. Use for questions about existing wiki knowledge or fast index-only lookups, and for challenge requests (\"challenge this\", \"argue against X\", \"poke holes in my plan\") that look for the vault's own evidence against a plan. Supports named-vault routing such as wiki-query @work; not for ingesting new sources.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-query/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-query/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "11207768d3a6c370471bc078db50b1f6667b3aa5f88374b3162ee568d13816b7",
+  "package_hash": "65b5d9001778a378179231caee0c3592076eab6a07b874970511046de23cd259",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f0f568c04aeaf8ec",
+  "name": "wiki-rebuild",
+  "description": "Archive and rebuild wiki knowledge from source, or restore a prior archive. Use for full restart/recovery when incremental repair is inappropriate; this is broader and more destructive than ordinary update or lint.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-rebuild/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-rebuild/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "898b32c21fb325b492997702bfa908fde43382cd2376837c5e23cba9435562f8",
+  "package_hash": "9e12cc6790c18fe11bec5cd1ac7ff9feb871df981f67d68f663072be484dd64c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "543ff653f5353686",
+  "name": "wiki-research",
+  "description": "Perform multi-round web research on a topic, synthesize the findings, and file structured results into the Obsidian wiki. Use for comprehensive web-sourced research intended to become wiki knowledge.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-research/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-research/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "fcc346422544c8361c1eebb7f3ac8f1eaaf7bb2a80b6078794b9fd2687a14c00",
+  "package_hash": "0b21faeae6dcb9cb0c3f6ec4408c3804ef90c3f524a75f803a4368a6a56e5505",
+  "categories": [
+   "学术研究",
+   "搜索与信息收集"
+  ],
+  "primary_category": "学术研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d6f2b51ab19b0448",
+  "name": "wiki-setup",
+  "description": "Initialize or repair an Obsidian wiki vault's required structure and configuration. Use for new-vault setup, .env/config creation, reconfiguration, or broken setup recovery.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-setup/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-setup/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "a88026ac6fa1c3bb05fce523f71ac4c3193b03b8bcf739f21912e84b033bf8c3",
+  "package_hash": "3ec18d433094b0e05b6d44cfd0c3d6ef155f75d7b6913c5ae448d936cf36444b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f4180c98ed47fd46",
+  "name": "wiki-stage-commit",
+  "description": "Review staged wiki writes and promote accepted pages to final locations when WIKI_STAGED_WRITES is enabled. Use for staging approval/commit; rejected pages return to _raw/ for editing.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-stage-commit/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-stage-commit/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9bc9d4ad7ebb1a67ce14ff6310c90136f958778e4cb8aefd6eed525d024a0d4b",
+  "package_hash": "31811aef42cb81f3a2430b5daa2c85cb871d01e0eb4ebd8b76cf8135f59f7811",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3ce756fb46e238da",
+  "name": "wiki-status",
+  "description": "Report wiki ingestion/completeness state, pending source delta, structural insights, maintenance equilibrium, or what each recurring job costs. Use for remaining-work/status questions, hubs and bridges, whether maintenance skills still have pending changes, or \"what is the wiki costing me\" / \"cost per job\". wiki-digest summarizes learned knowledge instead.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-status/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-status/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "1d76eb231bc7c737368619ba8213f97c0d77ac7622cb2e8a9e0244b7f10f6216",
+  "package_hash": "116c94f31f6fe63e52d898eab69d2d9666004d33fcccf445c62306a300c79272",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f3e86b25de6674f9",
+  "name": "wiki-switch",
+  "description": "List, create, or switch named Obsidian wiki vault profiles under the global config directory. Use when changing the active vault, checking which vault is active, or managing multi-vault profiles.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-switch/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-switch/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c628ff76ac49a0566ab68019d2ec949bf2c4c06321ecc568b43493e3034b1383",
+  "package_hash": "0d4085c68bb2560d30b8f565357f633d1d8df62d4726c11695184e8d903c9baf",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b4e929386d4143e7",
+  "name": "wiki-synthesize",
+  "description": "Find recurring concept combinations across the wiki that lack an explicit synthesis page, then create cross-cutting synthesis pages. Use for knowledge synthesis after the vault has accumulated enough material.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-synthesize/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-synthesize/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "58023a5881bbbf50eaaa5b739288f8be272c59b8473cd89511ff7182338c5673",
+  "package_hash": "54b455f1b812680f798fcb03a9795afa06845531d064b32dc257b0af042389d7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "35a9cfab04252192",
+  "name": "wiki-update",
+  "description": "Sync knowledge from the current project into the Obsidian wiki. Use when work already in the current project should be distilled into the vault; named-vault routing includes @work update wiki. wiki-capture saves the current conversation and wiki-ingest handles external/new sources.",
+  "author": "Ar9av",
+  "repository": "Ar9av/obsidian-wiki",
+  "source_path": "skills/wiki-update/SKILL.md",
+  "source_url": "https://github.com/Ar9av/obsidian-wiki/blob/07eda3588cc168dd72df5e55256af35ee27c950e/skills/wiki-update/SKILL.md",
+  "commit_sha": "07eda3588cc168dd72df5e55256af35ee27c950e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "4728d35e8a81136863413fc2e8c931715de8ed69c73cd7f3bc9f28516e2c7f35",
+  "package_hash": "690038136734622fd551a85bf1decb6651b0aed4bcb9615bd86bfd45fa26b941",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:36+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8c8d3d4d1276dbb6",
+  "name": "contact-sync",
+  "description": "Sync a person to Apple Contacts. Searches by name/email, creates if missing, updates if info is incomplete. Designed to be called by the dispatcher after email interactions (drafting replies, processing emails) or on demand. Triggers: EN: \"sync contact\", \"add to contacts\", \"save contact\", \"update contact\", \"is this person in my contacts\". IT: \"sincronizza contatto\", \"aggiungi ai contatti\", \"salva contatto\", \"aggiorna contatto\". FR: \"synchroniser le contact\", \"ajouter aux contacts\", \"sauvegarder le contact\". ES: \"sincronizar contacto\", \"agregar a contactos\", \"guardar contacto\". DE: \"Kontakt synchronisieren\", \"zu Kontakten hinzufuegen\", \"Kontakt speichern\". PT: \"sincronizar contato\", \"adicionar aos contatos\", \"salvar contato\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/contact-sync/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/contact-sync/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c89e1d6f153baa8f7484740ddc4edb56856d6ace238b62bcad8e07b42d1547d8",
+  "package_hash": "8d5fb9306f66b3273efd09786bb990c209e2053a9fb77a1b3e5dc5fa96aeb731",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4a05259c00f1d233",
+  "name": "create-agent",
+  "description": "Create a new custom agent from scratch. Runs a 6-phase interview to understand purpose, capabilities, triggers, output format, and coordination rules, then generates the agent file. Triggers: EN: \"create a new agent\", \"custom agent\", \"I need a new agent\", \"build an agent\", \"new crew member\". IT: \"crea un nuovo agente\", \"agente personalizzato\", \"nuovo membro del crew\". FR: \"créer un nouvel agent\", \"agent personnalisé\". ES: \"crear un nuevo agente\", \"agente personalizado\". DE: \"neuen Agenten erstellen\". PT: \"criar um novo agente\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/create-agent/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/create-agent/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "81b17a3073660f05d2daf3534bb1318241e37f008af1982135473457385a55aa",
+  "package_hash": "c72591359f5bbca01c3865ce2da92e6df5e513ca8d4ea50b05934ac17c4a1532",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "edf907709a3c5bea",
+  "name": "deep-clean",
+  "description": "Extended vault cleanup: full audit PLUS stale content scan, outdated references, content quality review, redundant tags, broken external links, and template compliance. Triggers: EN: \"deep clean\", \"deep cleanup\", \"thorough cleanup\", \"the vault is a mess\". IT: \"pulizia profonda\", \"pulizia completa\", \"il vault è un disastro\". FR: \"nettoyage en profondeur\", \"le vault est un désordre\". ES: \"limpieza profunda\", \"el vault es un desastre\". DE: \"Tiefenreinigung\", \"das Vault ist ein Chaos\". PT: \"limpeza profunda\", \"o vault está uma bagunça\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/deep-clean/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/deep-clean/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9907e8bf0312ffbc9482099e943fc4830974a98ac47ecbf1dead73173ed3a526",
+  "package_hash": "5043e12270f1103acf33f29dbba0c0bb85984aa949011bd8cfe10285187d071d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3c84753c33c94c55",
+  "name": "defrag",
+  "description": "Weekly vault defragmentation. Runs a 5-phase structural audit: inbox hygiene, area completeness, project archival, MOC refresh, tag consistency, structure evolution, and generates a report. Triggers: EN: \"defragment the vault\", \"reorganize the vault\", \"structural maintenance\", \"vault defrag\", \"weekly defrag\". IT: \"deframmenta il vault\", \"riorganizza il vault\", \"manutenzione strutturale\", \"defrag settimanale\". FR: \"defragmenter le vault\", \"reorganiser le vault\". ES: \"desfragmentar el vault\", \"reorganizar el vault\". DE: \"Vault defragmentieren\", \"Vault reorganisieren\". PT: \"desfragmentar o vault\", \"reorganizar o vault\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/defrag/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/defrag/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9a3a743cb1a9269cff95f87f7b9b3fbb16269a63d412c628f3b6790fab03db45",
+  "package_hash": "2243c4b7b87fd0f8156d21127708e2d7d30745374a3fb964f5617ca1a61c650f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6c1d45cc382b224d",
+  "name": "inbox-triage",
+  "description": "Process all notes in 00-Inbox/: scan, classify by content, route to correct vault location, update MOCs, extract action items, and generate a daily digest. Triggers: EN: \"triage the inbox\", \"clean up the inbox\", \"sort my notes\", \"empty inbox\", \"file my notes\", \"process the inbox\". IT: \"smista l'inbox\", \"svuota l'inbox\", \"ordina le note\", \"triage dell'inbox\", \"processa l'inbox\". FR: \"trier la boite de réception\", \"vider l'inbox\", \"classer mes notes\". ES: \"clasificar la bandeja de entrada\", \"vaciar el inbox\", \"ordenar mis notas\". DE: \"Inbox sortieren\", \"Inbox leeren\", \"Notizen einordnen\". PT: \"triagem da inbox\", \"esvaziar a inbox\", \"organizar minhas notas\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/inbox-triage/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/inbox-triage/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "08b38bf6167b72271e25dddc08391b0a3a3cc81e8159e65951b12be10a82ebe7",
+  "package_hash": "d8a5242bd85596f500f0553c07f064b6e0291a3fb4110f355995e6a29c9dc46f",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c085ecbb66bebc6b",
+  "name": "manage-agent",
+  "description": "Edit, update, or remove an existing custom agent. Shows current config and asks what to change. Also handles listing all custom agents. Triggers: EN: \"edit my agent\", \"update agent\", \"remove agent\", \"delete agent\", \"list agents\", \"show my agents\". IT: \"modifica il mio agente\", \"aggiorna agente\", \"rimuovi agente\", \"lista agenti\", \"mostra i miei agenti\". FR: \"modifier mon agent\", \"supprimer agent\", \"lister les agents\". ES: \"editar mi agente\", \"eliminar agente\", \"listar agentes\". DE: \"Agenten bearbeiten\", \"Agenten löschen\", \"Agenten auflisten\". PT: \"editar meu agente\", \"remover agente\", \"listar agentes\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/manage-agent/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/manage-agent/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6cf6c8b6fc8d1089494d5f8b6195b4e492ba4837e95724e63e8c7e098a1493a1",
+  "package_hash": "f1dca838142306f9a19cd4914821f7ff5494e1b43393f5cd0af9460a06372357",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c9b377706d3c6cab",
+  "name": "onboarding",
+  "description": "First-time vault setup and onboarding. Guides the user through a multi-phase conversation to collect preferences, life areas, integrations, and creates the full vault structure. Triggers: EN: \"initialize the vault\", \"set up the vault\", \"onboarding\", \"vault setup\". IT: \"inizializza il vault\", \"configura il vault\", \"setup del vault\". FR: \"initialiser le vault\", \"configurer le vault\". ES: \"inicializar el vault\", \"configurar el vault\". DE: \"Vault initialisieren\", \"Vault einrichten\". PT: \"inicializar o vault\", \"configurar o vault\". JA: \"Vaultを初期化\", \"Vaultをセットアップ\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/onboarding/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/onboarding/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b29fc3d91fcd5fa40855f49005d46ac80eb0f87c9eb309eb1f1428cc2f3072ad",
+  "package_hash": "29de2ca9da1a603551071d429eb339db7524da9a53a54a14acfa1722c098c589",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f722658dae161231",
+  "name": "tag-garden",
+  "description": "Analyze all vault tags: find unused, orphan, near-duplicate, over-used, and under-used tags. Suggest merges and cleanup actions. Triggers: EN: \"tag garden\", \"clean up tags\", \"tag cleanup\", \"tag audit\". IT: \"tag garden\", \"pulizia tag\", \"revisione tag\". FR: \"jardinage des tags\", \"nettoyer les tags\". ES: \"jardín de tags\", \"limpiar tags\". DE: \"Tag-Garten\", \"Tags aufräumen\". PT: \"jardim de tags\", \"limpar tags\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/tag-garden/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/tag-garden/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "259dd6e276f80a3df4cc5b4bff7380e6803cd94e040e57657c3fb7d5cb7dd942",
+  "package_hash": "f3383027b1b5aa748ada5a6b111b15e1dcef8e6753cc9497078994919f89a051",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4b44c138457fc903",
+  "name": "transcribe",
+  "description": "Process audio recordings, meeting transcripts, podcasts, or lectures. Runs an intake interview (date, mode, speakers, language) then processes into structured notes with action items, decisions, and glossary. Triggers: EN: \"transcribe\", \"I have a recording\", \"process this audio\", \"meeting notes from recording\", \"summarize the call\", \"lecture notes\", \"podcast summary\". IT: \"trascrivi\", \"ho una registrazione\", \"processa questo audio\", \"note della riunione\", \"riassumi la call\". FR: \"transcrire\", \"j'ai un enregistrement\", \"résumer l'appel\". ES: \"transcribir\", \"tengo una grabación\", \"resumir la llamada\". DE: \"transkribieren\", \"Aufnahme verarbeiten\". PT: \"transcrever\", \"tenho uma gravação\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/transcribe/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/transcribe/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c21aac1de659745a50dcd5705ce3ec1cb9c19ce3c461838106e5280adcfad42b",
+  "package_hash": "52fab78ec4d07cbd6e6d50ab7176ecd2063b1d17e132d1ef9df173e8db635c82",
+  "categories": [
+   "图片与多媒体"
+  ],
+  "primary_category": "图片与多媒体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": "将音频转写为文字",
+  "translation_zh": null
+ },
+ {
+  "id": "bf8e7edf98b3eb59",
+  "name": "vault-audit",
+  "description": "Full 7-phase vault audit: structural scan, duplicate detection, link integrity, frontmatter audit, MOC review, cross-agent integration check, and health report. Triggers: EN: \"weekly review\", \"check the vault\", \"vault audit\", \"full audit\", \"vault health\". IT: \"revisione settimanale\", \"controlla il vault\", \"audit del vault\", \"salute del vault\". FR: \"audit du vault\", \"vérifier le vault\". ES: \"auditoría del vault\", \"revisar el vault\". DE: \"Vault-Audit\", \"Vault überprüfen\". PT: \"auditoria do vault\", \"verificar o vault\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/vault-audit/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/vault-audit/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "584a8ff6e002d7ddce14df08e09ef7da2a54bf2880c8376b6423a546c504d9e0",
+  "package_hash": "6c57c7ae722168749cd050c01e9e7be240152d076967780baaf8dbbf85787d08",
+  "categories": [
+   "网络与信息安全"
+  ],
+  "primary_category": "网络与信息安全",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f987dcc30f065ab5",
+  "name": "weekly-agenda",
+  "description": "Generate a day-by-day overview of the week combining calendar events, email deadlines, and vault tasks into a single structured agenda. Triggers: EN: \"weekly agenda\", \"what's this week\", \"week overview\", \"plan my week\". IT: \"agenda settimanale\", \"cosa c'è questa settimana\", \"panoramica della settimana\". FR: \"agenda de la semaine\", \"programme de la semaine\". ES: \"agenda semanal\", \"qué hay esta semana\". DE: \"Wochenagenda\", \"Wochenübersicht\". PT: \"agenda semanal\", \"o que tem esta semana\".",
+  "author": "gnekt",
+  "repository": "gnekt/My-Brain-Is-Full-Crew",
+  "source_path": "skills/weekly-agenda/SKILL.md",
+  "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/c3f10af4608c7fee407a4d0187c9483f57ea38bc/skills/weekly-agenda/SKILL.md",
+  "commit_sha": "c3f10af4608c7fee407a4d0187c9483f57ea38bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "bbfa5e97a835522c56b17e1e2211b5bfc40a35d92d0744cdeaeba80b07376586",
+  "package_hash": "c8da302d5ef953130f43dfbdd7a1f4d183e0233c526762eb65955a4c41902f4a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "700ac338370935c2",
+  "name": "ctf-osint",
+  "description": "Provides open source intelligence techniques for CTF challenges. Use when gathering information from public sources, social media, geolocation, DNS records, username enumeration, reverse image search, Google dorking, Wayback Machine, Tor relays, FEC filings, or identifying unknown data like hashes and coordinates.",
+  "author": "ljagiello",
+  "repository": "ljagiello/ctf-skills",
+  "source_path": "ctf-osint/SKILL.md",
+  "source_url": "https://github.com/ljagiello/ctf-skills/blob/4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab/ctf-osint/SKILL.md",
+  "commit_sha": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "465ff8c0537b23edbc1f1d63a9588b2e181cc3a6369a309929690f0a31c90a3c",
+  "package_hash": "3054a6b3c0c2f57dcadc98de5db9f79a353e685c6d873bbe4c0af0b5006c0246",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:37+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "dd0560adc94f8491",
+  "name": "ctf-similar-search",
+  "description": "Searches for similar CTF challenge writeups using Tavily API for search and content extraction. Use when the user requests finding related challenges, when solve-challenge has failed multiple times and needs reference solutions, or when first identifying a challenge type and seeking examples.",
+  "author": "ljagiello",
+  "repository": "ljagiello/ctf-skills",
+  "source_path": "ctf-similar-search/SKILL.md",
+  "source_url": "https://github.com/ljagiello/ctf-skills/blob/4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab/ctf-similar-search/SKILL.md",
+  "commit_sha": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "4155f71827a004111dec13a13e090ce9094f94c4e237c3d81b992382a4cf5f39",
+  "package_hash": "b9df3255c3a3ff97e355a631059069bb6b4e4598b3af2dde5fa572f65f2b63d7",
+  "categories": [
+   "搜索与信息收集"
+  ],
+  "primary_category": "搜索与信息收集",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:38+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "df47ae55db7845a6",
+  "name": "ctf-writeup",
+  "description": "Generates a single standardized submission-style CTF writeup for competition handoff and organizer review. Use after solving a CTF challenge to document the solution steps, tools used, and lessons learned in a structured format.",
+  "author": "ljagiello",
+  "repository": "ljagiello/ctf-skills",
+  "source_path": "ctf-writeup/SKILL.md",
+  "source_url": "https://github.com/ljagiello/ctf-skills/blob/4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab/ctf-writeup/SKILL.md",
+  "commit_sha": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "09633dc2d75f6c4dc3377337391844ac883041c739d80fe4b72d90d73bc4fa23",
+  "package_hash": "bb060c7f3e78af14575438fe1e63f1f1fc246d0cbd17bb39738307614aef1812",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:38+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3c8f58205ee1ff90",
+  "name": "solve-challenge",
+  "description": "Solves CTF challenges by performing first-pass triage, identifying the dominant category, and routing execution to the right specialized ctf-* skill. Use when the user gives you a challenge bundle, a remote service, a suspicious file, or only a vague challenge description and you must determine where to start. Do not use it when the category is already clear and a specialized skill can be invoked directly; this is the dispatcher and recon entrypoint, not the deepest reference for category-specific techniques.",
+  "author": "ljagiello",
+  "repository": "ljagiello/ctf-skills",
+  "source_path": "solve-challenge/SKILL.md",
+  "source_url": "https://github.com/ljagiello/ctf-skills/blob/4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab/solve-challenge/SKILL.md",
+  "commit_sha": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "a18d5aa7cee44bfdfb9d9b6cbf9e464595cca546162101405471f625fec077aa",
+  "package_hash": "ffdd1a6820edce16f8e0477d84849b895692bf71f8654b41fd0c733eb340470f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:38+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cfc75cffa3053269",
+  "name": "yomiyasu",
+  "description": "AIが生成した日本語を推敲するスキル。利用者が yomiyasu の名前を出して頼んだとき（「/yomiyasu」、「$yomiyasu:yomiyasu」、「yomiyasu で推敲して」など）と、スキルを使った日本語の推敲をはっきり頼んだときだけ使う。CLAUDE.md、AGENTS.md、カスタム指示などで yomiyasu を使うよう求められているときも、名前を出して頼まれたものとして扱う。名前を出さずに日本語の文章を書かせる依頼や、コード、設定、ドキュメントの更新では使わない。意味と条件を保ち、不自然な比喩、曖昧な主述関係、不要な装飾やコピー調を整える。",
+  "author": "nanaism",
+  "repository": "nanaism/yomiyasu",
+  "source_path": "skills/yomiyasu/SKILL.md",
+  "source_url": "https://github.com/nanaism/yomiyasu/blob/c39bffbcac7461f8d93c4f7c0c379d691ad947bc/skills/yomiyasu/SKILL.md",
+  "commit_sha": "c39bffbcac7461f8d93c4f7c0c379d691ad947bc",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "skills/yomiyasu/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 42,
+  "local_path": null,
+  "content_hash": "55561a180b99a0427b083cd060ab193d6e06de5bbc5ec50226c8166af6456ea6",
+  "package_hash": "6d24b538b78c6c7a93bb3ff5c0e01644ff8c58c1c11c5b3c4c53f8f13542a39b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:40+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ad3558ef32921143",
+  "name": "finance-sentiment",
+  "description": "Fetch normalized stock sentiment across Reddit, X.com, financial news, and Polymarket from the Adanos Finance API: buzz score, bullish percentage, mention or trade counts, and trend. Use this skill whenever the user asks how much a stock is being discussed or how hot it is on social platforms, how many Reddit mentions or Polymarket bets a company has, whether Reddit, X, and news agree, or wants to compare stock buzz and sentiment across tickers. Read-only: it never places trades or modifies anything.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/finance-sentiment/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/finance-sentiment/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "1995fc5936b8b8bc88e667e8b342acc82ea98a673ff531be06aaf1f928959c0c",
+  "package_hash": "bdd47789f4376ff498b23984075a39f951c455314cf25df9d7c305f571ba01f6",
+  "categories": [
+   "金融与量化研究"
+  ],
+  "primary_category": "金融与量化研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "02f57512163d57fa",
+  "name": "fintel-data",
+  "description": "Query Fintel (fintel.io) institutional market data through its REST API or official MCP server. Use this skill whenever the user mentions Fintel or asks about short interest, short interest ratio or days to cover, short squeeze data, borrow rate or cost to borrow, shares available to borrow, daily short volume, fails-to-deliver (FTD), 13F institutional owners (\"who owns X\"), insider buying or selling from SEC Form 3/4/5, analyst price targets, ratings and forecasts, dividend or earnings history and calendars, EOD or last prices, security lookup by ticker, CUSIP, ISIN, or FIGI, Fintel leaderboards, or their Fintel watchlists and alerts. Read-only: GET endpoints only.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/fintel-data/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/fintel-data/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "dcb856e10a2d99ea3bbf9c57bcc1c5581dae9b6cb3f8b38d772e3cab7ca84ec9",
+  "package_hash": "c4ec836b4b8f0830c0803ede16c7955e5bdceb68393e08bc1343c08c5622f8fc",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6e9a8bbc0ac63135",
+  "name": "hormuz-strait",
+  "description": "Check the live status of the Strait of Hormuz from the Hormuz Strait Monitor dashboard: open, restricted, or closed status, tanker transits vs normal, stranded vessels, Brent price impact, war-risk insurance levels, cargo throughput, tanker freight rates, diplomatic developments, and global trade impact. Use this skill whenever the user asks about the Strait of Hormuz or the Persian Gulf in the context of oil, shipping, or geopolitical risk — whether Hormuz is open, chokepoint or transit disruption, Gulf tanker traffic, war-risk premiums, Middle East shipping routes, or energy supply-chain risk.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/hormuz-strait/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/hormuz-strait/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "1f179c1a95a7793d73b028c3724c51ed7843503c7742901bfb0bfe44f6109a89",
+  "package_hash": "4a8a1ad05e942bdc4465560c6d6ce1b6ce01ffac0908c85da3f623463da82a7c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "2a185f6488e88745",
+  "name": "hyperliquid-reader",
+  "description": "Read Hyperliquid (app.hyperliquid.xyz) perp and spot market data through opencli and Hyperliquid's public info API: mark, oracle, and mid prices, 24h change, funding rates (hourly and annualized APR), open interest, volume, the L2 order book, OHLCV candles, funding history, and cross-venue funding comparisons (Hyperliquid vs Binance vs Bybit) for funding arbitrage. Use this skill whenever the user mentions Hyperliquid (HL, HL DEX, hyperliquid.xyz) or asks about its perps, spot pairs such as PURR, funding, open interest, order book, or candles. Read-only market data: no account, order, or transfer operations.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/hyperliquid-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/hyperliquid-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "bae0faaa40c3c5f40f935f1298ae2209cc0504bab2b6580ddba10779cba71ad8",
+  "package_hash": "2e225d74c066ce04886d2a5888c14a62562475083512689ff6a6abc9d9b0f014",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0e7920357266a139",
+  "name": "tradingview-mcp",
+  "description": "Query TradingView market data through the bundled tradingview MCP server without a desktop app or login. Use whenever the user wants a technical analysis readout (RSI, MACD, Bollinger rating, BUY/SELL summary), multi-timeframe alignment (weekly→daily→4h→1h→15m), exchange-wide scans (Bollinger squeeze, volume breakout, consecutive candles, smart volume), top gainers/losers by exchange, futures market data (NQ/ES/CL/GC overview, overnight movers, category snapshots), pre-market / after-hours quotes, a quick options chain or unusual options activity (volume/OI by strike), bulk stock prices, a global market snapshot, strategy backtests (Sharpe, drawdown, win rate), or crypto exchange scans. Triggers include \"TA on X\", \"multi-timeframe read\", \"BB squeeze scan\", \"futures movers\", \"NQ overnight\", \"pre-market price\", \"unusual options activity\", \"backtest RSI on AAPL\", and \"top gainers on NASDAQ\". For options greeks, watchlists, alerts, or chart screenshots use tradingview-reader instead.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/tradingview-mcp/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/tradingview-mcp/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "157deb5e7199f7c9930a15bd8800c978f7a24dab9ab72ea9375376423b9f206f",
+  "package_hash": "50412b9898e3a9bbf5ae8e2bf36473df2cf8c37c0051875e7b81149d3498319d",
+  "categories": [
+   "MCP 与工具集成"
+  ],
+  "primary_category": "MCP 与工具集成",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ac2834d2bbb5f1ba",
+  "name": "tradingview-reader",
+  "description": "Read the user's local TradingView desktop app through opencli: quotes, options chains with greeks and per-strike IV, options expiries, screener results across stocks, crypto, forex, futures, and bonds, gainers and losers, news headlines and full stories, alerts (active, fired, offline fires), watchlists including colored flag lists, symbol search, chart state, and chart screenshots. Use this skill whenever the user asks for any of these from TradingView (\"TV\") — for example an options chain, puts, or IV skew for a ticker, an oversold-stock screen, their red flag list, which alerts fired, or a screenshot of their chart. For plain quotes, TA readouts, scans, or futures without the desktop app, prefer tradingview-mcp. Read-only: it never places trades or edits watchlists, alerts, or layouts.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/data-providers/skills/tradingview-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/data-providers/skills/tradingview-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "6258335e38ad6b0a07b50aa1fbcf038c035bae9dbeff1c452eae0bc938b7610b",
+  "package_hash": "d4cc6069d04727a99739882ed8a55bc64b142efc7adff26c44f6127046eaacd9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b0961a1efeab7c89",
+  "name": "company-valuation",
+  "description": "Estimate a public company's intrinsic value with DCF, relative (peer multiple), and sum-of-the-parts (SOTP) methods, then blend them into an implied share price with upside/downside vs the market price, a WACC and terminal-growth sensitivity grid, and bull/base/bear scenarios. Use this skill whenever the user asks what a company or ticker is worth: fair value, intrinsic value, implied share price, a price target from fundamentals, whether it is overvalued or undervalued, building a DCF (WACC, terminal value, discounted cash flow), EV/EBITDA or P/E based targets, peer comparison valuation, or SOTP and conglomerate discounts. Run the model rather than answering valuation questions from memory.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/company-valuation/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/company-valuation/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "bb3e65fe377541eec655da96a5d4417be8d01fcedd4319c49c52e52d5fffc5b2",
+  "package_hash": "3b42c3dfe63b6e4de819e15853f604972eb343db1dce55349fe62ad989db9e4e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a28650ee622f3bf9",
+  "name": "earnings-preview",
+  "description": "Build a pre-earnings briefing for a stock from Yahoo Finance data (yfinance): the upcoming report date and timing, consensus EPS and revenue estimates with their range, the beat/miss track record, analyst ratings and price targets, and what to watch in the print. Use this skill whenever the user is preparing for an upcoming earnings report or asks what the street expects — consensus or whisper numbers, EPS expectations, whether a company will beat, an earnings setup, or an earnings-season preview — and whenever a ticker comes up in the context of upcoming earnings, even without the word \"preview\". For results that are already out, use earnings-recap.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/earnings-preview/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/earnings-preview/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "d8776e32aab42ef689d36a0deac3915c526465b31e7e577a54a703be8ff586e8",
+  "package_hash": "00075e36c89960a96cf8cf6c0c3b87a3c6f2ae0a1379f382687fb89f12d5267b",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "bb393fa46f42183c",
+  "name": "earnings-recap",
+  "description": "Analyze a company's most recent (or a specified past) earnings report from Yahoo Finance data (yfinance): actual vs estimated EPS, surprise size, revenue and margin trends, and the stock's price reaction. Use this skill whenever the user asks how earnings went — beat or miss, earnings surprise, quarterly results, the post-earnings move, or an earnings call recap — including casual references to a past report such as \"AMZN reported last night\" or \"how did they do\". For an upcoming report, use earnings-preview.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/earnings-recap/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/earnings-recap/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "203d09612f1e73a9a259e87235061cbde3a6c817d2561cdf8b1e39ccf86e8192",
+  "package_hash": "0b78cefc7025cc35af82f3310bbc86435f63181bb37f5bb31a20c242a3ef86b4",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "21c72ee87e5a101f",
+  "name": "estimate-analysis",
+  "description": "Analyze sell-side analyst estimates and how they are changing, using Yahoo Finance data (yfinance): EPS and revenue consensus by period, estimate ranges and dispersion, revision trends over 7/30/60/90 days and up/down revision breadth, growth estimates vs industry, sector, and the S&P 500, and historical estimate accuracy. Use this skill when the user wants more than a single estimate lookup: estimate revisions or momentum, EPS trend, consensus changes, forward or next-quarter and annual estimates, the bull vs bear estimate spread, or growth projections across periods.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "dc7f091e7169fa15ca9941f8ff8b6c461f248ad00aec48a757e2b5ff0b5af842",
+  "package_hash": "cd113f3336e8ea0ecb0fb1a08f9e06ef3e4e6863806cd3137fa034792e6f30f3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8b2bf1676c6ac2f2",
+  "name": "etf-premium",
+  "description": "Calculate an ETF's premium or discount to NAV from Yahoo Finance data (yfinance), compare or screen ETFs by premium, explain why a gap exists, and decompose a sudden ETF move into NAV-driven vs structural components (dealer gamma exposure, blocked AP arbitrage, sentiment). Use this skill whenever the user asks whether an ETF trades above or below NAV, compares ETF premiums or discounts, screens for the biggest ones, asks about ETF arbitrage or premium convergence, or wants to know why an ETF jumped or diverged from its holdings — including gamma squeezes, dealer gamma exposure (GEX), and blocked creation/redemption. Especially relevant for leveraged, inverse, international, bond, commodity, and crypto ETFs (IBIT, BITO, HYG, KWEB).",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/etf-premium/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/etf-premium/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "7730298b2476093ecc3ca1bf33412ac7a4153742f64b31810f0247668133cf02",
+  "package_hash": "03c500120dd3d78447ad64b6a369ba47ee2e62ae72cf9832e15e4fd6bd63e8b8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "30995298f8862a53",
+  "name": "options-payoff",
+  "description": "Render an interactive options payoff chart — expiry P&L plus Black-Scholes theoretical value — with sliders for strikes, premium, IV, DTE, and spot. Use this skill whenever the user describes or shares an options position or strategy and wants to see how it makes or loses money: vertical, calendar, diagonal, or ratio spreads, butterflies, condors and iron condors, straddles, strangles, covered calls, protective or naked puts, or any multi-leg structure. This includes pasted strikes, premiums, and expiries, requests like \"show me the payoff\" or \"draw the P&L curve\", and broker screenshots (IBKR, TastyTrade, Robinhood). Use it even when details are partial — defaults fill the gaps.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/options-payoff/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/options-payoff/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "2501e5c0bd1ada259554f3fa7bf03cde01cc57e488b601ab234941791426370c",
+  "package_hash": "a85c02785303ffe83a82f8a8de1fec0565eda537484834ec84b506b618d5de95",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8529d3f91b899df9",
+  "name": "saas-valuation-compression",
+  "description": "Analyze how a private SaaS company's ARR valuation multiple changed across funding rounds, and attribute the compression or expansion to rate cycles and macro selloffs, growth deceleration, narrative shifts (including an AI premium), competition, and investor demand, benchmarked against private-market medians and peers. Use this skill whenever the user asks about valuation compression, ARR multiples, round-to-round valuation or multiple changes, down rounds, or wants to compare a VC-backed software company's funding rounds. Research the rounds rather than answering from memory.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/saas-valuation-compression/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/saas-valuation-compression/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "78df9bb1495ec9c2dbcbe2b58ae48bca7986ce335db3158bc0d8fbf551179454",
+  "package_hash": "d429044fed75bd2d3ee3a1872b671270603734ec17b3ecc84c6ee49394cb38a7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "78c3c1b56066d7b1",
+  "name": "sepa-strategy",
+  "description": "Analyze stocks with Mark Minervini's SEPA (Specific Entry Point Analysis) methodology: stage analysis, the 8-condition trend template, fundamentals, VCP and other base patterns, pivot-point entries, market environment, and risk-based position sizing. Use this skill whenever the user mentions SEPA, Minervini, superperformance, the trend template, VCP (volatility contraction pattern), Stage 2, pivot or breakout entries, moving-average stacking (price above the 50/150/200-day MAs), breakout volume, position sizing from risk percentage, growth-stock screening or swing-trade entry criteria, or bases such as cup-with-handle, flat base, bull flag, or high tight flag. Also use it when the user asks \"should I buy this stock\" or \"is this a good setup\" about a growth or momentum name, or shares a chart for pattern analysis.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/sepa-strategy/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/sepa-strategy/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 9,
+  "local_path": null,
+  "content_hash": "00ee8f4b473ca038b17fd5000f3691afcf3c3cc1781c6920b66cce4ec9920c4b",
+  "package_hash": "9c794b70e5fbe2884135114aecd95091668ed41d8423ec77e5f1efb99f203ff6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a567580b8129e715",
+  "name": "stock-correlation",
+  "description": "Analyze how stocks move together using Yahoo Finance price history (yfinance): find correlated peers for a ticker, measure correlation, beta, and spread between specific tickers, cluster a group into a correlation matrix, and track rolling or regime-dependent correlation. Use this skill whenever the user asks what moves with a stock, what else drops when it drops, related tickers or sympathy plays, sector or supply-chain peers, pair trading or hedging pairs, beta or relative performance, correlation matrices, co-movement, or rolling/realized correlation — including well-known pairs like AMD/NVDA, GOOGL/AVGO, or LITE/COHR. With a single ticker, assume the user wants its correlated peers.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/stock-correlation/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/stock-correlation/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "1fc3ebf4751111dd95cb634df4f70f2c4b4ed217cd9d82fa8e8b8fa17a515f2c",
+  "package_hash": "4e09393a8d163db350c5a7be443196ea41cfe97d25541f22ba1cf71b683e238c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6f4f55a4175452a7",
+  "name": "stock-liquidity",
+  "description": "Analyze how liquid a stock is using Yahoo Finance data (yfinance): bid-ask spreads, volume and dollar volume (ADTV), top-of-book and options depth, square-root market impact and slippage estimates, turnover ratio, and Amihud illiquidity, rolled into a liquidity grade. Use this skill whenever the user asks about liquidity or trading costs — how easily a position can be entered or exited, what a large order would do to the price, spread or execution-cost estimates, order book depth, volume patterns, or liquidity comparisons — especially for small caps, penny stocks, and thinly traded names.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/stock-liquidity/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/stock-liquidity/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "4295779f600087089017d8fce4a5bd6b0a43d4b2a321f8761f1f04e3ad4a04a8",
+  "package_hash": "e03888dd337fba5160dd63bfd03fbfc6bc70d82a08a7c18d0413d65249c036ae",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ff98ea6af08a991d",
+  "name": "yfinance-data",
+  "description": "Fetch financial and market data with the yfinance Python library (Yahoo Finance). Use this skill whenever the user wants stock data: current quotes and price history, financial statements (income statement, balance sheet, cash flow), options chains, dividends and splits, earnings and analyst estimates, price targets and ratings, institutional and insider holdings, news, multi-ticker comparisons, stock screens, or sector and industry data. Use it even when the user gives only a ticker symbol (AAPL, MSFT, TSLA) and the intent has to be inferred. For earnings previews or recaps, estimate revisions, valuation, correlation, liquidity, or ETF premium analysis, prefer the dedicated skill.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/market-analysis/skills/yfinance-data/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/yfinance-data/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "502db0ad9e13da4c48197dad8378080624827847c4c9332be1884c0fb19a932d",
+  "package_hash": "0f379d44b26c30d06c4ea75b1184829f8d4856566535391da9f63b1b5cbd4a49",
+  "categories": [
+   "金融与量化研究"
+  ],
+  "primary_category": "金融与量化研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fed084bc6cd23892",
+  "name": "skill-creator",
+  "description": "Create, improve, and evaluate agent skills (SKILL.md plus reference files). Use this skill whenever the user wants to build, scaffold, or design a new skill, improve or fix an existing skill that isn't working well, score or benchmark a skill's quality or run evals on it, or turn a repeated manual workflow into a skill (\"I keep doing X manually\", \"can you remember how to do X\", \"turn this into a skill\").",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/skill-creator/skills/skill-creator/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/skill-creator/skills/skill-creator/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 8,
+  "local_path": null,
+  "content_hash": "25e03bbb869d1300f851471d4873fb01110ab19234259e644b28586ab4195eaf",
+  "package_hash": "47fd749f3dadd10398ec13d0263dee167bf31b940144dc187300a52202276188",
+  "categories": [
+   "Skills 创建与管理"
+  ],
+  "primary_category": "Skills 创建与管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": "创建与改进 Agent 技能",
+  "translation_zh": null
+ },
+ {
+  "id": "5ce866f0e81f77a0",
+  "name": "discord-reader",
+  "description": "Read Discord for financial research through opencli connected to the Discord desktop app: servers, channels, members, recent messages in the active channel, and message search. Use this skill whenever the user wants to check their Discord, list servers or channels, read or search messages in trading, crypto, or market communities, or gauge what a Discord community is saying about a ticker or coin. Read-only: it cannot send, react to, edit, or delete messages.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/discord-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/discord-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "2ab4440ed19a4cf98a329205858dd96138acc20416999ee83218b1fdaedccf92",
+  "package_hash": "affe143e8daeabeb9183ef0bfb84ed97170a6765e895917e378b29c75857747f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6a2985cf69a4f8d8",
+  "name": "linkedin-reader",
+  "description": "Read LinkedIn for financial research through opencli: the user's feed, and job search with location, seniority, job type, remote, company, and date filters. Use this skill whenever the user wants to check their LinkedIn feed, see what professionals or analysts are posting about a company, market, or earnings, gauge professional sentiment, or search finance and trading jobs on LinkedIn. Read-only: it cannot post, like, comment, connect, message, or apply.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/linkedin-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/linkedin-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "ce9bbf4a45df207427e1b669ad0095a5cdb53afb9eb5616bae623ea1bd0c8017",
+  "package_hash": "537695addee66349be43bfaff9832bace989d8adb029b0f32b1cb0b5ce761850",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5f16a16ea0255c1c",
+  "name": "opencli-reader",
+  "description": "Generic read-only fallback for sources opencli supports but no dedicated skill covers: finance sites (Yahoo Finance, Bloomberg, Reuters, Barchart, Eastmoney, Xueqiu, Sinafinance), communities (Reddit, HackerNews, Weibo, Zhihu, Xiaohongshu, Bilibili), newsletters and blogs (Substack, Medium), research (arXiv, Google Scholar), podcasts and video (Apple Podcasts, Xiaoyuzhou, Spotify, YouTube), Weixin, Amazon, and more. Use it when the user asks to read or fetch from such a site — for example r/wallstreetbets, the HackerNews front page, Eastmoney hot stocks, the Xueqiu feed, Bloomberg markets headlines, or an arXiv search — or says \"use opencli to read\". Prefer twitter-reader, linkedin-reader, discord-reader, telegram-reader, or yc-reader when the source matches. Read-only: never runs write commands.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/opencli-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/opencli-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "0a8520026416d4d52b4ca7dd69fbc29c0767425581836d45d517390f8980d6a2",
+  "package_hash": "5b4c1b54acf5a04a10512dabd12108cc40104aabc5870aebfe33de813fc3dc47",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "da052618a68205be",
+  "name": "telegram-reader",
+  "description": "Read Telegram channels and groups for financial news and market research with the tdl CLI: list chats and channels, find a channel by name, and export recent messages or a date or ID range. Use this skill whenever the user wants to check their Telegram, see what's new in their channels, read or export messages from a news, crypto, or trading channel or group, or gather market news and signals posted on Telegram. Read-only: it cannot send messages or join or leave channels.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/telegram-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/telegram-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "16cd91e47b4cac2685928f3866926997fdf950a0d65b0b415cabba8d46b67419",
+  "package_hash": "8e0662c8ffd097c11138a115ced8d095bfaf84457269aa2ad06a1ef1e7cfbf42",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ca2001f0218f9e4a",
+  "name": "twitter-reader",
+  "description": "Read Twitter/X for financial research through opencli: the user's home timeline, tweet search, trending topics, bookmarks, a user's recent tweets, threads, articles, profiles, followers and following, and notifications. Use this skill whenever the user wants to know what people are saying on Twitter/X or fintwit about a stock, topic, or market event, check their feed or bookmarks, see what's trending, or look up an @account and its posts. Read-only: it cannot post, like, retweet, reply, or follow.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/twitter-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/twitter-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "6a5285541131cf98fcfaa20abbaca30753d4756280ba9343bf69293e3cbe6505",
+  "package_hash": "cd99966bd60199b4bdd806b4c40c0735e5bf37d71f475f6a1b8ee8d569fd0cfa",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1e42429b200d29dc",
+  "name": "yc-reader",
+  "description": "Look up Y Combinator companies and batches from the public yc-oss API, a static JSON dataset refreshed daily: company profiles, batch rosters (e.g. W25, S24), companies by industry or tag, top companies, who is hiring, founder-diversity lists, and overall YC stats. Use this skill whenever the user asks about YC-backed startups, a YC batch, YC companies in a sector or tag or that are hiring, the Y Combinator portfolio, or startup and venture research that draws on YC data. Read-only.",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/social-readers/skills/yc-reader/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/social-readers/skills/yc-reader/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "1172f3200a96c847f0f4ca57476a4230f6fba4b432c878f0ca2a2e361a520217",
+  "package_hash": "6264d9b0c13ec973e9d4c8d27608ae3d5f25f856046095ee2201fd47e4955b12",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8e5a61b636209b67",
+  "name": "startup-analysis",
+  "description": "Analyze a startup from three perspectives — VC investor, job applicant, and CEO/founder — covering market, traction, unit economics, team, defensibility, runway, equity value, culture, and competitive position, with a verdict for each. Use this skill whenever the user wants to evaluate a startup or private tech company: due diligence, whether to invest in it or join it, weighing a startup job offer, company health, outlook, or competitive position, or open-ended asks such as \"what do you think of [company]\" or \"research [company] for me\".",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/startup-tools/skills/startup-analysis/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/startup-tools/skills/startup-analysis/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "7430e7165004c6cf7f5746c8894e2dcec681bbcdaf8d877b2aafa9283604cbb4",
+  "package_hash": "e4074850f8fbf336706361e5966c2e1927731fdfe88bc0641329b17b8fc87b52",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "74fb140b20733694",
+  "name": "generative-ui",
+  "description": "Design system and templates for interactive HTML/SVG visuals in Claude and Codex, using an available inline renderer or a standalone HTML file. Use this skill whenever the user wants visual or interactive output rather than plain text or markdown: charts and dashboards, diagrams, flowcharts and architecture drawings, mockups, comparison grids, illustrations, interactive explainers (\"explain how X works\" with a visual), or tools with sliders, toggles, and live-updating displays — including financial data shown visually and requests phrased as \"show me\", \"visualize\", \"draw\", or \"chart this\".",
+  "author": "himself65",
+  "repository": "himself65/finance-skills",
+  "source_path": "plugins/ui-tools/skills/generative-ui/SKILL.md",
+  "source_url": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/ui-tools/skills/generative-ui/SKILL.md",
+  "commit_sha": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "f52710b144d3c621dc0a87a2bfd1cc8e98edf9459f5f4cbc5052eaf18764242a",
+  "package_hash": "a402051b29f96c2a4b695e4aa1930a7243afa000497f6e83c6941efdb72dde9e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:41+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "032b8bcf940a7036",
+  "name": "a-philosophy-of-software-design",
+  "description": "Apply John Ousterhout-inspired software design rules when reducing complexity, designing module boundaries, or reviewing APIs and abstractions.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "a-philosophy-of-software-design/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/a-philosophy-of-software-design/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "c34604b6c55d357ff4d3f9e4d9155c53accb2a27d1fdeccc9c8e1c58227ece57",
+  "package_hash": "39bb2e40f92d9aa42bd9accaaa73bdd3010afb86453c269513ef836aad26f8bd",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 28,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f8a7e508f71377cb",
+  "name": "clean-architecture",
+  "description": "Apply Robert C. Martin-inspired architecture rules when separating business policy from frameworks, databases, UI, or infrastructure details.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "clean-architecture/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/clean-architecture/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "74578ca50e06263d314d20f349e451634ee48587bb43ad2561c7a900614b26cd",
+  "package_hash": "7a0a5e8dbe12c29253d3b6ac6ed0cd64845c4424ecf1e1934e03b0acba047fb3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 28,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "05e8ce25f5bb227a",
+  "name": "clean-code",
+  "description": "Apply Robert C. Martin-inspired clean code rules when improving readability, naming, function design, responsibilities, or testable everyday code.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "clean-code/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/clean-code/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "9723272b5f87735b736abde08edaef220b194ec698968192405d70baf4518a0d",
+  "package_hash": "0f7f4dbc452b0316c399d5ec9dc172e777e8a08875ba05c3d3abd740cc685be6",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 29,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 29,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7fe6f2c31a6149a6",
+  "name": "code-complete",
+  "description": "Apply Steve McConnell-inspired construction rules when implementing routines, variables, classes, control flow, defensive code, or tests.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "code-complete/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/code-complete/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "49e57d403693af04a16b784763a0552aa299f0c2105e4d7098f9ac51d509c447",
+  "package_hash": "a8ce8b9e0dc46126670edda45b2af24e4448d1a9ab1fb8c5840f503735716a0d",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 27,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 27,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "240c28a64b753e9e",
+  "name": "designing-data-intensive-applications",
+  "description": "Apply Martin Kleppmann-inspired data-system rules when designing reliability, scalability, consistency, replication, transactions, streams, or schema evolution.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "designing-data-intensive-applications/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/designing-data-intensive-applications/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "7d456399437f98409df01ef991ddaa6ff5aeb2b3a8aa88e320a4255f3f5cbf8e",
+  "package_hash": "ab14d1b0ae28d320f90d29d709ed7bcc7106d48b79c9ae70bc1d161c7aaf7124",
+  "categories": [
+   "UI 与设计",
+   "编程与软件开发"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7acc58c67e19d698",
+  "name": "domain-driven-design-distilled",
+  "description": "Apply Vaughn Vernon-inspired lightweight DDD rules when using bounded contexts, subdomains, context maps, and tactical modeling without excess ceremony.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "domain-driven-design-distilled/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/domain-driven-design-distilled/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a1e8bdc4e52fb4133749a5ac3d675139405f546c258fc5dcd927de60f4b4ab73",
+  "package_hash": "38440dfde95b55c9c8a371db639bb6342a569828b68b51b3e0a5e11e061907c5",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6c7b03139ca947c5",
+  "name": "domain-driven-design",
+  "description": "Apply Eric Evans-inspired DDD rules when modeling a complex domain, defining bounded contexts, protecting ubiquitous language, or designing aggregates.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "domain-driven-design/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/domain-driven-design/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "2e50a4156197de93b5a8cda0eddb159cccb4f05833bc725ea38369e57c3f104b",
+  "package_hash": "e7a80437025f700b030ef845463ebdce5c0850956fd36ac10a3fbd8cae2f10d8",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0ee29486cfede287",
+  "name": "implementing-domain-driven-design",
+  "description": "Apply Vaughn Vernon-inspired implementation DDD rules when building aggregates, domain events, repositories, application services, or context integrations.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "implementing-domain-driven-design/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/implementing-domain-driven-design/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "33eef0abefbdd9ad26ddf5c4636ac4d36fdc7429effd23bbd4f73e3e6194c074",
+  "package_hash": "a7af8a6129f1e5f2a6c9b463da8c87843d6672d9bf4b99e92d071f61e41c5b81",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0ec17891e5b92a27",
+  "name": "patterns-of-enterprise-application-architecture",
+  "description": "Apply Martin Fowler-inspired enterprise architecture rules when choosing layers, service layers, transaction scripts, domain models, repositories, mappers, or DTOs.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "patterns-of-enterprise-application-architecture/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/patterns-of-enterprise-application-architecture/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "fa705698efa8ef9d02296c853a3fcdc026b87d67417fbbc243adc6d7cf56339a",
+  "package_hash": "2b30c49fe08dcea221bf86c5cb0ee3ec99c23c5c594d8177851295a2d4053ec2",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b19d6d21fea047a9",
+  "name": "refactoring-guru",
+  "description": "Apply Refactoring.Guru-inspired rules when diagnosing code smells, choosing refactoring techniques, and stopping cleanup before uncontrolled redesign.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "refactoring-guru/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/refactoring-guru/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "66c509c4c9977e3bc5de880968030861325698603a3e9472609a2873b2434228",
+  "package_hash": "9a180f466d84550f0d80e1b3fe13a1d21b56b81e8be0faa7131055f880ffaa79",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a7c49f25c660cfef",
+  "name": "refactoring",
+  "description": "Apply Martin Fowler-inspired refactoring rules when improving existing code structure while preserving observable behavior.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "refactoring/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/refactoring/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "d21cd1a2c17a92a44ec073a8ed341ed2a14986b01d09b9b27a61e5513130517c",
+  "package_hash": "a149844d7e4e0610810bc39d9e6c5ec82b5e86081ead22264ec40c71e7d0f1b1",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 24,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 24,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7aee51d566b2a35d",
+  "name": "release-it",
+  "description": "Apply Michael T. Nygard-inspired production reliability rules when designing failure handling, timeouts, retries, circuit breakers, observability, or deployment behavior.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "release-it/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/release-it/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "e267c8aed935f87062da1b6f24065405b1380b263c46b017f574a29fccf22704",
+  "package_hash": "11564cb31a40fb0ec4e315c34ce8739c946fdf04b7c6d0059e0ef5aaa8fc0e64",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e07a795c4c642cc0",
+  "name": "the-pragmatic-programmer",
+  "description": "Apply Hunt and Thomas-inspired pragmatic programming rules when improving engineering judgment, feedback loops, DRY knowledge, orthogonality, automation, or adaptability.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "the-pragmatic-programmer/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/the-pragmatic-programmer/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "1262b92abe0e66fd2ca2a1680fb6f9cd941866809994afc48abd746fbf6916e7",
+  "package_hash": "423ffdb8c187f803fbea80fa4123611d03634db0f50c608da6755f341deeece0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4aa82623a6dd4bf3",
+  "name": "working-effectively-with-legacy-code",
+  "description": "Apply Michael Feathers-inspired legacy-code rules when changing hard-to-test code safely with characterization tests, seams, sprout methods, or wrap methods.",
+  "author": "ciembor",
+  "repository": "ciembor/agent-rules-books",
+  "source_path": "working-effectively-with-legacy-code/SKILL.md",
+  "source_url": "https://github.com/ciembor/agent-rules-books/blob/893a88a6fce3a80c565bf39ac65021b43a8b2990/working-effectively-with-legacy-code/SKILL.md",
+  "commit_sha": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "02bdaf78eb4c8eb28eda674d8d31e31d7ec3c272bd928935daeb6c0869038daa",
+  "package_hash": "ca5026a364455045bf6457d3e26db0297b006e9a2f82a3cf6663336ad361d3e7",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "18bfbc38faba8cce",
+  "name": "narrator-ai-cli",
+  "description": "AI 电影/短剧解说视频自动生成（AI 解说大师 CLI Skill）。当用户需要创建电影解说视频、短剧解说、影视二创、AI 配音旁白视频、film commentary、video narration、drama dubbing、movie narration 时触发。内置电影素材库、BGM、多语种配音、解说模板。通过 narrator-ai-cli 命令行实现：搜片→选模板→选 BGM→选配音→生成文案→合成视频的全流程自动化。CLI client for Narrator AI video narration API.",
+  "author": "NarratorAI-Studio",
+  "repository": "NarratorAI-Studio/narrator-ai-cli-skill",
+  "source_path": "SKILL.md",
+  "source_url": "https://github.com/NarratorAI-Studio/narrator-ai-cli-skill/blob/4b17c6f2175bd532c92db778a847f8fb6bdd3177/SKILL.md",
+  "commit_sha": "4b17c6f2175bd532c92db778a847f8fb6bdd3177",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 14,
+  "local_path": null,
+  "content_hash": "3905d6cde2facd5a394d0d19eb5b5ddb9e8d7b90792639730455267fa9f91ca6",
+  "package_hash": "25927622fef3f1201a304f93b340f63dc79b04b4cb939fe38a80aaf5d6d5fe6c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:44+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "20645fa781c16107",
+  "name": "investment-masters",
+  "description": "Compare 15 investing-method lenses, explain one approach, or review a company thesis using public evidence. Use for investment-framework learning and comparison, not live signals, current investor holdings, investor impersonation or proprietary fund replication.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "plugins/alphagbm-investing-methods/skills/investment-masters/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-investing-methods/skills/investment-masters/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/alphagbm-investing-methods/skills/investment-masters/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 27,
+  "local_path": null,
+  "content_hash": "5cd7d7d0f6051db20925d2e182f2b59224b48821e3cbb4451cc81577b147ef28",
+  "package_hash": "14ef71a4cfa782d40e7c2357c71129f02acc744a665cd8d67677c57cb9d1a1d0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b345d010204f385b",
+  "name": "alphagbm-data-news",
+  "description": "Retrieve published financial news by topic or company; not research reports.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "plugins/alphagbm-published-news/skills/alphagbm-data-news/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-published-news/skills/alphagbm-data-news/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/alphagbm-published-news/skills/alphagbm-data-news/LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 8,
+  "local_path": null,
+  "content_hash": "d10d4cc0720f159532865cc146309be5e209120f0bca8ce0b8754327f46facaa",
+  "package_hash": "383639b9341ed8ad372238b63cc4c0db19befbf3c0ad8441ced77fde6ae9a9fd",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e2f6e7cb20e056cc",
+  "name": "gbm-event-attribution",
+  "description": "AlphaGBM 财报与事件归因。用户输入 /gbm-event-attribution，或问财报为何引发涨跌、公告后的异常波动、电话会预期差时使用；核对公告时间、事前共识与同窗行情，用证据、反事实和替代解释归因。不把行情变化当市场观点，不输出买卖指令。",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "plugins/alphagbm-research-review/skills/gbm-event-attribution/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-research-review/skills/gbm-event-attribution/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/alphagbm-research-review/skills/gbm-event-attribution/LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "3883f7db50fe5d2542cea3eac9674ea6bea283c4741c99b8f467f0bc6ad6e294",
+  "package_hash": "9bc6db0d66d63eb374e305a6493b30c9bb75d1779d4b716972d7c6f4226afeb9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 45,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "02f9c1b0139ea35a",
+  "name": "gbm-trade",
+  "description": "AlphaGBM 交易记录与复盘。用户输入 /gbm-trade，或要求整理计划、持仓、委托、成交、部分平仓或成交更正时使用；区分订单与成交、已实现与未实现，保留规则版本。默认只读，写记录需明确授权，不生成或提交订单。",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "plugins/alphagbm-research-review/skills/gbm-trade/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/plugins/alphagbm-research-review/skills/gbm-trade/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "plugins/alphagbm-research-review/skills/gbm-trade/LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "43567a4bca946c03cd516e4133358050a638647e00f4401f7be92345f261e7f5",
+  "package_hash": "8a9ab82611521ddda8e67efea54299af987ec1b470083f51c03975a6228120c4",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 21,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 41,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "bd5ba3a01017ff19",
+  "name": "alphagbm-data-ashare-filings",
+  "description": "Retrieve A-share announcement metadata and original document links by company.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-ashare-filings/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-ashare-filings/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "effb5f3414f241d1e4f4f1a4b70d9bbde211ac2e7c968cddcd7e3cc44bd9ba0b",
+  "package_hash": "36f6e3bfcc5e624e6405cd2ccb881c7b68dccf1e6bb84fd17dc6f9b926303637",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "445efd7655478e57",
+  "name": "alphagbm-data-commodities",
+  "description": "Retrieve a supported commodity’s published daily continuous-contract reference.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-commodities/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-commodities/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "6bf1fcbaa58447c61e75da48d461b073314beac7c6d7577ca321bfd8ef0e6d5d",
+  "package_hash": "437ebbe7019722f91ed86b195a7cd81b9680f3b955d01fac7e0515f288ba9d67",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e599e69d8f974fc5",
+  "name": "alphagbm-data-compute",
+  "description": "Read H100/B200 perpetual contract data, not physical GPU rental prices.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-compute/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-compute/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "0c7e611f5d723848465b3393512fb7d2e994a229a3f2d7aae7ca087f90d68a66",
+  "package_hash": "aeb1dfadf3c69f815b1b3e76db2c0df37e73b0dcece03f9791b0dc91043fd73d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 14,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 69,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3f9a341bc67c7cf9",
+  "name": "alphagbm-data-earnings-calendar",
+  "description": "Retrieve provider-reported US earnings dates within a bounded date window.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-earnings-calendar/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-earnings-calendar/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "b516da78f6662be66e88e6cf6472e94e1bd53a91fc51044378222bdfef37e014",
+  "package_hash": "2091aa45f1c7ea5c0c1cc29f6348cb4fb08ea74764b435ac1446cee2d2d96c83",
+  "categories": [
+   "个人效率与生活"
+  ],
+  "primary_category": "个人效率与生活",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 14,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 69,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3ad40c3433aeac48",
+  "name": "alphagbm-data-hk-filings",
+  "description": "Retrieve Hong Kong issuer announcement metadata and original links from official HKEX search.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-hk-filings/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-hk-filings/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "e4c9ab022ef7cdfb0f2c93157a01e050f546cf4d4835251efc167ba64ab6abed",
+  "package_hash": "e920138ad25287234af474b2d643292f3f524375637b49f5beacee310f14df68",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 18,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 73,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6339fe78b00506c7",
+  "name": "alphagbm-data-hynix",
+  "description": "Read published cross-listing, premium and buyback context.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-hynix/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-hynix/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "0932a495e65a3d47894f2cda728ac0f6132c96ebcd9f714a616126d5863d5c5f",
+  "package_hash": "2b7f1987e3c8a498474881fd34a1721533e98be655d5f22e1a21480f9a26029b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 11,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 66,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3c51388e14b28110",
+  "name": "alphagbm-data-macro",
+  "description": "Read macro, energy and policy event records; not a complete economic time-series database.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-macro/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-macro/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "9db2a75099f3770625ef2dd2f425521acba4a05a4ee0df2e4d5b7fc6adc6f9af",
+  "package_hash": "c5f96d14cde503762986a446c51baf89bb7c990140cf9202b60934f67c1f2532",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 18,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 73,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "60db3b1eac288788",
+  "name": "alphagbm-data-ndx-history",
+  "description": "Query the published NDX snapshot: status, constituents, membership, changes and observations.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-ndx-history/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-ndx-history/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "2b1a468594c402078de9a799a20e29fffaa839b04b936044b7ae93d9a5413d78",
+  "package_hash": "391f6d998cfe83eef9979cfbe9dd91f519bd3253ec833304d0d7eaa603856ec8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 18,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 73,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "370082846698ebdc",
+  "name": "alphagbm-data-news",
+  "description": "Retrieve published financial news by topic or company; not research reports.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-news/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-news/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "426cb64624f77ef321a10e479e4e7f888be3bf2fcdb58c68a4fcbe593ae9b76f",
+  "package_hash": "64250330c3b8443f3a516eca8e75ce061ab1bdcdd22599384a56f1a2a9752a60",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1fe02532c0bd75ec",
+  "name": "alphagbm-data-options-activity",
+  "description": "Retrieve volume and open interest for one underlying and expiry.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-options-activity/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-options-activity/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "6022ec6bb2dec8141baad8d975a77d4ea06a2172dc24884f118e6ba7dc99a420",
+  "package_hash": "58f1e89d7f25e426ee8528732633ff85b027e6fa9b937fbca126fa9c550f6571",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 12,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 67,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0b9294fc5f4b4531",
+  "name": "alphagbm-data-options-chain",
+  "description": "Retrieve a single expiry option chain with available quotes, IV and Greeks.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-options-chain/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-options-chain/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "62ecda495c005aaa92ef50821e4dc904180ddfbcbcb89fdbb6afc6eb3bd76d70",
+  "package_hash": "4fb2c7f8888c6f66b9451aab6e0a07177cee0cec385350717d0697fc7bf4424e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "461b1d4e70e16a51",
+  "name": "alphagbm-data-predictions",
+  "description": "Retrieve one prediction contract, its outcome prices and settlement rules.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-predictions/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-predictions/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "c1ed151d0a9a3f71a2f3c3b1057e7ce16e00866bef3dba094b2b257e51aa2da8",
+  "package_hash": "35f6ecafaa7c06f12c7e7c4c1acc6888d1b3dd622eea4ccf14c9be9bf482b88d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 14,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 69,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7aae8472e6747887",
+  "name": "alphagbm-data-reports",
+  "description": "Retrieve AlphaGBM research records using shared account allowance.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-reports/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-reports/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "52c8ac31a1e64afe05ba55239ae40380dd24d3a5f8fb1b38bc9a1d2c1576be84",
+  "package_hash": "19718cf8cd15962d802d4c26613ac6518957c37e83f254028472263231e1fd1a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 13,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 68,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fe23569754fa475d",
+  "name": "alphagbm-data-sentiment",
+  "description": "Retrieve dated VIX, VHSI and China technology-growth indicators using shared account allowance.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-sentiment/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-sentiment/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "898befefb2338db015ea9a5b01df7a346c742ac7bff578511655b3fcbd0d9268",
+  "package_hash": "d5b22cd7e33d94cd9d239eb780f1222e95cfd20357103fc7a4ba96cbd8025abc",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 19,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 74,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9e22dd6a0be9707f",
+  "name": "alphagbm-data-social",
+  "description": "Availability guide (external service not released): Find technology and investing social discussion data; no continuous collection service is released.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-social/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-social/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "cf751b2a66869535346971f1ae1a82833439493adf0c0f6d0f40575668a3c7a1",
+  "package_hash": "1f0d4cdd8e9474bdd4ac271fc552f351e454b3a46169b7e0ae1ca0db0ce33afe",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5abeae23808d192e",
+  "name": "alphagbm-data-stocks",
+  "description": "Retrieve current provider stock quotes and fundamentals without generating analysis.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-stocks/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-stocks/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "29312e3a5bd946e54e12fd4d27d61c43eaf5a0569857339ca7191dbac1694dc7",
+  "package_hash": "b7935becf0a55a7a922f4db2a8bade3a594f4625ea946e1e41299f10568ea14e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 16,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 71,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9d4cce1bf5fe2633",
+  "name": "alphagbm-data-supply-chain",
+  "description": "Query company relationships from the published customer supply-chain snapshot.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-data-supply-chain/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-data-supply-chain/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "8d242f43bab9323866069d9d4cebfbcaafdfcf0c734f80bb4febdd33faa35d6a",
+  "package_hash": "92fe784e4a11cd03662bd29da014af8096e2559b51b7e4516f6676de8ef590cf",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cc80b4f1572e6ce2",
+  "name": "alphagbm-guide",
+  "description": "Choose an AlphaGBM task or dataset, set up your AI host and understand account access; not an instruction to install everything.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-guide/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-guide/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 11,
+  "local_path": null,
+  "content_hash": "95099724f74f0e9be2988b20343a8a9fa4851cd4da3288290823c0acf9d2da69",
+  "package_hash": "de9ae1ad9fb929e39ad5dd1a145785794ffeea88fa4765daeb6c7656d46d63ce",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 80,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7e7afcb1d23df82d",
+  "name": "alphagbm-opportunities",
+  "description": "Read dated stock or option opportunities from the same published feeds as the website.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-opportunities/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-opportunities/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "9c1ff15ea5857dd5019ad3ba3301276b26fd5358b03265982ebc3f2f8bd57707",
+  "package_hash": "22dee0b93f1b9dee537ae9d4ad9288947a352049bb566bfb98e0fef69605c743",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 17,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 72,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1ba86973afb0d949",
+  "name": "alphagbm-option-analysis",
+  "description": "Analyze one exact option contract using AlphaGBM website scores.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-option-analysis/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-option-analysis/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "ab4994ec62b7620cb15f7d5e60b84cf21ce0cae226eaea15ff5538f1b3931c5c",
+  "package_hash": "307407a2bcfa8b268f939ff286eec4471f35a04cf78baf206eeb35775909bba5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 12,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 67,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b18f65468e08e73d",
+  "name": "alphagbm-option-strategies",
+  "description": "Evaluate cash-secured puts, covered calls, put credit spreads and collars with explicit holdings and expiry payoff.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-option-strategies/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-option-strategies/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "2bc4edc56b17c64ec1de540b692ce6653ef3b93b5d17958aa5dedd3e31d97d53",
+  "package_hash": "495e2a6fae66df7d1cc35411fe77f020b5c842fe2d15f31ee32758326742d780",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 23,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 78,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a80a65d956633ff6",
+  "name": "alphagbm-options-course",
+  "description": "Learn options using the actual 14-chapter AlphaGBM curriculum, public reading and access-labelled exercises.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-options-course/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-options-course/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "5ee4fd30604a0c7ef03b463a44d198f4216fd6f9d22a1fd83e71098e28d73501",
+  "package_hash": "233dd117781cd49e96b89a9f2f56e05e1f50cbf8300a72616c9fe2f06af5d1f5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 21,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 76,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "277803d149bcf824",
+  "name": "alphagbm-prediction-research",
+  "description": "Explain one prediction contract using its actual outcome prices and settlement rules.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-prediction-research/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-prediction-research/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "907ea37f7d2703d20793b37003b6f32d6dcb52e4f42c84a2d79b393bb0c6d910",
+  "package_hash": "d3c23383ee942f3a3b4927906e7c4838b1a96b047d70b6f9e21b80d38cd5b8c0",
+  "categories": [
+   "学术研究",
+   "搜索与信息收集"
+  ],
+  "primary_category": "学术研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 17,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 72,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "55c7e030633ff918",
+  "name": "alphagbm-stock-research",
+  "description": "Analyze one stock using the existing AlphaGBM stock workflow; distinguish raw data requests from research.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-stock-research/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-stock-research/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "dd8afe5114a41bb00e2767d44a6949dee5b10f6f90f8071bd7135ed68dfd5cb9",
+  "package_hash": "f07d96d899e7ca59fc245355348eeeda80d89326041918dcad56f1b084a7de13",
+  "categories": [
+   "学术研究",
+   "搜索与信息收集"
+  ],
+  "primary_category": "学术研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 21,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 76,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8054ed37778aefcb",
+  "name": "alphagbm-stocks-course",
+  "description": "Learn stock research using the actual 21-chapter AlphaGBM curriculum, public reading and access-labelled exercises.",
+  "author": "AlphaGBM",
+  "repository": "AlphaGBM/skills",
+  "source_path": "skills/alphagbm-stocks-course/SKILL.md",
+  "source_url": "https://github.com/AlphaGBM/skills/blob/db3e1026f9d37098fdd5a6488ab0709509c59a7a/skills/alphagbm-stocks-course/SKILL.md",
+  "commit_sha": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 10,
+  "local_path": null,
+  "content_hash": "a480bccbdf1ed7c549025412919538aba687902af3bdb2a69f6ff1c7034953b4",
+  "package_hash": "1d6c7e2b8b671a928a23a8b03b917960fe97f49d77da687d32806c293a9e6dea",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 23,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 78,
+  "first_seen_at": "2026-12-26T07:23:45+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
  }
 ]
