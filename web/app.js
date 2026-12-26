@@ -162,7 +162,15 @@ const featured = [
 ];
 const fmt = (n) => n.toLocaleString("en-US"),
   size = 12;
-const filters = ["cat", "risk", "archive", "license", "repo"];
+const filters = ["cat", "risk", "archive", "license", "repo", "licenseState"];
+const shortcuts = document.querySelectorAll("#shortcuts button");
+const licenseLabels = {
+  archived: "归档许可已核验",
+  standard: "标准许可线索 · 需核对适用范围",
+  custom: "专门条款或局部声明 · 请查看原文",
+  unknown: "许可未确认",
+};
+const norm = (s) => s.normalize("NFKC").trim().toLowerCase();
 let data = [],
   local = { installed: [] },
   view = "all",
@@ -231,7 +239,8 @@ function card(r) {
   );
   const foot = add(entry, "div", "cardfoot");
   add(foot, "span", "tag", r.primary_category);
-  if (r.findings.length) add(foot, "span", "flag warn", "待复核");
+  if (r.findings.length)
+    add(foot, "span", "flag warn", r.review_priority === "high" ? "优先复核" : "待复核");
   else if (r.local_path)
     add(foot, "span", "flag", installed(r) ? "已安装" : "已归档");
   const score = add(foot, "span", "score", "文档 " + r.documentation_score);
@@ -243,21 +252,62 @@ function jump(n) {
   render();
   $("workspace").scrollIntoView();
 }
+function nearName(a, b) {
+  if (Math.abs(a.length - b.length) > 1 || a === b) return false;
+  if (a.length > b.length) [a, b] = [b, a];
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  if (a.length !== b.length) return a.slice(i) === b.slice(i + 1);
+  return a.slice(i + 1) === b.slice(i + 1) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+}
+function matchFilter(r, key, value) {
+  if (!value) return true;
+  switch (key) {
+    case "cat": return r.categories.includes(value);
+    case "risk":
+      if (value === "review") return !!r.findings.length;
+      if (value === "unreviewed") return !r.findings.length;
+      return r.review_priority === value;
+    case "archive": return (value === "yes") === !!r.local_path;
+    case "license": return license(r) === value;
+    case "licenseState": return r.license_state === value;
+    case "repo": return r.repository === value;
+  }
+}
+function relevance(r, query, words) {
+  if (query === r.id) return 100;
+  if (query === r.normalName) return 90;
+  if (r.terms.includes(query)) return 80;
+  return words.filter((w) => r.normalName.includes(w) || r.terms.includes(w)).length;
+}
+for (const chip of shortcuts) {
+  chip.onclick = () => {
+    const {select, value} = chip.dataset;
+    $(select).value = $(select).value === value ? "" : value;
+    page = 0;
+    render();
+  };
+  add(chip, "b");
+}
 function render() {
   if (!ready) return;
-  const query = $("q").value.trim().toLowerCase(),
+  const query = norm($("q").value),
     words = query.split(/\s+/);
-  const [cat, risk, archive, lic, repo] = filters.map((k) => $(k).value);
-  let results = data.filter(
-    (r) =>
-      (view === "all" ||
-        (view === "saved" ? saved.has(r.id) : r.local_path || installed(r))) &&
-      (!cat || r.categories.includes(cat)) &&
-      (!risk || (risk === "review") === !!r.findings.length) &&
-      (!archive || (archive === "yes") === !!r.local_path) &&
-      (!lic || license(r) === lic) &&
-      (!repo || r.repository === repo) &&
-      words.every((w) => r.search.includes(w)),
+  const active = filters.filter((key) => $(key).value).map((key) => [key, $(key).value]);
+  const scope = data.filter((r) => view === "all" ||
+    (view === "saved" ? saved.has(r.id) : r.local_path || installed(r)));
+  const matches = scope.filter((r) => words.every((w) => r.search.includes(w)));
+  for (const chip of shortcuts) {
+    const {select, value} = chip.dataset;
+    const others = active.filter(([key]) => key !== select);
+    const count = matches.filter((r) => matchFilter(r, select, value) &&
+      others.every(([key, v]) => matchFilter(r, key, v))).length;
+    chip.querySelector("b").textContent = fmt(count);
+    chip.setAttribute("aria-pressed", $(select).value === value);
+  }
+  const results = matches.filter((r) =>
+    active.every(([key, v]) => matchFilter(r, key, v)),
   );
   const sort = $("sort").value;
   if (sort === "score")
@@ -266,12 +316,10 @@ function render() {
     results.sort((a, b) => b.first_seen_at.localeCompare(a.first_seen_at));
   else if (sort === "name")
     results.sort((a, b) => a.name.localeCompare(b.name));
-  else if (query)
-    results.sort(
-      (a, b) =>
-        Number(b.name.toLowerCase() === query) -
-        Number(a.name.toLowerCase() === query),
-    );
+  else if (query) {
+    for (const r of results) r.relevance = relevance(r, query, words);
+    results.sort((a, b) => b.relevance - a.relevance);
+  }
   else if (view === "local")
     results.sort((a, b) => Number(!!installed(b)) - Number(!!installed(a)));
   $("heading").textContent = query
@@ -286,7 +334,7 @@ function render() {
   $("clear").hidden = !query;
   $("filter").classList.toggle(
     "active",
-    !!(risk || archive || lic || repo) || !$("filters").hidden,
+    active.length > 0 || !$("filters").hidden,
   );
   $("hint").hidden = view !== "local";
   $("hint").textContent = staticCatalog
@@ -312,6 +360,16 @@ function render() {
       "",
       first ? "点击技能右上角的书签即可收藏" : "没有找到匹配的技能",
     );
+    if (/^[a-z][a-z0-9_-]{3,63}$/.test(query) && !/^[a-f0-9]{16}$/.test(query)) {
+      const options = scope.filter((r) => active.every(([key, v]) => matchFilter(r, key, v)) &&
+        nearName(query, r.normalName));
+      for (const name of [...new Set(options.map((r) => r.name))].sort().slice(0, 3))
+        button(empty, "试试 " + name, () => {
+          $("q").value = name;
+          page = 0;
+          render();
+        }, "suggestion");
+    }
     button(
       empty,
       first ? "浏览技能广场" : "清除搜索与筛选",
@@ -452,6 +510,7 @@ function details(r) {
     分类: r.categories.join(" · "),
     文档评分: r.documentation_score + " / 100",
     提交版本: r.commit_sha,
+    许可依据: licenseLabels[r.license_state],
     许可线索: license(r) === "unknown" ? "未确认，请核对上游授权" : license(r),
     依赖声明: r.dependency_files?.join("\n") || "未识别",
     归档状态: r.local_path || "仅索引",
@@ -465,7 +524,8 @@ function details(r) {
       $("body"),
       "p",
       "warn",
-      "待复核 · " + r.findings.length + " 项静态检查线索",
+      (r.review_priority === "high" ? "优先复核 · 存在非文档命中" : "常规复核 · 仅文档命中") +
+      "，共 " + r.findings.length + " 项。请结合上下文判断实际行为。",
     );
     const folder = r.source_path?.replace(/[^/]+$/, "") || "";
     for (const [file, line, reason] of r.findings)
@@ -583,6 +643,8 @@ async function init() {
     ]);
     data = rows;
     for (const r of data) {
+      r.normalName = norm(r.name);
+      r.terms = (r.aliases || []).map(norm);
       r.rank = featured.findIndex(
         ([repo, name]) => repo === r.repository && name === r.name,
       );
@@ -593,10 +655,12 @@ async function init() {
         r.description,
         r.description_zh,
         r.translation_zh,
+        ...r.terms,
         featured[r.rank]?.[4],
         ...r.categories,
       ]
         .join(" ")
+        .normalize("NFKC")
         .toLowerCase();
     }
     data.sort(

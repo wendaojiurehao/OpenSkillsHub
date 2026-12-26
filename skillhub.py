@@ -8,6 +8,7 @@ from urllib.parse import quote
 
 from jsonschema import Draft202012Validator
 
+import catalog_view
 import lifecycle
 import pipeline
 import registry as reg
@@ -302,6 +303,36 @@ def pages(rows):
         )
 
 
+def review_history(row, decision=None, reason=None, reviewer=None):
+    """Record an observation for a specific revision, without granting permissions."""
+    if not re.fullmatch("[0-9a-f]{16}", row["id"]):
+        raise ValueError("无效的技能 ID")
+    path = P("data/reviews") / (row["id"] + ".json")
+    records = reg.read(path, [])
+    if not isinstance(records, list) or any(
+        not isinstance(entry, dict) or not isinstance(entry.get("evidence"), dict)
+        for entry in records
+    ):
+        raise ValueError(f"复核记录格式错误，请检查 {path}")
+    evidence = {key: row[key] for key in ("id", "source_url", "commit_sha", "package_hash", "findings")}
+    evidence["license"] = row.get("license")
+    evidence["license_evidence"] = row.get("license_evidence")
+    if decision:
+        if not reviewer or not reviewer.strip() or not reason or not reason.strip():
+            raise ValueError("记录复核需要 --reviewer 和 --reason")
+        records.append(
+            {
+                "time": reg.now(),
+                "reviewer": reviewer.strip(),
+                "decision": decision,
+                "reason": reason.strip(),
+                "evidence": evidence,
+            }
+        )
+        reg.dump(path, records)
+    return [dict(entry, current=entry["evidence"] == evidence) for entry in records]
+
+
 def main():
     a = argparse.ArgumentParser(description="OpenSkillsHub · 从仓库根目录运行")
     a.add_argument(
@@ -331,6 +362,7 @@ def main():
             "recommend",
             "stats",
             "audit",
+            "review",
             "validate",
             "export",
             "install",
@@ -347,6 +379,11 @@ def main():
     a.add_argument("--limit", type=int, default=20)
     a.add_argument("--port", type=int, default=8765)
     a.add_argument("--category")
+    a.add_argument("--license-state", choices=catalog_view.LICENSE_STATES)
+    a.add_argument("--priority", choices=catalog_view.PRIORITIES)
+    a.add_argument("--decision", choices=["follow-up", "confirmed", "false-positive"])
+    a.add_argument("--reviewer")
+    a.add_argument("--reason")
     a.add_argument("--dest")
     a.add_argument("--dry-run", action="store_true")
     a.add_argument("--json", action="store_true")
@@ -372,6 +409,16 @@ def main():
     )
     o = a.parse_args()
     c = o.cmd
+    if (o.priority or o.license_state) and c not in {"audit", "list", "search", "recommend"}:
+        a.error("--priority 和 --license-state 仅适用于 audit、list、search、recommend")
+    if c == "audit" and o.priority == "none":
+        a.error("audit 仅显示静态检查命中项，请用 list --priority none")
+    if any(x is not None for x in (o.decision, o.reason, o.reviewer)) and (
+        c != "review" or not o.decision
+    ):
+        a.error("复核参数仅用于 review ID --decision ... --reviewer ... --reason ...")
+    if c == "review" and o.dry_run:
+        a.error("查看复核记录请用 review ID，不支持 --dry-run")
     if o.limit < 1:
         a.error("--limit 只能是正数")
     if c != "sync" and (o.incremental or o.all):
@@ -498,13 +545,18 @@ def main():
         return
     elif c == "installed":
         result = [reg.read(p) for p in P("data/installed").glob("*.json")]
-    elif c in ["install", "uninstall", "update", "rollback", "info", "compare"]:
+    elif c in ["install", "uninstall", "update", "rollback", "info", "compare", "review"]:
         by_id = {x["id"]: x for x in rows}
         count = 2 if c == "compare" else 1
         if len(o.args) != count or len(set(o.args)) != count or any(k not in by_id for k in o.args):
             a.error(f"{c} 需要 {count} 个有效且不重复的 ID")
         found = [by_id[k] for k in o.args]
-        if c in ["install", "uninstall", "update", "rollback"]:
+        if c == "review":
+            try:
+                result = review_history(found[0], o.decision, o.reason, o.reviewer)
+            except (OSError, ValueError) as exc:
+                a.error(str(exc))
+        elif c in ["install", "uninstall", "update", "rollback"]:
             if o.agent and o.dest:
                 a.error("指定 --agent 或 --dest 之一")
             if o.agent:
@@ -515,20 +567,28 @@ def main():
         else:
             result = found
     else:
-        result = search(
-            [
-                r
-                for r in rows
-                if (not o.category or o.category in r["categories"])
-                and (c != "audit" or r["findings"])
-                and (c != "recommend" or not r["findings"])
-            ],
-            q,
-            unique=c != "audit",
-        )[: o.limit]
+        candidates = [
+            r for r in rows
+            if (not o.category or o.category in r["categories"])
+            and (c != "audit" or r["findings"])
+            and (c != "recommend" or not r["findings"])
+            and (not o.priority or catalog_view.priority(r) == o.priority)
+            and (not o.license_state or catalog_view.license_state(r) == o.license_state)
+        ]
+        result = search(candidates, q, unique=c != "audit")
+        if c == "audit":
+            result.sort(key=lambda r: catalog_view.priority(r) != "high")
+        result = result[:o.limit]
+        if c == "audit" or o.priority or o.license_state:
+            result = [catalog_view.describe(r) for r in result]
         if not o.json:
+            if c == "search" and not result:
+                hints = catalog_view.suggestions(candidates, q)
+                if hints:
+                    print("可能想搜索：" + "、".join(hints), file=sys.stderr)
             for r in result:
-                print(r["id"], r["name"], r["primary_category"], r["security_status"])
+                labels = [r["review_priority"], r["license_state"]] if "review_priority" in r else []
+                print(r["id"], r["name"], r["primary_category"], r["security_status"], *labels)
             return
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

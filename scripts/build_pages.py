@@ -1,6 +1,7 @@
 """Create a static, read-only site using only checked-in public catalog data."""
 
 import json
+import sys
 from pathlib import Path
 
 ASSETS = ("app.css", "app.js", "mark.svg", "stack.svg")
@@ -27,6 +28,10 @@ FIELDS = (
 
 
 def build(target):
+    if not __package__:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from catalog_view import describe
+
     target.mkdir(parents=True, exist_ok=True)
     allowed = {*ASSETS, "index.html", "skills.json"}
     if target.is_symlink() or any(
@@ -58,7 +63,7 @@ def build(target):
             "license", "unknown"
         )
         entry["local_path"] = "仓库已归档" if row.get("local_path") else None
-        public.append(entry)
+        public.append(describe(entry))
     (target / "skills.json").write_text(
         json.dumps(public, ensure_ascii=False, separators=(",", ":")), encoding="utf8"
     )

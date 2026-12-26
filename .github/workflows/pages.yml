@@ -6,6 +6,7 @@ on:
       - 'web/**'
       - 'catalog/index.json'
       - 'scripts/build_pages.py'
+      - 'catalog_view.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 

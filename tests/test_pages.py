@@ -23,6 +23,8 @@ def test_pages_bundle(tmp_path):
     assert 'url("/' not in (directory / "app.css").read_text(encoding="utf8")
     rows = json.loads((directory / "skills.json").read_text(encoding="utf8"))
     assert len(rows) == count
+    assert all(r["review_priority"] and r["license_state"] for r in rows)
+    assert all("reviewer" not in r and "decision" not in r for r in rows)
     assert all(
         r["local_path"] in [None, "仓库已归档"] and "token" not in r for r in rows
     )

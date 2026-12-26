@@ -18,3 +18,19 @@ jobs:
       - run: python3 -m pytest -q
       - run: python3 skillhub.py validate
       - run: ruff check --isolated *.py scripts tests
+  compatibility:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt ".[semantic]"
+      - run: python -m pytest -q tests/test_release.py tests/test_audit.py tests/test_snapshot.py tests/test_catalog_view.py
