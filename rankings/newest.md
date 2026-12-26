@@ -6,43 +6,43 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
-| 2026-12-26 09:16:23 | [scene-ppt](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/scene-ppt/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:23 | [thought-mining](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/writing/thought-mining/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:23 | [writing-assistant](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/writing/writing-assistant/SKILL.md) | 写作与内容创作 | 自动筛选通过 |
-| 2026-12-26 09:16:22 | [image-render](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/image-render/SKILL.md) | 图片与多媒体 | 自动筛选通过 |
-| 2026-12-26 09:16:22 | [readable-output](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/readable-output/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [goal-setter](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/agent/goal-setter/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [hermes-persona-builder](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/agent/hermes-persona-builder/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [memory-init](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/agent/memory-init/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [organize](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/agent/organize/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [skill-loader-audit](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/agent/skill-loader-audit/SKILL.md) | 网络与信息安全 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [logo-design](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/brand/logo-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [product-naming](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/brand/product-naming/SKILL.md) | 商业与产品管理 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [backend-logic-design](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/backend-logic-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [dual-agent-collaboration](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/dual-agent-collaboration/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [git-push](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/git-push/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [github-repo-search](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/github-repo-search/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [issue-pool](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/issue-pool/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [issue-triage](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/issue-triage/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [page-solution-design](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/page-solution-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [prd-test-writer](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/prd-test-writer/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [req-change-workflow](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/coding/req-change-workflow/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [article-study](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/learning/article-study/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [system-study](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/learning/system-study/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [find-top-three](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/thinking/find-top-three/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [multi-perspective-analysis](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/thinking/multi-perspective-analysis/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [thinking-partner](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/thinking/thinking-partner/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [case-radar](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/case-radar/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [comic-maker](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/comic-maker/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:21 | [floorplan-tour](https://github.com/yunshu0909/yunshu_skillshub/blob/5a8fac2fd215e3b1631cdb29a475da97e7ba6438/visualization/floorplan-tour/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-google](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-google/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-image](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-image/SKILL.md) | 图片与多媒体 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-locale-audit](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-locale-audit/SKILL.md) | 网络与信息安全 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-localize](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-localize/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-notebooklm](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-notebooklm/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-outline](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-outline/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-persona](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-persona/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-repurpose](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-repurpose/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-rewrite](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-rewrite/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-schema](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-schema/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-26 09:16:19 | [blog-seo-check](https://github.com/AgriciDaniel/claude-blog/blob/c513e548d083446c50807536ca6bdf907c127ce1/skills/blog-seo-check/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:21 | [ui-taste](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ui-taste/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:21 | [website-security-check](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/website-security-check/SKILL.md) | 网络与信息安全 | 自动筛选通过 |
+| 2026-12-26 09:26:21 | [youtube-script-writer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/youtube-script-writer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:21 | [youtube-seo-optimizer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/youtube-seo-optimizer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [a11y-fixer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/a11y-fixer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [ad-copy-generator](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ad-copy-generator/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [agent-memory-keeper](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/agent-memory-keeper/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [ai-code-census](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-code-census/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [ai-slop-detector](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-slop-detector/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [api-auth-auditor](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/api-auth-auditor/SKILL.md) | 网络与信息安全 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [api-to-sdk](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/api-to-sdk/SKILL.md) | MCP 与工具集成 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [app-store-optimizer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/app-store-optimizer/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [architecture-doctor](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/architecture-doctor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [brand-voice-guide](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/brand-voice-guide/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [bug-detective](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/bug-detective/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [bus-factor](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/bus-factor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [changelog-from-git](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/changelog-from-git/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [claude-md-doctor](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/claude-md-doctor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [code-confessions](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/code-confessions/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [code-rings](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/code-rings/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [codebase-explainer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-explainer/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [codebase-time-machine](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-time-machine/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [codebase-valuation](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-valuation/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [commit-craft](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/commit-craft/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [commit-roast](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/commit-roast/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [competitor-spy](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/competitor-spy/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [content-repurposer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/content-repurposer/SKILL.md) | 写作与内容创作 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [copy-paste-detector](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/copy-paste-detector/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [cost-cutter](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/cost-cutter/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [dead-code-funeral](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dead-code-funeral/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [demo-recorder](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/demo-recorder/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [dependency-doctor](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dependency-doctor/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [dependency-weigh-in](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dependency-weigh-in/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [dev-personality](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dev-personality/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [dev-wrapped](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dev-wrapped/SKILL.md) | 编程与软件开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [distinctive-frontend](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/distinctive-frontend/SKILL.md) | 前端开发 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [domain-modeler](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/domain-modeler/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [durable-agent-workflows](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/durable-agent-workflows/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [e2e-flow-tester](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/e2e-flow-tester/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
+| 2026-12-26 09:26:20 | [email-campaign-writer](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/email-campaign-writer/SKILL.md) | 其他与待分类 | 自动筛选通过 |

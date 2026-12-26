@@ -138118,5 +138118,3500 @@
   "auto_indexed": true,
   "description_zh": null,
   "translation_zh": null
+ },
+ {
+  "id": "d27f7c74b13a2881",
+  "name": "a11y-fixer",
+  "description": "Fixes WCAG 2.2 AA issues in UI (alt text, form field labels, contrast, ARIA, nameless buttons, keyboard, focus). Use when asked for an accessibility audit, a11y fixes, WCAG compliance, screen-reader (VoiceOver) or keyboard support, or a11y CI checks.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/a11y-fixer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/a11y-fixer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "b4f88b2198f3cab2562f1f114adbd25ed08d9b50d47acf4522c0e1ad174a8646",
+  "package_hash": "c28c1550924503197614413d1b1c39862b0b797461d6c69c5e1666d8b0079e2c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5f93607dbaafc355",
+  "name": "ad-copy-generator",
+  "description": "Writes ad copy and creative variations for Meta, TikTok, Google Search, YouTube and LinkedIn ads within platform limits, as an A/B test matrix. Use when asked for ad copy, creatives, ad scripts or headlines, or paid-social or PPC campaign text.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/ad-copy-generator/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ad-copy-generator/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "fdc692c1a7c1c6d05359a1a1438deb67d04f51260cee3afd44927bbadee45f4a",
+  "package_hash": "7f1dcf789058d9322b9f28920798b68d609ab848ce5249c1dd86171f5196aa80",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c5094e3e8ac95e90",
+  "name": "agent-memory-keeper",
+  "description": "Keeps an agent's memory across sessions in MEMORY.md and HANDOFF.md. Use when the user says \"remember this\", \"what do you remember\", \"don't forget\", \"forget that\", \"write a handoff\" or \"pick up where we left off\", or switches sessions.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/agent-memory-keeper/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/agent-memory-keeper/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "60078899f6cbb400cefea3e82d4b2a3f50ed47bf9ab1a8e0b9ec9c7925a70372",
+  "package_hash": "c2a1deb73b5393f192fa127e4e773e1a85ae6d93c17e37728133647fe10be04d",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "15b6ed6dfe4aa915",
+  "name": "ai-code-census",
+  "description": "Measures how much of a repo came from disclosed AI coding agents (Co-authored-by trailers, Copilot, Devin or Claude bot commits) via git blame, with a shareable card. Use when asked what share of the code is AI-assisted or AI-generated.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/ai-code-census/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-code-census/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "83f940ea5ae613fd8d3957a7ad2414329597912214ab38c09385063671c5d560",
+  "package_hash": "50f670afc2817fd221876c40447747f4746bcfddfc26cecdae2ccf5f9dc8dbbf",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "dc350e51b42b4722",
+  "name": "ai-slop-detector",
+  "description": "Finds AI-sounding writing (\"delve\", \"not just X, it's Y\", em-dash overload, sycophancy) and rewrites it to sound human in the author's voice. Use when asked to humanize text, de-slop a draft, or check if writing sounds robotic or ChatGPT-written.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/ai-slop-detector/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-slop-detector/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 75,
+  "local_path": null,
+  "content_hash": "0adebc8e399e838ffc14808e2f434c2bb2094ead810bdb3b6e287db6ea1aa991",
+  "package_hash": "dff3c48937e0618d7718d04a666945378484b721edf9fb0cb2a0c8088d3e3809",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8c67f98c073077f1",
+  "name": "api-auth-auditor",
+  "description": "Maps every API endpoint's auth, roles and rate limits, then flags broken access control (anonymous writes, IDOR fetching another user's record by id, missing role checks, unthrottled login/OTP). Use when auditing endpoint authorization pre-release.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/api-auth-auditor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/api-auth-auditor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "88a32457b7a8be691ac8a385f2631d551c0771df22c04a252ad7a5b237daf736",
+  "package_hash": "8aa871a5415d6021ac58d8340d3ad84eb83bc7c87872bfe7c42cc290e0aa6c7b",
+  "categories": [
+   "网络与信息安全",
+   "MCP 与工具集成"
+  ],
+  "primary_category": "网络与信息安全",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "33494391abc0fb64",
+  "name": "api-to-sdk",
+  "description": "Generates a typed client SDK (TypeScript, Python, Go or Dart) from an OpenAPI spec, Postman collection or backend routes, with retries and pagination. Use when the user asks for an API client, SDK or typed fetch layer, or to wrap a REST API.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/api-to-sdk/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/api-to-sdk/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0a73f3882a89155f752ce93417e5304b685700b231358489ee5b5031afb72583",
+  "package_hash": "0da5971fc1bdb06dc3e15b1ef46347cb9daf4f186d59bf948d0dbbde7b46b5a9",
+  "categories": [
+   "MCP 与工具集成"
+  ],
+  "primary_category": "MCP 与工具集成",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "05a1b666a75f5f6e",
+  "name": "app-store-optimizer",
+  "description": "Optimizes Apple App Store and Google Play listings (keywords, title, subtitle, descriptions, screenshot captions, review replies). Use when asked to improve an app store listing, ASO, app keywords or screenshots, or reply to app reviews.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/app-store-optimizer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/app-store-optimizer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "5dec978ed8e7ca524e1d7441f336526d341451e252f4118abf00951cd795ea9e",
+  "package_hash": "e226b293d6652aea25534adc1ce2cd185929c81954d3fd39e8d4093deadfc39c",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4788814084a67590",
+  "name": "architecture-doctor",
+  "description": "Finds costly architecture problems (coupling, cycles, god files, layering) and proposes small refactors. Use when asked what to refactor first, to untangle spaghetti or circular dependencies, split a god class, fix wrong-way imports or tech debt.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/architecture-doctor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/architecture-doctor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "f2b45628a0135de9599a801dee8d95e0bef4d02ed18a09baf5a4a9eb7cbd2ac9",
+  "package_hash": "ec1b83d50847fdb32d9ef0a3201ed19146eea8374afcdd24c4d6b489738ff9b3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0e0e726314806cb9",
+  "name": "brand-voice-guide",
+  "description": "Creates a brand voice guide (positioning, personas, tone, do and don't words) from existing copy, then rewrites content on-brand. Use when asked to define a brand voice or tone, messaging, positioning or personas, or make copy, ads, emails and replies sound like one brand.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/brand-voice-guide/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/brand-voice-guide/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "943d597efbe3e781a53d49b960c0eed6cc14dde3a206357537704f827719e7b2",
+  "package_hash": "cf4206d7280ea3802a68506dc3ce69db7d0754b3be6a6a6e53621ca8dee1a4bd",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "90fb8daa4181f66b",
+  "name": "bug-detective",
+  "description": "Debugs with a minimal repro and logged hypotheses, then fixes the root cause. Use when asked to debug code that throws or is wrong, track down a bug, git bisect the commit that broke a test that used to pass, or chase a bug seen only sometimes.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/bug-detective/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/bug-detective/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "19ee6e26e6d9eccd64059c424b6646ebdc173f830164718e47bb962ea0c5db76",
+  "package_hash": "92a2f6b7fdcd8defeebf4757be418808c91a028e6cb5fdce8c71f1763c82320f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "75f904952348fcc8",
+  "name": "bus-factor",
+  "description": "Measures a repo's bus factor from git blame and history, finds knowledge silos, and plans the handover. Use when asked for the bus or truck factor, which code only one person knows, or what happens if someone leaves or quits.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/bus-factor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/bus-factor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "6b84447600cbb068e87ae0a2e19b9ccbc09a71d3a5353b861ca4f6d70c98ef56",
+  "package_hash": "67f907aef2df0cbca058e7ee092e81ca550ac277d63ccc88130872afd1153312",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1640c7441a781fbf",
+  "name": "changelog-from-git",
+  "description": "Turns git commits into release notes people can read and CHANGELOG entries, grouped by impact, with a SemVer bump. Use when the user asks for release notes, a changelog, \"what's new\" or \"what changed since vX\", or a GitHub release draft.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/changelog-from-git/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/changelog-from-git/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "64e60f0239d5328e7a1f4c16236ac35b2fdd282c609184dc5b290fd4bcd2fb0d",
+  "package_hash": "75df51f78af2970df1c738705f12339c3d539f7c9565478b36c953f6019c0db7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "132f6336cf551122",
+  "name": "claude-md-doctor",
+  "description": "Trims CLAUDE.md, AGENTS.md and Cursor or Copilot rules files by token cost per turn, dead paths, and duplicate, contradictory or vague rules. Use when instruction files grow long or get ignored, or for a context diet.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/claude-md-doctor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/claude-md-doctor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "180bab42e2ca16090ea43f1cacc2c822939b748315ef6a12cc8ab522c5807f7b",
+  "package_hash": "73201957eb2d4c6869eb19d2a1a5ef0921f3ce2c4008f0f3085634558a97dd3a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d720d8f4c627a936",
+  "name": "code-confessions",
+  "description": "Ranks a repo's most desperate code comments (sorry, no idea why this works, don't touch, here be dragons, prayers, swearing) and turns the risky ones into fixes. Use when asked for code confessions or the funniest comments in a codebase.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/code-confessions/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/code-confessions/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "035c72eae29ddeea62b013f69c72ee7364445831dd9ed6d860830747ab089497",
+  "package_hash": "88eb59576d015957e796a303d481d4a17b56c973e5488ada810396f9407c23b0",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "091e414dad11a7e0",
+  "name": "code-rings",
+  "description": "Draws a repo as tree rings, one ring per year of code still alive at HEAD, each as thick as its share of lines by last-touched date, in an SVG image to post. Use when asked how old a codebase is, how much is legacy, or for a code age chart.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/code-rings/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/code-rings/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "2118cbc0bdb48780d40ca19c771ad8241b1eddcfc35164cbe6c3eb441c8f3203",
+  "package_hash": "047c1b495658b148768024c1fa39b85cc55c4e343c6c01dc37ed5e203da176fb",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ee4323e05b00c9b8",
+  "name": "codebase-explainer",
+  "description": "Explains an unfamiliar repo from its import graph, with architecture overview, request flow, risky files and Mermaid or interactive diagrams. Use when asked to explain a codebase, onboard to a cloned repo, map modules, or \"where do I start?\"",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/codebase-explainer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-explainer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [
+   "scripts/fixtures/goapp/go.mod",
+   "scripts/fixtures/pyapp/pyproject.toml",
+   "scripts/fixtures/tsapp/package.json"
+  ],
+  "file_count": 32,
+  "local_path": null,
+  "content_hash": "0033eeb19b9cfef2397800f1c3e60bfea3bd4cb8c700a7a6892e9220f369b758",
+  "package_hash": "279dee8203a559d2baad72d65c4080f02a7c34c2dafb60eda928aaf5f77ab61f",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "77050c99cd4f8bb5",
+  "name": "codebase-time-machine",
+  "description": "Tells a repo's story from its git history as a documentary, with eras, contributors, plot twists and cursed files. Use when asked for a repo's history, story or timeline, how a project evolved, which files are cursed, or \"who built what and when\".",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/codebase-time-machine/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-time-machine/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "bafc5f882edd9d81562adfda8d15d23658cf1ca64fae0db07ef19a8dcba745bf",
+  "package_hash": "5dbb60b4dc556e3d273c4f57a86d2b49928407bf05581da5d2453d64b1fee956",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e2304dc69969d93b",
+  "name": "codebase-valuation",
+  "description": "Estimates what a codebase would cost to build from scratch with COCOMO, honestly caveated, plus a shareable card. Use when asked what a repo would cost to build or rewrite, what it's worth, the team and time a rewrite needs, or lines of code.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/codebase-valuation/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/codebase-valuation/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "3cf9cdd350fa37f0d56f447674a8a2344ad289f0d55301719d121c12bcfd2c48",
+  "package_hash": "4a0324564f097ba6abffc67c8727e60b4c4335412a5e44a83425f408daada5fe",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "96f661b751cda9d2",
+  "name": "commit-craft",
+  "description": "Turns messy working-tree changes into clean, atomic commits in the repo's message style or Conventional Commits. Use when asked to commit, write or lint a commit message for staged changes, split changes into commits, or tidy history before a PR.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/commit-craft/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/commit-craft/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "aa48b5bb3efcdf32cfdf3094b74542275e0d3f1d87d709e68e2527a34225c109",
+  "package_hash": "6f3b8192c03467bd9eeaae54025e7587a492b1b7dc8932f712acbd32f74ed1f5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ac59ebb5d0ace6b1",
+  "name": "commit-roast",
+  "description": "Roasts a repo's git log with a hygiene score, then turns bad habits into message rules. Use when asked to roast our commits, how bad the commit messages are, to count wip or asdf messages, check Conventional Commits use, or add a commit-msg hook.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/commit-roast/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/commit-roast/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "42127e7496f3f93b964086c5ba3bf251b5ac40236d286cc89714396d5415b267",
+  "package_hash": "fe28b9448836f16356c75a9bc0581202adcaccc77757329a10a661d6de0721b8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "effba80220ed00cc",
+  "name": "competitor-spy",
+  "description": "Compares rivals' pricing, social media, ads and customer reviews, with a SWOT. Use when asked for a competitive analysis, to analyze competitors, see which ads rivals run or what they charge, find market gaps, see who else does this, or stand out from rival brands.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/competitor-spy/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/competitor-spy/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "aa0c804a0cc56a7950f39c14967ee111944c22f9e9936d06c8b137661dff0bf6",
+  "package_hash": "b8c853370843507bfac3eac3eaa75a02039b5f3b47eecabd91c74952551d20af",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8429acf887c86cba",
+  "name": "content-repurposer",
+  "description": "Turns one long piece (video, podcast, blog post, webinar, talk) into clips, threads, posts, carousels and a newsletter. Use when asked to repurpose, recycle or atomize content, or get more mileage out of a video, podcast, article or talk.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/content-repurposer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/content-repurposer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a2d5ac552e1c737f2bc4414f654ec0e6e31a784ba66a80ca12bbd9c506575e09",
+  "package_hash": "0643b58bbfa79a8e701e33d5478ee1619dd7e5490bea843a17f29654d7dfdff5",
+  "categories": [
+   "写作与内容创作"
+  ],
+  "primary_category": "写作与内容创作",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d0e4a9385cfcd3ac",
+  "name": "copy-paste-detector",
+  "description": "Finds duplicated code, groups clone families and extracts real duplicates into shared helpers. Use when asked to find copy-pasted, duplicate or repeated code or functions, detect clones, check how DRY a codebase is, or gate duplication in CI.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/copy-paste-detector/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/copy-paste-detector/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "a25a7cc82f032dfa39ab7cf4a04d1fe0f2c0e47590ab66890fa35a5f9fc63ccf",
+  "package_hash": "66d3eb7b224fb3f87444fbdae9822849e72f3bd376f406c5593afc3bf077d78b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3d25b3945d9b4ed3",
+  "name": "cost-cutter",
+  "description": "Cuts cloud and SaaS spend (AWS, GCP, Vercel, OpenAI and other LLM APIs) from billing exports and infra code. Use when asked to reduce cloud or LLM API costs or overages, find waste in a bill or Terraform, or why the bill is so high.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/cost-cutter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/cost-cutter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "366d3dc6e3211de70d34ef89188ccff3951286379b4d788e56344ca0cba56888",
+  "package_hash": "dfec95ffa4c0144f82889845529c5ebbcf527f55758febed6585e448a0ea77d4",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5d8d71411294084a",
+  "name": "dead-code-funeral",
+  "description": "Finds dead code (unused files, functions and exports), holds a funeral with a gravestone card, and deletes only what the user approves. Use when asked to find dead code, never-imported files, what is safe to delete, or to clean up legacy code.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/dead-code-funeral/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dead-code-funeral/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "5da84c5d7ebdecc833558ed0900c3253340ddacf545ed544ca0f81187165ee28",
+  "package_hash": "306336dc7a54b8a5dfb88fee842a5d8e409444cb2cd7edcfe88a505e8dbc6195",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "00963b497af95bba",
+  "name": "demo-recorder",
+  "description": "Records a real demo GIF or video of a CLI (VHS tape) or a web app's signup flow (Playwright), sized for a README. Use when asked to record, update or re-shoot a demo GIF, terminal or screen recording, or screencast, or shrink a README gif.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/demo-recorder/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/demo-recorder/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 11,
+  "local_path": null,
+  "content_hash": "e48cbc756847d547007b9d41bb78d913c40297022cbb38509d0371fb5440ea51",
+  "package_hash": "1fab9a25ea8549078692b3faaa6ffe5dafe063164366e71c5250e19c702a5ffb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "dc209d9bedf9de49",
+  "name": "dependency-doctor",
+  "description": "Audits dependencies for vulnerable, outdated or unused packages and imports not listed in package.json or go.mod, and plans safe upgrades. Use when asked to update dependencies, fix npm or pip audit warnings, sort Dependabot PRs, or sync a lockfile.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/dependency-doctor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dependency-doctor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "dad22a99e2b195f7f65f591bf2c7507345c5590fb6431c6db303cd54f84c7289",
+  "package_hash": "3d7f591e508c55b2e0d85a1f94c669dba24c7cf3464b4451f5649ea7f3bc661f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "dab4a14fab17de2b",
+  "name": "dependency-weigh-in",
+  "description": "Weighs installed dependencies on disk (node_modules, venv, Go modules), finds the heaviest packages and what pulls them in, with a meme-worthy card. Use when asked how big node_modules or a venv is, which package eats disk space, or to slim installs.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/dependency-weigh-in/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dependency-weigh-in/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "27330ad24a38ee8b75800f3080c38919399ab44259201a97fd225bf560189e85",
+  "package_hash": "3409f8341ad0bf00dfcee5aab852048c127163ddfb986e22f51714c5736f56a7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fbed8834e9aa8930",
+  "name": "dev-personality",
+  "description": "Gives a developer a 4-letter coding-style type (Tidy/Chaotic, Documenter/Silent, Guarded/Wild, Early/Night) computed from their code and git history, with a shareable card. Use when asked what kind of coder they are or for a dev personality type.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/dev-personality/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dev-personality/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "78a692e215e01a89e10221f614b18c562622516dd4297540ce743e7c8109db06",
+  "package_hash": "dd41b8b1ee61079348e67e6032f3371b3a9bdf8201c764df08b094b3015f07a9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ca62d3bc3f544c84",
+  "name": "dev-wrapped",
+  "description": "Builds a Spotify Wrapped-style year in review of the user's coding from local git history (streaks, time of day, top languages) with a shareable card. Use when asked for a GitHub or git wrapped, their year in code, yearly commit stats, or a recap.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/dev-wrapped/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/dev-wrapped/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "391ec5f4936b8d654f744578f5ff7ad6fc28dc1d0de12523852ff1e5608e743a",
+  "package_hash": "4f37f0760e06a845a7696d1ca923b6137f09092004a8c29bb8c446f4219fed0e",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6dbaf0772c313450",
+  "name": "distinctive-frontend",
+  "description": "Commits to a bold visual direction before building a new frontend (type pairing, palette, signature detail), then flags the default AI look in the code. Use when starting a new page, app or site that shouldn't look like a stock template.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/distinctive-frontend/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/distinctive-frontend/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "8bbdf89c0eef4048ddc7560035cfaf000daa5d4ca4e7b6e67ac5302646699d94",
+  "package_hash": "258b23545f22d3661f37c592153d61d513e435c87592dcb4154d6938db7d6c1b",
+  "categories": [
+   "前端开发"
+  ],
+  "primary_category": "前端开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "117ceb524920be4d",
+  "name": "domain-modeler",
+  "description": "Builds a domain model from the code and the user's words, with a GLOSSARY.md (one name per concept) and docs/domain.md (entities, aggregates, bounded contexts). Use when asked for DDD, a ubiquitous language, a glossary, invariants or domain events.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/domain-modeler/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/domain-modeler/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 15,
+  "local_path": null,
+  "content_hash": "41be6d3e36d6d152467fdf9a2cc16fc7b133eaefd504739251b4462cdd2acd19",
+  "package_hash": "c7190ce2803ae71f5ce5d3a3d7fe65535b4ab5d1cba52ed8477f1b7438deb40d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "94c0356cf777bb8d",
+  "name": "durable-agent-workflows",
+  "description": "Makes Python AI agent jobs resumable after crashes with the rewindable library, plus human approvals and spend caps. Use when an LLM pipeline, batch job or agent needs checkpoints, a rerun from a step without redoing model calls, or human approval.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/durable-agent-workflows/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/durable-agent-workflows/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a5e1825c05aa32cdb05281e74443956cb5f2e1cbb13c4a3053fb38d958ccc41d",
+  "package_hash": "bba96603e632d6d62a4361f525626ddec4a6fc10dd84d4d7bbf8e0c6bd2c2fec",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "75d7f221eeaceefd",
+  "name": "e2e-flow-tester",
+  "description": "Writes Playwright end-to-end tests that click through a web app's critical flows (signup, login, checkout), de-flakes them and adds CI. Use when the user asks for e2e tests, Playwright or Cypress setup, or smoke tests for user journeys.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/e2e-flow-tester/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/e2e-flow-tester/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [
+   "scripts/fixtures/next-app/package.json",
+   "scripts/fixtures/react-router/package.json",
+   "scripts/fixtures/sveltekit/package.json"
+  ],
+  "file_count": 39,
+  "local_path": null,
+  "content_hash": "8ce92eb9627f97eb143b66000487fccae7cd2a7859789b39d73e1dd00d72cc40",
+  "package_hash": "9209b7e373e5edd33de7be68e2f7e18ee201968ce75d3204cf1070907d077d93",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1d583f9710315c17",
+  "name": "email-campaign-writer",
+  "description": "Writes marketing emails and automated sequences (welcome, launch, newsletter, abandoned cart, win-back, promos) with subject lines and send timing. Use when asked for marketing emails, newsletters, drip or nurture sequences, or email subject lines.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/email-campaign-writer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/email-campaign-writer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "aab492135ec5e6b10c0f8eb4f586061d5715beea176175a22cd6fcdd3f14d99d",
+  "package_hash": "025095c73f341c0becf4682dd7bba324574a85940f116203db68f42ded0f2632",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "49d0e82d7b8dcc85",
+  "name": "env-secrets-guard",
+  "description": "Scans a repo and its git history for leaked secrets (API keys, tokens, passwords), fixes .gitignore and env handling, and guides key rotation. Use before pushing or open-sourcing, or when asked to check for leaked keys or a committed .env file.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/env-secrets-guard/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/env-secrets-guard/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "e9ada450141217642b46d28ecc8471c18dfbeecb17ed3c2ad9ef0abc09ad7af2",
+  "package_hash": "473881d01dc24c55619a10b2e7a7c91cc4c3e4badf640d0a0e43072d7bdf40f3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ebc47b4cc3f311d4",
+  "name": "gh-actions-auditor",
+  "description": "Audits GitHub Actions workflows for supply-chain and injection risks (unpinned actions, token permissions, pull_request_target, issue titles in run steps) and hardens them. Use when asked to secure or audit .github/workflows or pin actions to SHAs.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/gh-actions-auditor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/gh-actions-auditor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "062e576055185dcd959db5de92cc883b34b5a0f4daa91385701247e99dc54f8f",
+  "package_hash": "9df06251eab95198aa70dfb8d2e6b01e15fc078450c04f2cd92aefa2064c80ba",
+  "categories": [
+   "DevOps 与云计算",
+   "网络与信息安全"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9a312f60b765273d",
+  "name": "github-portfolio",
+  "description": "Builds a one-page developer portfolio site from the user's public GitHub repos, ready for GitHub Pages. Use when asked for a portfolio, a personal website or one-pager from their GitHub, a github.io page, or a portfolio link for a CV.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/github-portfolio/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/github-portfolio/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "b8dc324510de332f52f0fe1541c7e2b82d0157ca6e52edf2bda1075e1a8c3bde",
+  "package_hash": "e1be391fb8f1ff0b0ffa8d4ed98f11a34b0758f6af88405874077f17bb472a9b",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1a0cbbcef6829374",
+  "name": "github-to-resume",
+  "description": "Turns the user's git commits and public GitHub activity into resume bullets backed by evidence (XYZ form, real counts), a skills list ranked by proof and a one-line summary. Use when mining their repos or commit history for experience bullets.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/github-to-resume/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/github-to-resume/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "c6bcf3d5128b6eb7c9e0441b68679181ba14910d557d0d9542c1920756647f5f",
+  "package_hash": "c5de06b4b0c53903fa6d850c2d2e196c616ea33888d066382fa9380a7d754430",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "18db57dcba252d52",
+  "name": "hook-generator",
+  "description": "Writes scroll-stopping hooks for videos, posts, threads, emails and ads, scored for audience and platform. Use when asked for hooks, opening lines, a stronger first sentence, the first 3 seconds of a video, or how to start a video or post.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/hook-generator/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/hook-generator/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "476d937b50515662f6780f3fdcd9304dd3e2a5e46d2f97c6500efc9e14486cba",
+  "package_hash": "70da4a44b2749ebea0508405b02079d80e5900a8aa05b559a8939b1f1c9fa916",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b7e9ad8160fd40c0",
+  "name": "incident-commander",
+  "description": "Runs a production incident from first alert to blameless postmortem, with triage, investigation, rollback and status-page updates. Use when production is down, there's an outage, errors are spiking, the site is slow, or the user needs a postmortem.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/incident-commander/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/incident-commander/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "f85e25fbb5c7ce4515699732cb01a046b1b64db393613ab9204b00fe483a7ded",
+  "package_hash": "fa862c3d7e57f8ea86f2902e01d56d4f6de9e210fd054dd8aadc8d0a8962b523",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1e52a8effa4b0f87",
+  "name": "influencer-outreach",
+  "description": "Plans creator and influencer campaigns on Instagram, TikTok and YouTube, from vetting and outreach to follow-ups, briefs, rates and disclosure. Use when asked to find or contact influencers, creators or YouTubers, or plan a UGC or sponsored campaign.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/influencer-outreach/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/influencer-outreach/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "234f079a22b8b61fa7edd54d1dfec66725e0185d8f0f46ab21bda6d2b7c8e7c0",
+  "package_hash": "3e3f47673c2db24bbebc5414e121f068bb0753afa40f50bb54127fc4f4a75c97",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5e6899479306df01",
+  "name": "instagram-growth-manager",
+  "description": "Grows an Instagram account with bio and grid audits, Reels, carousel and Story plans, captions, hashtags and Insights reviews. Use when the user asks for Instagram or IG captions, Reels, carousels, hashtags, a bio or grid audit, or more followers.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/instagram-growth-manager/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/instagram-growth-manager/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d4408fe741cbbf2457a3920b192563bd82b1e69f4b750fb2df9aff8d0a5c51a9",
+  "package_hash": "077953a14ecc939c43baa208e9e222d44912d88b78adcd87a7548d9433e5dc82",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "83912d6304feab7e",
+  "name": "issue-triage",
+  "description": "Triages open GitHub issues like a maintainer, changing nothing without approval. Use when asked to triage issues or a backlog, find duplicates, stale issues or bug reports missing repro steps, or label and prioritise.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/issue-triage/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/issue-triage/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "612acf65760678e1c92b748bb661e5292f0b2dd3bbbe40b48f937da48fb51f52",
+  "package_hash": "c7beb2b95ab40a5dc9e3a47c3bd347c2ae6b3532c2b122c5a3521d95e492c018",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "20611c0172ce7ae7",
+  "name": "job-matcher",
+  "description": "Finds real open jobs that fit a resume on companies' Greenhouse, Lever and Ashby boards, ranked with gaps per job. Use when the user is job hunting, asks which openings or companies to target, or wants live job postings matched to their experience.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/job-matcher/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/job-matcher/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a9a48bd7ec079e26588cb42bcd160e93158c7fc15dc7ef2372d9fb4f8446a226",
+  "package_hash": "7acc6392baa773abbf16d092c303d1f1ef52e37f0892b67ce67d6688cca47654",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8dfdfb83b8627f4b",
+  "name": "landing-page-roaster",
+  "description": "Roasts a landing page's copy, UX and conversion from a URL, screenshot or code, with a score and new headlines and CTAs. Use when asked to roast, critique or review a landing page, homepage, pricing page or hero section, or why it isn't converting.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/landing-page-roaster/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/landing-page-roaster/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c9668423610f9b6967849da07c93426dad51caec7eccf5be526011730866c49c",
+  "package_hash": "d63f4ef4843477063d43b34e06436b3ced6c765e41c8b4b91854550c9e48ef17",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d32c671c7d10c204",
+  "name": "launch-post-writer",
+  "description": "Writes launch posts for an open-source project or feature from the real repo, such as an X thread, Show HN, Reddit, Product Hunt or dev.to post. Use when asked to announce, launch or promote a repo, release or feature, or write a thread about it.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/launch-post-writer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/launch-post-writer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "058e991572ff87daa3f99bd356ee9cc8fb392b13d01ad02c5f4e49a943db930d",
+  "package_hash": "1888a176abbb5c8c86d0b1b540f82ac743649dbeee7f09c7d138669a689aba35",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d6c6fb0b0973a89e",
+  "name": "license-audit",
+  "description": "Checks whether anything a project or library depends on (GPL, AGPL, LGPL, unknown terms) conflicts with how it ships or with its own permissive terms, then writes an SBOM and NOTICE. Use when asked if our dependencies are safe to use commercially.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/license-audit/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/license-audit/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "8a4bc6a185dac38fc607d66f0d2eceed347f484810efff46c1a7a475e0b1eee4",
+  "package_hash": "276eeb9a23b284360bcfad18d6c9b6aff1382a523a82dee0ce537d296f932ed5",
+  "categories": [
+   "网络与信息安全"
+  ],
+  "primary_category": "网络与信息安全",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "455d733d537e3b88",
+  "name": "meeting-notes-to-tickets",
+  "description": "Turns meeting notes, transcripts or Slack threads into de-duplicated GitHub, Linear or Jira tickets with acceptance criteria, owners and priorities. Use when the user pastes notes or a transcript and asks for tasks, issues, tickets or action items.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/meeting-notes-to-tickets/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/meeting-notes-to-tickets/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d08dfb182fa26b5072a2aca686a635bfc904c8858c8f964839c37037f7b50c99",
+  "package_hash": "a129d6df659eb60a622d3c15b5c63d3b08c8b837b49e464f4892f044f2705fc0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "90cc650a987d4803",
+  "name": "merge-conflict-resolver",
+  "description": "Resolves merge, rebase, cherry-pick and stash pop conflicts by keeping both sides' intent and regenerating lockfiles. Use when the user has merge conflicts, a rebase stopped with CONFLICT, HEAD markers, or must pick ours or theirs.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/merge-conflict-resolver/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/merge-conflict-resolver/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "f25517e475f0f87ab657066c0f9c787fb51272b1749ae8ad4c5082ff19c2341c",
+  "package_hash": "a112915448b355d48e405cc314af45d9f50aa13044dda57a808679f8f9bf5c2c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b0f2787f9466fd7a",
+  "name": "migration-wizard",
+  "description": "Plans and runs large codebase migrations step by step, such as JavaScript→TypeScript, Jest→Vitest, Pages→App Router, Vue 2→3 or CommonJS→ESM, verifying each step. Use when the user asks to migrate, convert, upgrade or port a codebase or module.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/migration-wizard/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/migration-wizard/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "fa729c8f9a45f3c4531ef6cb5933d05ce3f4bf132f7287816b4fb70ad3acb2fa",
+  "package_hash": "5bb4546ac9e71c5d9c64e91d077083280e95c6a685c95897d2c1cedd37a473da",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "75afd10c3c942d01",
+  "name": "name-checker",
+  "description": "Brainstorms names for a product, library, CLI or app and checks each one's domain, GitHub, npm, PyPI and crates.io availability. Use when asked to name or rename a project, for name ideas, \"is this name taken\", or to compare candidate names.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/name-checker/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/name-checker/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "f1a350881ef0369342c5e7e41c2b2659f0d22ddb8cf1377a358557d8bbf9b73c",
+  "package_hash": "bfe6d1cc035864c779acd8d37ebe87ef95ba594c3ac94e8105cb5085b5e281ac",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fab8a431ed10e14e",
+  "name": "plan-griller",
+  "description": "Grills the user on a planned feature one question at a time, then writes a SPEC.md with requirements, edge cases and Given/When/Then criteria. Use when the user says \"grill me\" or \"interview me\", wants a plan pressure-tested before coding, or a PRD.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/plan-griller/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/plan-griller/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "3b5b23b1b06e7ad9fabf74c980980793a21db0f4ac103ecdabc100e06c9a34d1",
+  "package_hash": "38c9278ad595ab251ab42203fb425ef04d1561c23baf4546c27c644dd5b8214e",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e5140a3f662bffea",
+  "name": "pr-reviewer-pro",
+  "description": "Reviews a PR or branch diff like a senior engineer (correctness, security, performance, naming, missing tests) and can post GitHub review comments. Use when asked to review a pull request, diff or branch, or to \"check my changes before I push\".",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/pr-reviewer-pro/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/pr-reviewer-pro/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "e86b480c8222fa0fc5b18e5ef0f47b79ff3c0af9d01887f36175900b672f3301",
+  "package_hash": "55050b6f968e9893bcf68b3e3a9713463a71dc9f2da6b7724f5cfa8e93b3c117",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8398d37749af555a",
+  "name": "pre-commit-setup",
+  "description": "Sets up git pre-commit hooks (not agent hooks) running the project's own formatters, linters and a secret scan on staged files, mirrored in CI. Use when asked for pre-commit hooks, husky and lint-staged, lefthook, or to format or lint on commit.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/pre-commit-setup/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/pre-commit-setup/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "4ddbd7f1e8ce3e5951e73a46692fb5171b2aa159d539f2fa335348a71b34a216",
+  "package_hash": "2895fbc9fd01dd03103614da0d19a0ebf98403733273055de52de80385ab9f44",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "412580efe9edbf7d",
+  "name": "readme-glow-up",
+  "description": "Rewrites a repo's README into a polished, star-worthy page with badges (license, CI), a demo section and quickstart, fixing broken links. Use when asked to improve, rewrite or glow up a README, or make a repo's GitHub front page look professional.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/readme-glow-up/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/readme-glow-up/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "86b0765e037e984734ce7463ee54ad67c7f65bd19f577977c42f5daa1e26504c",
+  "package_hash": "24c3b28e262fc17d0bb864501b9f8ab19c12c7e7db8e89c12f27457d925d3714",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c6935c112839d63d",
+  "name": "repo-card",
+  "description": "Makes a 1280x640 social preview card (Open Graph image) for a repo from its real data, with og meta tags. Use when asked for a social preview, OG image, link preview, share image or banner for a repository, or a nicer card when the link is pasted.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/repo-card/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/repo-card/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "092319e3b9263b7ebfcbc8a5d733bee203580ace9b495f7183f6cf1e27652dc1",
+  "package_hash": "912449039935d21d4b4693c44f1bb00a237137a2ea07afff4011ad04b4e94a03",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fc0797566e831634",
+  "name": "repo-diet",
+  "description": "Finds why a git repo is heavy or slow to clone (big or deleted files bloating history, committed junk, Git LFS candidates) and plans a safe cleanup. Use when asked why the .git folder is so big, to find large files in history, or shrink the repo.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/repo-diet/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/repo-diet/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "56a9a63a475f0048b410143cc486187ad44ae65a3cc9f0bd309aa2b045f546fa",
+  "package_hash": "fc1621e2115423da24807ce0a39710f8f4de1313d07303867255416897422476",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "742774a0918ee12a",
+  "name": "repo-tier-list",
+  "description": "Ranks every public repo of a user or org into an S to F tier list image, scored on README, license, CI, tests, recent pushes and stars. Use when asked for a repo tier list, to rank or tier their GitHub repos, or which projects are S tier.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/repo-tier-list/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/repo-tier-list/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "5c7bfcce8ce7dc46eae6a54e2cbc8af83ad59009d333272fe19fc0c8c47580d1",
+  "package_hash": "594483af9fedbbeaaa81a14a4f4f1c8e5ec1e29ced62c1f4b71a3275c4de38fe",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d3662db821e40781",
+  "name": "resume-diagnoser",
+  "description": "Audits a resume for ATS parsing and recruiter-screen problems (layout, headings, dates, weak lines, missing signals) and ranks the fixes. Use when the user asks what is wrong or broken in their CV, why it gets auto-rejected, or for an ATS check.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/resume-diagnoser/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/resume-diagnoser/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "fd1e3ca97a4778c8008e284e80981a12efa22814cc2ac3ba14bd13fe9a2ff18e",
+  "package_hash": "620fb4a9bce0205d26a5aa5249ac20e1d0a4bfbca8364e7e1975f7d290d7be9d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "77351fcc597dd095",
+  "name": "resume-hiring-manager",
+  "description": "Plays the hiring manager in a mock interview built from the candidate's background, with 8 questions, a score after each answer and a hire or no-hire verdict. Use when the user wants to practise or rehearse a job interview.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/resume-hiring-manager/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/resume-hiring-manager/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "625e403eef6663e07725229fde3c1285a33f7e21ba311c126c591a5b1083a321",
+  "package_hash": "0bdf7ede6aa2c548ad3d9a49fc4fa62d3b9778689298c1bf57a311db3ff375c5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ebd7bf0baa13c287",
+  "name": "resume-recruiter",
+  "description": "Finds the keywords and skills a resume lacks for a target role by ranking terms from current job postings against it. Use when the user asks which keywords, tools or in-demand skills recruiters search for that their CV is missing.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/resume-recruiter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/resume-recruiter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "5b81f035630b9deca9d8ba28acae8164b0461052394537b6296ae3e7e7495205",
+  "package_hash": "c8e39d2f66eb6c075f26d03f02d09018b03ed3771064ac0049928742ae58928e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e1cbd26e044079bf",
+  "name": "resume-rewriter",
+  "description": "Rewrites experience bullets in the XYZ form (result, metric, action) without inventing facts, and asks for the numbers it needs. Use when the user asks to rewrite, quantify or strengthen CV bullets or job achievements.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/resume-rewriter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/resume-rewriter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0b5d7a7f043a68c2fdca7cca00d5eee626e4bdd4eeba5a2938db0ee4b4e55ef1",
+  "package_hash": "46dbbd50c50a1ae8f0c47c28d9f36e133f506707e4bef023052520f9772c40f8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5f8b3cb851753fb9",
+  "name": "roast-my-github",
+  "description": "Roasts a GitHub profile with humor, then gives useful advice, a scorecard and a glow-up plan. Use when the user asks to roast, rate or improve their GitHub profile or repos, or asks \"what does my GitHub say about me\".",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/roast-my-github/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/roast-my-github/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "cef9fef92e76fa2e5ca1d72f6e04b0051a0e497c18933e08512a31cba1dc2889",
+  "package_hash": "2fca295864043f3b8c31f4bd13860a6a046eb2e0517dc143e006a65066a20790",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9dbf7bf21d36abb7",
+  "name": "screenshot-to-component",
+  "description": "Converts a screenshot, mockup or Figma export into a UI component that reuses the project's design system (React, Vue, SwiftUI, Flutter and more). Use when the user shares an image of a UI and asks to build, code or recreate it.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/screenshot-to-component/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/screenshot-to-component/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6563e9317332d1a6f072c0b8d50af13ea333e9b7c33c5c42421236d631eecbfb",
+  "package_hash": "04daea65393d7627022280e2f8091912c3a0c788e5b644e5efde4a796240ddd0",
+  "categories": [
+   "图片与多媒体"
+  ],
+  "primary_category": "图片与多媒体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "eb40bce5553d5797",
+  "name": "seo-blog-writer",
+  "description": "Researches and writes helpful, SEO-optimized blog articles with keyword intent, meta description, FAQ and schema. Use when the user asks to write a blog post, article or guide, do SEO content, rank for a keyword on Google, or get blog traffic.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/seo-blog-writer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/seo-blog-writer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a1e7eb0aeaa62e18510a89fa84ab2c45e6d60464091301fb8d724fe91be6ea05",
+  "package_hash": "b7f1f7de539f3bf7a6d3f6da5edbd2d4133b658bc50165e80e0c5fbaf167c186",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c2116fa92a54de9c",
+  "name": "skill-creator-pro",
+  "description": "Designs and writes new Agent Skills (SKILL.md) from a described workflow, with a trigger description, steps and optional scripts. Use when the user wants to create, write, improve or package a skill, SKILL.md, Claude skill or reusable workflow.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/skill-creator-pro/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/skill-creator-pro/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "6886e8c17646890941bf4420b6e8cb4762346670ccdb9e8ff63fdbe7a9267274",
+  "package_hash": "9cff11027a9ca1823db55d350b66655855205aa4c64fdaada3e49eb0d3317e2f",
+  "categories": [
+   "Skills 创建与管理"
+  ],
+  "primary_category": "Skills 创建与管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "aa0ae222ea00d37e",
+  "name": "skills-doctor",
+  "description": "Audits skills (SKILL.md) for broken frontmatter, vague or overlapping descriptions and missing scripts, and proposes fixes. Use when asked to lint, check, audit or clean up skills or ~/.claude/skills, find overlap, or why a skill isn't triggering.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/skills-doctor/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/skills-doctor/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "c0d85034488a6bcf068f072a5eb089777341010e23b356d26575205a77147244",
+  "package_hash": "342c99d47927e559b85d8af3fbe2d38827d4c5f8c2c44d0bdbe50b6b8befecb2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ff22fca808c4bd25",
+  "name": "social-analytics-reporter",
+  "description": "Turns social analytics exports (Instagram Insights, TikTok, YouTube Studio, LinkedIn, X) into a monthly report. Use when asked to analyze or summarize social media performance or KPIs, why numbers dropped, or which posts did best.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/social-analytics-reporter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/social-analytics-reporter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "639e6a9c25c266643d4f468ba01b4f71db5fd0a5153d78b314ebcb1b24fbfe9d",
+  "package_hash": "6668c580c4c6db072e8e9dff477e0a4936b6e48ad2ad227d7665198fd7eb269e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "13c03d16c19a198e",
+  "name": "social-media-calendar",
+  "description": "Builds a monthly cross-platform content calendar with themes, post ideas, drafts and posting times, exported as CSV for Notion or Buffer. Use when asked for a content calendar, posting schedule, 30-day social plan, or what to post each day.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/social-media-calendar/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/social-media-calendar/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "b4ba45692d6a7ba7cefe5f35415d1c1f54ebf8dd0124a0a95a33c730ed92fa28",
+  "package_hash": "6eb034187caa4143eae3df82dae7694879afd28cb7360f193919c156a4b5229f",
+  "categories": [
+   "个人效率与生活"
+  ],
+  "primary_category": "个人效率与生活",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "75bbb8ebc5b9ed5a",
+  "name": "sql-optimizer",
+  "description": "Explains slow SQL queries and EXPLAIN plans and suggests rewrites and indexes (PostgreSQL, MySQL, SQLite, ORM N+1). Use when the user shares a slow query or EXPLAIN output, asks why a query or page loads slowly, or wants index advice.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/sql-optimizer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/sql-optimizer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 31,
+  "local_path": null,
+  "content_hash": "dcf99a9a055e8c4601d8deb72eda6e948b4172fc201143f264aad736c5ba8772",
+  "package_hash": "aa19554aa3d16881545863a6a151c7d3378ac0b633368fe54ce158817f09a0bd",
+  "categories": [
+   "数据库与数据工程"
+  ],
+  "primary_category": "数据库与数据工程",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b8aa42f762ec0c5d",
+  "name": "stack-roast",
+  "description": "Roasts a project's tech stack with a score for libraries doing the same job, deprecated picks and mixed lockfiles, then says what to merge first. Use when asked to roast our stack, why we ship three date libraries, or which redundant library to drop.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/stack-roast/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/stack-roast/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "356e13c21e22f345a02ec586d94bb9f610dd2bed356fd3a27b3daaa397edb832",
+  "package_hash": "1d8204591c327a95116aa08dc1ce19a59ecd28ae28bd99d5e5995f201c13ee2f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "bd6a01037a17cd7e",
+  "name": "startup-idea-validator",
+  "description": "Stress-tests a startup or product idea with skeptical critique, cheap tests and a Go, Pivot or Kill verdict. Use when the user shares a startup, SaaS or side-project pitch and asks if it's a good business, to poke holes, or how to validate it.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/startup-idea-validator/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/startup-idea-validator/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "f28e1cb601a46b67c086ae351f0fd6f31d318e265281964e4f957d6afa0dc41d",
+  "package_hash": "c69e042ef05fef9d8324c307a4e633e5247aa4568791291460d6c32576ca33a2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6970667374d536db",
+  "name": "surgical-coder",
+  "description": "Keeps agent edits surgical for the session (goal, assumptions, done checks, smallest change, receipt) and scores the change for scope creep. Use when the user wants minimal edits, only what's needed, no scope creep or says the agent over-engineers.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/surgical-coder/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/surgical-coder/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "b7b752a0036742646f922fa3a8d14bee8a57bfb4372e6438e3f4bc4c1f932e16",
+  "package_hash": "95a5ac55609fd0a9f8109da7f45c35793a80f793881af31bc22c8eef2dea8464",
+  "categories": [
+   "编程与软件开发"
+  ],
+  "primary_category": "编程与软件开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b0a9d7e09edca106",
+  "name": "tdd-loop",
+  "description": "Runs strict test-driven development one failing test at a time; a guard rejects wrong-reason reds and edited or skipped tests. Use when the user asks for TDD, test-first, red green refactor, or to stop the agent changing tests to pass.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/tdd-loop/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/tdd-loop/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "b5038eede69fae4f5ec5084b4340cf605dae229f6705ca3841e527b7fcffa23e",
+  "package_hash": "c6ad7da35159d86029a83a55ab31e5d51d11d65a5041c05865181edf8432752c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "853dd6b9ff007be3",
+  "name": "tech-debt-receipt",
+  "description": "Prints a repo's tech debt as a receipt of TODO, FIXME, HACK, temporary-workaround and lint-suppression comments aged by git blame. Use when asked to count or age TODOs, audit eslint-disable or noqa, pick hacks to fix first, or fail CI as debt grows.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/tech-debt-receipt/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/tech-debt-receipt/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "13773f0e7be5fc9b4772ae53fa22062f02ce05be808f4eb9e78ee33fcef58891",
+  "package_hash": "5108e2d46ab20b24dda87d14ba56e03fc651d3dbffb44e65f58792b20cd26745",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "34286d958bd277d3",
+  "name": "terse-mode",
+  "description": "Switches chat replies to a short, dense style for the session, keeping commands, code and warnings intact. Use when the user says \"terse on\", \"less fluff\", \"stop rambling\", \"too wordy\", wants concise answers or fewer tokens, or \"terse off\".",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/terse-mode/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/terse-mode/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "181f96d6823fd4964454d1888d9c884f70468b8e44f235a3a6de7bb6d5826168",
+  "package_hash": "df2869208c274bf38b03e68d8b100e7c3794250449865ec2c7fb85b62e4dc8b1",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e5306ff4a9222686",
+  "name": "test-gap-hunter",
+  "description": "Finds the riskiest untested code and writes meaningful tests in the project's own framework. Use when the user asks to improve coverage, find untested code, read an lcov report, or add tests first before refactoring a module.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/test-gap-hunter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/test-gap-hunter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 3,
+  "local_path": null,
+  "content_hash": "7203b18ce2782541d7e2047fa87de25462b3f6065e41912e68c44b11ff1508c5",
+  "package_hash": "8315802451df14a1da0de5c4b18ced13a377a41ea4db559f0ebaad40eda298d7",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8220c3e3fe45b9ba",
+  "name": "tiktok-viral-creator",
+  "description": "Plans and scripts TikTok videos for watch time, with 2-second openers, shot lists, on-screen text and upload schedules. Use when asked for TikTok ideas, scripts or strategy, why viewers swipe away (retention curve), or to grow a TikTok account.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/tiktok-viral-creator/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/tiktok-viral-creator/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "a27b9deb44c69e2d360af1a5644964dee85a118c74f180bd55744e8f29fc13d5",
+  "package_hash": "15f378c6638969c059aca25d224264dcb8e160ad9766ea618c8ecf1da7d6ddea",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "71b62abf2e3d99ba",
+  "name": "typo-hunter",
+  "description": "Finds typos and misspellings in a codebase (spell check code) in UI strings, i18n files, docs, comments and names like recieveData, ranks them by visibility and fixes the prose safely. Use when asked to spell check a repo or find typos.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/typo-hunter/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/typo-hunter/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "c530da034af95ae4a0eedbe0387eeb1f5677fe51b937a898386b3fc24dc775bd",
+  "package_hash": "2cebcc10a513c4ff1bb0c173ff34e881001d1ae2dff7405c4c3de6a7616976d6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:20+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3727aa73cf10a898",
+  "name": "ui-taste",
+  "description": "Polishes a web UI so it looks deliberate, not generic or AI-made, moving font sizes, spacing and near-duplicate colours into tokens. Use when asked to tidy up a UI, make a design consistent, clean up messy CSS or Tailwind, or lint design in CI.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/ui-taste/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ui-taste/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 12,
+  "local_path": null,
+  "content_hash": "50e45a3ee9d1bc2d2ea9f70741a36128dc25957095d82881ae20c2d75c2a5f61",
+  "package_hash": "2760bc548f85dddc3eefbf38461ff9edf7a5e55a2a2c39aa8db869251cce6ac9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:21+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0f677db3d9ee48c2",
+  "name": "website-security-check",
+  "description": "Grades a website you own A+ to F on HTTPS, TLS certificate, security headers (HSTS, CSP), cookies and exposed files like .git, with a shareable grade card and exact server fixes. Use when asked to check a site's security headers or SSL setup.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/website-security-check/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/website-security-check/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "d1aec4e7875804a13c4898c37421aa102641a9b5c0d21c56fbc56c0ae4c159d2",
+  "package_hash": "2c8f7aff097a76d58124eae4da8676690b317a82ca0c2378b52be6f7c23cec00",
+  "categories": [
+   "网络与信息安全"
+  ],
+  "primary_category": "网络与信息安全",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:21+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "283920d73e546fe5",
+  "name": "youtube-script-writer",
+  "description": "Writes high-retention YouTube and Shorts scripts with hooks, B-roll cues, sponsor reads and CTAs. Use when asked to write or rewrite what they say on camera, a YouTube script, talking points, an intro or sponsor read, or fix where viewers drop off.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/youtube-script-writer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/youtube-script-writer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "80545dfa9951a877141148c040766a79aa2e0094580a154cb37a5cd922ff114e",
+  "package_hash": "440e89ea6bfdb3cb78209b0d96a4db6a065f68a2fd4bf20a98e8ed5e71a0310d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-26T09:26:21+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b8caff3f0679165f",
+  "name": "youtube-seo-optimizer",
+  "description": "Optimizes YouTube videos and channels for search and clicks. Use when asked for YouTube titles, thumbnail ideas, tags, a description with chapters, keyword research, better CTR or search ranking, or a channel audit.",
+  "author": "milad-ahmd",
+  "repository": "milad-ahmd/agent-skills",
+  "source_path": "skills/youtube-seo-optimizer/SKILL.md",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/youtube-seo-optimizer/SKILL.md",
+  "commit_sha": "b2cba7c3eb119aa5b98983a285c57b971761f168",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "fe0f9127d942d6f70a2b677ff7496159bb019fdc9e1495c0992ab8cd01081498",
+  "package_hash": "2c9e525c1b2d8ff82f61d5dc783f69799d1890224ef238ec28cc4a9e707ab7e1",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-26T09:26:21+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
  }
 ]

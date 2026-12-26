@@ -37,4 +37,4 @@
 | **85** | [agent-wallet](https://github.com/internet-court/internet-court-skill/blob/7b47cc1d79e1644903b331c55e63c1ae504664b2/vendored/chaingpt/agent-wallet/SKILL.md) | Agent 与多智能体 | internet-court/internet-court-skill |
 | **85** | [Ahrefs Automation](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/ahrefs-automation/SKILL.md) | MCP 与工具集成 | ComposioHQ/awesome-claude-skills |
 | **85** | [ai-behavior-trees-utility-ai](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md) | 其他与待分类 | gamedev-skills/awesome-gamedev-agent-skills |
-| **85** | [ai-seo](https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ai-seo/SKILL.md) | 其他与待分类 | coreyhaines31/marketingskills |
+| **85** | [ai-code-census](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-code-census/SKILL.md) | 编程与软件开发 | milad-ahmd/agent-skills |
