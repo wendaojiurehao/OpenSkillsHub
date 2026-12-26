@@ -22,7 +22,8 @@ SEARCHES = {
 def rejection(row):
     if row["local_path"] or row["findings"] or row["security_status"] != "UNREVIEWED":
         return "static_check"
-    if row.get("license_evidence", {}).get("candidate") not in LICENSES:
+    evidence = row.get("license_evidence", {})
+    if evidence.get("candidate") not in LICENSES or "notice_sha256" in evidence:
         return "license_unclear"
     if (
         not re.fullmatch(r"[\w. -]{1,100}", row["name"])

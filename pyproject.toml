@@ -12,6 +12,14 @@ semantic=["numpy>=1.26"]
 skillhub="skillhub:main"
 [tool.setuptools]
 py-modules=["skillhub","registry","services","lifecycle","pipeline","retrieval","management","insights","intake"]
+packages=["openskillshub_data.catalog","openskillshub_data.web"]
+include-package-data=false
+[tool.setuptools.package-dir]
+"openskillshub_data.catalog"="catalog"
+"openskillshub_data.web"="web"
+[tool.setuptools.package-data]
+"openskillshub_data.catalog"=["index.json"]
+"openskillshub_data.web"=["index.html","app.css","app.js","mark.svg","stack.svg"]
 [tool.ruff]
 line-length=105
 

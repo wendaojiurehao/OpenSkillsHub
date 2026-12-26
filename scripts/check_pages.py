@@ -6,7 +6,7 @@ import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -37,7 +37,8 @@ def verify(url):
         ) as pending:
             response = page.goto(url, timeout=60000)
         assert response.ok and pending.value.ok
-        size = len(pending.value.json())
+        entries = pending.value.json()
+        size = len(entries)
         assert size == len(
             json.loads(Path("catalog/index.json").read_text(encoding="utf8"))
         )
@@ -48,6 +49,17 @@ def verify(url):
         assert "stack.svg" in find(".hero").evaluate(
             "(el)=>getComputedStyle(el).backgroundImage"
         )
+        sample = next(r for r in entries if r["findings"] and r["license_evidence"]["paths"])
+        find("#q").fill(sample["id"])
+        expect(find(".open")).to_have_count(1)
+        find(".open").click()
+        base = f"https://github.com/{sample['repository']}/blob/{sample['commit_sha']}/"
+        links = find("#body a").evaluate_all("(links) => links.map(link => link.href)")
+        assert base + quote(sample["license_evidence"]["paths"][0]) in links
+        file, line, _ = sample["findings"][0]
+        path = sample["source_path"].removesuffix("SKILL.md") + file
+        assert base + quote(path) + f"#L{line}" in links
+        page.keyboard.press("Escape")
         find("#q").fill("frontend-design")
         expect(find(".open").first).to_have_text("frontend-design")
         find(".save").first.click()

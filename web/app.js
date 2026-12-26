@@ -414,6 +414,24 @@ const labels = {
   update: "升级",
   rollback: "回滚",
 };
+function evidenceLink(r, path, label, line) {
+  const item = add($("body"), "p");
+  const parts = path.split("/");
+  if (
+    !/^[\w.-]+\/[\w.-]+$/.test(r.repository) ||
+    !/^[a-f0-9]{40}$/.test(r.commit_sha) ||
+    parts.some((p) => !p || p === "." || p === "..")
+  ) {
+    item.textContent = label;
+    return;
+  }
+  const link = add(item, "a", "", label + " ↗");
+  link.href = `https://github.com/${r.repository}/blob/${r.commit_sha}/` +
+    parts.map(encodeURIComponent).join("/") +
+    (Number.isInteger(line) && line > 0 ? `#L${line}` : "");
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+}
 function details(r) {
   modal(r, "技能详情");
   const brief = featured[r.rank]?.[4] || r.description_zh;
@@ -434,12 +452,14 @@ function details(r) {
     分类: r.categories.join(" · "),
     文档评分: r.documentation_score + " / 100",
     提交版本: r.commit_sha,
-    许可线索: license(r),
+    许可线索: license(r) === "unknown" ? "未确认，请核对上游授权" : license(r),
     依赖声明: r.dependency_files?.join("\n") || "未识别",
     归档状态: r.local_path || "仅索引",
     收录方式: r.auto_indexed ? "自动筛选通过 · 未经人工安全审核" : "已有目录记录",
     首次收录: r.first_seen_at.slice(0, 10),
   });
+  for (const path of r.license_evidence?.paths || [])
+    evidenceLink(r, path, "许可文件 · " + path);
   if (r.findings.length) {
     add(
       $("body"),
@@ -447,8 +467,9 @@ function details(r) {
       "warn",
       "待复核 · " + r.findings.length + " 项静态检查线索",
     );
+    const folder = r.source_path?.replace(/[^/]+$/, "") || "";
     for (const [file, line, reason] of r.findings)
-      add($("body"), "p", "", file + " · 第 " + line + " 行 · " + reason);
+      evidenceLink(r, folder + file, file + " · 第 " + line + " 行 · " + reason, line);
   } else
     add($("body"), "p", "", "未经人工安全审核，使用前请检查原始文件和许可证。");
   const meta = installed(r);

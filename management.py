@@ -26,8 +26,8 @@ class Manager:
                     "revision": x.get("revision"),
                     "history": len(x.get("history", [])),
                 }
-                for x in installed()
-                if self.dest and Path(x["target"]).parent == Path(self.dest).absolute()
+                for x in (installed() if self.dest else [])
+                if Path(x["target"]).parent == Path(self.dest).absolute()
             ],
         }
 

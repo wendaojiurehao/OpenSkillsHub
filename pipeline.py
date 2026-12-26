@@ -74,27 +74,50 @@ def discover(mode, query, resume, limit, sources, *, cursors=None):
     return found[:limit]
 
 
+# Exact notices reviewed at pinned upstream revisions (docs/review.md).
+# These hints must not expand the set of automatically admitted sources.
+REVIEWED_NOTICES = {
+    "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297": "CC-BY-SA-4.0",
+    "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa": "LicenseRef-Anthropic-Terms",
+    "36bdad8e8a43a282ba3a5af4ac022d8b117c5826b8b473fe6a32622e83856ae3": "LicenseRef-Figma-Developer-Terms",
+    "6498709ced00a7f52d527da0af674d5c83ac4f6364e2197ecdc0057834f6151a": "Apache-2.0",
+    "de2ac0c423151b1c93e6f34ec501c169996de6673980d5481348240571980744": "Apache-2.0",
+    "0fc858d87f467971ee612fc183896257a1c160a1610a443896b33ae4d2a44ef7": "LicenseRef-OWASP-References",
+}
+
+
+def license_paths(names):
+    folders = {}
+    for path in names:
+        folder, _, filename = path.rpartition("/")
+        if re.fullmatch(r"licen[cs]e(?:\.md|\.txt|-mit|-apache)?|copying(?:\.md|\.txt)?",
+                        filename, re.IGNORECASE | re.ASCII):
+            folders.setdefault(folder, []).append(path)
+    return folders
+
+
 def license_evidence(z, f, names):
+    return find_license(z, f, license_paths(names))
+
+
+def find_license(z, f, folders):
     folder = f.rsplit("/", 1)[0]
     while folder:
-        paths = [
-            folder + "/" + n
-            for n in (
-                "LICENSE",
-                "LICENSE.md",
-                "LICENSE.txt",
-                "LICENSE-MIT",
-                "LICENSE-APACHE",
-                "license.txt",
-            )
-            if folder + "/" + n in names
-        ]
+        paths = sorted(folders.get(folder, ()))
         if paths:
             ids = set()
             for path in paths:
                 if z.getinfo(path).file_size > 100000:
                     continue
-                t = " ".join(z.read(path).decode("utf8", "ignore").lower().split())
+                content = z.read(path)
+                digest = reg.sha(content)
+                if len(paths) == 1 and digest in REVIEWED_NOTICES:
+                    return {
+                        "paths": [path.split("/", 1)[1]],
+                        "candidate": REVIEWED_NOTICES[digest],
+                        "notice_sha256": digest,
+                    }
+                t = " ".join(content.decode("utf8", "ignore").lower().split())
                 for name, terms in [
                     (
                         "MIT",
