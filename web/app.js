@@ -78,7 +78,7 @@ function store(k, v) {
     notify("浏览器存储不可用，设置仅在本次生效");
   }
 }
-let timer;
+let timer, dialogReturn = null;
 function notify(text) {
   $("toast").textContent = text;
   $("toast").hidden = false;
@@ -331,6 +331,7 @@ function card(r) {
   const name = add(head, "div");
   const open = button(name, r.name, () => details(r), "open");
   open.title = r.name;
+  open.setAttribute("aria-haspopup", "dialog");
   add(name, "span", "origin", r.repository).title = r.repository;
   if (!r._localOnly) {
     const save = button(
@@ -659,17 +660,50 @@ $("clear").onclick = () => {
   render();
 };
 document.addEventListener("keydown", (e) => {
-  if ($("detail").open) return;
+  const dialog = $("detail");
+  if (dialog.open) {
+    if (e.key === "Tab") {
+      const focusable = [...dialog.querySelectorAll(
+        'a[href], button:not(:disabled), summary, input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
+      )].filter((el) => el.getClientRects().length > 0);
+      if (!focusable.length) {
+        e.preventDefault();
+        dialog.focus({preventScroll: true});
+        return;
+      }
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      const active = document.activeElement;
+      if (e.shiftKey) {
+        if (active === first || active === dialog || !dialog.contains(active)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else if (active === last || active === dialog || !dialog.contains(active)) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+    return;
+  }
   if (e.key === "/" && !e.ctrlKey && !e.metaKey && e.target !== $("q")) {
     e.preventDefault();
     $("q").focus();
   }
   if (e.key === "Escape" && e.target === $("q")) $("clear").click();
 });
+function focusDialog() {
+  $("detail").focus({preventScroll: true});
+}
 function modal(r, caption) {
+  const dialog = $("detail");
+  if (!dialog.open) {
+    dialogReturn =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  }
   $("caption").textContent = caption;
   $("actions").replaceChildren();
   $("body").replaceChildren();
+  dialog.setAttribute("aria-labelledby", "caption");
   const head = add($("body"), "div", "cardhead");
   glyph(head, r);
   const title = add(head, "div");
@@ -685,8 +719,9 @@ function modal(r, caption) {
     link.target = "_blank";
     link.rel = "noopener noreferrer";
   }
-  if (!$("detail").open) $("detail").showModal();
-  $("detail").scrollTop = 0;
+  $("detail").setAttribute("aria-labelledby", "caption title");
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
 function fields(items) {
   const dl = add($("body"), "dl");
@@ -701,7 +736,7 @@ const labels = {
   update: "升级",
   rollback: "回滚",
 };
-function evidenceLink(r, path, label, line) {
+function evidenceLink(r, path, label, line, endLine) {
   const item = add($("body"), "p");
   const parts = path.split("/");
   if (
@@ -716,6 +751,8 @@ function evidenceLink(r, path, label, line) {
   link.href = `https://github.com/${r.repository}/blob/${r.commit_sha}/` +
     parts.map(encodeURIComponent).join("/") +
     (Number.isInteger(line) && line > 0 ? `#L${line}` : "");
+  if (link.hash && Number.isInteger(endLine) && endLine > line)
+    link.hash += `-L${endLine}`;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
 }
@@ -789,6 +826,11 @@ function details(r) {
     fields(info);
     for (const path of r.license_evidence?.paths || [])
       evidenceLink(r, path, "许可文件 · " + path);
+    const trace = r.license_trace;
+    if (trace) {
+      add($("body"), "p", "", `${trace.clue}。待核实：${trace.needs_confirmation}。`);
+      evidenceLink(r, trace.path, "许可线索原文", trace.line_start, trace.line_end);
+    }
     if (r.findings.length) {
       add(
         $("body"),
@@ -811,11 +853,14 @@ function details(r) {
       installedNotice(meta),
     );
   button($("actions"), "复制 ID", async (e) => {
+    const button = e.currentTarget;
     try {
       await navigator.clipboard.writeText(r.id);
-      e.target.textContent = "已复制";
+      button.textContent = "已复制";
+      notify("已复制技能 ID");
     } catch {
-      e.target.textContent = "请手动复制";
+      button.textContent = "请手动复制";
+      notify("复制失败，请手动选择技能 ID");
     }
   });
   if (!staticCatalog && local.token) {
@@ -832,6 +877,7 @@ function details(r) {
       );
     }
   }
+  focusDialog();
 }
 async function json(url, options) {
   const res = await fetch(url, options);
@@ -911,6 +957,7 @@ async function manage(r, action, confirm) {
         () => manage(r, action, plan.confirm),
         action === "uninstall" ? "danger" : "primary",
       );
+      focusDialog();
     } else {
       await refresh();
       syncLocalRows();
@@ -922,11 +969,23 @@ async function manage(r, action, confirm) {
     details(r);
     add($("body"), "p", "warn", error.message);
     dialog.scrollTop = dialog.scrollHeight;
+    focusDialog();
   } finally {
     busy = false;
     $("close").disabled = false;
   }
 }
+$("detail").addEventListener("close", () => {
+  const target = dialogReturn;
+  dialogReturn = null;
+  if (
+    target &&
+    target.isConnected &&
+    !$("detail").contains(target) &&
+    target.getClientRects().length
+  )
+    target.focus({preventScroll: true});
+});
 $("detail").oncancel = (e) => {
   if (busy) e.preventDefault();
 };

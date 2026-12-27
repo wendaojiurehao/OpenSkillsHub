@@ -372,6 +372,7 @@ def main():
             "search",
             "compare",
             "recommend",
+            "related",
             "stats",
             "audit",
             "review",
@@ -391,7 +392,7 @@ def main():
         ],
     )
     a.add_argument("args", nargs="*")
-    a.add_argument("--limit", type=int, default=20)
+    a.add_argument("--limit", type=int, help="返回数量，related 默认 5，其他命令默认 20")
     a.add_argument("--port", type=int, default=8765)
     a.add_argument("--category")
     a.add_argument("--license-state", choices=catalog_view.LICENSE_STATES)
@@ -426,6 +427,10 @@ def main():
     )
     o = a.parse_args()
     c = o.cmd
+    if o.limit is None:
+        o.limit = 5 if c == "related" else 20
+    if c == "related" and (len(o.args) != 1 or o.category is not None):
+        a.error("related 需要一个技能 ID，不支持 --category")
     batch_commands = {"batch-install", "batch-uninstall"}
     if o.confirm is not None and (c not in batch_commands or o.dry_run):
         a.error("--confirm 仅用于批量操作，不能与 --dry-run 同时使用")
@@ -456,7 +461,7 @@ def main():
     if not P("config/sources.yaml").is_file() or not P("catalog/schema.json").is_file():
         bundled = P(__file__).resolve().parent / "openskillshub_data"
         readable = {
-            "list", "search", "recommend", "workflow", "info", "compare", "audit",
+            "list", "search", "recommend", "related", "workflow", "info", "compare", "audit",
             "doctor", "export", "serve", "dashboard", "mcp", "semantic",
         }
         if (
@@ -497,6 +502,15 @@ def main():
         result = insights.observe(rows)
     elif c == "workflow":
         result = retrieval.workflow(rows, q)
+    elif c == "related":
+        try:
+            result = retrieval.related(rows, q, limit=o.limit)
+        except ValueError as exc:
+            a.error(str(exc))
+        if not o.json:
+            for row in result:
+                print(row["id"], row["name"], row["primary_category"], row["repository"])
+            return
     elif c == "semantic":
         if o.model == "lsa":
             try:
@@ -601,6 +615,8 @@ def main():
             if not o.dest or len(found) != 1:
                 a.error("需一个 ID 和 --dest")
             result = manage(found[0], o.dest, c, o.dry_run, o.pin)
+        elif c == "info":
+            result = [catalog_view.describe(found[0])]
         else:
             result = found
     else:

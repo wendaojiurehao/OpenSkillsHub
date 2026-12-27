@@ -100,6 +100,28 @@ def test_both_workflows_install_semantic_dependencies():
         )
 
 
+def test_checks_avoid_duplicate_pr_push_runs():
+    workflow = yaml.safe_load(Path(".github/workflows/check.yml").read_text(encoding="utf8"))
+    triggers = workflow.get("on", workflow.get(True))
+    assert set(triggers) == {"push", "pull_request", "workflow_dispatch"}
+    assert triggers["push"] == {"branches": ["main"]}
+    assert triggers["pull_request"] is None
+    assert triggers["workflow_dispatch"] is None
+
+
+def test_workflow_queries_match_check_trigger_scope():
+    workflow = yaml.safe_load(Path(".github/workflows/check.yml").read_text(encoding="utf8"))
+    triggers = workflow.get("on", workflow.get(True))
+    release = yaml.safe_load(Path(".github/workflows/release.yml").read_text(encoding="utf8"))
+    release_code = release["jobs"]["draft"]["steps"][-1]["run"]
+    assert "event=push&head_sha=$GITHUB_SHA&branch=main" in release_code
+    assert "main" in triggers["push"]["branches"]
+    sync = yaml.safe_load(Path(".github/workflows/sync.yml").read_text(encoding="utf8"))
+    checks = next(step["run"] for step in sync["jobs"]["propose"]["steps"] if step.get("id") == "checks")
+    assert "event=pull_request&head_sha=$HEAD_SHA" in checks
+    assert triggers["pull_request"] is None
+
+
 def test_release_preview_is_manual_and_draft_only():
     workflow = yaml.safe_load(Path(".github/workflows/release.yml").read_text(encoding="utf8"))
     triggers = workflow.get("on", workflow.get(True))

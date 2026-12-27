@@ -1,6 +1,7 @@
 """Local smoke test. Requires Playwright and Edge or Chromium."""
 
 import os
+import re
 import socket
 import subprocess
 import sys
@@ -46,6 +47,20 @@ def verify(browser, dest=None):
             expect(find("#manage-total")).to_contain_text("已安装 0 个技能")
             expect(find("#manage-note")).to_contain_text("commit_sha")
             first.click()
+            expect(find("#detail")).to_be_focused()
+            page.get_by_text("安装预览", exact=True).click()
+            expect(find("#caption")).to_have_text("安装预览")
+            expect(
+                page.get_by_role("dialog", name=re.compile("安装预览"))
+            ).to_be_visible()
+            expect(find("#detail")).to_be_focused()
+            assert not list(dest.iterdir())
+            page.get_by_text("返回", exact=True).click()
+            expect(find("#caption")).to_have_text("技能详情")
+            expect(
+                page.get_by_role("dialog", name=re.compile("技能详情"))
+            ).to_be_visible()
+            expect(find("#detail")).to_be_focused()
             page.get_by_text("安装预览", exact=True).click()
             expect(find("#caption")).to_have_text("安装预览")
             assert not list(dest.iterdir())
@@ -74,6 +89,13 @@ def verify(browser, dest=None):
             expect(find("#body dl")).to_contain_text("版本一致")
             expect(find("#body dl")).to_contain_text("本地锁")
             expect(find("#body")).to_contain_text("已安装版本与当前索引一致")
+            page.get_by_text("卸载预览", exact=True).click()
+            expect(find("#caption")).to_have_text("卸载预览")
+            expect(find("#detail")).to_be_focused()
+            page.keyboard.press("Escape")
+            expect(find("#detail")).to_be_hidden()
+            expect(first).to_be_focused()
+            first.click()
             page.get_by_text("卸载预览", exact=True).click()
             page.get_by_text("确认卸载", exact=True).click()
             expect(find("#detail")).not_to_be_visible()
@@ -141,10 +163,26 @@ def verify(browser, dest=None):
             high = find('#shortcuts [data-value="high"]')
             high.click()
             expect(find(".flag").first).to_have_text("优先复核")
+            expect(first).to_have_attribute("aria-haspopup", "dialog")
             first.click()
+            expect(find("#detail")).to_be_focused()
+            expect(
+                page.get_by_role("dialog", name=re.compile("技能详情"))
+            ).to_be_visible()
+            assert "underline" in page.evaluate(
+                "getComputedStyle(document.querySelector('#body a')).textDecorationLine"
+            )
+            page.keyboard.press("Tab")
+            expect(find("#close")).to_be_focused()
+            page.keyboard.press("Shift+Tab")
+            expect(find("#actions button").last).to_be_focused()
+            page.keyboard.press("Tab")
+            expect(find("#close")).to_be_focused()
             expect(find("#body .warn")).to_contain_text("非文档命中")
             expect(find("#body")).not_to_contain_text("已安装版本")
             page.keyboard.press("Escape")
+            expect(find("#detail")).to_be_hidden()
+            expect(first).to_be_focused()
             high.click()
             unknown = find('#shortcuts [data-value="unknown"]')
             unknown.click()
@@ -206,6 +244,39 @@ def verify(browser, dest=None):
             assert not page.evaluate(
                 "document.documentElement.classList.contains('dark')"
             )
+            for width in (320, 390):
+                page.set_viewport_size({"width": width, "height": 640})
+                find(".open").first.click()
+                expect(find("#detail")).to_be_visible()
+                expect(find("#detail")).to_be_focused()
+                box = page.evaluate(
+                    """() => {
+                      const d = document.getElementById("detail");
+                      const dl = d.querySelector("#body dl");
+                      const rect = d.getBoundingClientRect();
+                      const dd = [...dl.querySelectorAll("dd")];
+                      return {
+                        left: rect.left, right: rect.right,
+                        top: rect.top, bottom: rect.bottom,
+                        columns: getComputedStyle(dl).gridTemplateColumns.split(" ").length,
+                        width: dd[0].getBoundingClientRect().width,
+                        dlWidth: dl.getBoundingClientRect().width,
+                        clipped: dd.some((x) => x.scrollWidth > x.clientWidth + 1),
+                        pageOverflow: document.documentElement.scrollWidth > innerWidth,
+                        lineHeight: parseFloat(getComputedStyle(dl).lineHeight),
+                      };
+                    }"""
+                )
+                assert box["left"] >= 0 and box["right"] <= width + 0.5, (width, box)
+                assert box["top"] >= 0 and box["bottom"] <= 640 + 0.5, (width, box)
+                assert box["columns"] == 1, (width, box)
+                assert box["width"] > box["dlWidth"] * 0.75, (width, box)
+                assert not box["clipped"] and not box["pageOverflow"], (width, box)
+                assert box["lineHeight"] >= 20, (width, box)
+                find("#close").click()
+                expect(find("#detail")).to_be_hidden()
+                expect(find(".open").first).to_be_focused()
+            page.set_viewport_size({"width": 1400, "height": 850})
             find('[data-view="saved"]').click()
             expect(find(".empty")).to_contain_text("点击技能右上角的书签即可收藏")
             page.route(

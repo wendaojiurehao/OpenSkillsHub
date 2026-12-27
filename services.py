@@ -31,18 +31,6 @@ def _catalog_rows(path):
     return _load_catalog(path, signature)
 
 
-def _search_view(row):
-    return _normalized_fields(
-        row["id"],
-        row["name"],
-        row["repository"],
-        row["description"],
-        row.get("description_zh") or "",
-        row.get("translation_zh") or "",
-        tuple(row["categories"]),
-    )
-
-
 @lru_cache(maxsize=10000)
 def _normalized_fields(uid, name, repository, description, zh, translation, categories):
     name = normalize(name)
@@ -73,10 +61,24 @@ def _rank(rows, q):
         _SEARCH_NORMALIZE = normalize
         _ALIASES_SNAPSHOT = aliases_snapshot
     terms = phrase.split()
+    single_term = terms[0] if len(terms) == 1 else None
+    normalized_fields = _normalized_fields
     ranked = []
+    append = ranked.append
     for row in rows:
-        name, aliases, text, description_zh = _search_view(row)
-        if not all(term in text for term in terms):
+        name, aliases, text, description_zh = normalized_fields(
+            row["id"],
+            row["name"],
+            row["repository"],
+            row["description"],
+            row.get("description_zh") or "",
+            row.get("translation_zh") or "",
+            tuple(row["categories"]),
+        )
+        if single_term is not None:
+            if single_term not in text:
+                continue
+        elif not all(term in text for term in terms):
             continue
         priority = (
             phrase == row["id"],
@@ -88,8 +90,9 @@ def _rank(rows, q):
             phrase in text,
             row["documentation_score"],
         )
-        ranked.append((priority, row))
-    return [row for _, row in sorted(ranked, key=lambda pair: pair[0], reverse=True)]
+        append((priority, row))
+    ranked.sort(key=lambda pair: pair[0], reverse=True)
+    return [row for _, row in ranked]
 
 
 def serve(port, dest=None, *, root=Path(".")):
@@ -176,6 +179,7 @@ def rpc(m, root=Path(".")):
         "get_skill_details": "按 ID 获取记录，多个 ID 用空格分隔",
         "list_categories": "分类列表",
         "recommend_skills": "关键词匹配",
+        "related_skills": "query 传入一个技能 ID，返回最多 5 条相关技能",
         "get_security_report": "按 ID 查看扫描结果，多个 ID 用空格分隔",
         "compare_skills": "比较两个 ID，空格分隔",
     }
@@ -219,6 +223,13 @@ def rpc(m, root=Path(".")):
             from retrieval import workflow
 
             out = workflow(rows, q)
+        elif name == "related_skills":
+            from retrieval import related
+
+            try:
+                out = related(rows, q.strip())
+            except ValueError:
+                return invalid
         elif name in ["list_installed_skills", "check_skill_updates"]:
             from lifecycle import installed
 
@@ -245,11 +256,12 @@ def rpc(m, root=Path(".")):
         elif name == "list_categories":
             out = sorted({k for r in rows for k in r["categories"]})
         elif name in ["search_skills", "recommend_skills"]:
-            out = search(
-                [r for r in rows if name == "search_skills" or not r["findings"]],
-                q,
-                unique=True,
-            )[:8]
+            candidates = (
+                rows
+                if name == "search_skills"
+                else [r for r in rows if not r["findings"]]
+            )
+            out = search(candidates, q, unique=True)[:8]
         else:
             ids = q.split()
             by_id = {r["id"]: r for r in rows}

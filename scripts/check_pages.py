@@ -60,6 +60,18 @@ def verify(url):
         path = sample["source_path"].removesuffix("SKILL.md") + file
         assert base + quote(path) + f"#L{line}" in links
         page.keyboard.press("Escape")
+        for traced in (r for r in entries if r.get("license_trace")):
+            trace = traced["license_trace"]
+            find("#q").fill(traced["id"])
+            expect(find(".open")).to_have_count(1)
+            find(".open").click()
+            expect(find("#body")).to_contain_text(trace["needs_confirmation"])
+            expect(find("#body a").filter(has_text="许可线索原文")).to_have_attribute(
+                "href", trace["url"]
+            )
+            page.keyboard.press("Escape")
+        find("#q").fill("系统化调试 obra/superpowers")
+        expect(find(".open").first).to_have_text("systematic-debugging")
         find("#q").fill("前端设计 anthropics/skills")
         expect(find(".open").first).to_have_text("frontend-design")
         find("#q").fill("frontend-design")

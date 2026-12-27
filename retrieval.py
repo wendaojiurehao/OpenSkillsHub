@@ -3,6 +3,7 @@
 import json
 import math
 import re
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -73,6 +74,128 @@ def workflow(rows, q):
                 "status": r.get("security_status"),
             }
         )
+    return result
+
+
+_RELATED_STOPWORDS = {
+    "a", "about", "agent", "agents", "all", "also", "an", "and", "any", "are",
+    "as", "at", "automation", "based", "be", "between", "by", "can", "data",
+    "each", "file", "files", "for", "from", "get", "help", "helps", "how",
+    "in", "into", "is", "it", "just", "like", "make", "makes", "more", "most",
+    "new", "not", "of", "on", "one", "only", "or", "other", "over", "run",
+    "running", "set", "should", "skill", "skills", "such", "support", "supports",
+    "text", "than", "that", "the", "their", "them", "then", "there", "these",
+    "this", "those", "three", "to", "tool", "tools", "two", "under", "use",
+    "used", "using", "via", "what", "when", "where", "which", "while", "who",
+    "why", "will", "with", "within", "without", "you", "your",
+}
+_ZH_STOPWORDS = {
+    "一个", "一些", "包括", "并且", "以便", "以及", "之前", "之后", "不是", "不会",
+    "不能", "什么", "他们", "你的", "使用", "信息", "其他", "内容", "创建", "工作",
+    "工具", "帮助", "当你", "当前", "我们", "或者", "所有", "技能", "提供",
+    "支持", "文件", "方式", "时候", "某些", "每个", "没有", "生成", "用于", "的时",
+    "相关", "管理", "自动", "处理", "操作", "流程", "任务", "需要", "进行", "通过",
+    "那些", "这些", "这个", "这样", "这种", "基于", "完成", "实现", "可以", "如果",
+}
+
+
+def _related_tokens(text):
+    tokens = set()
+    for part in re.findall(
+        r"[a-z0-9]+|[\u4e00-\u9fff]+", unicodedata.normalize("NFKC", text or "").casefold()
+    ):
+        if part.isascii():
+            if len(part) >= 2 and not part.isdigit() and part not in _RELATED_STOPWORDS:
+                tokens.add(part)
+        elif len(part) == 1:
+            if part not in _ZH_STOPWORDS:
+                tokens.add(part)
+        else:
+            tokens.update(
+                part[i : i + 2]
+                for i in range(len(part) - 1)
+                if part[i : i + 2] not in _ZH_STOPWORDS
+            )
+    return tokens
+
+
+def _related_features(row):
+    name = unicodedata.normalize("NFKC", row.get("name") or "").casefold().strip()
+    categories = {
+        unicodedata.normalize("NFKC", value).casefold().strip()
+        for value in row.get("categories") or []
+        if isinstance(value, str) and value.strip()
+    }
+    primary = unicodedata.normalize(
+        "NFKC", row.get("primary_category") or ""
+    ).casefold().strip()
+    text = " ".join(
+        row.get(field) or ""
+        for field in ("description", "description_zh", "translation_zh")
+    )
+    return name, _related_tokens(name), categories, primary, _related_tokens(text)
+
+
+def _related_score(seed, candidate):
+    seed_name, seed_words, seed_cats, seed_primary, seed_text = seed
+    name, words, cats, primary, text = candidate
+    shared_cats = seed_cats & cats
+    shared_name = seed_words & words
+    shared_text = seed_text & text
+    if not (shared_cats or shared_name or shared_text):
+        return 0.0
+    score = 3.0 * len(shared_cats)
+    if seed_primary and seed_primary == primary:
+        score += 1.5
+    score += 2.0 * len(shared_name)
+    if seed_name and seed_name == name:
+        score += 2.0
+    if shared_text:
+        score += 2.0 * len(shared_text) / math.sqrt(len(seed_text) * len(text))
+    return score
+
+
+def related(rows, uid, limit=5):
+    seed = next((row for row in rows if row.get("id") == uid), None)
+    if seed is None:
+        raise ValueError(f"未知技能 ID · {uid}")
+    if limit <= 0:
+        return []
+    seed_package = seed.get("package_hash")
+    seed_features = _related_features(seed)
+    ranked = []
+    for row in rows:
+        findings = row.get("findings")
+        if (
+            row.get("id") == uid
+            or row.get("duplicate_of")
+            or row.get("security_status") == "REVIEW_REQUIRED"
+            or findings != []
+        ):
+            continue
+        if seed_package is not None and row.get("package_hash") == seed_package:
+            continue
+        score = _related_score(seed_features, _related_features(row))
+        if score > 0:
+            ranked.append((score, row))
+    ranked.sort(
+        key=lambda item: (
+            -item[0],
+            unicodedata.normalize("NFKC", item[1].get("name") or "").casefold(),
+            item[1].get("id") or "",
+        )
+    )
+    result = []
+    seen = {seed_package} if seed_package is not None else set()
+    for _, row in ranked:
+        package = row.get("package_hash")
+        if package is not None:
+            if package in seen:
+                continue
+            seen.add(package)
+        result.append(row)
+        if len(result) >= limit:
+            break
     return result
 
 
