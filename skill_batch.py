@@ -66,6 +66,8 @@ def read_manifest(path):
         if not isinstance(item, dict) or set(item) != {"id", "revision", "hash", "pin"}:
             raise ValueError("清单只允许 ID、提交、哈希和版本锁")
         items.append(_entry(item["id"], item["revision"], item["hash"], item["pin"]))
+    if not 1 <= len(items) <= 100 or len({x["id"] for x in items}) != len(items):
+        raise ValueError("清单只支持 1 到 100 个不同的技能")
     return items
 
 
@@ -103,9 +105,7 @@ def run(rows, dest, action, ids, load, *, manifest=None, confirm=None):
         return {
             "preview": True,
             "confirm": token,
-            "plans": [
-                dict(x["plan"], id=x["id"], pin=x["pin"] or x["state"].get("pin")) for x in pending
-            ],
+            "plans": [dict(x["plan"], id=x["id"]) for x in pending],
         }
     if confirm != token:
         raise ValueError("确认值与预览不一致，请核对目标和内容后重新预览")

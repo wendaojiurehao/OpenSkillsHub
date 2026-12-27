@@ -80,6 +80,34 @@ def verify(browser, dest=None):
             assert not list(dest.iterdir())
             expect(find("#manage-total")).to_contain_text("已安装 0 个技能")
             expect(find(".flag").first).to_have_text("已归档")
+            page.evaluate(
+                """() => {
+                  const id = "0000000000000000";
+                  local.installed = [{
+                    id,
+                    revision: "a".repeat(40),
+                    catalog: null,
+                    state: "unknown",
+                    reason: "missing_entry",
+                    history: 0,
+                    pin: null,
+                  }];
+                  local.summary = {
+                    same: 0,
+                    different: 0,
+                    locked: 0,
+                    unknown: 1,
+                    total: 1,
+                  };
+                  syncLocalRows();
+                  switchTo("local");
+                }"""
+            )
+            expect(find("article").first.locator(".open")).to_have_text(
+                "0000000000000000"
+            )
+            expect(find("article").first.locator(".flag")).to_have_text("无法比较")
+            expect(find("article").first.locator(".save")).to_have_count(0)
         else:
             expect(find("#mode")).to_have_text("只读模式")
             expect(find("#manage")).to_be_hidden()
@@ -165,6 +193,37 @@ def verify(browser, dest=None):
                     page.screenshot(path="data/mobile.png", animations="disabled")
             find("#q").fill("no-result-!xyz")
             expect(find(".empty")).to_be_visible()
+            page.evaluate(
+                """() => {
+                  localStorage.setItem("hub.saved", JSON.stringify({ broken: true }));
+                  localStorage.setItem("hub.layout", "invalid");
+                  localStorage.setItem("hub.dark", "auto");
+                }"""
+            )
+            page.reload()
+            expect(find(".open").first).to_be_visible()
+            expect(find("#list")).to_have_class("grid")
+            assert not page.evaluate(
+                "document.documentElement.classList.contains('dark')"
+            )
+            find('[data-view="saved"]').click()
+            expect(find(".empty")).to_contain_text("点击技能右上角的书签即可收藏")
+            page.route(
+                url + "/",
+                lambda route: route.fulfill(
+                    status=200,
+                    content_type="text/html; charset=utf-8",
+                    body=Path("web/index.html")
+                    .read_text(encoding="utf8")
+                    .replace("<html ", '<html data-catalog="/api/skills" ', 1),
+                ),
+            )
+            page.goto(url)
+            expect(find("#mode")).to_have_text("在线目录")
+            find("#filter").click()
+            find("#archive").select_option("yes")
+            expect(find("#active-filters .filter-chip")).to_contain_text("仓库归档")
+            page.unroute(url + "/")
         assert not errors, errors
     finally:
         page.close()

@@ -141,23 +141,42 @@ def _error(mid, code, message):
     return {"jsonrpc": "2.0", "id": mid, "error": {"code": code, "message": message}}
 
 
+def _workspace(root):
+    root = Path(root)
+    return root == Path(".") or root.resolve() == Path.cwd().resolve()
+
+
+def _valid_id(value):
+    return value is None or isinstance(value, str) or (
+        isinstance(value, (int, float)) and not isinstance(value, bool)
+    )
+
+
 def rpc(m, root=Path(".")):
-    if not isinstance(m, dict) or not isinstance(m.get("method"), str):
+    if not isinstance(m, dict):
         return _error(None, -32600, "Invalid request")
     mid = m.get("id")
     method = m.get("method")
-    if mid is None:
+    if not isinstance(method, str):
+        return _error(
+            mid if "id" in m and _valid_id(mid) else None,
+            -32600,
+            "Invalid request",
+        )
+    if "id" not in m:
         return
+    if not _valid_id(mid):
+        return _error(None, -32600, "Invalid request")
     tools = {
         "get_install_instructions": "安装预览命令",
         "list_installed_skills": "本机托管记录",
         "check_skill_updates": "比较索引版本",
         "plan_workflow": "按需求推荐步骤",
         "search_skills": "按名称或分类搜索",
-        "get_skill_details": "按 ID 获取记录",
+        "get_skill_details": "按 ID 获取记录，多个 ID 用空格分隔",
         "list_categories": "分类列表",
         "recommend_skills": "关键词匹配",
-        "get_security_report": "查看扫描结果",
+        "get_security_report": "按 ID 查看扫描结果，多个 ID 用空格分隔",
         "compare_skills": "比较两个 ID，空格分隔",
     }
     result = {"jsonrpc": "2.0", "id": mid}
@@ -203,22 +222,25 @@ def rpc(m, root=Path(".")):
         elif name in ["list_installed_skills", "check_skill_updates"]:
             from lifecycle import installed
 
-            revisions = {r["id"]: r["commit_sha"] for r in rows}
+            revisions = {r["id"]: r.get("commit_sha") for r in rows}
             out = [
                 {
                     "id": x["id"],
                     "revision": x.get("revision"),
                     "catalog": revisions.get(x["id"]),
                 }
-                for x in (installed() if root == Path(".") else [])
+                for x in (installed() if _workspace(root) else [])
                 if name == "list_installed_skills"
                 or x.get("revision") != revisions.get(x["id"])
             ]
         elif name == "get_install_instructions":
+            target = q.strip()
             out = [
                 "skillhub install " + r["id"] + " --agent codex --dry-run"
-                for r in rows
-                if root == Path(".") and r["id"] == q and r["local_path"] and not r["findings"]
+                for r in (rows if _workspace(root) else [])
+                if r["id"] == target
+                and r.get("local_path")
+                and r.get("findings") == []
             ]
         elif name == "list_categories":
             out = sorted({k for r in rows for k in r["categories"]})
@@ -235,7 +257,7 @@ def rpc(m, root=Path(".")):
                 len(ids) != 2 or len(set(ids)) != 2 or not all(k in by_id for k in ids)
             ):
                 return invalid
-            out = [by_id[k] for k in dict.fromkeys(ids) if k in by_id][:2]
+            out = [by_id[k] for k in dict.fromkeys(ids) if k in by_id]
         if name == "get_security_report":
             out = [describe(r) for r in out]
         v = {"content": [{"type": "text", "text": json.dumps(out, ensure_ascii=False)}]}

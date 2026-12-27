@@ -104,6 +104,8 @@ def change(row, dest, cmd, preview, load, pin=None, *, batch=None, expected=None
         raise ValueError("version locked")
     if cmd == "update" and not pin:
         pin = state.get("pin")
+    if any(not isinstance(name, str) or "/" in name or not reg.safe(name) for name in files):
+        raise ValueError("安装包包含不安全的文件名")
     digest = reg.fingerprint(files) if cmd != "uninstall" else state["hash"]
     if cmd == "uninstall":
         revision = state.get("revision")
@@ -114,6 +116,7 @@ def change(row, dest, cmd, preview, load, pin=None, *, batch=None, expected=None
         "files": sorted(files or contents(target)),
         "source": row["source_url"],
         "revision": revision,
+        "pin": state.get("pin") if cmd == "uninstall" else pin,
         "hash": digest,
         "preview": preview,
         "status": row["security_status"],
@@ -140,8 +143,6 @@ def change(row, dest, cmd, preview, load, pin=None, *, batch=None, expected=None
         stage = Path(tmp) / "incoming"
         stage.mkdir()
         for filename, b in files.items():
-            if not reg.safe(filename) or "/" in filename:
-                raise ValueError("unsafe path")
             (stage / filename).write_bytes(b)
         old = Path(tmp) / "outgoing"
         if state:

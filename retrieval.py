@@ -31,6 +31,8 @@ STEPS = {
 def workflow(rows, q):
     from services import search
 
+    if not q.strip():
+        return []
     steps = list(
         dict.fromkeys(
             t
@@ -39,7 +41,7 @@ def workflow(rows, q):
             for t in tasks
         )
     ) or [q]
-    safe = [r for r in rows if not r["findings"] and not r["duplicate_of"]]
+    safe = [r for r in rows if r.get("findings") == [] and not r.get("duplicate_of")]
     used = set()
     result = []
     for task in steps:
@@ -65,10 +67,10 @@ def workflow(rows, q):
                 "step": task,
                 "match": r["id"],
                 "name": r["name"],
-                "source": r["source_url"],
-                "archived": bool(r["local_path"]),
+                "source": r.get("source_url"),
+                "archived": bool(r.get("local_path")),
                 "reason": r.get("description_zh") or r["description"],
-                "status": r["security_status"],
+                "status": r.get("security_status"),
             }
         )
     return result
@@ -85,8 +87,15 @@ def embed(texts, model):
 
 
 def vector(rows, q, model):
+    if not rows:
+        return []
     path = Path("data/vectors") / (reg.sha(model.encode()) + ".json")
-    cache = reg.read(path, {})
+    try:
+        cache = reg.read(path, {})
+    except (ValueError, RecursionError):
+        cache = {}
+    if not isinstance(cache, dict):
+        cache = {}
     texts = {
         r["id"]: r["name"]
         + " "
@@ -96,8 +105,15 @@ def vector(rows, q, model):
         for r in rows
     }
     keys = {k: reg.sha(v.encode()) for k, v in texts.items()}
-    todo = [k for k in texts if keys[k] not in cache]
     query = embed([q], model)[0]
+    pending = {}
+    for uid, key in keys.items():
+        vector = cache.get(key)
+        if not isinstance(vector, list) or len(vector) != len(query) or not all(
+            type(value) in (int, float) and math.isfinite(value) for value in vector
+        ):
+            pending[key] = uid
+    todo = list(pending.values())
     for i in range(0, len(todo), 32):
         ids = todo[i : i + 32]
         for k, v in zip(ids, embed([texts[j] for j in ids], model), strict=True):
@@ -173,6 +189,6 @@ def latent(rows, q):
     score = 0.6 * direct + 0.4 * (u @ (u.T @ direct))
     return [
         dict(rows[i], similarity=round(float(score[i]), 5))
-        for i in np.argsort(-score)
+        for i in np.argsort(-score, kind="stable")
         if score[i] > 0
     ]

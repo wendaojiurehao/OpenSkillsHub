@@ -16,6 +16,8 @@
 | 离线重建 | `python skillhub.py build` | 索引、数据库、首页及分类文件 |
 | 查看统计 | `python skillhub.py stats` | [最新同步报告](../reports/latest.json) |
 
+`sync` 的任一配置来源同步失败时，查看 `reports/network.json` 并重试。已成功下载的缓存会保留，本轮不会重建索引、数据库或页面，也不会启动自动收录。维护命令不支持 `--dry-run`，传入时直接报错退出。
+
 单独运行 `discover` 只写入本机队列 `data/queue.json`。添加一个公开来源可执行 `python skillhub.py add owner/repo`。批量导入使用 `python skillhub.py import approved.json`，文件内容为已核对的仓库名数组。新加入的本机来源写入 `data/extra.json`，固定来源通过 [配置文件](../config/sources.yaml) 维护。
 
 认证使用环境变量 `GITHUB_TOKEN`。遇到 429 或配额耗尽的 403 时，优先遵守重试或重置时间，单次等待最多 120 秒，最多重试两次。搜索失败时保留页码，不能保证覆盖所有公开仓库。
@@ -34,6 +36,7 @@
 ## 数据与备份
 
 - **稳定标识** 来自仓库名和技能路径。相同文件包按完整内容哈希归组，仍保留不同来源。
+- **分类分页** 重建前检查两份 README 的生成标记。分类缩减后，原有自动分页保留返回分类目录的链接，移除过期条目。手写说明请放在 `categories/` 以外。
 - **授权与归档** 许可识别只提供线索。归档固定提交并按 [已核实包哈希](../config/archives.json) 核对。构建过程不重新写入第三方目录。
 - **许可复核** [固定版本复核记录](review.md)列出已核对的声明、适用范围与待确认来源。`license_evidence.notice_sha256` 是可选字段，仅供比对原始声明，不参与自动准入。旧索引无需迁移，重新采集时自动识别。
 - **本机复核记录** `data/reviews/` 按技能 ID 单独保存，首次写入时创建，无需迁移。请单独备份，不要多人并发写入同一条目的记录。更新索引后通过 `review ID` 核对 `current`，对过期结论重新复核。该目录为明文记录，不提供身份认证或防篡改保证。
@@ -103,4 +106,4 @@ python -m ruff check --isolated . --exclude data --exclude dist --exclude skills
 python scripts/build_pages.py
 ```
 
-浏览器测试另外安装 Playwright。Windows 使用 Edge，其他平台使用 Playwright Chromium。执行 `python scripts/check_web.py` 在临时目录验证管理流程。执行 `python scripts/check_pages.py` 检查本地静态包，附加完整站点网址可校验线上版本。
+浏览器测试运行 `python -m pip install playwright==1.66.1`。Windows 使用 Edge，其他平台运行 `python -m playwright install --with-deps chromium --only-shell`。执行 `python scripts/check_web.py` 在临时目录验证管理流程。执行 `python scripts/check_pages.py` 检查本地静态包，附加完整站点网址可校验线上版本。Pages 工作流上传站点前会自动运行静态包浏览器测试。

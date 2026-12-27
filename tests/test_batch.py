@@ -164,6 +164,66 @@ def test_manifest_rejects_ambiguous_or_oversized_input(tmp_path):
             batch.read_manifest(path)
 
 
+def test_manifest_enforces_selection_bounds(tmp_path, sample):
+    rows, dest, _ = sample
+    entry = {"id": "a" * 16, "revision": "a" * 40, "hash": "a" * 64, "pin": None}
+    docs = [
+        {"version": 1, "skills": []},
+        {"version": 1, "skills": [entry, entry]},
+        {
+            "version": 1,
+            "skills": [{**entry, "id": f"{i:016x}"} for i in range(101)],
+        },
+    ]
+    for i, doc in enumerate(docs):
+        path = tmp_path / f"bad-{i}.json"
+        reg.dump(path, doc)
+        with pytest.raises(ValueError):
+            batch.read_manifest(path)
+        with pytest.raises(ValueError):
+            batch.run(rows, dest, "install", [], load, manifest=path)
+    assert not dest.exists()
+
+
+@pytest.mark.parametrize(
+    "filename", ["../escape", "nested/SKILL.md", "nested\\SKILL.md", "CON", ".", ""]
+)
+def test_preview_rejects_unsafe_package_paths(sample, filename):
+    rows, dest, ids = sample
+
+    def bad_load(row):
+        return {"SKILL.md": b"ok"} if row["name"] == "alpha" else {filename: b"x"}
+
+    with pytest.raises(ValueError):
+        batch.run(rows, dest, "install", ids, bad_load)
+    assert not dest.exists() and not Path("data").exists()
+
+
+def test_pinned_manifest_migration_result_keeps_pin(sample):
+    rows, dest, _ = sample
+    uid = rows[0]["id"]
+    lifecycle.change(rows[0], dest, "install", False, load, rows[0]["commit_sha"])
+    doc = batch.export_manifest(dest)
+    reg.dump("pinned.json", doc)
+    other = dest.parent / "pinned-restored"
+    opts = {"manifest": "pinned.json"}
+    preview = batch.run(rows, other, "install", [], load, **opts)
+    assert preview["plans"][0]["pin"] == rows[0]["commit_sha"]
+    result = batch.run(
+        rows, other, "install", [], load, confirm=preview["confirm"], **opts
+    )
+    assert result["plans"][0]["pin"] == rows[0]["commit_sha"]
+    record = reg.read(lifecycle.record_path(other / rows[0]["name"]))
+    assert record["pin"] == rows[0]["commit_sha"]
+    assert batch.export_manifest(other) == doc
+    uninstall = batch.run(rows, other, "uninstall", [uid], load)
+    assert uninstall["plans"][0]["pin"] == rows[0]["commit_sha"]
+    done = batch.run(
+        rows, other, "uninstall", [uid], load, confirm=uninstall["confirm"]
+    )
+    assert done["plans"][0]["pin"] == rows[0]["commit_sha"]
+
+
 def test_cli_preview_confirm_and_export(sample, monkeypatch, capsys):
     rows, dest, ids = sample
     reg.dump("catalog/index.json", rows)
