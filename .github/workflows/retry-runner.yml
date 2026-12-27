@@ -1,0 +1,36 @@
+name: retry-hosted-runner
+on:
+  workflow_run:
+    workflows: [offline-checks, automatic-release]
+    types: [completed]
+permissions:
+  actions: write
+  checks: read
+jobs:
+  retry:
+    if: >-
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.run_attempt < 3 &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Retry only when macOS never received a runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          api="$repo/actions/runs/$RUN"
+          jobs=$(gh api "$api/jobs?per_page=100")
+          id=$(jq -r '[.jobs[] | select(.conclusion != "success" and .conclusion != "skipped")] |
+            select(length == 1) | .[0] |
+            select((.name | endswith("compatibility (macos-latest)")) and
+              (.conclusion == "cancelled" or .conclusion == "failure") and
+              (.steps | length) == 0) | .id' <<< "$jobs")
+          if [ -z "$id" ]; then exit 0; fi
+          gh api "$repo/check-runs/$id/annotations" | jq -e '
+            any(.[]; .message | contains("The job was not acquired by Runner of type hosted"))' || exit 0
+          gh api "$api" | jq -e '.status == "completed" and .run_attempt == (env.ATTEMPT | tonumber)'
+          gh api --method POST "$api/rerun-failed-jobs"

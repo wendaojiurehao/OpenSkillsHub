@@ -67,11 +67,32 @@ python skillhub.py report --period monthly
 | [代码检查](../.github/workflows/check.yml) | 推送到 `main`、PR、手动 | 离线测试、索引校验和代码检查；未开 PR 的开发分支可手动触发 |
 | [来源维护](../.github/workflows/sync.yml) | 每日 UTC 01:23、手动 | 发现、同步、报告和补丁，周一与每月首日增加相应报告 |
 | [网站部署](../.github/workflows/pages.yml) | main 的网站、索引或构建配置更新 | 校验后发布静态目录 |
-| [发布预览](../.github/workflows/release.yml) | 手动 | 测试、构建、隔离安装和校验，可选创建 GitHub Release 草稿 |
+| [自动发版](../.github/workflows/auto-release.yml) | `main` 上的推送检查或手动检查成功 | 判断是否需要版本 PR，校验后合并并触发构建 |
+| [构建与发布](../.github/workflows/release.yml) | 自动发版调度或手动 | 测试、构建、隔离安装、校验；手动默认仅预览 |
+| [运行机器重试](../.github/workflows/retry-runner.yml) | 代码检查或自动发版失败 | 仅在 macOS 未获分配运行机器时重试 |
 
-### 版本发布预览
+### 主分支保护和作者 PR
 
-先在发布分支更新 `pyproject.toml`、MCP 版本和 `CHANGELOG.md`。在 Actions 中手动运行 `release-preview`，默认仅上传 `release-files` 构建产物（wheel、源码包和 SHA-256 清单）。在 `main` 合并并通过该提交的推送检查后，可再次运行并勾选 `create_draft`。仅当分支仍指向本次提交、同版本尚无标签和发布记录时才创建草稿。已发布版本不会被覆盖。维护者需核对说明和附件后手动发布。
+`main` 要求通过 PR 合入。分支必须与主分支同步，解决全部讨论，并通过 GitHub Actions 的 `test`、`compatibility (windows-latest)` 和 `compatibility (macos-latest)` 三项检查。规则同样适用于管理员，禁止强推和删除。仓库开启 GitHub 原生自动合并，未强制要求审批人数。
+
+原仓库的 [作者 PR 工作流](../.github/workflows/trusted-merge.yml) 只处理仓库作者本人创建并触发检查的同仓库 PR，目标为 `main`，分支前缀为 `feat/`、`fix/`、`perf/`、`refactor/`、`chore/`、`docs/`、`test/`、`ci/`、`hotfix/` 或 `release/`。确认提交、主分支和保护状态后执行 squash 合并，并重新调度主分支检查；网站相关变更另触发 Pages。
+
+如需人工审阅，创建草稿或在检查完成前添加 `manual-merge` 标签。全局暂停作者 PR 自动合并可设置 `PAUSE_OWNER_MERGE=true`。外部贡献、其他分支和检查未通过的 PR 不由此流程合并。版本 PR 与目录同步 PR 分别受各自工作流控制。
+
+### 自动补丁版本
+
+原仓库默认启用，派生仓库不会自动发版。需要允许 GitHub Actions 创建 PR，且分支规则允许机器人合并。如果需要人工审批，流程不会绕过该要求。将仓库变量 `PAUSE_AUTO_RELEASE` 设为 `true` 可暂停后续自动任务；紧急停止时还应取消已运行的发布任务。
+
+1. `main` 通过 Linux、Windows 和 macOS 检查后，与 GitHub 最新正式版标签比较。根目录 Python 模块、`web/`、`pyproject.toml`、`requirements.txt` 或 `scripts/build_pages.py` 发生变动即触发。仅文档、测试、工作流或目录同步不触发。并发合并以最新通过检查的主分支为准，未发布的代码变更会合并到同一版本。
+2. 若当前版本与最新正式版相同，机器人将补丁号加一，同步 Python 包、MCP 和更新日志，创建 `auto-release/v版本号-提交` PR。工作流在该分支显式调度 `offline-checks`，跟踪返回的运行 ID 和确切提交。检查通过且 PR 来源、版本、基线和分支均匹配后，机器人执行 squash 合并，再显式调度 `main` 检查。
+3. 若主分支版本高于最新正式版（包括手动提升的次版本），跳过递增，按该版本构建。发布任务核对检查运行 ID、提交和分支，验证独立安装、MCP、静态网页和 SHA-256。创建草稿后重新下载并校验三个附件，再公开 GitHub Release 和标签。不会上传至 PyPI。
+4. `macos-latest` 是唯一失败项、没有执行任何步骤且 GitHub 明确报告未获取运行机器时，最多自动重试两次。其他失败先查 Actions 日志。修复后可在 `main` 手动运行 `offline-checks` 重新判断，或重跑失败任务。已有同名标签、发布或草稿时停止，请先人工核对，勿覆盖。
+
+本机从包含最新标签的完整仓库运行 `python scripts/auto_release.py v0.6.0` 可预览判断，将参数换成最新正式版标签。默认只读；`--write` 会在需要递增时修改三份版本文件。
+
+### 手动版本发布预览
+
+需要只生成草稿时，先暂停自动发版。手动运行 `release-preview` 时保持 `checked_run` 为空，默认仅上传 `release-files` 构建产物（wheel、源码包和 SHA-256 清单）。在 `main` 通过该提交的推送检查后，勾选 `create_draft` 可创建草稿。`checked_run` 由自动流程填入，提供有效检查 ID 且启用自动发版时会公开发布。
 
 ### 安装清单与恢复
 

@@ -113,7 +113,7 @@ def test_workflow_queries_match_check_trigger_scope():
     workflow = yaml.safe_load(Path(".github/workflows/check.yml").read_text(encoding="utf8"))
     triggers = workflow.get("on", workflow.get(True))
     release = yaml.safe_load(Path(".github/workflows/release.yml").read_text(encoding="utf8"))
-    release_code = release["jobs"]["draft"]["steps"][-1]["run"]
+    release_code = release["jobs"]["draft"]["steps"][-2]["run"]
     assert "event=push&head_sha=$GITHUB_SHA&branch=main" in release_code
     assert "main" in triggers["push"]["branches"]
     sync = yaml.safe_load(Path(".github/workflows/sync.yml").read_text(encoding="utf8"))
@@ -122,7 +122,7 @@ def test_workflow_queries_match_check_trigger_scope():
     assert triggers["pull_request"] is None
 
 
-def test_release_preview_is_manual_and_draft_only():
+def test_release_preview_defaults_to_build_only_and_pins_publication():
     workflow = yaml.safe_load(Path(".github/workflows/release.yml").read_text(encoding="utf8"))
     triggers = workflow.get("on", workflow.get(True))
     assert set(triggers) == {"workflow_dispatch"}
@@ -131,7 +131,14 @@ def test_release_preview_is_manual_and_draft_only():
     draft = workflow["jobs"]["draft"]
     assert draft["needs"] == "build"
     assert "refs/heads/main" in draft["if"] and "inputs.create_draft" in draft["if"]
-    code = draft["steps"][-1]["run"]
+    code = draft["steps"][-2]["run"]
     assert 'gh release create "v$VERSION" --draft' in code
     assert '.head_sha == env.GITHUB_SHA and .conclusion == "success"' in code
     assert "sha256sum --check" in code
+    assert '.path == ".github/workflows/check.yml"' in code
+    assert '.head_branch == "main"' in code and 'actions/runs/$CHECKED_RUN' in code
+    publish = draft["steps"][-1]
+    assert "inputs.checked_run != ''" in publish["if"]
+    assert "PAUSE_AUTO_RELEASE" in publish["if"]
+    assert publish["run"].index("sha256sum --check") < publish["run"].index("--draft=false")
+    assert '.targetCommitish == env.GITHUB_SHA' in publish["run"]

@@ -42,6 +42,8 @@ python skillhub.py serve
 
 ### 在仓库外使用离线目录
 
+代码变更合入并通过检查后，可从 [GitHub Releases](https://github.com/wendaojiurehao/OpenSkillsHub/releases/latest) 获取最新正式版和 `SHA256SUMS.txt`。纯目录更新不会单独发版，离线快照可能晚于在线目录。已有安装不会自动升级，原有本机安装记录和清单无需迁移。
+
 在项目根目录运行 `python -m pip install .`，然后从任意目录执行 `skillhub doctor`。`catalog` 为 `bundled` 时使用安装时打包的只读索引和网页，支持 `skillhub search PDF`、`skillhub serve`、`skillhub mcp`、比较、推荐、审查和导出。可选的本地语义检索需安装 `".[semantic]"`。安装包不包含技能源码、安装记录或私有缓存。
 
 在仓库根目录运行时，`catalog` 为 `workspace`，优先使用工作区索引。更新仓库后重新执行 `python -m pip install .` 可刷新打包快照。同步、校验、安装管理、`serve --dest` 和使用 Ollama 的向量缓存仍需在仓库内操作。可编辑安装适合仓库内开发。

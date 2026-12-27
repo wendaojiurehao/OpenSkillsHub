@@ -6,6 +6,10 @@ on:
         description: Create a GitHub release draft for the checked main commit
         type: boolean
         default: false
+      checked_run:
+        description: Successful main offline-checks run ID for automatic publication (leave blank for draft only)
+        type: string
+        required: false
 permissions:
   contents: read
 concurrency: release-preview
@@ -25,6 +29,12 @@ jobs:
       - run: python -m pip install -r requirements.txt ".[semantic]" build
       - run: python -m pytest -q
       - run: python skillhub.py validate
+      - name: Verify the static catalog
+        run: |
+          python scripts/build_pages.py
+          python -m pip install playwright==1.66.1
+          python -m playwright install --with-deps chromium --only-shell
+          python scripts/check_pages.py
       - id: package
         run: |
           version=$(python -c 'import tomllib;print(tomllib.load(open("pyproject.toml","rb"))["project"]["version"])')
@@ -38,6 +48,7 @@ jobs:
           python -m pip install "openskillshub_local-$version-py3-none-any.whl"
           python -m pip check
           skillhub doctor | jq -e '.catalog == "bundled" and .records > 0'
+          skillhub related b6d1a4791d87b89a --json --limit 1 | jq -e 'length == 1'
           echo '{"id":1,"method":"initialize"}' | skillhub mcp | jq -e --arg v "$version" '.result.serverInfo.version == $v'
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -57,16 +68,26 @@ jobs:
         with:
           name: release-files
           path: packages
-      - name: Verify main and create a draft for manual review
+      - name: Verify main and create a checked draft
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ needs.build.outputs.version }}
+          CHECKED_RUN: ${{ inputs.checked_run }}
         run: |
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           repo="repos/$GITHUB_REPOSITORY"
           test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
-          gh api "$repo/actions/workflows/check.yml/runs?event=push&head_sha=$GITHUB_SHA&branch=main&per_page=1" |
-            jq -e '.workflow_runs[0] | .head_sha == env.GITHUB_SHA and .conclusion == "success"'
+          if [ -n "$CHECKED_RUN" ]; then
+            [[ "$CHECKED_RUN" =~ ^[0-9]+$ ]]
+            gh api "$repo/actions/runs/$CHECKED_RUN" | jq -e '
+              .path == ".github/workflows/check.yml" and .head_branch == "main" and
+              (.event == "push" or .event == "workflow_dispatch") and
+              .head_repository.full_name == env.GITHUB_REPOSITORY and
+              .head_sha == env.GITHUB_SHA and .conclusion == "success"'
+          else
+            gh api "$repo/actions/workflows/check.yml/runs?event=push&head_sha=$GITHUB_SHA&branch=main&per_page=1" |
+              jq -e '.workflow_runs[0] | .head_sha == env.GITHUB_SHA and .conclusion == "success"'
+          fi
           if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null; then
             echo "::error::Release already exists"; exit 1
           fi
@@ -77,3 +98,22 @@ jobs:
           gh release create "v$VERSION" --draft --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" --title "OpenSkillsHub v$VERSION" --generate-notes \
             "openskillshub_local-$VERSION-py3-none-any.whl" "openskillshub_local-$VERSION.tar.gz" SHA256SUMS.txt
+      - name: Publish only the verified automatic draft
+        if: inputs.checked_run != '' && vars.PAUSE_AUTO_RELEASE != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" --json isDraft,targetCommitish,assets |
+            jq -e '.isDraft and .targetCommitish == env.GITHUB_SHA and (.assets | length == 3)'
+          mkdir verify
+          gh release download "v$VERSION" --repo "$GITHUB_REPOSITORY" -D verify
+          cmp packages/SHA256SUMS.txt verify/SHA256SUMS.txt
+          (cd verify && sha256sum --check SHA256SUMS.txt)
+          gh api "$repo/git/matching-refs/tags/v$VERSION" |
+            jq -e 'all(.[]; .ref != ("refs/tags/v" + env.VERSION))'
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh release edit "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft=false --latest
+          test "$(gh api "$repo/commits/v$VERSION" --jq .sha)" = "$GITHUB_SHA"

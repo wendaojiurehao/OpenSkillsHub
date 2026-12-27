@@ -1,0 +1,81 @@
+name: merge-owner-pr
+on:
+  workflow_run:
+    workflows: [offline-checks]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  merge:
+    if: >-
+      github.repository == 'wendaojiurehao/OpenSkillsHub' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.actor.id == 197871020 &&
+      vars.PAUSE_OWNER_MERGE != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      # No checkout or artifacts: only GitHub's metadata for this successful run.
+      - name: Check owner, repository, revision and branch protection
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          run=$(gh api "$repo/actions/runs/$RUN")
+          jq -e '.path == ".github/workflows/check.yml" and .event == "pull_request" and
+            .conclusion == "success" and .actor.id == 197871020 and
+            .head_repository.full_name == env.GITHUB_REPOSITORY and
+            (.pull_requests | length) == 1' <<< "$run" || exit 0
+          number=$(jq -r '.pull_requests[0].number' <<< "$run")
+          export HEAD_SHA=$(jq -r .head_sha <<< "$run")
+          export BRANCH=$(jq -r .head_branch <<< "$run")
+          export BASE_SHA=$(gh api "$repo/commits/main" --jq .sha)
+          pr=$(gh api "$repo/pulls/$number")
+          jq -e '.state == "open" and .draft == false and .user.id == 197871020 and
+            .base.ref == "main" and .base.sha == env.BASE_SHA and
+            .head.repo.full_name == env.GITHUB_REPOSITORY and .head.sha == env.HEAD_SHA and
+            .head.ref == env.BRANCH and (.head.ref | test("^(feat|fix|perf|refactor|chore|docs|test|ci|hotfix|release)/")) and
+            all(.labels[]; .name != "manual-merge")' <<< "$pr" || exit 0
+          for attempt in {1..12}; do
+            state=$(gh api "$repo/pulls/$number" --jq .mergeable_state)
+            if [ "$state" = clean ]; then break; fi
+            sleep 5
+          done
+          if [ "$state" != clean ]; then
+            echo "::notice::PR #$number requires manual review ($state)."
+            exit 0
+          fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+          echo "head=$HEAD_SHA" >> "$GITHUB_OUTPUT"
+          echo "base=$BASE_SHA" >> "$GITHUB_OUTPUT"
+      - name: Merge only the approved revision and dispatch checks
+        if: steps.gate.outputs.number && vars.PAUSE_OWNER_MERGE != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ steps.gate.outputs.number }}
+          REVISION: ${{ steps.gate.outputs.head }}
+          BASE: ${{ steps.gate.outputs.base }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          api="$repo/pulls/$NUMBER"
+          gh api "$api" | jq -e '.state == "open" and .draft == false and
+            .mergeable_state == "clean" and .user.id == 197871020 and
+            .base.ref == "main" and .base.sha == env.BASE and .head.sha == env.REVISION and
+            .head.repo.full_name == env.GITHUB_REPOSITORY and
+            all(.labels[]; .name != "manual-merge")'
+          merged=$(gh api --method PUT "$api/merge" -f sha="$REVISION" -f merge_method=squash | jq -er 'select(.merged) | .sha')
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$merged"
+          gh workflow run check.yml --repo "$GITHUB_REPOSITORY" --ref main
+          files=$(gh api --paginate "$api/files?per_page=100" --jq '.[].filename')
+          if grep -Eq '^(web/|catalog/index\.json$|catalog_view\.py$|scripts/(build|check)_pages\.py$|\.github/workflows/pages\.yml$)' <<< "$files"; then
+            gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+          fi
