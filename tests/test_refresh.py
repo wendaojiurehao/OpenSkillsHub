@@ -103,8 +103,7 @@ def test_both_workflows_install_semantic_dependencies():
 def test_checks_avoid_duplicate_pr_push_runs():
     workflow = yaml.safe_load(Path(".github/workflows/check.yml").read_text(encoding="utf8"))
     triggers = workflow.get("on", workflow.get(True))
-    assert set(triggers) == {"push", "pull_request", "workflow_dispatch", "workflow_call"}
-    assert triggers["workflow_call"]["inputs"]["revision"]["required"]
+    assert set(triggers) == {"push", "pull_request", "workflow_dispatch"}
     assert triggers["push"] == {"branches": ["main"]}
     assert triggers["pull_request"] is None
     assert triggers["workflow_dispatch"] is None

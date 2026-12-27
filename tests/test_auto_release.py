@@ -1,3 +1,7 @@
+import json
+import os
+import re
+import shutil
 import subprocess
 import sys
 import tomllib
@@ -79,8 +83,10 @@ def test_only_checked_main_can_propose_and_merge():
     for check in ["head_sha == github.sha", "head_repository.full_name == github.repository",
                   "conclusion == 'success'", "PAUSE_AUTO_RELEASE"]:
         assert check in guard
-    assert jobs["verify"]["uses"] == "./.github/workflows/check.yml"
-    assert "needs.propose.outputs.revision" in jobs["verify"]["with"]["revision"]
+    verify = jobs["verify"]["steps"][0]
+    assert "needs.propose.outputs.revision" in verify["env"]["REVISION"]
+    assert "workflows/check.yml/dispatches" in verify["run"]
+    assert ".head_sha == env.REVISION" in verify["run"]
     assert "verify" in jobs["merge"]["needs"]
     merge = jobs["merge"]["steps"][0]["run"]
     for check in [".head.sha == env.REVISION", ".base.sha == env.GITHUB_SHA",
@@ -96,3 +102,49 @@ def test_retry_only_unassigned_macos_runner():
     for guard in ["length == 1", "macos-latest", "(.steps | length) == 0",
                   "not acquired by Runner of type hosted", "rerun-failed-jobs"]:
         assert guard in code
+
+
+def test_trusted_merge_permissions_and_commit_lock():
+    trusted = workflow("trusted-merge")
+    assert trusted["permissions"] == {}
+    job = trusted["jobs"]["merge"]
+    assert "event == 'pull_request'" in job["if"]
+    assert "conclusion == 'success'" in job["if"]
+    assert "head_repository.full_name == github.repository" in job["if"]
+    assert "actor.id == 197871020" in job["if"]
+    assert "PAUSE_OWNER_MERGE" in job["if"]
+    assert all("uses" not in step for step in job["steps"])
+    merge = job["steps"][-1]["run"]
+    assert '.mergeable_state == "clean"' in merge
+    assert 'sha="$REVISION"' in merge
+    assert "gh workflow run check.yml" in merge
+    assert "gh workflow run pages.yml" in merge
+
+
+@pytest.mark.skipif(not shutil.which("jq"), reason="jq is included on Ubuntu CI")
+def test_owner_gate_rejects_untrusted_or_stale_pull_requests():
+    steps = workflow("trusted-merge")["jobs"]["merge"]["steps"]
+    expression = re.search(r"jq -e '(\.state .*?)' <<< \"\$pr\"", steps[0]["run"], re.DOTALL)[1]
+    repo = "wendaojiurehao/OpenSkillsHub"
+    env = dict(os.environ, GITHUB_REPOSITORY=repo, BRANCH="feat/example", HEAD_SHA="tip", BASE_SHA="base")
+    head = {"repo": {"full_name": repo}, "sha": "tip", "ref": "feat/example"}
+    pr = {"state": "open", "draft": False, "user": {"id": 197871020},
+          "base": {"ref": "main", "sha": "base"}, "head": head, "labels": []}
+
+    def eligible(**changes):
+        result = subprocess.run(
+            ["jq", "-e", expression], text=True, input=json.dumps(pr | changes),
+            check=False, capture_output=True, env=env,
+        )
+        assert result.returncode in (0, 1), result.stderr
+        return result.returncode == 0
+
+    assert eligible()
+    assert not eligible(user={"id": 1})
+    assert not eligible(draft=True)
+    assert not eligible(labels=[{"name": "manual-merge"}])
+    assert not eligible(head=dict(head, sha="replaced"))
+    assert not eligible(head=dict(head, repo={"full_name": "someone/fork"}))
+    assert not eligible(base={"ref": "main", "sha": "other"})
+    env["BRANCH"] = "untrusted/example"
+    assert not eligible(head=dict(head, ref=env["BRANCH"]))
