@@ -54,6 +54,7 @@ python skillhub.py list --category "办公自动化"
 python skillhub.py info b6d1a4791d87b89a
 python skillhub.py compare 1f4830d966ca2e9d 38847bdd80f3c0fe
 python skillhub.py recommend "论文写作"
+python skillhub.py related b6d1a4791d87b89a --limit 5
 python skillhub.py workflow "金融学毕业论文"
 python skillhub.py audit --limit 10 --json
 python skillhub.py export --format csv
@@ -63,6 +64,7 @@ python skillhub.py export --format csv
 - **中英文别名** 试试 `前端设计 anthropics/skills`、`Ｅｘｃｅｌ表格` 或 `文献综述`。名称和别名优先。网页和 CLI 文本搜索无结果时，对长度 4 到 64 的英文名称提示一次增删、替换或相邻交换的候选；不会自动替换查询。CLI 提示写入标准错误，JSON 输出保持原格式。
 - **比较** `compare` 和 MCP 的 `compare_skills` 接受两个不同的有效 ID，按输入顺序返回结果。
 - **推荐与组合** 使用已有记录和预设的任务步骤，排除静态检查命中项。空缺步骤返回 `null`。没有自动安装操作。
+- **查找相关技能** `related ID` 根据当前索引查找相近技能，默认最多返回 5 条。结果按包去重，排除输入技能的同内容副本和静态检查命中项。无匹配时返回空列表，未知 ID 会报错。加 `--json` 可读取完整记录。此命令也适用于离线安装包，无需下载模型。
 - **导出** 支持 `json`、`jsonl`、`csv`，结果写入标准输出。导出保留不同来源的重复记录。
 
 ### 许可与静态复核
@@ -73,7 +75,10 @@ python skillhub.py export --format csv
 python skillhub.py list --license-state unknown --limit 10
 python skillhub.py audit --priority high --json
 python skillhub.py search PDF --license-state standard
+python skillhub.py info df40649896f4a853
 ```
+
+`info`、带许可或优先级筛选的 `list` / `search` JSON、`audit --json` 和 MCP `get_security_report` 可返回 `license_trace`。其中 `url` 指向固定版本的原文行，`needs_confirmation` 列出仍需核实的事项。网页详情可点击“许可线索原文”核对。只有 ID、提交和包哈希均与复核记录相符时才显示；线索不改变许可状态。详见[复核记录](review.md)。
 
 | 筛选参数 | 含义 |
 |---|---|
@@ -119,7 +124,7 @@ python skillhub.py serve --dest ./data/managed
 
 在「本机版本概览」中可按版本一致、版本不同、已锁定或无法比较筛选。详情列出安装时和当前索引中的提交。版本不同只表示提交不一致，无法据此判断新旧或是否可安装。切换已锁定的提交需在命令行显式指定 `--pin`。如果索引中已没有该技能，仍可根据托管记录预览卸载，或从已校验的历史备份回滚。网页不会自动升级。
 
-按 `/` 聚焦搜索，按 `Esc` 关闭详情或清除搜索。收藏、视图和主题保存在当前浏览器中，在线版与本机版各自独立。横幅按内容包去重，卡片列表保留不同来源。
+按 `/` 聚焦搜索。打开详情后，可用 `Tab` 和 `Shift+Tab` 在弹窗内切换焦点，按 `Esc` 关闭详情并返回原卡片。在搜索框中按 `Esc` 清除搜索。收藏、视图和主题保存在当前浏览器中，在线版与本机版各自独立。横幅按内容包去重，卡片列表保留不同来源。
 
 ## 安装与升级
 
@@ -183,7 +188,7 @@ python skillhub.py batch-install --manifest ./data/selection.json --dest ./data/
 | 用途 | 工具 |
 |---|---|
 | 搜索与分类 | `search_skills`、`list_categories`、`get_skill_details` |
-| 推荐与比较 | `recommend_skills`、`plan_workflow`、`compare_skills` |
+| 推荐与比较 | `recommend_skills`、`related_skills`（`query` 传一个 ID，最多 5 条）、`plan_workflow`、`compare_skills` |
 | 风险与版本 | `get_security_report`、`list_installed_skills`、`check_skill_updates` |
 | 安装预览说明 | `get_install_instructions` |
 

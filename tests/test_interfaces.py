@@ -49,6 +49,10 @@ def test_filter_before_deduplicating(catalog, monkeypatch, capsys):
         ("compare", "a"),
         ("compare", "a", "a"),
         ("info", "a", "b2"),
+        ("related",),
+        ("related", "a", "b2"),
+        ("related", "a", "--category", "office"),
+        ("related", "a", "--limit", "0"),
         ("serve", "--port", "65536"),
     ],
 )
@@ -93,6 +97,35 @@ def test_mcp_stream_recovers_and_preserves_ids(catalog, monkeypatch, capsys):
     assert [r["error"]["code"] for r in results[:3]] == [-32700, -32602, -32602]
     assert json.loads(results[3]["result"]["content"][0]["text"]) == catalog[::-1]
     assert json.loads(results[4]["result"]["content"][0]["text"]) == catalog[:1]
+
+
+@pytest.mark.parametrize(("query", "expected"), [
+    ("代码评审 github/awesome-copilot", "code-review"),
+    ("系统化调试 obra/superpowers", "systematic-debugging"),
+    ("持续集成", "ci-cd-and-automation"),
+    ("数据可视化", "matplotlib"),
+    ("并行子代理", "dispatching-parallel-agents"),
+])
+def test_chinese_alias_cli(monkeypatch, capsys, query, expected):
+    results = cli(monkeypatch, capsys, "search", query, "--limit", "1")
+    assert results[0]["name"] == expected
+
+
+def test_related_cli(monkeypatch, capsys):
+    uid = "b6d1a4791d87b89a"
+    results = cli(monkeypatch, capsys, "related", uid)
+    assert 1 <= len(results) <= 5
+    assert all(r["id"] != uid and r["findings"] == [] for r in results)
+    assert cli(monkeypatch, capsys, "related", uid, "--limit", "1") == results[:1]
+    params = {"name": "related_skills", "arguments": {"query": uid}}
+    request = {"method": "tools/call", "id": 1, "params": params}
+    response = services.rpc(request)
+    assert json.loads(response["result"]["content"][0]["text"]) == results
+    params["arguments"]["query"] = "missing"
+    assert services.rpc(request)["error"]["code"] == -32602
+    with pytest.raises(SystemExit) as error:
+        cli(monkeypatch, capsys, "related", "unknown")
+    assert error.value.code == 2
 
 
 def test_rpc_notification_and_request_id_semantics():

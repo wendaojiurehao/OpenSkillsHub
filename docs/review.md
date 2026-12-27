@@ -1,4 +1,25 @@
-# 固定版本复核记录 · 2026-12-26
+# 固定版本复核记录
+
+## 2026-12-27 补充核对
+
+当前索引 3,500 条。104 条待复核记录对应 92 个不同内容包，26 条含非文档命中，78 条仅有文档命中。297 处命中的分类计数与上次一致。本轮按索引核对统计，未逐项判断实际行为，保留全部警告。
+
+875 条许可未确认记录中，以下 7 条在技能文档中有许可声明，另 1 条指向缺失文件。下表链接均固定到索引提交。未据此变更许可分类、自动收录规则或归档范围。
+
+| 技能与原文 | 线索 | 仍需确认 |
+|---|---|---|
+| [langsmith-fetch](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/langsmith-fetch/SKILL.md#L484) | 正文标注 MIT | 完整许可文本与版权声明 |
+| [vercel-composition-patterns](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md#L9) | 元数据标注 MIT | 随附文件的授权范围 |
+| [vercel-react-best-practices](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md#L4) | 元数据标注 MIT | 随附文件的授权范围 |
+| [vercel-react-native-skills](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-native-skills/SKILL.md#L8) | 元数据标注 MIT | 随附文件的授权范围 |
+| [vercel-react-view-transitions](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-view-transitions/SKILL.md#L4) | 元数据标注 MIT | 随附文件的授权范围 |
+| [vercel-optimize](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/vercel-optimize/README.md#L89-L91) | 技能 README 标注 MIT | 完整许可文本与版权声明 |
+| [twitter-algorithm-optimizer](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/twitter-algorithm-optimizer/SKILL.md#L4) | AGPL-3.0，附注提及 Twitter 算法源码 | 声明是否涵盖技能本身 |
+| [skill-share](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/skill-share/SKILL.md#L4) | 指向 LICENSE.txt | 固定版本的技能目录缺少该文件 |
+
+其余 867 条未找到明确的包级声明：Composio 848 条、Vercel 4 条、Remotion 14 条、Anthropic 1 条。仓库说明、相邻技能或所介绍软件的许可均不足以单独确认这些包的授权。
+
+## 2026-12-26 核验快照
 
 范围为 [目录索引](../catalog/index.json) 中的 3,190 条记录。以下统计对应本次复核，后续同步可能变化。未执行上游技能，未增加归档或修改安装许可。
 

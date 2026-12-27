@@ -747,6 +747,7 @@ footer button[aria-current] {
 }
 dialog {
   padding: 0;
+  max-height: 88vh;
   max-height: 88dvh;
   max-width: min(610px, 94%);
   width: 610px;
@@ -755,6 +756,11 @@ dialog {
   border-radius: 18px;
   box-shadow: 0 20px 100px #03091538;
   background: var(--panel);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+dialog:focus {
+  outline: none;
 }
 dialog::backdrop {
   background: #08142e77;
@@ -791,9 +797,21 @@ dialog::backdrop {
 #body {
   padding: 23px;
   overflow-wrap: anywhere;
+  line-height: 1.65;
 }
 #body h2 {
   font-size: 21px;
+  line-height: 1.4;
+}
+#body a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+#body summary {
+  padding: 6px 0;
+}
+#body summary:hover {
+  text-decoration: underline;
 }
 #body p,
 #body details {
@@ -1011,6 +1029,13 @@ summary {
   #actions {
     padding: 15px;
   }
+  .modalhead button {
+    width: 40px;
+    height: 40px;
+  }
+  #actions button {
+    min-height: 42px;
+  }
   #q {
     font-size: 16px;
   }
@@ -1039,6 +1064,15 @@ summary {
 @media (max-width: 480px) {
   #filters label {
     min-width: 100%;
+  }
+  #body dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    padding: 14px;
+    line-height: 1.65;
+  }
+  #body dt:not(:first-child) {
+    margin-top: 12px;
   }
 }
 @media (max-width: 380px) {

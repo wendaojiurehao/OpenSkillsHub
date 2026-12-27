@@ -250,6 +250,22 @@ def test_search_reflects_row_mutations_without_mutating_rows():
     assert services.search(rows, "更新描述") == [row]
 
 
+def test_search_cache_invalidates_when_aliases_change(monkeypatch):
+    rows = [
+        make_row("alias-1", "custom-skill", description="english only"),
+    ]
+    assert services.search(rows, "新增别名") == []
+
+    monkeypatch.setitem(services.ALIASES, "custom-skill", ("新增别名",))
+    assert [r["id"] for r in services.search(rows, "新增别名")] == ["alias-1"]
+
+    monkeypatch.delitem(services.ALIASES, "custom-skill")
+    assert services.search(rows, "新增别名") == []
+    assert [r["id"] for r in services.search(rows, "english only")] == [
+        "alias-1"
+    ]
+
+
 def legacy_rank(rows, q):
     phrase = catalog_view.normalize(q)
     if not phrase:

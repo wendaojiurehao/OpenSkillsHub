@@ -64,7 +64,7 @@ python skillhub.py report --period monthly
 
 | 工作流 | 触发时机 | 行为 |
 |---|---|---|
-| [代码检查](../.github/workflows/check.yml) | 推送、PR、手动 | 离线测试、索引校验和代码检查 |
+| [代码检查](../.github/workflows/check.yml) | 推送到 `main`、PR、手动 | 离线测试、索引校验和代码检查；未开 PR 的开发分支可手动触发 |
 | [来源维护](../.github/workflows/sync.yml) | 每日 UTC 01:23、手动 | 发现、同步、报告和补丁，周一与每月首日增加相应报告 |
 | [网站部署](../.github/workflows/pages.yml) | main 的网站、索引或构建配置更新 | 校验后发布静态目录 |
 | [发布预览](../.github/workflows/release.yml) | 手动 | 测试、构建、隔离安装和校验，可选创建 GitHub Release 草稿 |
