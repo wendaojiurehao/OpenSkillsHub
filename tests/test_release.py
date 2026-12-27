@@ -39,16 +39,16 @@ def test_version(tmp_path, monkeypatch):
             pin,
         )
 
-    act("install", "v1")
+    assert act("install", "v1")["pin"] == "v1"
     row["commit_sha"] = "v2"
     with pytest.raises(ValueError):
         act("update")
-    act("update", "v2")
+    assert act("update", "v2")["pin"] == "v2"
     path = tmp_path / "skills/demo/SKILL.md"
     assert path.read_text() == "v2"
-    act("rollback")
+    assert act("rollback")["pin"] == "v1"
     assert path.read_text() == "v1"
-    act("uninstall")
+    assert act("uninstall")["pin"] == "v1"
     assert not path.exists()
 
 

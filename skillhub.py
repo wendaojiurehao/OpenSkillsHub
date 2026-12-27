@@ -144,6 +144,15 @@ def directory(rows, categories, english):
 
 def pages(rows):
     unique = [x for x in rows if not x["duplicate_of"]]
+    start, end = b"<!-- generated -->", b"<!-- /generated -->"
+    templates = {}
+    for file in ("README.md", "README_EN.md"):
+        original = P(file).read_bytes()
+        before, _, tail = original.partition(start)
+        _, closing, after = tail.partition(end)
+        if not closing or original.count(start) != 1 or original.count(end) != 1:
+            raise ValueError(f"Invalid generated markers in {file}")
+        templates[file] = (before, after, b"\r\n" if tail.startswith(b"\r\n") else b"\n")
 
     def write(path, text):
         p = P(path)
@@ -167,12 +176,14 @@ def pages(rows):
         return label + (" · 已归档" if r["local_path"] else "")
 
     categories = {}
+    generated = set()
     for n, k in enumerate(reg.config("categories"), 1):
         items = [r for r in unique if k in r["categories"]]
         if not items:
             continue
         for j in range(0, len(items), 100):
             path = f"categories/{n}-{j // 100 + 1}.md"
+            generated.add(P(path))
             categories[k] = (f"categories/{n}-1.md", len(items))
             page = j // 100 + 1
             last = (len(items) + 99) // 100
@@ -283,24 +294,25 @@ def pages(rows):
             ]
         ),
     )
-    for file in ["README.md", "README_EN.md"]:
-        original = P(file).read_text(encoding="utf8")
-        before, start, tail = original.partition("<!-- generated -->")
-        _, end, after = tail.partition("<!-- /generated -->")
-        if not start or not end:
-            raise ValueError(f"Missing generated markers in {file}")
-        write(
-            file,
-            (
-                before
-                + start
-                + "\n\n"
-                + directory(rows, categories, file == "README_EN.md")
-                + "\n\n"
-                + end
-                + after
-            ).rstrip(),
-        )
+    for file, (before, after, newline) in templates.items():
+        body = directory(rows, categories, file == "README_EN.md")
+        block = ("\n\n" + body + "\n\n").encode().replace(b"\n", newline)
+        P(file).write_bytes(before + start + block + end + after)
+
+    # Keep old bookmarks working without publishing obsolete entries.
+    for path in P("categories").glob("*.md"):
+        if path in generated or not re.fullmatch(r"[0-9]+-[0-9]+\.md", path.name):
+            continue
+        if path.is_symlink() or not path.is_file():
+            continue
+        lines = path.read_text(encoding="utf8").splitlines()
+        if (
+            len(lines) >= 10
+            and lines[4].startswith("[全部分类](../README.md#分类导航) · [English]")
+            and lines[6] == "| 技能与 ID | 简介 | 来源与状态 |"
+            and lines[-1] == lines[4]
+        ):
+            write(path, "# 分类页已更新\n\n请从[全部分类](../README.md#分类导航)查看最新目录。")
 
 
 def review_history(row, decision=None, reason=None, reviewer=None):
@@ -431,8 +443,8 @@ def main():
         c != "review" or not o.decision
     ):
         a.error("复核参数仅用于 review ID --decision ... --reviewer ... --reason ...")
-    if c == "review" and o.dry_run:
-        a.error("查看复核记录请用 review ID，不支持 --dry-run")
+    if o.dry_run and c not in batch_commands | {"install", "uninstall", "update", "rollback"}:
+        a.error("--dry-run 仅适用于安装、卸载、升级、回滚和批量安装或卸载")
     if o.limit < 1:
         a.error("--limit 只能是正数")
     if c != "sync" and (o.incremental or o.all):
@@ -530,11 +542,11 @@ def main():
                 except (OSError, ValueError, KeyError, reg.zipfile.BadZipFile) as e:
                     failures.append([s, str(e)])
             reg.dump("reports/network.json", failures)
+            if failures:
+                sys.exit("来源同步不完整，未重建索引。请查看 reports/network.json")
         if o.intake:
             import intake
 
-            if failures:
-                sys.exit("来源同步不完整，已停止自动收录")
             admission = {}
 
             def review(current, previous):
@@ -549,8 +561,6 @@ def main():
         rows = reg.read("catalog/index.json")
         validate(rows)
         pages(rows)
-        if failures:
-            sys.exit(str(failures))
     elif c == "init":
         reg.database(rows)
         result = len(rows)

@@ -1,4 +1,5 @@
 import json
+import sys
 import threading
 import urllib.request
 import zipfile
@@ -86,6 +87,39 @@ def test_sync(tmp_path, monkeypatch):
             )
     assert r.build(["test/demo"])["unique"] == 1
     assert r.build(["test/demo"])["new"] == 0
+
+
+@pytest.mark.parametrize("flags", [[], ["--all"], ["--intake"]])
+def test_failed_sync_stops_before_rebuild(tmp_path, monkeypatch, flags):
+    monkeypatch.chdir(tmp_path)
+    r.dump("config/sources.yaml", ["org/bad", "org/good"])
+    r.dump("catalog/schema.json", {})
+    r.dump("catalog/index.json", [{"id": "original"}])
+    attempted = []
+
+    def sync(source, *, force):
+        attempted.append(source)
+        if source == "org/bad":
+            raise OSError("offline")
+
+    monkeypatch.setattr(r, "sync", sync)
+    monkeypatch.setattr(r, "build", lambda *a, **kw: pytest.fail("partial rebuild"))
+    monkeypatch.setattr(sys, "argv", ["skillhub", "sync", *flags])
+    with pytest.raises(SystemExit, match="reports/network.json"):
+        cli.main()
+    assert attempted == ["org/bad", "org/good"]
+    assert r.read("reports/network.json") == [["org/bad", "offline"]]
+    assert r.read("catalog/index.json") == [{"id": "original"}]
+
+
+@pytest.mark.parametrize("command", ["build", "sync", "init", "translate", "review"])
+def test_unsupported_preview_is_rejected(command, monkeypatch, capsys):
+    monkeypatch.setattr(sys, "argv", ["skillhub", command, "--dry-run"])
+    monkeypatch.setattr(r, "read", lambda *a: pytest.fail("should reject before loading"))
+    with pytest.raises(SystemExit) as exc:
+        cli.main()
+    assert exc.value.code == 2
+    assert "--dry-run" in capsys.readouterr().err
 
 
 def test_rpc():

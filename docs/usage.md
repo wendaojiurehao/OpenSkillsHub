@@ -150,7 +150,7 @@ python skillhub.py installed
 | 回滚 | `rollback ID --dest 目录` | 恢复上一份备份及其已保存的版本锁 |
 | 卸载 | `uninstall ID --dest 目录` | 仅移除未被修改的托管副本，保留备份 |
 
-以上参数接在 `python skillhub.py` 后，可附加 `--dry-run`。多个平台可能共用同一目录。备份位于目标根目录同级的 `.skillhub-backups-*`，不要并发修改同一目录。
+以上参数接在 `python skillhub.py` 后，可附加 `--dry-run`。预览和执行结果中的 `pin` 表示操作后的锁定提交，卸载时显示移除前的锁定提交，`null` 表示未锁定。多个平台可能共用同一目录。备份位于目标根目录同级的 `.skillhub-backups-*`，不要并发修改同一目录。
 
 ### 批量安装、卸载与清单迁移
 
@@ -187,4 +187,4 @@ python skillhub.py batch-install --manifest ./data/selection.json --dest ./data/
 | 风险与版本 | `get_security_report`、`list_installed_skills`、`check_skill_updates` |
 | 安装预览说明 | `get_install_instructions` |
 
-版本比较基于提交号，新的上游提交可能尚无可安装的归档。
+`get_skill_details` 和 `get_security_report` 的 `query` 支持用空格分隔多个 ID，按输入顺序返回匹配记录，重复 ID 只返回一次。版本比较基于提交号，新的上游提交可能尚无可安装的归档。

@@ -6,6 +6,7 @@ on:
       - 'web/**'
       - 'catalog/index.json'
       - 'scripts/build_pages.py'
+      - 'scripts/check_pages.py'
       - 'catalog_view.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
@@ -27,6 +28,11 @@ jobs:
       - run: python3 skillhub.py validate
       - run: python3 -m pytest -q tests/test_pages.py
       - run: python3 scripts/build_pages.py
+      - name: Test the static catalog before uploading
+        run: |
+          python3 -m pip install playwright==1.66.1
+          python3 -m playwright install --with-deps chromium --only-shell
+          python3 scripts/check_pages.py
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: dist/pages

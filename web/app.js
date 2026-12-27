@@ -89,7 +89,12 @@ function theme(dark) {
   document.documentElement.classList.toggle("dark", dark);
   $("theme").replaceChildren(icon(dark ? "sun" : "moon"));
 }
-theme(pref("dark", matchMedia("(prefers-color-scheme:dark)").matches));
+const storedDark = pref("dark", null);
+theme(
+  typeof storedDark === "boolean"
+    ? storedDark
+    : matchMedia("(prefers-color-scheme:dark)").matches,
+);
 $("theme").onclick = () => {
   const dark = !document.documentElement.classList.contains("dark");
   theme(dark);
@@ -205,7 +210,10 @@ const filterLabels = {
         unreviewed: "无静态命中",
       })[v] || v,
   ],
-  archive: ["本地归档", (v) => ({ yes: "已归档", no: "仅索引" })[v] || v],
+  archive: [
+    staticCatalog ? "仓库归档" : "本地归档",
+    (v) => ({ yes: "已归档", no: "仅索引" })[v] || v,
+  ],
   license: ["许可线索", (v) => (v === "unknown" ? "未识别" : v)],
   repo: ["来源仓库", (v) => v],
   licenseState: ["许可依据", (v) => licenseShort[v] || v],
@@ -219,15 +227,21 @@ function emptyLocal() {
     index_available: false,
   };
 }
+const storedLayout = pref("layout", "grid");
 let data = [],
   local = emptyLocal(),
   view = "all",
   page = 0,
   localState = "",
-  layout = pref("layout", "grid"),
+  layout = storedLayout === "rows" ? "rows" : "grid",
   busy = false,
   ready = false;
-const saved = new Set(pref("saved", []));
+const storedSaved = pref("saved", []);
+const saved = new Set(
+  Array.isArray(storedSaved)
+    ? storedSaved.filter((id) => typeof id === "string")
+    : [],
+);
 const installed = (r) => (local.installed || []).find((x) => x.id === r.id);
 const license = (r) => r.license_evidence?.candidate || r.license || "unknown";
 const categoryIcons = [
@@ -318,28 +332,30 @@ function card(r) {
   const open = button(name, r.name, () => details(r), "open");
   open.title = r.name;
   add(name, "span", "origin", r.repository).title = r.repository;
-  const save = button(
-    head,
-    "",
-    () => {
-      const had = saved.has(r.id);
-      if (had) saved.delete(r.id);
-      else saved.add(r.id);
-      store("saved", [...saved]);
-      mark();
-      notify(had ? "已取消收藏" : "已加入我的收藏");
-      if (view === "saved") render();
-    },
-    "save",
-  );
-  save.append(icon("bookmark"));
-  function mark() {
-    const on = saved.has(r.id);
-    save.setAttribute("aria-pressed", on);
-    save.title = on ? "取消收藏" : "收藏";
-    save.setAttribute("aria-label", save.title + " " + r.name);
+  if (!r._localOnly) {
+    const save = button(
+      head,
+      "",
+      () => {
+        const had = saved.has(r.id);
+        if (had) saved.delete(r.id);
+        else saved.add(r.id);
+        store("saved", [...saved]);
+        mark();
+        notify(had ? "已取消收藏" : "已加入我的收藏");
+        if (view === "saved") render();
+      },
+      "save",
+    );
+    save.append(icon("bookmark"));
+    const mark = () => {
+      const on = saved.has(r.id);
+      save.setAttribute("aria-pressed", on);
+      save.title = on ? "取消收藏" : "收藏";
+      save.setAttribute("aria-label", save.title + " " + r.name);
+    };
+    mark();
   }
-  mark();
   const summary = featured[r.rank]?.[4] || r.description_zh || r.description;
   add(
     entry,
@@ -558,7 +574,9 @@ function render() {
   results.slice(page * size, (page + 1) * size).forEach(card);
   if (!results.length) {
     const empty = add($("list"), "div", "empty");
-    const first = view === "saved" && !data.some((r) => saved.has(r.id));
+    const first =
+      view === "saved" &&
+      !data.some((r) => !r._localOnly && saved.has(r.id));
     add(
       empty,
       "h3",
