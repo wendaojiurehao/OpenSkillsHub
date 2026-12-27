@@ -1,0 +1,143 @@
+name: automatic-release
+on:
+  workflow_run:
+    workflows: [offline-checks]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: automatic-release-main
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    if: >-
+      github.repository == 'wendaojiurehao/OpenSkillsHub' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch') &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_sha == github.sha &&
+      vars.PAUSE_AUTO_RELEASE != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      action: ${{ steps.plan.outputs.action }}
+      version: ${{ steps.plan.outputs.version }}
+      latest: ${{ steps.plan.outputs.latest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECK_PATH: ${{ github.event.workflow_run.path }}
+        run: |
+          test "$CHECK_PATH" = .github/workflows/check.yml
+          repo="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          latest=$(gh api "$repo/releases/latest" --jq .tag_name)
+          python3 scripts/auto_release.py "$latest" | tee -a "$GITHUB_OUTPUT"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT" >> "$GITHUB_STEP_SUMMARY"
+
+  propose:
+    needs: plan
+    if: needs.plan.outputs.action == 'bump'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      revision: ${{ steps.pr.outputs.revision }}
+      number: ${{ steps.pr.outputs.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.plan.outputs.version }}
+          LATEST: ${{ needs.plan.outputs.latest }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          test "$(gh api "$repo/releases/latest" --jq .tag_name)" = "$LATEST"
+          branch="auto-release/v$VERSION-$GITHUB_SHA"
+          python3 scripts/auto_release.py "$LATEST" --write
+          git add -- pyproject.toml services.py CHANGELOG.md
+          git diff --cached --check
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Release v$VERSION"
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git fetch origin "refs/heads/$branch"
+            test "$(git rev-parse FETCH_HEAD^)" = "$GITHUB_SHA"
+            git diff --exit-code HEAD FETCH_HEAD
+            revision=$(git rev-parse FETCH_HEAD)
+          else
+            git push origin "HEAD:refs/heads/$branch"
+            revision=$(git rev-parse HEAD)
+          fi
+          number=$(gh pr list --base main --head "$branch" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            number=$(gh api "$repo/pulls" -f base=main -f head="$branch" \
+              -f title="Release v$VERSION" -f body="Automatic patch for $GITHUB_SHA. Cross-platform checks required." --jq .number)
+          fi
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+  verify:
+    needs: propose
+    uses: ./.github/workflows/check.yml
+    with:
+      revision: ${{ needs.propose.outputs.revision }}
+
+  merge:
+    needs: [plan, propose, verify]
+    if: vars.PAUSE_AUTO_RELEASE != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: write
+      pull-requests: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ needs.propose.outputs.revision }}
+          NUMBER: ${{ needs.propose.outputs.number }}
+          VERSION: ${{ needs.plan.outputs.version }}
+          LATEST: ${{ needs.plan.outputs.latest }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          api="$repo/pulls/$NUMBER"
+          export BRANCH="auto-release/v$VERSION-$GITHUB_SHA"
+          gh api "$api" | jq -e '.state == "open" and .mergeable and
+            .user.login == "github-actions[bot]" and .base.ref == "main" and
+            .base.sha == env.GITHUB_SHA and .head.sha == env.REVISION and
+            .head.ref == env.BRANCH and .head.repo.full_name == env.GITHUB_REPOSITORY'
+          test "$(gh api "$repo/releases/latest" --jq .tag_name)" = "$LATEST"
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          merged=$(gh api --method PUT "$api/merge" -f sha="$REVISION" -f merge_method=squash | jq -er 'select(.merged) | .sha')
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$merged"
+          # A GITHUB_TOKEN merge does not generate a push workflow.
+          gh workflow run check.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+  publish:
+    needs: plan
+    if: needs.plan.outputs.action == 'publish' && vars.PAUSE_AUTO_RELEASE != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          gh workflow run release.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f create_draft=true -f checked_run="$RUN"
