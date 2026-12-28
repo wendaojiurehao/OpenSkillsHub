@@ -12,7 +12,7 @@
 
 ## 在线目录更新
 
-每天北京时间 09:23 计划启动同步。系统发现候选仓库，逐包检查新技能，校验目录和统计后按配置创建更新 PR。系统在本次更新分支上直接启动 `offline-checks`，只有对应提交通过检查且满足主分支保护规则时才自动合并并发布 GitHub Pages。超时或检查失败时，PR 留给维护者处理。可在[维护记录](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)查看结果。
+每天北京时间 09:23 计划启动同步。系统发现候选仓库，逐包检查新技能，校验目录和统计后按配置创建更新 PR。只有本次 PR 对应提交通过 `offline-checks` 且满足主分支保护规则时才自动合并并发布 GitHub Pages。未配置专用令牌时可能需要人工批准检查。可在[维护记录](https://github.com/wendaojiurehao/OpenSkillsHub/actions/workflows/sync.yml)查看结果。
 
 网页详情中的“自动筛选通过”表示该版本满足[索引收录规则](maintenance.md#自动收录)。使用前仍需检查原始文件、依赖和许可。自动收录只公开目录信息与固定版本链接，不会安装、激活或执行技能。
 

@@ -64,8 +64,9 @@ jobs:
     timeout-minutes: 12
     outputs:
       number: ${{ steps.pr.outputs.number }}
-      head: ${{ steps.pr.outputs.head }}
-      branch: ${{ steps.pr.outputs.branch }}
+      author: ${{ steps.pr.outputs.author }}
+      head: ${{ steps.push.outputs.head }}
+      branch: ${{ steps.push.outputs.branch }}
     permissions:
       actions: read
       contents: write
@@ -76,8 +77,8 @@ jobs:
         with:
           name: index-preview
           path: preview
-      - name: Create a PR only for the validated tree
-        id: pr
+      - name: Push only the validated tree
+        id: push
         env:
           GH_TOKEN: ${{ github.token }}
           CHECKED_TREE: ${{ needs.collect.outputs.tree }}
@@ -91,32 +92,49 @@ jobs:
           test "$(git write-tree)" = "$CHECKED_TREE"
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh public skill metadata'
           git push origin "$branch"
-          number=$(gh api "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" \
-            -f title='Refresh public skill metadata' \
-            -f body="Automated catalog update. [Validation results]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)" --jq .number)
-          echo "number=$number" >> "$GITHUB_OUTPUT"
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
+      - name: Open the index PR with the repository-scoped credential
+        id: pr
+        if: steps.push.outputs.head
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_PR_TOKEN || github.token }}
+          BRANCH: ${{ steps.push.outputs.branch }}
+          HEAD_SHA: ${{ steps.push.outputs.head }}
+        run: |
+          pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$BRANCH" \
+            -f title='Refresh public skill metadata' \
+            -f body="Automated catalog update. [Validation results]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)")
+          jq -e '.base.ref == "main" and .base.sha == env.GITHUB_SHA and
+            .head.repo.full_name == env.GITHUB_REPOSITORY and
+            .head.ref == env.BRANCH and .head.sha == env.HEAD_SHA and
+            (.user.login == env.GITHUB_REPOSITORY_OWNER or .user.login == "github-actions[bot]")' <<< "$pr"
+          if [ "$(jq -r .user.login <<< "$pr")" = 'github-actions[bot]' ]; then
+            echo "::warning::INDEX_PR_TOKEN is missing. Approve the PR workflow manually."
+          fi
+          jq -r '"number=\(.number)\nauthor=\(.user.login)"' <<< "$pr" >> "$GITHUB_OUTPUT"
   verify:
     needs: propose
     if: needs.propose.outputs.number && vars.AUTO_INDEX_MERGE == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
-      actions: write
+      actions: read
       contents: read
+      pull-requests: read
     outputs:
       checked: ${{ steps.checks.outputs.checked }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Dispatch offline checks for the validated branch
+      - name: Wait for the required pull request checks
         id: checks
         env:
           GH_TOKEN: ${{ github.token }}
           HEAD_SHA: ${{ needs.propose.outputs.head }}
           BRANCH: ${{ needs.propose.outputs.branch }}
+          NUMBER: ${{ needs.propose.outputs.number }}
         run: |
           python3 scripts/check_index_branch.py
           echo "checked=$HEAD_SHA" >> "$GITHUB_OUTPUT"
@@ -140,6 +158,7 @@ jobs:
           NUMBER: ${{ needs.propose.outputs.number }}
           HEAD_SHA: ${{ needs.propose.outputs.head }}
           BRANCH: ${{ needs.propose.outputs.branch }}
+          AUTHOR: ${{ needs.propose.outputs.author }}
         run: |
           api="repos/$GITHUB_REPOSITORY/pulls/$NUMBER"
           for attempt in {1..20}; do
@@ -149,7 +168,7 @@ jobs:
           done
           jq -e '.state == "open" and .mergeable and .base.ref == "main" and
             .mergeable_state == "clean" and .draft == false and
-            .user.login == "github-actions[bot]" and .head.ref == env.BRANCH and
+            .user.login == env.AUTHOR and .head.ref == env.BRANCH and
             all(.labels[]; .name != "manual-merge") and
             .base.sha == env.GITHUB_SHA and .head.sha == env.HEAD_SHA and
             .head.repo.full_name == env.GITHUB_REPOSITORY' <<< "$pr"

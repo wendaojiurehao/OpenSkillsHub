@@ -102,7 +102,7 @@ python skillhub.py report --period monthly
 
 1. 在只读任务中同步已配置来源并自动收录候选，生成报告，运行测试、索引校验、代码检查和网站构建。可选的 Code Search 限流时，已配置来源仍可更新。
 2. [发布前检查](../scripts/check_refresh.py)核对来源完整性、归档清单、统计快照、变更路径和首页手写区。检查失败时停止，诊断信息保存在 `index-preview` 产物中。
-3. 仅从 `main` 创建本轮更新 PR。写入任务比对 Git 文件树。开启自动合并后，`verify` 在本轮 `index-update-*` 分支显式调度 `check.yml`，仅跟踪 API 返回的运行 ID，逐次核对仓库、工作流、事件、分支和提交。最多等待 55 分钟，容纳 macOS 运行机器分配重试。检查失败、提交变化、冲突或 `manual-merge` 标签都会阻止合并。
+3. 仅从 `main` 创建本轮更新 PR。写入任务比对 Git 文件树，推送 `index-update-*` 分支后再创建 PR。开启自动合并后，`verify` 只读查询本次 PR 的 `check.yml` 检查，锁定运行 ID，逐次核对仓库、工作流、事件、PR 编号、分支和提交。最多等待 55 分钟，容纳 macOS 运行机器分配重试。检查失败、提交变化、冲突或 `manual-merge` 标签都会阻止合并。
 4. 自动合并采用 squash。机器人提交不会触发常规推送部署，因此合并成功后单独触发 [Pages](../.github/workflows/pages.yml)。部署失败可从 `main` 手动重跑 Pages。
 
 在仓库 Settings → Secrets and variables → Actions → Variables 设置以下变量。手动运行维护时，默认只读预览，勾选 `propose` 才创建 PR，是否合并仍由第二个开关控制。
@@ -112,7 +112,13 @@ python skillhub.py report --period monthly
 | `AUTO_INDEX_PR` | 定时创建更新 PR | 定时只做预览 |
 | `AUTO_INDEX_MERGE` | 自动合并本轮通过检查的 PR 并发布 | 仅创建 PR，等待人工处理 |
 
-自动合并需要启用两个变量、允许 Actions 创建 PR，并允许 squash 合并。机器人 PR 事件可能显示 `action_required`；请在 `verify` 日志中查看显式调度的独立检查链接。工作流不会代批 PR，合并仍受主分支保护。显式检查失败、缺失或超时时停止；可从最新 `main` 手动运行来源维护并选择 `propose`。旧 PR 应先核对是否已被后续更新取代。无需迁移索引或安装记录。
+无人值守运行还需启用两个变量、允许 squash 合并，并由仓库所有者完成以下一次性配置：
+
+1. [创建细粒度令牌](https://github.com/settings/personal-access-tokens/new?name=OpenSkillsHub-daily-index&pull_requests=write)，限定为当前仓库，授予 `Pull requests: Read and write`，其余保留默认只读元数据。不要授予代码写入、工作流修改或管理权限。设置到期日并在到期前轮换。
+2. 在仓库 Settings → Secrets and variables → Actions → **Secrets** 添加 `INDEX_PR_TOKEN`。不要将令牌写进 Variables、仓库、日志或聊天。它只传入创建目录 PR 的步骤。推送分支、读取检查、合并和部署继续使用每个任务独立的 `GITHUB_TOKEN`。
+3. 在 `main` 手动运行来源维护，勾选 `propose`。核对 `verify` 日志中的运行链接、三平台检查、合并记录和 Pages 部署。`index-update-*` 不属于作者 PR 自动合并分支，仍由来源维护任务独立核验。
+
+未设置密钥时，回退到 `GITHUB_TOKEN` 建 PR，GitHub 可能要求人工批准该 PR 的工作流；此时在确认来源及改动后选择 **Approve workflows to run**。过期或权限不足的令牌会导致建 PR 失败，更新密钥后重新运行。独立的 `workflow_dispatch` 成功不能代替 PR 的必需检查。参见 [GitHub 的触发规则](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs)。旧 PR 应先核对是否已被后续更新取代。无需迁移索引或安装记录。
 
 ## 页面生成与验证
 
