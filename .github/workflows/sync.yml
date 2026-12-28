@@ -63,7 +63,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     outputs:
-      merged: ${{ steps.merge.outputs.merged }}
+      number: ${{ steps.pr.outputs.number }}
+      head: ${{ steps.pr.outputs.head }}
+      branch: ${{ steps.pr.outputs.branch }}
     permissions:
       actions: read
       contents: write
@@ -94,60 +96,69 @@ jobs:
             -f body="Automated catalog update. [Validation results]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)" --jq .number)
           echo "number=$number" >> "$GITHUB_OUTPUT"
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - name: Wait for offline checks on this PR
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: propose
+    if: needs.propose.outputs.number && vars.AUTO_INDEX_MERGE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      actions: write
+      contents: read
+    outputs:
+      checked: ${{ steps.checks.outputs.checked }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Dispatch offline checks for the validated branch
         id: checks
-        if: steps.pr.outputs.number && vars.AUTO_INDEX_MERGE == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-          HEAD_SHA: ${{ steps.pr.outputs.head }}
-          NUMBER: ${{ steps.pr.outputs.number }}
+          HEAD_SHA: ${{ needs.propose.outputs.head }}
+          BRANCH: ${{ needs.propose.outputs.branch }}
         run: |
-          export EXPECTED_BRANCH="index-update-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
-          runs="repos/$GITHUB_REPOSITORY/actions/workflows/check.yml/runs?event=pull_request&head_sha=$HEAD_SHA&per_page=1"
-          notified=false
-          for attempt in {1..40}; do
-            state=$(gh api "$runs" | jq -r '
-              .workflow_runs[0] | select(.head_sha == env.HEAD_SHA and
-                .head_repository.full_name == env.GITHUB_REPOSITORY and
-                .head_branch == env.EXPECTED_BRANCH) |
-              if .status == "completed" then .conclusion else .status end')
-            case "$state" in
-              success) echo "passed=true" >> "$GITHUB_OUTPUT"; exit 0 ;;
-              action_required|waiting)
-                if [ "$notified" = false ]; then
-                  echo "::notice::Review and approve offline-checks for PR #$NUMBER before timeout."
-                  notified=true
-                fi
-                sleep 10 ;;
-              ""|queued|in_progress|pending|requested) sleep 10 ;;
-              *) break ;;
-            esac
-          done
-          echo "::warning::PR #$NUMBER requires manual review. offline-checks: ${state:-missing}"
-          exit 1
+          python3 scripts/check_index_branch.py
+          echo "checked=$HEAD_SHA" >> "$GITHUB_OUTPUT"
+  merge:
+    needs: [propose, verify]
+    if: >-
+      vars.AUTO_INDEX_MERGE == 'true' && needs.propose.outputs.number &&
+      needs.verify.outputs.checked == needs.propose.outputs.head
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      merged: ${{ steps.merge.outputs.merged }}
+    steps:
       - name: Merge only this run's PR at its verified commit
         id: merge
-        if: steps.pr.outputs.number && vars.AUTO_INDEX_MERGE == 'true' && steps.checks.outputs.passed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-          NUMBER: ${{ steps.pr.outputs.number }}
-          HEAD_SHA: ${{ steps.pr.outputs.head }}
+          NUMBER: ${{ needs.propose.outputs.number }}
+          HEAD_SHA: ${{ needs.propose.outputs.head }}
+          BRANCH: ${{ needs.propose.outputs.branch }}
         run: |
           api="repos/$GITHUB_REPOSITORY/pulls/$NUMBER"
-          for attempt in {1..10}; do
+          for attempt in {1..20}; do
             pr=$(gh api "$api")
-            if jq -e '.mergeable != null' <<< "$pr" >/dev/null; then break; fi
-            sleep 2
+            if jq -e '.mergeable_state == "clean"' <<< "$pr" >/dev/null; then break; fi
+            sleep 3
           done
           jq -e '.state == "open" and .mergeable and .base.ref == "main" and
+            .mergeable_state == "clean" and .draft == false and
+            .user.login == "github-actions[bot]" and .head.ref == env.BRANCH and
+            all(.labels[]; .name != "manual-merge") and
             .base.sha == env.GITHUB_SHA and .head.sha == env.HEAD_SHA and
             .head.repo.full_name == env.GITHUB_REPOSITORY' <<< "$pr"
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
           gh api --method PUT "$api/merge" -f sha="$HEAD_SHA" -f merge_method=squash | jq -e '.merged == true'
           echo "merged=true" >> "$GITHUB_OUTPUT"
   publish:
-    needs: propose
-    if: needs.propose.outputs.merged == 'true'
+    needs: merge
+    if: needs.merge.outputs.merged == 'true'
     runs-on: ubuntu-latest
     permissions:
       actions: write
