@@ -6,6 +6,10 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
+| 2026-12-28 02:12:35 | [frontend-design](https://github.com/gauravb4875-ux/SP2.0/blob/78ab227558741314c1bc299cb16e359e1f46675a/skills/frontend-design/SKILL.md) | 前端开发 | 自动筛选通过 |
+| 2026-12-28 02:12:31 | [ui-styling](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/ui-styling/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2026-12-28 02:12:29 | [skill-creator](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/skill-creator/SKILL.md) | Skills 创建与管理 | 自动筛选通过 |
+| 2026-12-28 02:12:28 | [canvas-design](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/canvas-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
 | 2026-12-28 01:45:36 | [github-year-review](https://github.com/malilion/RecapLion/blob/c5be5694e3a22b7b1c8aea04602bb7a9aaf98ffa/skills/github-year-review/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
 | 2026-12-28 01:45:35 | [git-commit-message](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-commit-message/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
 | 2026-12-28 01:45:35 | [git-gpg-signing](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-gpg-signing/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
@@ -42,7 +46,3 @@
 | 2026-12-28 01:45:30 | [thinking-partner](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thinking-partner/SKILL.md) | 其他与待分类 | 自动筛选通过 |
 | 2026-12-28 01:45:30 | [thought-mining](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thought-mining/SKILL.md) | 其他与待分类 | 自动筛选通过 |
 | 2026-12-28 01:45:30 | [ui-design](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/ui-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [version-planner](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/version-planner/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [vision-exploration](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/vision-exploration/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [weekly-report](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/weekly-report/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:29 | [create-template-function](https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/.claude/skills/create-template-function/SKILL.md) | 其他与待分类 | 自动筛选通过 |

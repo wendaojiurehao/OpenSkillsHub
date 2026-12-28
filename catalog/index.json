@@ -95490,8 +95490,8 @@
   "author": "citrolabs",
   "repository": "citrolabs/ego-lite",
   "source_path": ".github/dev-skills/ego-lite-simplify/SKILL.md",
-  "source_url": "https://github.com/citrolabs/ego-lite/blob/2240a0a7920fd185bbd79394d5c7a804c9892349/.github/dev-skills/ego-lite-simplify/SKILL.md",
-  "commit_sha": "2240a0a7920fd185bbd79394d5c7a804c9892349",
+  "source_url": "https://github.com/citrolabs/ego-lite/blob/98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f/.github/dev-skills/ego-lite-simplify/SKILL.md",
+  "commit_sha": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106946,8 +106946,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106987,8 +106987,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "automations/benny/skills/setup-benny/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/automations/benny/skills/setup-benny/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/automations/benny/skills/setup-benny/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107028,8 +107028,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "automations/benny/skills/triage-issue-reports/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/automations/benny/skills/triage-issue-reports/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/automations/benny/skills/triage-issue-reports/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107069,8 +107069,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/architect/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/architect/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/architect/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107110,8 +107110,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/arena/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/arena/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/arena/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107151,8 +107151,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/automate-me/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/automate-me/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/automate-me/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107192,8 +107192,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/benchmark-checklist/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/benchmark-checklist/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/benchmark-checklist/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107233,8 +107233,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/blast-radius/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/blast-radius/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/blast-radius/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107274,8 +107274,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/correct/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/correct/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/correct/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107315,8 +107315,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/create-formal-verification-skill/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-formal-verification-skill/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/create-formal-verification-skill/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107356,8 +107356,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/create-verification-skill/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-verification-skill/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/create-verification-skill/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107397,8 +107397,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/figure-it-out/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/figure-it-out/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/figure-it-out/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107438,8 +107438,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/how/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/how/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/how/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107479,8 +107479,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/in-your-own-words/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/in-your-own-words/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/in-your-own-words/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107520,8 +107520,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/interrogate/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/interrogate/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/interrogate/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107561,8 +107561,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/ketchup-video/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup-video/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/ketchup-video/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107602,8 +107602,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/ketchup/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/ketchup/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107643,8 +107643,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/maintain-formal-verification-skill/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-formal-verification-skill/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/maintain-formal-verification-skill/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107684,8 +107684,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/maintain-verification-skill/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-verification-skill/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/maintain-verification-skill/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107725,8 +107725,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/make-bot-ui/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/make-bot-ui/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/make-bot-ui/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107766,8 +107766,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/no-comments/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-comments/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/no-comments/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107807,8 +107807,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/no-prose/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-prose/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/no-prose/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107848,8 +107848,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/poteto-help/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-help/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/poteto-help/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107889,8 +107889,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/poteto-mode/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-mode/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/poteto-mode/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107932,8 +107932,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-attack-the-premise/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-attack-the-premise/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-attack-the-premise/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -107973,8 +107973,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-boundary-discipline/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-boundary-discipline/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-boundary-discipline/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108014,8 +108014,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-build-the-lever/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-build-the-lever/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-build-the-lever/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108055,8 +108055,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-encode-lessons-in-structure/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-encode-lessons-in-structure/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-encode-lessons-in-structure/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108096,8 +108096,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-exhaust-the-design-space/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-exhaust-the-design-space/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-exhaust-the-design-space/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108137,8 +108137,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-experience-first/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-experience-first/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-experience-first/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108178,8 +108178,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-explain-the-number/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-explain-the-number/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-explain-the-number/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108219,8 +108219,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-fix-root-causes/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-fix-root-causes/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-fix-root-causes/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108260,8 +108260,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-foundational-thinking/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-foundational-thinking/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-foundational-thinking/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108301,8 +108301,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-guard-the-context-window/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-guard-the-context-window/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-guard-the-context-window/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108342,8 +108342,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-laziness-protocol/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-laziness-protocol/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-laziness-protocol/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108383,8 +108383,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-make-operations-idempotent/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-make-operations-idempotent/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-make-operations-idempotent/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108424,8 +108424,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108465,8 +108465,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-minimize-reader-load/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-minimize-reader-load/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-minimize-reader-load/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108506,8 +108506,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-model-the-domain/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-model-the-domain/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-model-the-domain/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108547,8 +108547,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-outcome-oriented-execution/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-outcome-oriented-execution/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-outcome-oriented-execution/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108588,8 +108588,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-prove-it-works/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-prove-it-works/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-prove-it-works/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108629,8 +108629,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-redesign-from-first-principles/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-redesign-from-first-principles/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-redesign-from-first-principles/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108670,8 +108670,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-separate-before-serializing-shared-state/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108711,8 +108711,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-sequence-verifiable-units/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-sequence-verifiable-units/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-sequence-verifiable-units/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108752,8 +108752,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-subtract-before-you-add/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-subtract-before-you-add/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-subtract-before-you-add/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108793,8 +108793,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-test-behavior-not-implementation/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-test-behavior-not-implementation/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-test-behavior-not-implementation/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108834,8 +108834,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/principle-type-system-discipline/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-type-system-discipline/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/principle-type-system-discipline/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108875,8 +108875,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/recall/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/recall/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/recall/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108916,8 +108916,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/reflect/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reflect/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/reflect/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108957,8 +108957,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/reframe/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reframe/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/reframe/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -108998,8 +108998,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/setup-pstack/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/setup-pstack/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/setup-pstack/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109039,8 +109039,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/show-me-your-work/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/show-me-your-work/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/show-me-your-work/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109080,8 +109080,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/statechart/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/statechart/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/statechart/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109123,8 +109123,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/swarm/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/swarm/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/swarm/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109164,8 +109164,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/tdd/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/tdd/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/tdd/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109205,8 +109205,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/teach/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/teach/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/teach/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109246,8 +109246,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/technical-writing/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/technical-writing/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/technical-writing/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109287,8 +109287,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/typescript-best-practices/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/typescript-best-practices/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/typescript-best-practices/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109328,8 +109328,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/unslop/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/unslop/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/unslop/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109369,8 +109369,8 @@
   "author": "backnotprop",
   "repository": "backnotprop/pstack",
   "source_path": "skills/why/SKILL.md",
-  "source_url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/why/SKILL.md",
-  "commit_sha": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+  "source_url": "https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/skills/why/SKILL.md",
+  "commit_sha": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -143914,5 +143914,173 @@
   "auto_indexed": true,
   "description_zh": null,
   "translation_zh": null
+ },
+ {
+  "id": "8dd31d1fade79da3",
+  "name": "canvas-design",
+  "description": "Visual art and static design creation. Outputs: .png, .pdf documents. Capabilities: poster design, infographics, visual art, design philosophy creation, composition, layout. Actions: create, design, compose, generate posters/art/infographics. Keywords: poster, infographic, visual art, canvas, composition, layout, PDF design, PNG creation, graphic design, visual hierarchy, design philosophy, aesthetic movement, static design, printable, artwork. Use when: creating posters, designing infographics, generating visual art, making static designs, producing printable materials, expressing design philosophies visually.",
+  "author": "dige04",
+  "repository": "dige04/hieu-ccsetup",
+  "source_path": "config/skills/canvas-design/SKILL.md",
+  "source_url": "https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/canvas-design/SKILL.md",
+  "commit_sha": "a1f81e446f2e6c1392dcde160009946d2a079133",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "config/skills/canvas-design/LICENSE.txt"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 83,
+  "local_path": null,
+  "content_hash": "ab04f7b56476a2922a8bbb8e86550710b56627c748d2c5b3ad8104bcca9f54b0",
+  "package_hash": "b526451ceb96e0f35fb2dd9d63daca633a2255fe2fdf943d994faa7daaa0b379",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T02:12:28+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": "创作平面视觉设计",
+  "translation_zh": null
+ },
+ {
+  "id": "af9181de0f91084f",
+  "name": "skill-creator",
+  "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations.",
+  "author": "dige04",
+  "repository": "dige04/hieu-ccsetup",
+  "source_path": "config/skills/skill-creator/SKILL.md",
+  "source_url": "https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/skill-creator/SKILL.md",
+  "commit_sha": "a1f81e446f2e6c1392dcde160009946d2a079133",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "config/skills/skill-creator/LICENSE.txt"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "ba8e97e7f366e39f23915530859191f74ccb48c0e014065f7231f8d5bea110b9",
+  "package_hash": "c8213f8688efc5c545a85d21020e8ba179531c83ed64573ff8c50f72975ff007",
+  "categories": [
+   "Skills 创建与管理"
+  ],
+  "primary_category": "Skills 创建与管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T02:12:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": "创建与改进 Agent 技能",
+  "translation_zh": "创造有效技能的指南。 当用户想要创建新的技能(或更新现有技能),以专业知识、工作流程或工具集成方式扩展克劳德的能力时,应当使用这一技能。"
+ },
+ {
+  "id": "1a3d96d04ec37b90",
+  "name": "ui-styling",
+  "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+  "author": "dige04",
+  "repository": "dige04/hieu-ccsetup",
+  "source_path": "config/skills/ui-styling/SKILL.md",
+  "source_url": "https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/ui-styling/SKILL.md",
+  "commit_sha": "a1f81e446f2e6c1392dcde160009946d2a079133",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "config/skills/ui-styling/LICENSE.txt"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [
+   "scripts/requirements.txt",
+   "scripts/tests/requirements.txt"
+  ],
+  "file_count": 98,
+  "local_path": null,
+  "content_hash": "7f5b4a0ce2a109779d6ca235543ee7755881c53f0258d526e174bd37fd4c8dd8",
+  "package_hash": "f07307b92ae4795f08942b316f07a26351a5dae201833fc2d65617a93a9c8028",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T02:12:31+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "78f48c91ac5efb3e",
+  "name": "frontend-design",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "author": "gauravb4875-ux",
+  "repository": "gauravb4875-ux/SP2.0",
+  "source_path": "skills/frontend-design/SKILL.md",
+  "source_url": "https://github.com/gauravb4875-ux/SP2.0/blob/78ab227558741314c1bc299cb16e359e1f46675a/skills/frontend-design/SKILL.md",
+  "commit_sha": "78ab227558741314c1bc299cb16e359e1f46675a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "skills/frontend-design/LICENSE.txt"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd",
+  "package_hash": "f27525209ce4538728d1d54b2073957ade83ce36efd405945afdcb9613f3bfe8",
+  "categories": [
+   "前端开发",
+   "UI 与设计"
+  ],
+  "primary_category": "前端开发",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T02:12:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": "设计与实现前端界面",
+  "translation_zh": " 在构建新的UI或重塑已有的UI时,为有特色的,有意的视觉设计提供指导。 有助于美学方向、排版和做出不作为模板默认读取的选择。"
  }
 ]
