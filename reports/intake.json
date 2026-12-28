@@ -1,5 +1,5 @@
 {
- "time": "2026-12-28T02:12:22+00:00",
+ "time": "2026-12-28T08:20:21+00:00",
  "channels": {},
  "cursors": {
   "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
@@ -7,18 +7,6 @@
   "events:": 2
  },
  "pending": [
-  "otivoboy/otivoaibot",
-  "Sri-Kanna/Smart-HR-Management-System",
-  "CodeBloodedCB/MayaVihin",
-  "SAARTHII-AI/Saarthi-AI",
-  "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
-  "prasadneje26/CAP-List-AI",
-  "tamnguyentommy-rgb/Routex_AI_Web_Project",
-  "redwan7anime-del/RK",
-  "computeintelligence/Abagani-Stokvel-Fund",
-  "bhushanofficial69-spec/Rag",
-  "Shixuuu/grokbot-pi-templates",
-  "MrNaveen669/webaksh",
   "AI-Institute-Africa/AIIA-Website--Invoice-and-Receipt-Generator",
   "hackzirov-sketch/Honey",
   "ad-itya-8788/urbanpuneblogs",
@@ -60,435 +48,213 @@
  ],
  "reviewed": [
   {
-   "repository": "backnotprop/pstack",
+   "repository": "DietrichGebert/ponytail",
    "counts": {
-    "accepted": 60,
-    "metadata": 3
+    "accepted": 14
    }
   },
   {
-   "repository": "NVIDIA/SkillSpector",
+   "repository": "htdt/godogen",
    "counts": {
-    "accepted": 1
+    "accepted": 2
    }
   },
   {
-   "repository": "citrolabs/ego-lite",
+   "repository": "tw93/Waza",
    "counts": {
-    "invalid_package": 1,
-    "accepted": 1,
-    "static_check": 2
+    "accepted": 7,
+    "static_check": 2,
+    "duplicate": 7
    }
   },
   {
-   "repository": "dominic-codespoti/pinchy",
+   "repository": "otivoboy/otivoaibot",
    "counts": {
-    "invalid_package": 2,
-    "license_unclear": 2
+    "ValueError": 1
    }
   },
   {
-   "repository": "dige04/hieu-ccsetup",
+   "repository": "Sri-Kanna/Smart-HR-Management-System",
    "counts": {
-    "invalid_package": 2,
-    "static_check": 15,
-    "license_unclear": 42,
-    "accepted": 3
+    "license_unclear": 67
    }
   },
   {
-   "repository": "clawdsolana/OpenClawd",
+   "repository": "CodeBloodedCB/MayaVihin",
+   "counts": {
+    "license_unclear": 67
+   }
+  },
+  {
+   "repository": "SAARTHII-AI/Saarthi-AI",
+   "counts": {
+    "license_unclear": 72
+   }
+  },
+  {
+   "repository": "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "counts": {
+    "license_unclear": 65
+   }
+  },
+  {
+   "repository": "prasadneje26/CAP-List-AI",
+   "counts": {
+    "license_unclear": 75
+   }
+  },
+  {
+   "repository": "tamnguyentommy-rgb/Routex_AI_Web_Project",
+   "counts": {
+    "license_unclear": 78
+   }
+  },
+  {
+   "repository": "redwan7anime-del/RK",
+   "counts": {
+    "license_unclear": 35
+   }
+  },
+  {
+   "repository": "computeintelligence/Abagani-Stokvel-Fund",
    "counts": {
     "ineligible_repository": 1
    }
   },
   {
-   "repository": "JongBatak/OMNI-BOX",
+   "repository": "bhushanofficial69-spec/Rag",
    "counts": {
-    "ineligible_repository": 1
+    "license_unclear": 35
    }
   },
   {
-   "repository": "superhealth/skills-hub",
+   "repository": "Shixuuu/grokbot-pi-templates",
    "counts": {
-    "ineligible_repository": 1
+    "ValueError": 1
    }
   },
   {
-   "repository": "caltseng/life-skills",
+   "repository": "MrNaveen669/webaksh",
    "counts": {
-    "license_unclear": 9
-   }
-  },
-  {
-   "repository": "purvishrivastava27/PathAble-NeuroForge",
-   "counts": {
-    "license_unclear": 42
-   }
-  },
-  {
-   "repository": "gauravb4875-ux/SP2.0",
-   "counts": {
-    "license_unclear": 47,
-    "static_check": 4,
-    "accepted": 1
-   }
-  },
-  {
-   "repository": "The-Interdependency/a0-betatest",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "koya-alt/Catalyst",
-   "counts": {
-    "license_unclear": 69
-   }
-  },
-  {
-   "repository": "marufshik005-stack/mango-shizuka-two",
-   "counts": {
-    "license_unclear": 69
-   }
-  },
-  {
-   "repository": "NthPhantom10/OpenFrontIO-Modded",
-   "counts": {
-    "ineligible_repository": 1
+    "license_unclear": 78
    }
   }
  ],
  "admitted": {
-  "4f2141e1717bb44f": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "cc3d241343b43cfc3c8fa603dec7388fc80bbb7f557c1ba2ec3218a59d95e355"
-  ],
-  "49e0dbba20477672": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "78295c148035df66aafc2faf2bb0b2eec1f303ebaab1054d8f355c11c0165f5a"
-  ],
-  "8ff66f087aed8a44": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "2e5edc7e5653b756d8d0686f831fe466965ba2cf466b5722d168cd7780eb9d49"
-  ],
-  "32db78745dad5960": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "11602f5429bdf8991773840b98177280f7761a24c9894ae8db0794837966da4f"
-  ],
-  "0bb9b3fb86229a8b": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "6885c1694ff4ca4fc6657c3805bdef59eea4eaac32c95d4f372bd786560035c8"
-  ],
-  "29bbdec4eb586c41": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "a1ddc040019b9f0de59896ce1cbfa4ced5aa6e3072d30f7c3d805b9bd7d564d2"
-  ],
-  "a9e2bb4fb5c6e068": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "8fdbd6db156b46ac30ffd982f26f8a71e43e897292830d27dea61f3302f587c7"
-  ],
-  "d4ef6ab03bb11032": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "05a62217cdeeccdf1807a08a6e953784547b4f85cfeea12ee52128d58ef35e21"
-  ],
-  "8dcf38ccde719fe9": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "e00710e634709ae9d9eb5497af4d09bb985852fb0828a5e6847f9efb21fafd16"
-  ],
-  "e52c2dae9485c7ff": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "bfdc61d539900b7df0bf3f95cb5a89049f7c5fe687158c1a5a6dbf982f860876"
-  ],
-  "fc68c3a69c7e29f7": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "831330fe049edb5376d091047c1fead0b44d2e90ecaf87ea845969300beb8baf"
-  ],
-  "99df7670f538c0d3": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "8304e69f4783a78b38d5c5638b1184f7e6c30f94106a82cc907f273d546d1ab0"
-  ],
-  "1aab47ea80a43f97": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "17faaef702810f98ee78e61588cfbf36595448f256ea3673cd64ccefd7171669"
-  ],
-  "4269edef56538b4d": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "b3e56f5156b0f78eac399237c06d617435886dd7655c355b7229748498362c45"
-  ],
-  "d2dab0cfd33de70b": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "a56e65613df2e7563824c4b6d029ace127542c42ca32bcd68990d780f69743ed"
-  ],
-  "f1ff5dbdbaf908f8": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "1126f81a5d4a6830d72ec234f864e58711ec89c1b043dbcb60271f15ce39c392"
-  ],
-  "9119db77edba108a": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "46500b8350b1dc4a4856ca571a5737b7301f664e22dd45c5f23afdae1ad90abf"
-  ],
-  "8ea00057ff33a92c": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "5dfa29b80573e54c02c61159fc84cb12d1f813cf9063ebd27974dd40dc77e096"
-  ],
-  "66c6cfbc9a1b1adf": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "044d20f93365541b1951cdb2f2139ee9e1fa3d9b0ee10c83df908674188f0653"
-  ],
-  "8ea60adf119df711": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "d4f1c421d666637e146424c989206734142add5d9e80b44a8c3cec6a792c5f66"
-  ],
-  "8ba9bb97bb487266": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "0fc184fcb647286a27531023d556c8c518dd4f581be1b87df1022a443b885026"
-  ],
-  "2f670db234c03958": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "27a8422aeab99a37d3704926418cec23eeb9353c58aa8a30863bfc1308dda564"
-  ],
-  "4f780e09cf9519f9": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "b7a98203d5b142dfbf3e74f6e0c0fecf707baf8f08dff63547463e854b1e2cbb"
-  ],
-  "dd1838ea1092fc0d": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "c707b0e482f533d035a4c203e00b05a08b20bf8b72a3f9c7dc13c1599d522f38"
-  ],
-  "e6c04f1392a53927": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "75c214d5176977cd723b33a91338eb8b1d63e595c2a92255e0a3879df98b95f5"
-  ],
-  "3f5ea065c5168576": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "78970ccdd3bf11b0f364b1c3b5b5234562dc774f0b67e5df5dad5c1b98b82221"
-  ],
-  "d0cc91ebf16a912d": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "80328a91b57dfc7fafad9cc690907a63cda79eabb388d10eafe97c355dd0e9e4"
-  ],
-  "3a5e3c8b9c048a51": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "7cf07849d044131897e22ea27220258e5f24c221af5a6039dbb31378b85c57fd"
-  ],
-  "0038928bfcdfd8bd": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "e0785ad3545b2d660c246365f8c8506adf1238cd6e57f1f2dd1e17301591fed6"
-  ],
-  "04205f610c987cfe": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "76118d4fe455509e91ce86742a1ad6cebddc108006343ef07bc608ab48ec933c"
-  ],
-  "207a5924c092e848": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "fa3d9627703023223c0af461110cf9c15c3b3ab0fbedf4c52bf5406f08e63789"
-  ],
-  "c9dc87ee610f4731": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "ec564496cd5d3c99001bf8cf7e7f3bd4f69ed4d68cbbb949c1bd25de823bb4c9"
-  ],
-  "7acca74b3fb07b73": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "3e50ffe12dd124d301fcba5af9cb82c12ced43070c9158ffd3b3dcc429cb2727"
-  ],
-  "ca1a7e4459873b38": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "1aaf41d7c18a2c049e2b20ed15e17f3bc14723897069ca25a8b5b0ff457e5d46"
-  ],
-  "ac7f9044c0dafec6": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "b18d9ffda0457fc3080a9e3609cc80edbf7831d3beb4635d1d5ac43131dbebd2"
-  ],
-  "cb478588321f58f9": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "071d7b6ed6cfafdc54de8aa681d27cbf6b0f0b7938f9f08d2a7bb6ed550ca849"
-  ],
-  "2c91458979979aef": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "291a286e6fcc01125753d36a25acf62048bdb656f81b8ea3fd9f4581b1fc750d"
-  ],
-  "f0707f9714644235": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "d1463af49621e235504479653c63becd8f6231687f0b1cc52d69c18b747b4873"
-  ],
-  "eba8ed1710059fd3": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "3f640b89bc099c067a5ddbe39f80a2a0c611e2db8ca7c422c8e1d21b52bbfc0a"
-  ],
-  "c002c4f998ae8305": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "8e6441f42319c4045224cf6ca65cb9557268f731b2bb7a35eb8994110b795efd"
-  ],
-  "6e0e8d8259ffb503": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "c639112bd8273089ecd6b6f078e9747c378096fd0f887a9c87b7312c4a879467"
-  ],
-  "29013358266e86b3": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "d0321a734922729008748118e1e38b0c81fd11090b5b9164433e5917fba87b62"
-  ],
-  "983aa6ee3a1176f6": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "8bdc738bd3ccbc5d9b88b3b90a7f6ec1e4b6d8b445381ba33a9350355c6ef71b"
-  ],
-  "e12ca0cb3b124088": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "b7efcb09c797fccafd8cd4c0c41f91e436d562199186fe44449d08ffa86dd186"
-  ],
-  "750f09b48cd0e9f4": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "801563e9f08a2906d0918d9d0d3c4e4bb0d035ad448e8135e60c9a284943bd19"
-  ],
-  "fe69d0c64534d8ac": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "4e20ad21676b3025af917aec15917417aa54ca5d79476a0e563c14224f606cd4"
-  ],
-  "829b35f188f0cc66": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "b00c72bbb905fb3968a0424d483ff8cbc88bf051642e7c54b5141780644f745d"
-  ],
-  "0439d2418a1f165c": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "26e130e58762074a6e23464f5b6a1db0bee5ecef8cb0fe72dcbcce08ddcbdf72"
-  ],
-  "9c0d99442be016d3": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "e3cfbd1760228806141ff3bb52ee16ace67ab2aec0f8322fcb1c3102036fc11d"
-  ],
-  "dec8323cc480afe7": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "c8cec12b36b21d9dc40ee09aac7c802fdcd858c949107f15b35b9a79e70f0573"
-  ],
-  "caba05a82e138d88": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "faf6e76c3f111700b4f1b3216052f3ac4d022659114f18cb1aacc6495d1c3687"
-  ],
-  "50a923506238b08a": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "cf7094bb610f71d0b744d0f944d06a8aa4ddd7c9ea05639a5c8c1ad3e53aef67"
-  ],
-  "5f3ab6c206124a05": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "047e80b838bf67cb5fee2f4f22653946ecd14671e152663dbeae774deeab21f7"
-  ],
-  "3b13e50fd3e3b7a4": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "4c768a91be17557c2a33e5e82f378de88bc99b6ba20cae2fe358a4d57858c076"
-  ],
-  "4713d9fb21394401": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "8910278790bd20da9ccf46c121b23095d9b84991978775016ba669000afcb544"
-  ],
-  "08b4448b818a9221": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "132f6e9beca870d0975f1373735306aa3cea56a1c4057fbe083e1ad90ae4ce34"
-  ],
-  "3fbc6087a6119cd1": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "08f9cbf007b348b472e31aa66878a593995af23686e44e3d877f08463e25831f"
-  ],
-  "498a30c6d07a46d1": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "987221a5632810a1c7c4e6cc23a42cb4504bcb41e4fd5400b08a41ed19380b42"
-  ],
-  "7f52ee8ea7864b71": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "5003e367617fb7d8a560a7c483cd91be5c23054d6e51745b2f4c85cd109923fc"
-  ],
-  "aaa6a1b4dbc97da9": [
-   "backnotprop/pstack",
-   "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7",
-   "d6255c07a621d3a3192c73db5f925a2e2736db303b3abb328da3357880af3e45"
-  ],
-  "95585ef4c131fe0f": [
-   "NVIDIA/SkillSpector",
-   "c41a67a6e4a1832d0af964e4880f3f930863f602",
-   "b9ebe342965add0bf2d625e5270bf27e6e9dddf9d5915888000989eb372c7008"
-  ],
-  "ae95ec585ace63dd": [
-   "citrolabs/ego-lite",
-   "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
-   "05a6a5f5f3b0c7db8aa91434fae0637fc654980be25316efdd4de987e7267612"
-  ],
-  "8dd31d1fade79da3": [
-   "dige04/hieu-ccsetup",
-   "a1f81e446f2e6c1392dcde160009946d2a079133",
-   "b526451ceb96e0f35fb2dd9d63daca633a2255fe2fdf943d994faa7daaa0b379"
-  ],
-  "af9181de0f91084f": [
-   "dige04/hieu-ccsetup",
-   "a1f81e446f2e6c1392dcde160009946d2a079133",
-   "c8213f8688efc5c545a85d21020e8ba179531c83ed64573ff8c50f72975ff007"
-  ],
-  "1a3d96d04ec37b90": [
-   "dige04/hieu-ccsetup",
-   "a1f81e446f2e6c1392dcde160009946d2a079133",
-   "f07307b92ae4795f08942b316f07a26351a5dae201833fc2d65617a93a9c8028"
-  ],
-  "78f48c91ac5efb3e": [
-   "gauravb4875-ux/SP2.0",
-   "78ab227558741314c1bc299cb16e359e1f46675a",
-   "f27525209ce4538728d1d54b2073957ade83ce36efd405945afdcb9613f3bfe8"
+  "3bb37c8c399a43f7": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "d724616bfd28f1760dfaad61b34a557f8da457861e4f24ff49e2a338b2d5d251"
+  ],
+  "28bbfb51019132d8": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "898cc0618b6036a1013a56532131da5683ac1c584a5809df38a6a05df87f737a"
+  ],
+  "ed1770c06c80c703": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "5888ed01f85b0b6489701245a72fd1d404edd8d21dce99dc4e0778102603dd91"
+  ],
+  "20ff0e7361f00fc8": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "a5d78163577cd53f9f99a04eb4b47336374b81114de1412453b7c7ee62c30f2f"
+  ],
+  "c91a790edf0563f9": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "7c73d7d8b2bdfe42e18acdfe036d60d15013e9f7db19c7c42b86ac7eae6e94f3"
+  ],
+  "85a68f891248c080": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "6530ccc9aa0d41e7353c6abf06f78c132d71cf4b51ffc40f0e8b504956ce3772"
+  ],
+  "a779c90b20ddd6d5": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "285a183be4d7095d8df8b6612cad4ccd94d0b81a8bfb0645570e6a7e32589e0e"
+  ],
+  "90457d0688ca82fd": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "7b71c742fbd0b15ed6da41d87cb03671a4341a9b9a7bc68c2fe07dd88ca8a77f"
+  ],
+  "102940bdcd3a94c5": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "01b75075cfcc85e712b9b6bf44d7d11ca960e7c2b7a23c8d9a913c800da7bb0f"
+  ],
+  "18036f2bfec1ea55": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "0ab3f175fb35ea5a33daa10ec1786a8acec413fde8a41e2a5de8fcbc1f321bfd"
+  ],
+  "e151e1f0abec0d2f": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "a488a26cb1684cf297ffd01f8e144711095b275ed54d538900ff435a37059d5d"
+  ],
+  "73d51d4f55c21d6f": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "e9e36e513044a4d10fcbc9f10f3325d97868084d6bfe1a487cfd976511d3d56b"
+  ],
+  "d7669e40fc9774db": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "cb7fcdc2e17dd1c026fdc67e00845145b0b93dfcd9b4d2b2409e47bcb0442a1e"
+  ],
+  "152c8f728192b2b2": [
+   "DietrichGebert/ponytail",
+   "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "fff41df684aa2ecbb8d0e25038d1b9a0d0adc70e24bc7a0d94b7ab2b05569da2"
+  ],
+  "2df1e771ef5e753a": [
+   "htdt/godogen",
+   "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+   "c358bb77a2776af66e2db64c734fb39671ec0bf0ba78d2e94ef878336e206b84"
+  ],
+  "38f309575c5ec502": [
+   "htdt/godogen",
+   "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+   "52d8a5ab20d149258963f9637c73dcaf3a5c5cefc1aab89244cc1a24145e8d9a"
+  ],
+  "6506cab2edf87546": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "e01c063c39be205a537b5ef644b94e0d60125a583bf03159db8d2aa3adc8ae8b"
+  ],
+  "19d6f8c0874960e0": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "19f8b5e31ff075146c20956ff27e374199d0a7e13c91fbfe39799fe9d54d3389"
+  ],
+  "d8cc74f255c01804": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "ab3c82b89f0ea20e2873dc4fa6b54afa962155f059e41c06d6af03d21dd3e15c"
+  ],
+  "ac0365f00587e128": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "39962640ebe83111f33c32505fa08af0de1297e3fc29b1519cb30157caf9a2bb"
+  ],
+  "fa84c257ac27bd13": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "095d08ea0545bef443972f6b314f79cf4c204a25611b9e7850b9eff0ace58e4d"
+  ],
+  "c1372dc30c35814a": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "d0b5b0fd100c29a804975544047d2eddd9afe7715a9e8ef91a6eec3cffa64a7f"
+  ],
+  "fa690a3bb23ea8bc": [
+   "tw93/Waza",
+   "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+   "f601f7bd93f752199ba5d0c6f0833d9ef9699962b264e308cc61ef3b0af0844f"
   ]
  },
  "skipped": {
@@ -644,1220 +410,2328 @@
    "stripe/ai",
    "static_check"
   ],
-  "daa557df493c6486": [
-   "backnotprop/pstack",
-   "metadata"
-  ],
-  "6e0cd6371e770d2a": [
-   "backnotprop/pstack",
-   "metadata"
-  ],
-  "a342e294dad526d4": [
-   "backnotprop/pstack",
-   "metadata"
-  ],
-  "cd2352c312fce7c5": [
-   "citrolabs/ego-lite",
+  "6f73c6c4672791d7": [
+   "tw93/Waza",
    "static_check"
   ],
-  "4bfad74f59ae1491": [
-   "citrolabs/ego-lite",
+  "0157dc2c9ec43e3c": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "b6eda7ff8c61d4b0": [
+   "tw93/Waza",
    "static_check"
   ],
-  "4f318fe24ef1c82b": [
-   "dominic-codespoti/pinchy",
+  "3a5a1bf24e2c01b7": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "80103c57c5cbb4dc": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "823c8513c298903d": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "00c66fab885360cb": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "769788ded4b767d8": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "a6da79663812b75c": [
+   "tw93/Waza",
+   "duplicate"
+  ],
+  "955ab256b84ad14a": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "2f3f5b568d2f6ce7": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "7c349eed20cf1c1e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "46d35ce17384e395": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "2a2eb3d19126717b": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "c795bf3ae8c3b0f5": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "7971bda80b0d3d66": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "81dbc51df2a6cd7b": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "2a4f3b93c4bb0e14": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "8bbbd12e18c7e70d": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "5eede76dfe013be2": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "be5483c8643d142b": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "73b75e1220fc3725": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "69db1c3cec30f3b1": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "1a61a7e5f50f7c5b": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "810c9d659232f717": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "bb7e97277b700909": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "9a1b64174cf0ea3d": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "43b0cc52a50a31df": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "9f7ffb5679a32f8e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "8ccedd6f543c7526": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "47a8347524f54ce8": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "39e4cb5227af6e14": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "0bd4dbd1c05a7918": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "c485a1856403583f": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "568040558ace65c5": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "a2b13ed6f2f2eeff": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "0db16afe54813b3e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "5f620a20109502e7": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "1c02735ce8b377da": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "04d6aa34b0000f33": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "8834045a52f425cd": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "4a53dbc60b48ce83": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "ced6f1b1441cfbb0": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "8f37f1f2087120b2": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "ac965f26d37bf6d1": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "1bcf968b61589ed4": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "1739394a72830f8e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "7ffc759f53c7da2b": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "0b3274a17f3264d1": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "bbc6201209ac6c1d": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "a912edaf19db6ce5": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "d13dbf3e55cdf16c": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "14925cfb681fe5fd": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "04c07d5f41cbe14a": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "1034ad1f55219124": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "d39659c8ec423a44": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "bbd1699cee12cd8d": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "b0ed12af8e30b115": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "abb4e86a4994e2ef": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "946baef51131b33c": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "6e6fecda25b351d4": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "51ecda029b1cab3e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "a713bb481fc6bb45": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "2685fef986859d23": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "e0f8b4721e0c7627": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "7866232906f4cb48": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "3ccd12dfcd56f4bb": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "2b429dfcb7be177e": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "85feecf953fe225c": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "64b644d9053078a9": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "9e9612f6107678f1": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "bc8a4b886e33ac82": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "0daeb144333551c2": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "a4ed48fea9934b12": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "a5fff04b67afe77f": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "6b438ddb6ea1121c": [
+   "Sri-Kanna/Smart-HR-Management-System",
+   "license_unclear"
+  ],
+  "7570425052705c79": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "857f2342ccc8c572": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "d56f2ed9fbd8c66b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "741246ba3e22886f": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "1c2c6f35bad03600": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "d6159290479a7994": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "59481af16ed7ee76": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "0786fb252ed14340": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "82730e590adff75b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "a77f2ac9512e645b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "c671882f8de2c3f8": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "6c21466000d2003f": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "3c1a004a04ccb8f1": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "473d5c2b6d0baa67": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "0cb5d3d307aa5104": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "4e0c0df9d806e072": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "47548c5f6d87b9d3": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "01914ea3aa22b88e": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "a79102460b7171b3": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "c79bf0f22939d2ae": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "650ee702f74b75be": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "9d63c874902b312a": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "cd84639ad72a367a": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "b69cf33ec3348950": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "1f26aa633e55956a": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "279070b31c1acf19": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "58656cf4c51d2404": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "947d7863f43ff6e4": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "c14d6471776194d8": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "23240cd8bec121ba": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "299635b78d6b7dc7": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "f17c0114b7c5978f": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "33df73098adb847a": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "26f5633ef70aba45": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "079f0cd30f28236f": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "5ee56d2e4669afe2": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "22ef7b03977006e3": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "2cce3c45fe58195a": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "d954a999d4ffc8dc": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "4ceb429864a2e8b2": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "4d55bff2429f1420": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "60c3ee75aa71a038": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "7f5e03843d9f0030": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "cd8e5d386a6012cc": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "1cfdae00bf055df2": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "50c0283ce6f350d2": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "611bfc235a5bf477": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "4f6c29d521710029": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "7895e57aa98e27c4": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "7e7142c3eabc3b2b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "7b23b4c8fecc93b5": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "e8d2d4a55d26dedf": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "fa6d1514f0926ffa": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "603e22f3e85fd421": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "aba47aa75263ecf5": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "ed86917719ba8063": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "41736fb92140b70e": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "30d7c49793bfb998": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "c39cf957dde0894b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "048b3d4390aee3a1": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "6155dea83045b2d9": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "06a8d0a67c9ddae0": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "c857f44c956cd16b": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "42e535f564f2dcf1": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "1310f48790f0eb00": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "ef1b8ae4a366603c": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "150e81184b5098b9": [
+   "CodeBloodedCB/MayaVihin",
+   "license_unclear"
+  ],
+  "e0c1ea62744e9571": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "4ad78c0412f2e456": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "4be99fc2f837544e": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "6802f35463655705": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "93c8c1410886461d": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "d95517e3682d5546": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "5551fa1d926571c2": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "380410bba9e472c4": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "fbb21baced6e6c97": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "59debedc9aa6f17e": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "041db1b9598cf6b3": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "67dbec58195a21c1": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "7c39dffb86693fe2": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "630148eae7216d9a": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "e750746959ffde45": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "ccd835d41d51b78c": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "2c0eed3628ca3ca5": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "fa6426bce44e85fe": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "bc56fdb9e9c778f5": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "cffe1812a803ad5d": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "87a7f3298d42f0f9": [
+   "SAARTHII-AI/Saarthi-AI",
    "license_unclear"
   ],
-  "aba4af4621a2802b": [
-   "dominic-codespoti/pinchy",
+  "8b628aaf8f8678fc": [
+   "SAARTHII-AI/Saarthi-AI",
    "license_unclear"
   ],
-  "6f33f32d624abf00": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "71efbc77cc813fed": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "f7ef2f5d0fb69c7e": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "3594e2a6a48b7ec8": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "878cfe918022854e": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "b5d74edfd48e77df": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "7f703f3fa36f66b3": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "980d1fecdb8d3cba": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "c6501259abd10b56": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "74dc795da21a6e9b": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "cb851fdc4d426c73": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "aa4e0f99110e1884": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "3ea3e64f050cdf4f": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "82aae623d4755fec": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "5e1b6ffafbce6660": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "74fe81477a839ddd": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "399deb01a5df70e9": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "1938e5956b8268ba": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "d918dee2fb5ffb5d": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "cb916eefc2ca9d74": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "becca962fe091ba2": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "5fbc721e7d504f1f": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "2c214f50ff30801d": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "d0b388a8f22ca1ee": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "8f3d8639a337185f": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "8d69b4668a2db77b": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "d58c8e55833b8035": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "0e8b28147643e991": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "fe75dec9f338c8a5": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "84970d6ae660f3c9": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "478a45ad651048f7": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "f53f415d735ee875": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "a419d5210c5f0ee2": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "40cdc63527f59e1f": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "be74f61061625140": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "665b78c1cc46dc9e": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "06b34d1f703da533": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "e79a9a8cd4496299": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "5f27b187ba5adca0": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "bece7f16f07efd51": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "443b419724ca0230": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "33710f352b14f595": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "d286c2730e53fcf4": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "6cfe667659199c98": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "a8c4baf7471c0f30": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "5c75c2240ac8ba1a": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "ed78f8139d3283d5": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "de3ab4eec52b229b": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "a465bf2386b70042": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "969861a74a246d0c": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "b486577a241d51cb": [
+   "SAARTHII-AI/Saarthi-AI",
+   "license_unclear"
+  ],
+  "eabd90e5c36081ba": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "4fb94509a05a1343": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0564188d03f51252": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "cab385ac0cf4ba81": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0a40a3b06a60eac3": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0ec63168f600a59e": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "3ec29420821cd021": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "d45029b5654d7080": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "7e1f4d596aeee375": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "03160c10bea4f3d2": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a860e72281821f5a": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "856ad9e73d90670c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "c894e96b52ac4d8d": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "40091f9118a6b3c7": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "9aa71dc15a8197b4": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a71c2f7f48361a6d": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "187858de6d998f3d": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "523f62816a16f3f4": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "21ba72b6af443996": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "ac18eb7655290a53": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "43f4f20ca4d88959": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0e68be2785695ee2": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "122caf38a095c517": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "e92cc96e2980966c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "5cd7a95c045fa960": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a9012389446c7afa": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "1a24671d233ca759": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "26939c0a40049a1f": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "f935c6544a08a52f": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "66060a20db681f61": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "5feb351947db9f9c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "85e4f7369566afbf": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "5fcd942303bdc6a9": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "227e4fe6e696e07d": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0c274ad18084c8b4": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "68d203232e9a326f": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "cf3ae084638f474b": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "63fb6273386b4c5a": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "caff0ee57a43c405": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "91926fce8606631a": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "8a6ea1009b782588": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a428e360cf135d4e": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "fb9dc5e7666e0fdd": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "c3d1103d4df86b82": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a8d497762d1b77c2": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "efc5949bdcdac4b8": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "8084623ba6eeb31c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "3afe3afeec967eaa": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "7edd602ef74ad7bb": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "084e316900eb078a": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "30bc3d49fc9e05ff": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "ba9c492841cf065c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "bf7f136f566c6fcc": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "4bd899fe423202c7": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "0df5cfecf14e39dc": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "8c540004441c03ef": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "7eeba25a2aab63fd": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "33d0c18c32290305": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "2d915033df7e7d41": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "663a7583cc2b8629": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "62c6bdc621faef16": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "3109b1b5aeaf8767": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "a4d012db13f4657c": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "5d70d583ab074303": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "954072d2c3af009f": [
+   "Sri-Kanna/Invisible-Optical-Micro-Trust-Marker",
+   "license_unclear"
+  ],
+  "ddae30d0f130c643": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
+  ],
+  "83b9c9d62d94cf67": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
+  ],
+  "5c2db5b019724013": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
+  ],
+  "3464e9e24cc75b4f": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
+  ],
+  "0fe9def45cd2040f": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "95f93bc1caf17265": [
-   "dige04/hieu-ccsetup",
+  "4ab2e59ff8775f1b": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "233ced6262d9a39d": [
-   "dige04/hieu-ccsetup",
+  "aedce9fae3e69745": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "092f70fef56981e4": [
-   "dige04/hieu-ccsetup",
+  "33858bb001cc3680": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "8099c67c5e1552f9": [
-   "dige04/hieu-ccsetup",
+  "76f6ca75d5bc5e93": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "af98095f06144214": [
-   "dige04/hieu-ccsetup",
+  "04dca3636b207347": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "4609d553d4221b71": [
-   "dige04/hieu-ccsetup",
+  "87c72c5450f1a1af": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "ae6b23c73c52a4db": [
-   "dige04/hieu-ccsetup",
+  "34667e32ff37a4f7": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "13a33ce9d229a067": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "fa27385830a943d0": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "b844100b53e3053a": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "6acf8e81db596bae": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "fb9d2efbb580d4c4": [
-   "dige04/hieu-ccsetup",
+  "b4b5d73bf080e903": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "e41d8476c45d7f08": [
-   "dige04/hieu-ccsetup",
+  "672b2f878787106d": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "0f25b61f7e9f4cc8": [
-   "dige04/hieu-ccsetup",
+  "47cc6d99858e977b": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "6b81829f4aca2bd1": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "a25204d33fa6bdfc": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "a43e5851e651d862": [
-   "dige04/hieu-ccsetup",
+  "1f393593018d9c8b": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "016dad166e78922b": [
-   "dige04/hieu-ccsetup",
+  "42cb4d041a7890ff": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "2ab75f6d0760d43c": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "0cfd3a14712da1c4": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "5323d3e5d23293cf": [
-   "dige04/hieu-ccsetup",
+  "2486fbb5526dc5e8": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "81150489e8e27195": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "68c21e502244f72e": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "9fad14a091dc8416": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "71327eff55517c6f": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "84179025bfd00e7e": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "42c21e1a3eef8295": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "60e783b4fed559bb": [
-   "dige04/hieu-ccsetup",
+  "c50e635d6539d7ab": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "bc659101c4633ec6": [
-   "dige04/hieu-ccsetup",
+  "f92478aa76a5c595": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "0ea5189cdb93ec6e": [
-   "dige04/hieu-ccsetup",
+  "88a3b3f626c3f203": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "449d5713ae8ce739": [
-   "dige04/hieu-ccsetup",
+  "beed0f03ae4ed8e7": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "b44cbedd1ddc92ef": [
-   "dige04/hieu-ccsetup",
+  "3c6c4f0f5721b980": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "44f5f46ecfbc318a": [
-   "dige04/hieu-ccsetup",
+  "fa579076adfb397b": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "ceb7608bdc38667a": [
-   "dige04/hieu-ccsetup",
+  "34efda68c143c0a6": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "38d151234dfe7d8f": [
-   "dige04/hieu-ccsetup",
+  "c1dfbfb5e65279d8": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "f58e9b9e9acd51fb": [
-   "dige04/hieu-ccsetup",
+  "0301f8f30ed1f94e": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "e284d11dea400561": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "5601f43ceb9a3094": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "b783669a1655bb6a": [
-   "dige04/hieu-ccsetup",
+  "057b25255ed4fa54": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "67630f1d7e238139": [
-   "dige04/hieu-ccsetup",
+  "d2c95dbec4fb3784": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "88d159ca584a835d": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "9536d0ac3472169e": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "b4666e0a91869f69": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "ce62e5614d23fa48": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "4266403377537f53": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "84236e14d535142d": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "1948481822912446": [
-   "dige04/hieu-ccsetup",
+  "217f9501ef1e80ad": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "c5c12fe39e449bc0": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "5c689bdd569b2731": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "c179935da9674b23": [
-   "dige04/hieu-ccsetup",
+  "a0885e96475412b3": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "2fe0768db98ab3a9": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "c7cedb14e89756e1": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "acdc45dfa08fbf5e": [
-   "dige04/hieu-ccsetup",
+  "b66c0f36892da4df": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "54a4568f55f46c4a": [
-   "dige04/hieu-ccsetup",
+  "696a936e60bbcfb6": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "870b624b9c76fe47": [
-   "dige04/hieu-ccsetup",
+  "49b9310be368c631": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "1aac2fe574daccdb": [
-   "dige04/hieu-ccsetup",
+  "2d89afb6fc35335c": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "32c2380583890664": [
-   "dige04/hieu-ccsetup",
+  "19357ae33ba73e8f": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "96650c48e44e24f3": [
-   "dige04/hieu-ccsetup",
+  "6740eb43bde61161": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "94c6652f72200919": [
-   "dige04/hieu-ccsetup",
+  "b09296a72ba77686": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "f90effe4bc4cdf46": [
-   "dige04/hieu-ccsetup",
+  "2d7c77351b1d73a3": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "431c81b1908e432a": [
-   "dige04/hieu-ccsetup",
+  "81015bdb758e5fa4": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "991fe5f233451694": [
-   "dige04/hieu-ccsetup",
+  "530ffd1f4d968950": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "34f188af601aef6b": [
-   "dige04/hieu-ccsetup",
+  "044df9100bbaadba": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "699e5bd692c472a7": [
-   "dige04/hieu-ccsetup",
+  "0f223bb4e5ae6fd3": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "ff9e472d3c72cd7a": [
-   "dige04/hieu-ccsetup",
+  "70546f2d8fcceaa6": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "2b272d68c1cc2bd3": [
-   "dige04/hieu-ccsetup",
+  "8faddac89558efa2": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "3c60dae79bf622ba": [
-   "dige04/hieu-ccsetup",
+  "f06cf882ef4bae20": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "e60b1cb93432c7b7": [
-   "dige04/hieu-ccsetup",
+  "ef90b4d0c575ce42": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "afbf3725959595ef": [
-   "dige04/hieu-ccsetup",
-   "static_check"
+  "1c2dece713ab22c5": [
+   "prasadneje26/CAP-List-AI",
+   "license_unclear"
   ],
-  "1e0972a1f1622f7b": [
-   "caltseng/life-skills",
+  "7f470f912bfc331d": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "fe6bb840e2fa5f31": [
-   "caltseng/life-skills",
+  "8589bdad5eb3ee03": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "93f06312f03ea21f": [
-   "caltseng/life-skills",
+  "ac55acd2314eb3dc": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "5cb35188c0f422ca": [
-   "caltseng/life-skills",
+  "6d62a1e94f4df1a0": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "d1cac86379ab6982": [
-   "caltseng/life-skills",
+  "d7d723fe5d476739": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "16ba8cd272b21eeb": [
-   "caltseng/life-skills",
+  "a48858a80a64ad61": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "628a9495007cba53": [
-   "caltseng/life-skills",
+  "b6efbf7cadc18e43": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "f27894b065a4476b": [
-   "caltseng/life-skills",
+  "a7fa8664bb94da0c": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "920adc8f0bd69b6b": [
-   "caltseng/life-skills",
+  "c5962e59a9b24691": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "36976f14b0b3102e": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "d1dd405eff443d81": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "f933f084815b081c": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "befc3ff807c1bb97": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "5853f6112e724407": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "6ce9b652341ef121": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "37963027a57b887c": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "cdcf4ef0242fe9de": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "068709847b10fc52": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "6ed2d75e8d0dacb7": [
+   "prasadneje26/CAP-List-AI",
    "license_unclear"
   ],
-  "bef3add1c4853ed7": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "c2ca1983127d338d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "83ed53045fffb750": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "2a6b2d63d13b4565": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "45281c833df3331e": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "262aba2c41ca652a": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "8b3ecd3b5e24ed90": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "eb8d2de5e1f572c6": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "547a3c5e6a956071": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "0bda620d3754c30d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "c605dcd6442915c6": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "fe22671c232bf825": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "4303d776eab4d6a6": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "2d58bc42ec690afd": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "b16bada4eb487675": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "da6eaa35baf9a009": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "501ce6d1f1abf106": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "7be8728c59f55a8b": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "99b73491110695c6": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "ac7c111a703fb266": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "05285eabfbffbaf8": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "d03edc299434a418": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "42d688ee608637d8": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "9deb34c07b12fcfb": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "fd5e6789eeffa389": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "24d7c7c2566ca29d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "4d6edcd75d91682c": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "88364a7f18a029e6": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "9fd11863c22e8a2e": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "f2a31f6375236e71": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "b2446f5d4ce1e227": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "8eb9e455c290bbfb": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "eefdfb89f717f2a1": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "d1b390b240fe1f60": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "9086b814e3d6d192": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "6a868945b16dd04d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "e2ee3661a4050c4f": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "2abd97e712fa4cbe": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "45dccefd4718b562": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "303222f8285d48d7": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "30345c9d82aa8a9d": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "14cbdf6502e7bc8f": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "5d4dc1c584ff6ace": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "fc239a35f3b2d3cb": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "bce564aa545177d0": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "164d906e68055c66": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "001f19496b5547d3": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "a18d79861f41521c": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "96fc289d08d16486": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "16d9f19796174cb5": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "0f7020d5ebe70b61": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "1bb1c06f07601413": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "11bdddcee5cd08cb": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "d69fc742a3dc8324": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "48c546d616932861": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "a45db7207e8b4307": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "98493b81d5ad6e0d": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "9a11d543791c2bf3": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "b335f82946335a63": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "4e3dffbe2187c28a": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "04cbbce1e422bb62": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "d243c22df01680bf": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "4cea8da798bdb2b1": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "8cf89c5fcc0629ff": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "d1a89db617bcfa7c": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "4b34ba4a422fcaa5": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "2c39392024fde20e": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "2cbc5c9df175dde9": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "87f8af30990ac339": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "f1203290306cad2b": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "037105c1d4a7840a": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "46045145d0af628d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "7b02cbe08569a829": [
-   "purvishrivastava27/PathAble-NeuroForge",
+  "00ecf41281779fc0": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "82c98934d083615d": [
-   "gauravb4875-ux/SP2.0",
+  "b6f17e53a8bd9797": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "5f120e5c202da6d9": [
-   "gauravb4875-ux/SP2.0",
+  "ba6adbb79a805c66": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "c61baa3d3afcae9d": [
-   "gauravb4875-ux/SP2.0",
+  "305ed3e085434166": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "b48134a41b99aae3": [
-   "gauravb4875-ux/SP2.0",
+  "36cb8b188fe043a6": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "3b0e2c8dcab4714b": [
-   "gauravb4875-ux/SP2.0",
+  "4a7f2961ea8b643c": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "d34bdf04f42a0009": [
-   "gauravb4875-ux/SP2.0",
+  "355708e62d8fd4c6": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "4c500dcd911e150e": [
-   "gauravb4875-ux/SP2.0",
+  "2037cae9b081f636": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "0ec25d65b930c82c": [
-   "gauravb4875-ux/SP2.0",
+  "32922f87ffa2eae6": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "e62422f051012933": [
-   "gauravb4875-ux/SP2.0",
+  "d3a3b74238d4b792": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "0b7856ce8b3efd13": [
-   "gauravb4875-ux/SP2.0",
+  "93f63e181a920a1f": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "87fcf0472dd99794": [
-   "gauravb4875-ux/SP2.0",
+  "ad52ba3c25db3b0d": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "7447c63d8217cf24": [
-   "gauravb4875-ux/SP2.0",
+  "b5f5e171da43552c": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "389c5d4d12b807b7": [
-   "gauravb4875-ux/SP2.0",
+  "c8e94f054bc9a9fb": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "75da923c831a3e15": [
-   "gauravb4875-ux/SP2.0",
+  "83d9b4d3c600292b": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "0e62de012fe55dac": [
-   "gauravb4875-ux/SP2.0",
+  "8c03115ebbf64d59": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "d28c57ccba0040f2": [
-   "gauravb4875-ux/SP2.0",
+  "16fa2de8f199e7a3": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "e36c780bbe236bc6": [
-   "gauravb4875-ux/SP2.0",
+  "1262aebddf343618": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "58f697e56e5af90d": [
-   "gauravb4875-ux/SP2.0",
+  "63e59aae4b175d85": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "ee3da34411c9a9d1": [
-   "gauravb4875-ux/SP2.0",
+  "d3c831f273b71ece": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "8d138a339f803a38": [
-   "gauravb4875-ux/SP2.0",
+  "a9ca9c24ca1a6134": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "96cbf93ab8e7d255": [
-   "gauravb4875-ux/SP2.0",
+  "d4ce0c6a79492dd5": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "3bfa40ecc98d62a1": [
-   "gauravb4875-ux/SP2.0",
-   "static_check"
+  "25567854fc717a31": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
+   "license_unclear"
   ],
-  "7402ba4462719083": [
-   "gauravb4875-ux/SP2.0",
+  "04fff2f2e891cf67": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "7d32437f375d2591": [
-   "gauravb4875-ux/SP2.0",
+  "9c157db1768eb0a0": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "087c8effeb885a29": [
-   "gauravb4875-ux/SP2.0",
+  "99fee16ad726ef70": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "6675d999dac801f3": [
-   "gauravb4875-ux/SP2.0",
+  "2b353a451a304324": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "3a9128eff01867ca": [
-   "gauravb4875-ux/SP2.0",
+  "2fc60b582a04923c": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "22e988d5763f25f4": [
-   "gauravb4875-ux/SP2.0",
+  "837ce00630bc6c22": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "3fa6e06142c41b90": [
-   "gauravb4875-ux/SP2.0",
+  "adece11d94021b6e": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "28ccc404c09961a2": [
-   "gauravb4875-ux/SP2.0",
+  "f73b7b4d0f15a13b": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "979d2488dce60fe3": [
-   "gauravb4875-ux/SP2.0",
+  "df9ed0b37306ee80": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "ae41a394704bd92d": [
-   "gauravb4875-ux/SP2.0",
+  "83f60d9bbfe12f98": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "c8fa82e3b3df7e48": [
-   "gauravb4875-ux/SP2.0",
+  "179ff424d2105868": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "4def5b657489a8b9": [
-   "gauravb4875-ux/SP2.0",
+  "53ec42996f59d516": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "cb9f83894f9bdf67": [
-   "gauravb4875-ux/SP2.0",
+  "88523191b108bdd3": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "0c0c84f6b65ac773": [
-   "gauravb4875-ux/SP2.0",
+  "a56fafd35553d543": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "41d753129370e837": [
-   "gauravb4875-ux/SP2.0",
+  "2efbf077462f9e13": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "fa288f2e2767480b": [
-   "gauravb4875-ux/SP2.0",
-   "static_check"
+  "4e38adfcedacc0dd": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
+   "license_unclear"
   ],
-  "e4ddecb9328024f4": [
-   "gauravb4875-ux/SP2.0",
+  "49da3f7e63609525": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "dbb372c3c1a9ff0a": [
-   "gauravb4875-ux/SP2.0",
-   "static_check"
+  "2a5f05664ef97486": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
+   "license_unclear"
   ],
-  "a62915a787be6017": [
-   "gauravb4875-ux/SP2.0",
+  "55fe217c1e19498b": [
+   "tamnguyentommy-rgb/Routex_AI_Web_Project",
    "license_unclear"
   ],
-  "7e92b304473d2d03": [
-   "gauravb4875-ux/SP2.0",
+  "e0f95471684ea0a3": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "fd2ccf3566471506": [
-   "gauravb4875-ux/SP2.0",
-   "static_check"
+  "573310895e2a0dd3": [
+   "redwan7anime-del/RK",
+   "license_unclear"
   ],
-  "6c8083be94bb6179": [
-   "gauravb4875-ux/SP2.0",
+  "fe3a7c75b9ff8bce": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "11a2179ebb669756": [
-   "gauravb4875-ux/SP2.0",
+  "7e2a8e3fbe5a746a": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "b814a78be7b8df04": [
-   "gauravb4875-ux/SP2.0",
+  "e01a26bf5f5cf78f": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "1fd1c105f7f7f4fd": [
-   "gauravb4875-ux/SP2.0",
+  "079795418d3eb7d5": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "eb34d9b8d131d61d": [
-   "gauravb4875-ux/SP2.0",
+  "63fc731eae1ab08c": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "ed040e0b102720ac": [
-   "gauravb4875-ux/SP2.0",
+  "18e58701922b4180": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "9e30041c6b097ead": [
-   "gauravb4875-ux/SP2.0",
+  "e6f0e5367c8ddddd": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "56ab1cac3c783e5a": [
-   "gauravb4875-ux/SP2.0",
+  "be1b7a8187967eff": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "ca7da75e08a5d2f3": [
-   "koya-alt/Catalyst",
+  "f49c71bd223b3a38": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "404ba67cd963c3ea": [
-   "koya-alt/Catalyst",
+  "0031cd5bb9cc9010": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "1421d3abefadf36e": [
-   "koya-alt/Catalyst",
+  "2c424677b424c07d": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "0cece65778f65317": [
-   "koya-alt/Catalyst",
+  "cabcfa6d775af692": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "db5cbd55e56744de": [
-   "koya-alt/Catalyst",
+  "7665c56c69e83d42": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "8639700ee74e52f1": [
-   "koya-alt/Catalyst",
+  "739e42d88569de11": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "8ae3ce3084b7914d": [
-   "koya-alt/Catalyst",
+  "9d37b8be7afeb89b": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "aba61440ddc96eb1": [
-   "koya-alt/Catalyst",
+  "8bcf3ca0879fda55": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "f9e54c4ab4d71f11": [
-   "koya-alt/Catalyst",
+  "f523af85fe447510": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "10f6a6b7b51885c2": [
-   "koya-alt/Catalyst",
+  "ab290ba57361b8d1": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "c9abb0b7b040c9bb": [
-   "koya-alt/Catalyst",
+  "f0b1854068b89ebf": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "5c48766fd1006a2b": [
-   "koya-alt/Catalyst",
+  "2e43e1d4935d7edf": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "aec662633f61242b": [
-   "koya-alt/Catalyst",
+  "3effbcdecde871ea": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "fa8d8cd6e697ba34": [
-   "koya-alt/Catalyst",
+  "c00bbe2ee7f9db32": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "831d5a123261690a": [
-   "koya-alt/Catalyst",
+  "28f15095bf01a06b": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "291f6ebcfca23a71": [
-   "koya-alt/Catalyst",
+  "20e51fbb0e6ce515": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "1902ab4026c0d79f": [
-   "koya-alt/Catalyst",
+  "093683d2837cd4ec": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "0f9302fa7e2bdd44": [
-   "koya-alt/Catalyst",
+  "4347e8ed1c6c9f93": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "29d944f20a9bdb19": [
-   "koya-alt/Catalyst",
+  "133fc2405aff572a": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "603a3f507dd7e259": [
-   "koya-alt/Catalyst",
+  "05922e76263681ef": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "8e181680825ad537": [
-   "koya-alt/Catalyst",
+  "f9e078bda527063d": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "c9eaec4ef01462a6": [
-   "koya-alt/Catalyst",
+  "f6fa92e36370adaf": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "52679d9551a57aa8": [
-   "koya-alt/Catalyst",
+  "920f1f4bac969367": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "fb086be7d1812e21": [
-   "koya-alt/Catalyst",
+  "d569f1a166b0ea8a": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "e548d05798562cca": [
-   "koya-alt/Catalyst",
+  "368ae719e11daf60": [
+   "redwan7anime-del/RK",
    "license_unclear"
   ],
-  "b4ce766ff71c19d3": [
-   "koya-alt/Catalyst",
+  "be09117bd5312205": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "2f8ca38090851567": [
-   "koya-alt/Catalyst",
+  "65af1e213ee660a3": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "3a00e04271c94543": [
-   "koya-alt/Catalyst",
+  "6b52a32fac892280": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "089f83b6a45ec8eb": [
-   "koya-alt/Catalyst",
+  "ace249e791071c50": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "0bf931257cd1763a": [
-   "koya-alt/Catalyst",
+  "76fd086f8675a410": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "f5211e027380011f": [
-   "koya-alt/Catalyst",
+  "5a738ebe03efa90d": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "3cc09300db72a0fb": [
-   "koya-alt/Catalyst",
+  "bb750b2268f90dc4": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "852d362f11a08bf5": [
-   "koya-alt/Catalyst",
+  "83355950c0d5825a": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "4b958ff1c21f47c6": [
-   "koya-alt/Catalyst",
+  "62ec790e6f8e906e": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "a7f9f791cd1cad6f": [
-   "koya-alt/Catalyst",
+  "07f460f9e8bf20f3": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "066f80f814f5ae4e": [
-   "koya-alt/Catalyst",
+  "560b2419dd514798": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "8d5478fb9bf594d8": [
-   "koya-alt/Catalyst",
+  "d3229c47594e34fc": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "bf884d59e798ae2f": [
-   "koya-alt/Catalyst",
+  "4bc76ae846ddd986": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "5a09b385c5cff168": [
-   "koya-alt/Catalyst",
+  "9905aaee148cbfce": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "f0b7ed442420aaa6": [
-   "koya-alt/Catalyst",
+  "713dbb4a266df0f4": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "f09cc83eb80e618d": [
-   "koya-alt/Catalyst",
+  "72b9a10400da8e95": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "4247850d6ac5212e": [
-   "koya-alt/Catalyst",
+  "39098c74dad1ffc2": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "a738cb12ed4e4bfe": [
-   "koya-alt/Catalyst",
+  "997eeb4a51f78d66": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "058dde41cd9e3c7f": [
-   "koya-alt/Catalyst",
+  "9d8d358c1b16ebea": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "ed2f0261c6da658a": [
-   "koya-alt/Catalyst",
+  "d416820564729446": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "f04f92a18ab19e17": [
-   "koya-alt/Catalyst",
+  "6be762217b1652cd": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "ddf66f5a616f204b": [
-   "koya-alt/Catalyst",
+  "6a55fc56c6029a3e": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "6cfae67422b8c28a": [
-   "koya-alt/Catalyst",
+  "e0e28ecc357ff98c": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "bb86342058adca4d": [
-   "koya-alt/Catalyst",
+  "7fcb60dc839bdc4e": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "3b2305edef95bd76": [
-   "koya-alt/Catalyst",
+  "8a1e18162a6281d5": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "0e55cfdedadc9ce5": [
-   "koya-alt/Catalyst",
+  "3a123825da26a6f5": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "e4c47bfd0c35369f": [
-   "koya-alt/Catalyst",
+  "bf82286eabc592db": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "38ff695259e7df8f": [
-   "koya-alt/Catalyst",
+  "bd650730a11b890d": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "580a1ff27a3e1c17": [
-   "koya-alt/Catalyst",
+  "dc5dcf6363a2c771": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "2f764f0fe1b211b5": [
-   "koya-alt/Catalyst",
+  "b441623c8c6da173": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "78d14b66ecb55397": [
-   "koya-alt/Catalyst",
+  "3c99fc121addb1ca": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "a012f595e7429586": [
-   "koya-alt/Catalyst",
+  "86f92698bc954714": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "9aabd0c2d32a24b4": [
-   "koya-alt/Catalyst",
+  "46d24e67f9cf1c43": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "36e6ba0054846114": [
-   "koya-alt/Catalyst",
+  "a0539c9c0de89153": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "856ad07c33934ef1": [
-   "koya-alt/Catalyst",
+  "2cb5b5e60cdd773c": [
+   "bhushanofficial69-spec/Rag",
    "license_unclear"
   ],
-  "d76c8e9ade2bd47f": [
-   "koya-alt/Catalyst",
+  "8ef2b823c28ff3f0": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "639b794726d2d4ae": [
-   "koya-alt/Catalyst",
+  "9ff97622c1ade797": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "37563bf462c1862d": [
-   "koya-alt/Catalyst",
+  "49d4023139dc87ea": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "ca6e483b00a58660": [
-   "koya-alt/Catalyst",
+  "bfaabe7f85e6dcd3": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "3b1f6e48fa4bfecd": [
-   "koya-alt/Catalyst",
+  "3ade0c4ebe998d0f": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "a2d00455de07aad0": [
-   "koya-alt/Catalyst",
+  "2b3fe491ad95640e": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "4cdd6eeb70875325": [
-   "koya-alt/Catalyst",
+  "faced44c519d5d74": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "03dd99878bf72f6d": [
-   "koya-alt/Catalyst",
+  "8d6a82d2b2a2d41c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "7b39d7c4a7d0dceb": [
-   "koya-alt/Catalyst",
+  "9670f69ea02ec95f": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "b0b3306c549bc0c9": [
-   "marufshik005-stack/mango-shizuka-two",
+  "a2e86b9c4ddf8ebd": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "3b190b0059e64a36": [
-   "marufshik005-stack/mango-shizuka-two",
+  "53b7cbd51bccdc38": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "7361b2090bbb0206": [
-   "marufshik005-stack/mango-shizuka-two",
+  "aca68af11e8e51ee": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "2ef720739996cdad": [
-   "marufshik005-stack/mango-shizuka-two",
+  "5b58b3b3f6ff96ab": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "f09a0dc32ba4453c": [
-   "marufshik005-stack/mango-shizuka-two",
+  "1c6913b7109a7002": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "e14c5b0d23d4220a": [
-   "marufshik005-stack/mango-shizuka-two",
+  "6c6604eb4f34bc45": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "8488b8fe8cd27efc": [
-   "marufshik005-stack/mango-shizuka-two",
+  "179855aebf4c6b20": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "5e69de9def8a7ef4": [
-   "marufshik005-stack/mango-shizuka-two",
+  "8084f832f6d89d6c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "6a5c0ffb161ee949": [
-   "marufshik005-stack/mango-shizuka-two",
+  "2b185d4744403507": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "9700a77e3568bf61": [
-   "marufshik005-stack/mango-shizuka-two",
+  "a6ff0d80ee06cf1d": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "58110133dd1197d6": [
-   "marufshik005-stack/mango-shizuka-two",
+  "b0a57202365818f8": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "3872ca699d5ac8fe": [
-   "marufshik005-stack/mango-shizuka-two",
+  "24e0f10139f09b7f": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "978fa916d86773f7": [
-   "marufshik005-stack/mango-shizuka-two",
+  "b59bca82a93d19b9": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "e39cbbf5f63d9525": [
-   "marufshik005-stack/mango-shizuka-two",
+  "87521dcd12c9b1aa": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "e987eb4a22bd9d91": [
-   "marufshik005-stack/mango-shizuka-two",
+  "7c1131514fc8acea": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "61da1b2fe77673e1": [
-   "marufshik005-stack/mango-shizuka-two",
+  "0026662161b563cc": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "c521b6cd680ab6f9": [
-   "marufshik005-stack/mango-shizuka-two",
+  "59c200c5a2e58729": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "b5723cc167ac45d5": [
-   "marufshik005-stack/mango-shizuka-two",
+  "5ba6855b4b614bb6": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "e1bf8498adc937b6": [
-   "marufshik005-stack/mango-shizuka-two",
+  "954ec12ff99e6af7": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "1c19925dbecc1e0f": [
-   "marufshik005-stack/mango-shizuka-two",
+  "832f6fd74c533e9a": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "c1069fa90ac25ceb": [
-   "marufshik005-stack/mango-shizuka-two",
+  "7115381b883f7c1c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "923c8470eceb6d42": [
-   "marufshik005-stack/mango-shizuka-two",
+  "b54cfb5c62cfec20": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "a55353ec92100a6b": [
-   "marufshik005-stack/mango-shizuka-two",
+  "ee07595f5311caa7": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "af0bfca86b91eed4": [
-   "marufshik005-stack/mango-shizuka-two",
+  "a55c0369a6270ea5": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "dea02e9dd6701859": [
-   "marufshik005-stack/mango-shizuka-two",
+  "42ffa20c02f38190": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "fc913f8e91defa6c": [
-   "marufshik005-stack/mango-shizuka-two",
+  "0e37e14c5fbeca92": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "d18a137ff49f8422": [
-   "marufshik005-stack/mango-shizuka-two",
+  "91348fc2cfcf99f8": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "1460b2f82672d264": [
-   "marufshik005-stack/mango-shizuka-two",
+  "9a5c16071d86780c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "705941888fbf8593": [
-   "marufshik005-stack/mango-shizuka-two",
+  "27a61beddf57c481": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "fa8d15d1f1918402": [
-   "marufshik005-stack/mango-shizuka-two",
+  "f6481fcbe1689780": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "6e54c7014866eb2e": [
-   "marufshik005-stack/mango-shizuka-two",
+  "ade52fb5424ce144": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "47e2a0dab5cd0c67": [
-   "marufshik005-stack/mango-shizuka-two",
+  "77ee75adc12b62c3": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "bb0efee76db58eb5": [
-   "marufshik005-stack/mango-shizuka-two",
+  "1ecdb57d5e3d7437": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "49dc61bac4a73f69": [
-   "marufshik005-stack/mango-shizuka-two",
+  "37b780730c9c6b63": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "967f0b62be9a538c": [
-   "marufshik005-stack/mango-shizuka-two",
+  "92d6d6064d621f4b": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "0161eee8923b7987": [
-   "marufshik005-stack/mango-shizuka-two",
+  "9a86b59ebce73673": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "f7fe16991e2bda35": [
-   "marufshik005-stack/mango-shizuka-two",
+  "a2e82399e45c8040": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "ae926061e4bb896d": [
-   "marufshik005-stack/mango-shizuka-two",
+  "aa97c6afceddcb34": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "199e3c11ebffd94a": [
-   "marufshik005-stack/mango-shizuka-two",
+  "40ca7fd3baacf10d": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "90e73367125b0e94": [
-   "marufshik005-stack/mango-shizuka-two",
+  "8391006a68c13056": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "64aa9066e7739cbd": [
-   "marufshik005-stack/mango-shizuka-two",
+  "d74efa47976f3477": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "172f7fe758b3fb87": [
-   "marufshik005-stack/mango-shizuka-two",
+  "92cb6af4ee4e88ab": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "a31d3555c055d155": [
-   "marufshik005-stack/mango-shizuka-two",
+  "a03e82602bb289f2": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "de084301633e1984": [
-   "marufshik005-stack/mango-shizuka-two",
+  "ea9cf40234e83c86": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "e25898e83099bff8": [
-   "marufshik005-stack/mango-shizuka-two",
+  "3d141515fd9e9550": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "4c148220cb21d4fa": [
-   "marufshik005-stack/mango-shizuka-two",
+  "da77f2319fde43d6": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "9c98f411f0acb87f": [
-   "marufshik005-stack/mango-shizuka-two",
+  "33291f836176eb22": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "bfedad67627b2f36": [
-   "marufshik005-stack/mango-shizuka-two",
+  "602d98f19b21470c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "c025c668a6671f53": [
-   "marufshik005-stack/mango-shizuka-two",
+  "9aa935766785ff41": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "451a72849a8c1348": [
-   "marufshik005-stack/mango-shizuka-two",
+  "e703ad59433bc233": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "14007eb5fafa0821": [
-   "marufshik005-stack/mango-shizuka-two",
+  "7eac081b7354b15a": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "4aea82f523ef32be": [
-   "marufshik005-stack/mango-shizuka-two",
+  "7b228e4bd2d2c50d": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "daa862387fd4a766": [
-   "marufshik005-stack/mango-shizuka-two",
+  "3557b295ee1253db": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "4ce4bdac5a2cf873": [
-   "marufshik005-stack/mango-shizuka-two",
+  "d83d6c9f83604678": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "572263221737d79a": [
-   "marufshik005-stack/mango-shizuka-two",
+  "d3dbd5a1c9ba230a": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "0abe4512c77cabcd": [
-   "marufshik005-stack/mango-shizuka-two",
+  "6be9763282c5c5c9": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "583b073420884cd8": [
-   "marufshik005-stack/mango-shizuka-two",
+  "ccf99f48762cdfd3": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "822459e145874e02": [
-   "marufshik005-stack/mango-shizuka-two",
+  "2811085474dacab4": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "aafcad2952e0efe0": [
-   "marufshik005-stack/mango-shizuka-two",
+  "bf98c151c3e866c3": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "d5efe72ad4562644": [
-   "marufshik005-stack/mango-shizuka-two",
+  "3dddd306ba5f3177": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "ae45935e00f27d34": [
-   "marufshik005-stack/mango-shizuka-two",
+  "2d8364cfc7a46908": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "c60c184d9e1f388d": [
-   "marufshik005-stack/mango-shizuka-two",
+  "2243d5a0ded357dc": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "fab51c63d68b0a91": [
-   "marufshik005-stack/mango-shizuka-two",
+  "d2e480f817f16940": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "50d3a2573c88a0c5": [
-   "marufshik005-stack/mango-shizuka-two",
+  "1fb4939dec1b345a": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "4caa49718c594d7b": [
-   "marufshik005-stack/mango-shizuka-two",
+  "17abd7ae7691e68c": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "9c7f77adf1d93f4a": [
-   "marufshik005-stack/mango-shizuka-two",
+  "218f132b4ebe0c6e": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "5e867d54b7ec39ca": [
-   "marufshik005-stack/mango-shizuka-two",
+  "2f9e39b49ce6c26b": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "608411714990b387": [
-   "marufshik005-stack/mango-shizuka-two",
+  "21a1e99ea437fa07": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ],
-  "9fc6da5a328f4aa3": [
-   "marufshik005-stack/mango-shizuka-two",
+  "157d31a3fb6a2ad5": [
+   "MrNaveen669/webaksh",
    "license_unclear"
   ]
  },
@@ -1869,9 +2743,6 @@
   "duplicate": 6
  },
  "rotation": [
-  "DietrichGebert/ponytail",
-  "htdt/godogen",
-  "tw93/Waza",
   "alchaincyf/darwin-skill",
   "internet-court/internet-court-skill",
   "epoko77-ai/im-not-ai",
@@ -1942,7 +2813,10 @@
   "NVIDIA/SkillSpector",
   "citrolabs/ego-lite",
   "dige04/hieu-ccsetup",
-  "gauravb4875-ux/SP2.0"
+  "gauravb4875-ux/SP2.0",
+  "DietrichGebert/ponytail",
+  "htdt/godogen",
+  "tw93/Waza"
  ],
- "new": 4
+ "new": 0
 }
