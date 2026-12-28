@@ -75,19 +75,20 @@ def test_only_validated_main_refresh_can_publish():
     assert "inputs.propose" in propose["if"]
     steps = {step["id"]: step for step in propose["steps"] if "id" in step}
     assert 'test "$(git write-tree)" = "$CHECKED_TREE"' in steps["pr"]["run"]
-    assert "steps.pr.outputs.number" in steps["merge"]["if"]
-    assert "AUTO_INDEX_MERGE" in steps["merge"]["if"]
     assert propose["permissions"]["actions"] == "read"
-    checks = steps["checks"]["run"]
-    assert "check.yml/runs?event=pull_request&head_sha=$HEAD_SHA" in checks
-    assert ".head_branch == env.EXPECTED_BRANCH" in checks
-    assert 'success) echo "passed=true"' in checks
-    assert "action_required|waiting)" in checks
-    assert "sleep 10" in checks.split("action_required|waiting)", 1)[1].split(";;", 1)[0]
-    assert "steps.checks.outputs.passed == 'true'" in steps["merge"]["if"]
-    assert 'sha="$HEAD_SHA"' in steps["merge"]["run"]
-    assert ".base.sha == env.GITHUB_SHA" in steps["merge"]["run"]
-    assert jobs["publish"]["if"] == "needs.propose.outputs.merged == 'true'"
+    verify = jobs["verify"]
+    assert verify["needs"] == "propose" and "AUTO_INDEX_MERGE" in verify["if"]
+    assert verify["permissions"] == {"actions": "write", "contents": "read"}
+    assert "scripts/check_index_branch.py" in verify["steps"][-1]["run"]
+    merge = jobs["merge"]
+    assert merge["needs"] == ["propose", "verify"]
+    assert "needs.verify.outputs.checked == needs.propose.outputs.head" in merge["if"]
+    assert "AUTO_INDEX_MERGE" in merge["if"]
+    script = merge["steps"][0]["run"]
+    for guard in ['sha="$HEAD_SHA"', ".base.sha == env.GITHUB_SHA", ".head.ref == env.BRANCH",
+                  "github-actions[bot]", "manual-merge", '.mergeable_state == "clean"']:
+        assert guard in script
+    assert jobs["publish"]["if"] == "needs.merge.outputs.merged == 'true'"
     assert jobs["publish"]["permissions"] == {"actions": "write"}
 
 
@@ -116,10 +117,7 @@ def test_workflow_queries_match_check_trigger_scope():
     release_code = release["jobs"]["draft"]["steps"][-2]["run"]
     assert "event=push&head_sha=$GITHUB_SHA&branch=main" in release_code
     assert "main" in triggers["push"]["branches"]
-    sync = yaml.safe_load(Path(".github/workflows/sync.yml").read_text(encoding="utf8"))
-    checks = next(step["run"] for step in sync["jobs"]["propose"]["steps"] if step.get("id") == "checks")
-    assert "event=pull_request&head_sha=$HEAD_SHA" in checks
-    assert triggers["pull_request"] is None
+    assert "workflow_dispatch" in triggers
 
 
 def test_release_preview_defaults_to_build_only_and_pins_publication():
