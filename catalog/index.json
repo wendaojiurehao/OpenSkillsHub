@@ -105624,8 +105624,8 @@
   "author": "alchaincyf",
   "repository": "alchaincyf/zhangxuefeng-skill",
   "source_path": "SKILL.md",
-  "source_url": "https://github.com/alchaincyf/zhangxuefeng-skill/blob/38bbd944e2ecbd7ec0232a7448fcb27ab4710da0/SKILL.md",
-  "commit_sha": "38bbd944e2ecbd7ec0232a7448fcb27ab4710da0",
+  "source_url": "https://github.com/alchaincyf/zhangxuefeng-skill/blob/4fe47ccb6e30aa3d3fdf4fd3129b0084fbafc93b/SKILL.md",
+  "commit_sha": "4fe47ccb6e30aa3d3fdf4fd3129b0084fbafc93b",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -105637,7 +105637,7 @@
   "file_count": 14,
   "local_path": null,
   "content_hash": "30a959ddf4c52cc23b11f8f60fce929afec999206b7be4622fc2fca6c0aaa758",
-  "package_hash": "78efd178a135fb42155de73210b83c9e0c3670d7b178124a69e4d923b9db396f",
+  "package_hash": "1bc1b6d7cb052252a8855e0d468f4ee81226d0ebf91fb5463cb0db7f17000bd8",
   "categories": [
    "其他与待分类"
   ],
@@ -106202,8 +106202,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/chinese-code-review/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/chinese-code-review/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/chinese-code-review/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106244,8 +106244,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/chinese-commit-conventions/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/chinese-commit-conventions/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/chinese-commit-conventions/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106285,8 +106285,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/chinese-documentation/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/chinese-documentation/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/chinese-documentation/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106326,8 +106326,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/diagnosing-superpowers/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/diagnosing-superpowers/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/diagnosing-superpowers/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106367,8 +106367,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/dispatching-parallel-agents/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/dispatching-parallel-agents/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/dispatching-parallel-agents/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106408,8 +106408,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/executing-plans/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/executing-plans/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/executing-plans/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106449,8 +106449,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/finishing-a-development-branch/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/finishing-a-development-branch/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/finishing-a-development-branch/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106490,8 +106490,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/mcp-builder/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/mcp-builder/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/mcp-builder/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106531,8 +106531,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/receiving-code-review/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/receiving-code-review/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/receiving-code-review/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106573,8 +106573,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/requesting-code-review/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/requesting-code-review/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/requesting-code-review/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106615,8 +106615,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/systematic-debugging/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/systematic-debugging/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/systematic-debugging/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106656,8 +106656,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/test-driven-development/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/test-driven-development/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/test-driven-development/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106698,8 +106698,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/using-git-worktrees/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/using-git-worktrees/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/using-git-worktrees/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106739,8 +106739,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/using-superpowers/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/using-superpowers/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/using-superpowers/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106780,8 +106780,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/verification-before-completion/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/verification-before-completion/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/verification-before-completion/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106821,8 +106821,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/workflow-runner/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/workflow-runner/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/workflow-runner/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106862,8 +106862,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/writing-plans/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/writing-plans/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/writing-plans/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -106904,8 +106904,8 @@
   "author": "jnMetaCode",
   "repository": "jnMetaCode/superpowers-zh",
   "source_path": "skills/writing-skills/SKILL.md",
-  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/f5489c1ade04a6361687e2994b555dab739bc677/skills/writing-skills/SKILL.md",
-  "commit_sha": "f5489c1ade04a6361687e2994b555dab739bc677",
+  "source_url": "https://github.com/jnMetaCode/superpowers-zh/blob/cde642278e5a7ea1f85d1791f4cc348aad56d489/skills/writing-skills/SKILL.md",
+  "commit_sha": "cde642278e5a7ea1f85d1791f4cc348aad56d489",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -141609,6 +141609,2307 @@
   },
   "documentation_score": 70,
   "first_seen_at": "2026-12-26T09:26:21+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9d92db5baf9e4570",
+  "name": "create-template-function",
+  "description": "How to implement, register, document and test a new Go text/template function exposed to plumber templates (shape render, generic render helpers, or annotation value expansion), following the fields_match / filter_elements pattern.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": ".claude/skills/create-template-function/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/.claude/skills/create-template-function/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3d2c95a6519d8e8ba2ea22e7fef61e21294e6e57ceb8f3a608f40c81fdc390e9",
+  "package_hash": "82a2fabb4d8dc0e00895042c802769a7bc9059b9c5b0f2c66378a8f427e39375",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "48720cb1dac131b2",
+  "name": "lint-file-header",
+  "description": "Checks for the presence of a file header with appropriate description",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": ".claude/skills/lint-file-header/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/.claude/skills/lint-file-header/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "78acb99a97132608af1a61e69743adee7328ef69c9483ec17d6a99ca69c11243",
+  "package_hash": "535a09a9ebf82e33f7d4ebd1d7d4ef334ccf7b9e21ed3da770f6f0908e4a00fd",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 13,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 68,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0d95420e5f045025",
+  "name": "or-plumber-dependency-discovery",
+  "description": "Provides guidance on plumber's discovery CLI that auto-generates container struct fields, resolvers, and dependency wiring from a YAML config.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/or-plumber-dependency-discovery/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/or-plumber-dependency-discovery/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "629ce46d51d5eb443554274790705cfcd3913e58e96472ddbe8c0d001176d208",
+  "package_hash": "b3c73411a33da74c9b75127dcb2bfb2cc7898937ac74e552d9ee30e2384c3406",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 83,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6d616c52ae9abc80",
+  "name": "or-plumber-dependency",
+  "description": "Provides guidance on plumber's type-safe dependency injection: declaring service dependencies with D[T] and R[T], structuring containers, and writing resolvers.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/or-plumber-dependency/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/or-plumber-dependency/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "5270573b890d11e788ffeefa9c33bff974b199aa7612c01228c854640ed63dc3",
+  "package_hash": "1588874de40f02f8a38924a5a717b57dcbf12f8c483d31088204fc3bf6bca5fb",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0355a64f98a9a5fb",
+  "name": "or-plumber-inspect",
+  "description": "Provides guidance on plumber's inspect command for emitting structured JSON/YAML metadata about Go packages, types, functions, and annotations.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/or-plumber-inspect/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/or-plumber-inspect/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9ece63d857ecfee4ad32c91626ab0e2bdcb3711020a21069dfba93621baff7d6",
+  "package_hash": "af039fb629d865c4d9790dd36d7cbdd522b1ad584d434ff6362bee265b33a2cf",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 83,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5baa674ef624abfa",
+  "name": "or-plumber-orchestration",
+  "description": "Provides guidance on plumber task orchestration: starting, sequencing, and gracefully shutting down long-running services using Pipeline, Parallel, runners, and lifecycle options.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/or-plumber-orchestration/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/or-plumber-orchestration/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "1bdd29d9844cfe4c22a9da2a169742659915cd0c204966140982d9bacdeac59f",
+  "package_hash": "c83b764ba2a1f42b476cdd724c25b366872c14dcad52a434157ad37bc0c7f3f2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ac713e77aab34ca6",
+  "name": "or-plumber-shape",
+  "description": "Provides guidance on plumber's shape command for annotation-driven code generation: deriving filtered structs, rendering Go templates, and populating slices from pattern-matched entities.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/or-plumber-shape/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/or-plumber-shape/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "c117c4db276f01b0735ecedfd317ab736eeb0b9a97b0514d2f6768ab0dc2e35b",
+  "package_hash": "f66def743a5c164c31d5e18ee8768b8ea715c472ed1021a5f4307db53921dc7d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "c7042a46c5576236",
+  "name": "outreach-coding-standards",
+  "description": "Provides guidance on coding standards, best practices, and conventions for writing clean, maintainable, and efficient Go code.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "agents/skills/outreach-coding-standards/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/agents/skills/outreach-coding-standards/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b1ce70615a7338931541608f9d495abefce6b4a1bb1eb5dc4797feb3a882ae52",
+  "package_hash": "5da26742d18caf79dcb10932a90c5dde30874c1506936ac8623586e0c11d890a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 60,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9fd6469a4bdeb8ab",
+  "name": "or-plumber-dependency-discovery",
+  "description": "Provides guidance on plumber's discovery CLI that auto-generates container struct fields, resolvers, and dependency wiring from a YAML config.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-dependency-discovery/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-dependency-discovery/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b2435294e3b869abbfc4a1b802bd10ee94b2002624e0468d45a481ec62307b15",
+  "package_hash": "3d8b42d7e8b2bdae5b076f723e2e6728ec51b7e958a8786755f9dfc3010ff11e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 28,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 83,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "08b52858cb1b7280",
+  "name": "or-plumber-orchestration",
+  "description": "Provides guidance on plumber task orchestration: starting, sequencing, and gracefully shutting down long-running services using Pipeline, Parallel, runners, and lifecycle options.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-orchestration/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-orchestration/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d673bd3fa70be8fdca4d281aee174e742b1f0a8f4c0b1bc6b3c1f692f010c964",
+  "package_hash": "1a208c5ee3ac2de6daadcf3b3e02809cde4221e09a1eb9fd7f53f4f89f5e537d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "762a6108cc130a50",
+  "name": "or-plumber-shape-annotations",
+  "description": "Catalog of plumber annotations available in the current project — registered macros (`@<name>`) that expand into annotation bundles before transformer build, and registered options (`plumber:<name>`) used directly in source comments to drive shape transformations.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape-annotations/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape-annotations/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "7c7e12a43058cd8d7fc1933397dcb00c9e6ae9cde2da21ee97320e7663f86bb7",
+  "package_hash": "ebe4e002b2eb4341097fe7acb450b7b030fc4aa9576b1fbe33cf6023f5b45046",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ebf24711ce3c948e",
+  "name": "or-plumber-shape-derive",
+  "description": "Detailed guide for plumber's `plumber:derive` annotation — generating a filtered subset struct from an existing one, with `generated` vs `inplace` modes, idempotent inplace merge mechanics, field filters, and field wrappers.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape-derive/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape-derive/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b838009d47c2efb8bb5c099d76f1d93cdff9cffa90e6da9644ffca6bac55bcab",
+  "package_hash": "e941a2dac7224a7ce89ec010aaace25dc62d6e10b41af5765ef4e81a618361b2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8e8a8e7546c669a3",
+  "name": "or-plumber-shape-functions",
+  "description": "Catalog of template functions available during plumber shape rendering — generic helpers (Sprig + plumber generic), render functions (module, annotation, identifier helpers), and shape render functions exposed to shape templates and macro/mixin annotations.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape-functions/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape-functions/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "edf5ccb470dbb2fe8d7dc22d7ba5d16d0300b71d31db75ba8ee5984dd716ad4a",
+  "package_hash": "427b85f6b43298ea648b80264ee09a55f8a26ea6a69dfb29a2a632a11d5fee16",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6578676880460348",
+  "name": "or-plumber-shape-query",
+  "description": "Detailed guide for plumber's `plumber:query` annotation — populating an annotated slice variable with package functions, type methods, or fields whose names match a regex within a configurable scope.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape-query/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape-query/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "1dbc0c804bea2de7b28031a49ba07dfcdef172b3f530b45e84f27d52532689a8",
+  "package_hash": "f3f150895db331cdfcf0cd7bc692f24b82395e010e4cd03506548feb1fb85494",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "d1d3d5b827d80b18",
+  "name": "or-plumber-shape-shape",
+  "description": "Detailed guide for plumber's `plumber:shape` annotation — template-driven code generation for structs and interfaces, including template selection, scopes, output modes, and the package-level `plumber:context` form.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape-shape/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape-shape/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0aca61f1fa4d0073c5a531a27b0a36aecca511be67a77e30e750d1133a197f2c",
+  "package_hash": "e5cd3b363fbbe2627534513c745838692dec4da1b5448db885422c4b2bc1b63b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0c4614aa559330ae",
+  "name": "or-plumber-shape",
+  "description": "Overview of plumber's shape command for annotation-driven code generation — entry-point annotations (derive, shape, query), package-level `plumber:context`, modes, configuration, and pointers to the per-feature skills (derive, shape, query, annotations, functions, structure).",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-shape/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-shape/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "7ec4fc6c33ba678873ce52d0094640a1c2433b0365cb1210c80f1bc290bd85e9",
+  "package_hash": "be401caf1c5ca989c65582397195e30e04f95edc08cce4b61d9251f631db2935",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9d61a150ec23a63d",
+  "name": "or-plumber-structure",
+  "description": "Provides guidance on plumber's structure system: declaring named project paths in config, inspecting them with `shape describe structure`, and referencing them from templates and annotations via `structure:<name>`.",
+  "author": "getoutreach",
+  "repository": "getoutreach/plumber",
+  "source_path": "internal/command/shape/skills/skills/or-plumber-structure/SKILL.md",
+  "source_url": "https://github.com/getoutreach/plumber/blob/1344d4b4f7dd10536f68f68f0963c6383ae41bd3/internal/command/shape/skills/skills/or-plumber-structure/SKILL.md",
+  "commit_sha": "1344d4b4f7dd10536f68f68f0963c6383ae41bd3",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "Apache-2.0"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "a75b4db730a2f4fc310a8510fdbf730508e9da9cadc72d82c4632d8f4f81b162",
+  "package_hash": "e36fbb441fc62598b594a217e1624cdd6c8129957dac600ad1d6118ba156c134",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:29+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "849dde6c7d726782",
+  "name": "my-next-contrib",
+  "description": "Find genuinely available open-source GitHub issues matched to a developer's résumé, LinkedIn URL, skills and explicit learning/work preferences. Use when someone wants recommendations for open-source contributions, first contributions, unclaimed issues, or their next PR, filtered by difficulty and project scale, with verified availability and personalized relevance.",
+  "author": "yurisalesc",
+  "repository": "yurisalesc/my-next-contrib",
+  "source_path": "SKILL.md",
+  "source_url": "https://github.com/yurisalesc/my-next-contrib/blob/d387e6b8eee3e2eedafab080b7587e6420957cd9/SKILL.md",
+  "commit_sha": "d387e6b8eee3e2eedafab080b7587e6420957cd9",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "07bb9af6f29184c03e473a76f86d418237234968ae86c86958d71e7aa3d33ed4",
+  "package_hash": "e579fa72ea85d664636e6399ea23bb0b5b4173849616b1290a79ed7c72482e38",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "33a0074bd65770f4",
+  "name": "auto-task",
+  "description": "复杂长程任务的自主执行流程。当用户有一个复杂或模糊的任务（\"帮我搞清楚 X / 帮我评估 Y / 帮我把这堆东西整理出来 / 帮我对比 N 个方案 / 帮我跑一次调研\"），希望 AI 自己拆解、自己执行、自己校验、只在关键时刻找用户的场景。通过\"任务确认 → 任务队列 → 分批执行 → 周期校验队列 → 触发式汇报\"实现 1-2 小时无人值守的自主执行。当用户说\"帮我搞清楚 / 评估一下 / 整理一下 / 对比一下 / 跑一次调研 / 你自己跑别打扰我 / 长程任务 / 自主跑\"时触发。**不适用于**：UI 设计（用 design-exploration）、待办优先级（用 priority-judge）、文章写作（用 writing-assistant）、需求池管理（用 backlog-manager）、终局发散（用 vision-exploration）、起名（用 product-naming）、有明确 spec 的实现编码任务（直接编码）。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "auto-task/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/auto-task/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "bfd25c3908db5c64420f273c9537cbe789f960c8ffeafa6d719a1231348cbc1c",
+  "package_hash": "3d371e4f149e7095a50fd49b5bc05debe0dfaf5c27ec1946bec9be618680610c",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "5b8bd2e0a0278b1e",
+  "name": "backlog-manager",
+  "description": "需求池管理。用户随时抛出想法/痛点，AI 负责追问、整理、合并、归档到需求池文件。用户准备开新版本时，协助从池中筛选。痛点驱动，不做提前排期。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "backlog-manager/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/backlog-manager/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0742dcef3e2a2dec0e5e03c7bbb66642303e460f0e73f7a1aa4020e54b6cbbd6",
+  "package_hash": "f753748d31729476c20907480bc14f7ef083a3d5f8ea04f8e81e02c9579118f8",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 14,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 54,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "aefb3062cd7b6b62",
+  "name": "design-exploration",
+  "description": "新功能设计探索流程。当用户有模糊想法要做新功能/新模块时使用。通过\"需求收敛 → 技术调研 → ASCII 批量探索 → HTML 设计稿 → 全状态覆盖 → 需求总结\"的结构化流程，从模糊想法产出可交付的设计参考文档，作为 PRD 阶段的输入。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "design-exploration/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/design-exploration/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "f477b0ab91a6f0182d8370884fe319c9b3aa72e3260317310f5174bec07502d3",
+  "package_hash": "929d890174dd3467c6e21c3ce13dd234f4e4b93a2b6a265c6010d52714451699",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 24,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 64,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9664bfed76e5e6ab",
+  "name": "git-push",
+  "description": "一键推送项目到 GitHub。自动扫描大文件、生成 .gitignore、初始化 Git、创建仓库并推送。支持首次推送、日常更新、版本发布三种模式。当用户说\"推到GitHub\"、\"推送到GitHub\"、\"git push\"、\"上传到GitHub\"、\"发版本\"、\"打release\"、\"/git-push\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "git-push/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/git-push/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "78793d780fad889fb775fca70d3b3d128422dc0f327102c70a5a75afbe27214b",
+  "package_hash": "4c081dec0cad308012e481a499c93023ac72d57ef7b65961ad0e67a4799c741f",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b7b06f55461fa998",
+  "name": "github-repo-search",
+  "description": "帮助用户搜索和筛选 GitHub 开源项目，输出结构化推荐报告。当用户说\"帮我找开源项目\"、\"搜一下GitHub上有什么\"、\"找找XX方向的仓库\"、\"开源项目推荐\"、\"github搜索\"、\"/github-search\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "github-repo-search/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/github-repo-search/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "61693206df371173776ed1082701e0d16ab70170d21294c15c579dfcaca9d905",
+  "package_hash": "059f82d67a621476acc7a36bb692f65c31506618b059b93901004b39b61d7893",
+  "categories": [
+   "DevOps 与云计算",
+   "搜索与信息收集"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 22,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 62,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "2b6aaa9a5bff6213",
+  "name": "goal-setter",
+  "description": "Converts the user's vague requests, rough goals, handoff prompts, or task ideas into goals that an AI can execute autonomously and verify upon completion. Use when the user asks to write a goal, refine a goal, define targets for an AI/subagent/Codex to execute, specify scope/non-goals/success criteria/verification/stop conditions, or needs to turn unclear requests like \"finish it today,\" \"optimize as much as possible,\" or \"research and execute\" into an executable task contract.",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "goal-setter/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/goal-setter/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "84642f58a5b1f056945b02955ae4d5acf21445b850a95ff08cc6396fcee14b07",
+  "package_hash": "79e07c996dba28075eeffb968c98b07cc185c7580b5646b98b03acb01b532111",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9bfaa8ad8770bbc5",
+  "name": "hermes-persona-builder",
+  "description": "Companion AI persona generation and refinement workflow. Use when the user wants to create a \"emotionally resonant, long-lasting, human-feeling\" persona for a Hermes Agent (or any AI companion character). Through a structured dialogue of \"set the tone → name → appearance → personality → background → relationship → speaking rhythm → generate SOUL.md → iterate,\" this skill turns a vague idea (e.g., \"I want a girlfriend character,\" \"older boyfriend,\" \"cool ice queen\") into a first-person persona text that can be pasted directly into Hermes SOUL.md. Supports girlfriend / boyfriend / any temperament for companion characters. Triggers when the user says \"make a persona / build an AI girlfriend or boyfriend / create a character for Hermes / refine a persona / switch to a new persona.\"",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "hermes-persona-builder/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/hermes-persona-builder/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "88113c1425dacae165e4b3ff4a74f1a7806523084476495c5d2bcc48d5ea0e6d",
+  "package_hash": "d3cb822b91b34dbec37b066366439be9057cb15cfcd8f25670175b104e919f13",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cd922f872e03b5d1",
+  "name": "image-assistant",
+  "description": "配图助手 - 把文章/模块内容转成统一风格、少字高可读的 16:9 信息图提示词；先定“需要几张图+每张讲什么”，再压缩文案与隐喻，最后输出可直接复制的生图提示词并迭代。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "image-assistant/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/image-assistant/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 21,
+  "local_path": null,
+  "content_hash": "9eb9fdb31ef34b78f8fb540e9e2d577cb980f554e19f079bbaee29eafb55fce9",
+  "package_hash": "46ca57e64516a06b39e4331eaa264f41130c8eb1d1e3a171bdd81a43bb972f59",
+  "categories": [
+   "图片与多媒体"
+  ],
+  "primary_category": "图片与多媒体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 17,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 72,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8d8f4cab89daa7a9",
+  "name": "issue-triage",
+  "description": "GitHub Issue 处理协作流程。当用户收到 issue 需要分析和回复时使用。通过\"诊断 → 定性 → 决策 → 回复\"四步法，从一个 issue 产出准确的根因分析和得体的用户回复，避免误判问题类型或回复不专业。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "issue-triage/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/issue-triage/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "36b7f9d1feab0cdc35b80669cab7ccaebf77a25adb7962f42012e7532e325016",
+  "package_hash": "3dcc98acb83e2b38acdab38d6a2723afaf09c788d6c8c2e1236e2caca651a593",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 22,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 62,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e7d225ed3dd13138",
+  "name": "lesson-builder",
+  "description": "帮助用户通过讨论完成课程大纲和课件。当用户说\"备课\"、\"做课件\"、\"准备课程\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "lesson-builder/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/lesson-builder/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3efe50fed7abe435d4aa5fc825f74885d177ea039257f425ecf3e77eb76d6bc8",
+  "package_hash": "e1c57fa67a2544624a5f840842a57191c000dc1dd1664010ce58a719734fbc7e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 8,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 48,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "db2b7e026909c3e9",
+  "name": "macos-product-design",
+  "description": "macOS product design expert. Generates browser-previewable HTML/CSS mockups in native macOS style. Triggered when the user says \"design an interface\", \"make a page\", \"product design\", \"UI design\", or \"draw a prototype\".",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "macos-product-design/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/macos-product-design/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "e6480370c11b175f1d8ca425f3217bfc5ce763e12520bef77ef111c6accfe518",
+  "package_hash": "96e9f260f23291d0fa73643b82db4d21c2ca42bceb2c14ef33166397a7835c27",
+  "categories": [
+   "UI 与设计",
+   "商业与产品管理"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ae689a6f182325f4",
+  "name": "memory-init",
+  "description": "在当前目录下初始化记忆系统，生成 CLAUDE.md（可选 AGENT.md 给 Cursor 用）、MEMORY.md 和 memory/ 目录。当用户说\"初始化记忆\"、\"搭建记忆\"、\"memory init\"、\"/memory-init\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "memory-init/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/memory-init/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9a4f67c02075fb21f623f8afacf8d59efb12dff60df4fff3863046ce248be525",
+  "package_hash": "77a47e1559dcd44cce1434b39bbb6293ae059022337baf376a34c5b2bc4e1143",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "737acd332cb73eb5",
+  "name": "multi-perspective-analysis",
+  "description": "Multi-perspective deep analysis. Uses multiple Sub-agents to each play the role of advisors with different thinking frameworks, independently analyzing the same material, then cross-referencing to find consensus and divergence and producing a structured diagnostic report. Triggers when the user says \"help me analyze from multiple perspectives,\" \"multi-dimensional analysis,\" \"look at this from multiple angles,\" or \"help me diagnose this.\"",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "multi-perspective-analysis/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/multi-perspective-analysis/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 12,
+  "local_path": null,
+  "content_hash": "e3031144d8f8640e46625dd36e5908da55a562c113abcde33ca28787902821d7",
+  "package_hash": "aa5f83a984ffc03c2e82328cf23d53a94df559132ab44ce1ff1aa7bd1811af3f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "236992e48e41693e",
+  "name": "organize",
+  "description": "帮助用户整理文件夹结构。扫描目录、分类归档、清理冗余，输出整理方案并执行。当用户说\"整理文件\"、\"文件夹好乱\"、\"归档\"、\"清理目录\"、\"/organize\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "organize/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/organize/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "bbd513b9b67468251c32cba55574b2736389a2a6ae8d19eb5c11e74aed1c33e5",
+  "package_hash": "2d9b06e6b7522932a13e463b4af4a7fdf4ed1ee4bed86755568e3bae104b94ac",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 16,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 56,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "893ba8e16bbed672",
+  "name": "plan-report",
+  "description": "帮助梳理一份\"框架计划报告\"(项目 v1.0 计划、版本路线、阶段方案等)。通过\"摸现实 → 定文档类型 → 搭骨架 → 填内容 → 统一结构 → 语言精修 → 自检\" 7 步引导,产出\"讲为什么做 / 做到什么程度算完 / 分几步走\"的框架计划,而不是功能清单或技术方案。当用户说\"写计划报告\"、\"项目计划\"、\"框架计划\"、\"v1.0 计划\"、\"版本路线\"、\"阶段方案\"、\"plan-report\"、\"/plan-report\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "plan-report/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/plan-report/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 4,
+  "local_path": null,
+  "content_hash": "be1dc85d316488fe2b179e1cf49a43b59a85f65a5c102a19e8a89b9054ed4c76",
+  "package_hash": "f9ba31a4585e636b80b679524e8c1e074f1e52448281000fda8bad50466b43bd",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4214c1d603b18aef",
+  "name": "prd-auto-test-loop",
+  "description": "PRD 驱动的自动化测试编排技能。用于把每版 PRD 的测试计划、AI 自测与自修复、测试报告标准化落地；适用于按验收标准拆分 Unit/Integration/E2E、划分自动化与人工边界、生成版本化 TEST_PLAN/TEST_REPORT 的场景。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "prd-auto-test-loop/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-auto-test-loop/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 7,
+  "local_path": null,
+  "content_hash": "2e1bca54dfb8b679cb64bfe702bd841f7912380e4c0bc67e0058c2866ecbc133",
+  "package_hash": "0768901aaf83105740793a425fcdde75829f7e8f863b640696b95a81842c0dd5",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4e03fdc602ad98a6",
+  "name": "prd-doc-writer",
+  "description": "Write and iteratively refine PRD/需求文档 with a story-driven structure and strict staged confirmations (journey map alignment, per-story single-point confirmation, final generation gate). Use when the user asks to 梳理/撰写/完善 PRD、需求文档、用户故事、验收标准，并希望用 ASCII 线框图与 Mermaid（流程图/状态图/时序图）来减少歧义、共同完成文档。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "prd-doc-writer/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-doc-writer/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 6,
+  "local_path": null,
+  "content_hash": "cd4685f35cf34ddd87dc697a67490da0be06eb1508d6e40937ed26c434c77a65",
+  "package_hash": "bbe343852e90859945f22613b272a5231a0e42a114624ea1eb49a78a715b2e73",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "9a9052eed944aa07",
+  "name": "prd-test-writer",
+  "description": "PRD + 可执行测试用例双文档一体化协作。与用户共同写并迭代。理解需求后自主读代码再写；故事驱动 + 分阶段单点确认；每个 PRD 产出 PRD-MD 与 测试用例-MD（给 AI 的事实源）+ 两份套模板的 review HTML（给人查阅，与 MD 严格 1:1）。触发：梳理/撰写/完善 PRD、需求文档、用户故事、验收标准、测试用例、测试基准、测试方案。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "prd-test-writer/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-test-writer/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 14,
+  "local_path": null,
+  "content_hash": "e87813dbcad9f093d3a2db83fdc3d3119a5422ebc9a34330baa7423cf78077e3",
+  "package_hash": "f7817973eb8c628c936e31445b4ed4613629f91da5a0515306bd6cb4187cc64d",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "de507c70b29b7ea2",
+  "name": "priority-judge",
+  "description": "优先级判断助手 - 帮用户从混沌的待办事项中判断优先级，确定现在该做什么。当用户说\"我有很多事要做\"、\"帮我理一下\"、\"排个优先级\"、\"今天该做什么\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "priority-judge/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/priority-judge/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d6353ee55a8997937d84f101cad4e190aee4d4c9f6ed6973b3d83ad187069142",
+  "package_hash": "10cf55d66ece9225f9ed8e402c5638d2f51d31f18dd17d1b5bb40005a8490cce",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 15,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 55,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ff2f34e4c96ac73f",
+  "name": "product-naming",
+  "description": "Product naming collaborative workflow. Use when the user wants to name a product, project, or module. A structured process of \"soul discovery → constraint extraction → route divergence → direction selection → competitor validation → final confirmation\" turns a vague idea into a name with genuine brand vitality, avoiding arbitrary name picking.",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "product-naming/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/product-naming/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "aed667e5a923524c6df8583ffa185b1b8fc8498a0ab7d4ae5f62146a003c49ea",
+  "package_hash": "88ea3720a4d3709b1abb2abd00aa91653741b531116269522bcafe21b09109ed",
+  "categories": [
+   "商业与产品管理"
+  ],
+  "primary_category": "商业与产品管理",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "25fc5a0221027cfa",
+  "name": "project-map-builder",
+  "description": "生成或更新用户指定文件夹的 PROJECT_MAP.md。适用于用户要求目录地图/项目地图/代码仓概览/文件夹级说明/更新已有 PROJECT_MAP.md 的场景。必须先询问要扫描的文件夹范围，禁止默认全仓库扫描；支持单目录或多目录（合并或分别生成）。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "project-map-builder/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/project-map-builder/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3f50fe172ed66885dd4f1c838ca50a562646e02a6ec890fc6179ee1965cc259a",
+  "package_hash": "bc1d5137e3eebfce1143a06a6c54c23519dd1ef621ac14489965623181a6c661",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 25,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 45,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "651c862795f87200",
+  "name": "readable-output",
+  "description": "把当前对话的上下文 / 一堆历史内容 / 散落的信息**整理成可读性高的 HTML 总结**。强制 4 问挖掘（给谁看 / 读完拿什么 / 详略 / 风格）+ 6 阶段框架（定终点 → 抓核心点 → 选主结构 → 写 → 自检），让 AI \"想清楚再输出\"，避免散文式罗列。当用户说\"做个复盘\"、\"汇总一下\"、\"总结这堆\"、\"整理成 HTML\"、\"把上下文整理一份\"、\"做个教程 / 学习指南 / 报告\"、\"把 X 讲清楚\"等需要把上下文/历史输出成给人读的中长 HTML 时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "readable-output/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/readable-output/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "cfbb98b35b2958875c4b02fce0f686eb3db93a804f8771e1c0b75fe55a0271fa",
+  "package_hash": "dcb4f2c345066127a066a53d1cf64fff3a675d056bc54b5216b7b325d0cd6af5",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "38d25f323539ff14",
+  "name": "req-change-workflow",
+  "description": "Standardize requirement/feature changes in an existing codebase (especially Chrome extensions) by turning \"改需求/需求变更/调整交互/改功能/重构流程\" into a repeatable loop: clarify acceptance criteria, confirm current behavior from code, assess impact/risk, design the new logic, implement with small diffs, run a fixed regression checklist, and update docs/decision log. Use when the user feels the change process is chaotic, when edits tend to sprawl across files, or when changes touch manifest/service worker/OAuth/storage/UI and need reliable verification + rollback planning.",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "req-change-workflow/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/req-change-workflow/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 5,
+  "local_path": null,
+  "content_hash": "a36a7cbe3cbb66f2dcbaf91f773b14540c26753ee462110e6a606c8f64ba6d48",
+  "package_hash": "20465f6d61e9405fcca92550a7971949b031e20d5522b6cea8f2d49a6e6b1b0b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f5a3054471cab927",
+  "name": "system-study",
+  "description": "Systematic learning material generator. Given a new domain / technology / concept, the AI autonomously researches, builds a framework, and produces an HTML learning resource (covering skeleton / cases / engineering / controversies + blind spots). Triggers when the user says \"I want to learn X / help me systematically break down X / I want to master X / give me the full picture of X / deep research X and explain it systematically / get to the bottom of X.\" Not applicable for \"is X good / why Y\" (use long-research), \"what cool cases exist for X\" (use case-radar for scattered points), \"organize this pile of materials into HTML\" (use readable-output for existing materials), article writing (use writing-assistant), or design work (use design-exploration).",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "system-study/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/system-study/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 8,
+  "local_path": null,
+  "content_hash": "6bb62743cf737125fb12156ffebaf3797edbcfb582e8a86e93d95c4f9f821f9f",
+  "package_hash": "e5a8e2ba41b0db350c4201849cc8e3969c41ccfbc2280f5b5122f2c6bb5435a9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b2176548d00b6b11",
+  "name": "thinking-partner",
+  "description": "Thinking Partner - accompanies you in clarifying a chaotic situation, locking in the core problem, breaking down the sticking points, co-creating solutions, and landing on concrete actions",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "thinking-partner/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thinking-partner/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "b17fd9ab1a78cdfb2d4ecca5a9c136816053fcc715d24f95239f374cbd658de3",
+  "package_hash": "a8120b8995dbb593ad8109da30bf06f7193539f08828ab421a326e310bbca892",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "ec87abe067481ed4",
+  "name": "thought-mining",
+  "description": "Thought mining assistant - helps users externalize scattered ideas through conversation, record them, and organize them into articles. Covers the complete flow from thought mining to finished draft.",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "thought-mining/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thought-mining/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 9,
+  "local_path": null,
+  "content_hash": "e65cff2b030345673e71551e0373608073104fe8ac9648c6fa34d824f2b3e75f",
+  "package_hash": "665f78ca19fbdb2a903ee3693e098764795dd1c3375e600e5ec19f952cb51a5a",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "92fc796fe4db89ae",
+  "name": "ui-design",
+  "description": "Structured collaborative workflow for UI style changes. Triggered when the user asks to modify page styles, adjust layouts, or tweak UI details. Uses a \"screenshot → describe current state → propose options → code → fine-tune\" flow to reduce miscommunication and avoid wasted tokens.",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "ui-design/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/ui-design/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d73701fb2d96d469d4289dc8d5b8a666f08c9eea79aef0d5ba5004f902378201",
+  "package_hash": "484327ba817c944916adde4735b52f210be5f95495fa0ee9c28fa28b4136704b",
+  "categories": [
+   "UI 与设计"
+  ],
+  "primary_category": "UI 与设计",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "a87e814b1fe042cd",
+  "name": "version-planner",
+  "description": "帮助用户把产品需求拆解成渐进式版本规划。当用户说\"拆版本\"、\"版本规划\"、\"MVP怎么做\"、\"分阶段实现\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "version-planner/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/version-planner/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "edcfbc5583594c1de6f97678b55b33430f76e7005fc2037b0e1f0225dff98159",
+  "package_hash": "58d2e7a8551c3df115530a2d703a8ef36207ed94cda5f5a48e656de4caf2050c",
+  "categories": [
+   "Agent 与多智能体"
+  ],
+  "primary_category": "Agent 与多智能体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 11,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 51,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3f610f03fc8ee704",
+  "name": "vision-exploration",
+  "description": "终局愿景探索。用户抛出一个模糊 idea，AI 主导引导，通过\"追问价值 → 挖掘动机 → 推导演化 → 画终局\"的链路，帮用户看到未来最远的可能性。不设限，不收敛，纯发散。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "vision-exploration/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/vision-exploration/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "33db645c0593674d48969473ca5b3249afc456bdee5ddd757ae04a7f67a02146",
+  "package_hash": "c8f04fdc5ea8a18fc76c81ff88da46b6f24bf4b464c66fe3ad351eda81ba7e36",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 17,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 37,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4d35f543132e7e6b",
+  "name": "weekly-report",
+  "description": "帮助用户梳理周报，按照完整逻辑展示工作价值和边界。当用户说\"写周报\"、\"周报\"、\"梳理周报\"、\"整理工作\"时触发。",
+  "author": "jordi-murgo",
+  "repository": "jordi-murgo/agent-skills",
+  "source_path": "weekly-report/SKILL.md",
+  "source_url": "https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/weekly-report/SKILL.md",
+  "commit_sha": "2451051f73716108b937f702a3a2d5f23c8763cb",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "61001db99d861b968b8874bcf7961b29c9949ab12131f090e05b153a4b3bd7dc",
+  "package_hash": "b10f817f655dbb8e4097a37d1ba23c2f73e5c321f171d366ad3bef087a054712",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 11,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 51,
+  "first_seen_at": "2026-12-28T01:45:30+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "695c00b190177bf1",
+  "name": "gh-research",
+  "description": "GitHub precedent-research workflow using gh-mcp's read-only tools. Search public repositories, code, commits, issues and pull requests to find how the industry implemented a similar need, read the findings (files, issues, PRs), and build a queryable knowledge graph of one repository for architecture-level questions. Use when the user asks for precedent research, comparable projects, reference implementations, how others solved X, or test-suite analysis of an existing project. Not for writing to GitHub (all tools are read-only) or for reading one known file (call get_file_contents directly).",
+  "author": "raystyle",
+  "repository": "raystyle/gh-mcp",
+  "source_path": "skills/gh-research/SKILL.md",
+  "source_url": "https://github.com/raystyle/gh-mcp/blob/3e6868acb7b57ccc1a479381518bd4660dbe761e/skills/gh-research/SKILL.md",
+  "commit_sha": "3e6868acb7b57ccc1a479381518bd4660dbe761e",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "9cbf263d13491e21b0712f9499585a1861c3df883b0ee6e326183cc57c82f9a3",
+  "package_hash": "a46395f310fa90b90fccab6720b6c8253f0435b6ef074444abe9df89de7561f2",
+  "categories": [
+   "学术研究",
+   "DevOps 与云计算",
+   "搜索与信息收集"
+  ],
+  "primary_category": "学术研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2026-12-28T01:45:32+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "8074dabfd2828528",
+  "name": "git-commit-message",
+  "description": "Use whenever the agent writes or revises a Git commit message, including when creating or amending a commit as part of a larger task. Match the repository's established style.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/git-commit-message/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-commit-message/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "53a2cf1dd0acd0cd628ce2a2bcd266357d904a413fc690cf48df71488894afde",
+  "package_hash": "01d52dfd7882ee3f7c79e121e8658357f8c5edaf18775f0fc523d9ee4ed37b97",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 45,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6edb045319c0a57d",
+  "name": "git-gpg-signing",
+  "description": "Use when an agent is about to create a GPG-signed Git commit, when a commit stalls at a passphrase prompt or fails with “gpg failed to sign the data”, “No pinentry”, or “Inappropriate ioctl for device”, or when setting up separate terminal and agent password prompts on macOS.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/git-gpg-signing/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-gpg-signing/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "26a7beb16cf60be4ea27da2cb3bca353bf6e959b0758f758b30d8f5c7d659f32",
+  "package_hash": "dca1c82ea01847071274921147fcbcaee20e094cc0071df10ce645a7b5234406",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "299653d0716ffc77",
+  "name": "git-rebase",
+  "description": "Always use Git rebase when synchronizing branches, updating a feature or pull request branch with upstream changes, or resolving Git branch conflicts, even when the user does not mention rebase.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/git-rebase/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-rebase/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "e0fdbee97acf9e006a1b86fdc4119109832b8f24b9a294a58c4e8b880dbb8920",
+  "package_hash": "24955e6dca243c1d437b41391594018df419c71d081347fd3340fc9688debf64",
+  "categories": [
+   "DevOps 与云计算"
+  ],
+  "primary_category": "DevOps 与云计算",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7b97dc4026a82252",
+  "name": "record-live-notes",
+  "description": "Record stream activities in ~/Git/litomore-live-notes only when the user explicitly asks to add them to their live notes.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/record-live-notes/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/record-live-notes/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "9bcf184bb85829c0ba7db91e5f64cf855c6e78f9ca6ad249f1a7f678ac67c2e6",
+  "package_hash": "7f57c94303874415f5c5b04251822263a542bb2e320f687f8afe64e0d8ffdc4b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 24,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 24,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "550ccc36c5f8a898",
+  "name": "review-pr-contributor",
+  "description": "Help GitHub maintainers investigate bulk outreach, automation, or low-effort contributions using public issues, PRs, and comments. Assess recurring patterns, likely motives, follow-through, and what the record supports about the contributor's role.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/review-pr-contributor/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/review-pr-contributor/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "28cef51231497140cef0bb76ace309293ebe25e09ef6f6215fe440e398102b0b",
+  "package_hash": "18dbe49af2be442ccdfe1e98c74b21fedac1b67714158fdce6c8aa12111b6626",
+  "categories": [
+   "软件测试与质量保障"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "51ec0c066c5ab812",
+  "name": "write-pr-description",
+  "description": "Write or revise the description of a pull request, including when opening a PR as part of a larger task.",
+  "author": "LitoMore",
+  "repository": "LitoMore/skills",
+  "source_path": "skills/write-pr-description/SKILL.md",
+  "source_url": "https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/write-pr-description/SKILL.md",
+  "commit_sha": "f8cafbcac9336a58cb2244cdd42ed61763d2187a",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "e6791387e5ea247e23b89e000b3a6f8316ee2f401fa6645b56e0b5faad4c1c3e",
+  "package_hash": "562027bf7b558ca6eaaca35dd02972ade7a8da0b7f5a85f04b224df759082076",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 20,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 20,
+  "first_seen_at": "2026-12-28T01:45:35+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "035c0e86a4783de5",
+  "name": "github-year-review",
+  "description": "Generate an animated GitHub \"year in review\" (RecapLion) for any GitHub user — yearly stats, contribution heatmap, the projects/systems they built, and tiered achievement cards (an animated HTML page plus animated SVG cards for a profile README). Use when the user asks to review or recap their year on GitHub, summarize what they built or achieved, make a \"GitHub wrapped\", 年度回顧, or 成就卡.",
+  "author": "malilion",
+  "repository": "malilion/RecapLion",
+  "source_path": "skills/github-year-review/SKILL.md",
+  "source_url": "https://github.com/malilion/RecapLion/blob/c5be5694e3a22b7b1c8aea04602bb7a9aaf98ffa/skills/github-year-review/SKILL.md",
+  "commit_sha": "c5be5694e3a22b7b1c8aea04602bb7a9aaf98ffa",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 14,
+  "local_path": null,
+  "content_hash": "7c727f7f1123698ca83b35cc35ca6060166e4de8cfb5f3c41328e7517cb092f4",
+  "package_hash": "56d964f41983ab35aa9f69ad78c5ac52b4782e4fb09bd5a336896971580fc900",
+  "categories": [
+   "软件测试与质量保障",
+   "DevOps 与云计算"
+  ],
+  "primary_category": "软件测试与质量保障",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2026-12-28T01:45:36+00:00",
   "duplicate_of": null,
   "auto_indexed": true,
   "description_zh": null,
