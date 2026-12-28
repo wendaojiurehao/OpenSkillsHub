@@ -74,11 +74,15 @@ def test_only_validated_main_refresh_can_publish():
     assert "refs/heads/main" in propose["if"]
     assert "inputs.propose" in propose["if"]
     steps = {step["id"]: step for step in propose["steps"] if "id" in step}
-    assert 'test "$(git write-tree)" = "$CHECKED_TREE"' in steps["pr"]["run"]
+    assert 'test "$(git write-tree)" = "$CHECKED_TREE"' in steps["push"]["run"]
+    assert "github-actions[bot]" in steps["pr"]["run"]
+    assert "GITHUB_REPOSITORY_OWNER" in steps["pr"]["run"]
+    assert "secrets.INDEX_PR_TOKEN" in steps["pr"]["env"]["GH_TOKEN"]
+    assert str(jobs).count("secrets.INDEX_PR_TOKEN") == 1
     assert propose["permissions"]["actions"] == "read"
     verify = jobs["verify"]
     assert verify["needs"] == "propose" and "AUTO_INDEX_MERGE" in verify["if"]
-    assert verify["permissions"] == {"actions": "write", "contents": "read"}
+    assert verify["permissions"] == {"actions": "read", "contents": "read", "pull-requests": "read"}
     assert "scripts/check_index_branch.py" in verify["steps"][-1]["run"]
     merge = jobs["merge"]
     assert merge["needs"] == ["propose", "verify"]
@@ -86,7 +90,7 @@ def test_only_validated_main_refresh_can_publish():
     assert "AUTO_INDEX_MERGE" in merge["if"]
     script = merge["steps"][0]["run"]
     for guard in ['sha="$HEAD_SHA"', ".base.sha == env.GITHUB_SHA", ".head.ref == env.BRANCH",
-                  "github-actions[bot]", "manual-merge", '.mergeable_state == "clean"']:
+                  ".user.login == env.AUTHOR", "manual-merge", '.mergeable_state == "clean"']:
         assert guard in script
     assert jobs["publish"]["if"] == "needs.merge.outputs.merged == 'true'"
     assert jobs["publish"]["permissions"] == {"actions": "write"}
@@ -117,7 +121,7 @@ def test_workflow_queries_match_check_trigger_scope():
     release_code = release["jobs"]["draft"]["steps"][-2]["run"]
     assert "event=push&head_sha=$GITHUB_SHA&branch=main" in release_code
     assert "main" in triggers["push"]["branches"]
-    assert "workflow_dispatch" in triggers
+    assert "pull_request" in triggers
 
 
 def test_release_preview_defaults_to_build_only_and_pins_publication():
