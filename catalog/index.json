@@ -109494,8 +109494,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/check/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/check/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/check/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109506,8 +109506,8 @@
   "dependency_files": [],
   "file_count": 17,
   "local_path": null,
-  "content_hash": "b13c949e2056e95b836b668e0edbe897bca39f0148f34252f2788e5ec15623ce",
-  "package_hash": "7cbddbdb6ae1019930d5e906ac5601b612d83c1c81726779db4d2eed241e013f",
+  "content_hash": "062a57f6b62aa617ffb25aafaae87b17257a6636705f123e2a0550077aadf04b",
+  "package_hash": "e01c063c39be205a537b5ef644b94e0d60125a583bf03159db8d2aa3adc8ae8b",
   "categories": [
    "其他与待分类"
   ],
@@ -109518,10 +109518,10 @@
    "description": 30,
    "sections": 20,
    "code_blocks": 20,
-   "examples": 15,
+   "examples": 0,
    "license": 0
   },
-  "documentation_score": 85,
+  "documentation_score": 70,
   "first_seen_at": "2026-12-23T07:23:15+00:00",
   "duplicate_of": null,
   "auto_indexed": true,
@@ -109535,8 +109535,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/hunt/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/hunt/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/hunt/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109547,8 +109547,8 @@
   "dependency_files": [],
   "file_count": 6,
   "local_path": null,
-  "content_hash": "04508f687ed1b73a12a90c41d9a23e1a11f2e96743c46d02e3af881c5d8d7dd1",
-  "package_hash": "8fe8e8aee9a798354f7c7735175e003bb0b3eb9525970ff4e7d7b1e07ba369ff",
+  "content_hash": "a2e05f1967da4c767d645791f37bd3337ce9803ee19316ef547496f81e6256f6",
+  "package_hash": "19f8b5e31ff075146c20956ff27e374199d0a7e13c91fbfe39799fe9d54d3389",
   "categories": [
    "其他与待分类"
   ],
@@ -109576,8 +109576,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/learn/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/learn/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/learn/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109588,8 +109588,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "81de7e7b38895d3e6756a5c639211f000e566835ca91e8151d4c577a2ef4714d",
-  "package_hash": "528433556259bd42e3ab2c1aa3bbc9fd517f7bdd67ac6e1f2afded004bf7b860",
+  "content_hash": "eec7ec779a1c6b4208adffbb10e9cb91c3e068686f7cf900574ee09a8116ff49",
+  "package_hash": "ab3c82b89f0ea20e2873dc4fa6b54afa962155f059e41c06d6af03d21dd3e15c",
   "categories": [
    "教育与学习"
   ],
@@ -109613,12 +109613,12 @@
  {
   "id": "ac0365f00587e128",
   "name": "read",
-  "description": "Fetches URLs and PDFs, then summarizes or returns clean Markdown; can also search the web through DeepSeek when built-in search is thin. Use when asked to read, fetch, quote, cite, convert, or save a URL or PDF. Not for local text files already in the repo.",
+  "description": "Fetches URLs and PDFs into summaries or clean Markdown, or searches via DeepSeek when built-in search is thin. Use when asked to read, fetch, quote, cite, convert, or save a URL or PDF. Not for local repo files.",
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/read/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/read/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/read/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109629,8 +109629,8 @@
   "dependency_files": [],
   "file_count": 7,
   "local_path": null,
-  "content_hash": "ef081ee04f527089bd695e64664ac6e22c353b581d08d2ed7a23c22a1ac56015",
-  "package_hash": "480d95cc549c7ec8cb3ef82fcfe50654fd53a95f973c27cdeded70c3a0c3368f",
+  "content_hash": "33b8ba4fe87f6b04cfb67ea8bc494125f29c0496d10f7b88feb1c72eeb0e0259",
+  "package_hash": "39962640ebe83111f33c32505fa08af0de1297e3fc29b1519cb30157caf9a2bb",
   "categories": [
    "其他与待分类"
   ],
@@ -109658,8 +109658,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/think/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/think/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/think/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109670,8 +109670,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "ee8cd494b002bed5f647dd79bc865b1e3a753d145e538d74b266dfff2ecf7720",
-  "package_hash": "1ec77e6ae0b4d6e5939bbd3a28f44930a1ca1fe9980252a213a455d8495deb6b",
+  "content_hash": "21d98d03fb4e28ed15da11eff6338be12633d42e6f1506e6c31fd8fe9956cecd",
+  "package_hash": "095d08ea0545bef443972f6b314f79cf4c204a25611b9e7850b9eff0ace58e4d",
   "categories": [
    "其他与待分类"
   ],
@@ -109699,8 +109699,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/ui/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/ui/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/ui/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109711,8 +109711,8 @@
   "dependency_files": [],
   "file_count": 8,
   "local_path": null,
-  "content_hash": "e54e8272c4a53a0b061a2d3299887075597c36f4784f889bd0ef9cb06711477d",
-  "package_hash": "75217695177f7fa304618c82abb303ed769e07a3d422f003c50b44d7328986b2",
+  "content_hash": "b4a73faaad470c6349c02f80e3e9ac391c15f2030d480ecf6106edc320140d6a",
+  "package_hash": "d0b5b0fd100c29a804975544047d2eddd9afe7715a9e8ef91a6eec3cffa64a7f",
   "categories": [
    "其他与待分类"
   ],
@@ -109740,8 +109740,8 @@
   "author": "tw93",
   "repository": "tw93/Waza",
   "source_path": "plugins/waza/skills/write/SKILL.md",
-  "source_url": "https://github.com/tw93/Waza/blob/59f3ee707a24f1bfaa632f4c06c60dac91013278/plugins/waza/skills/write/SKILL.md",
-  "commit_sha": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+  "source_url": "https://github.com/tw93/Waza/blob/2e4da8393179ad2b6e3a3c4286518e8cabe729dc/plugins/waza/skills/write/SKILL.md",
+  "commit_sha": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -109752,8 +109752,8 @@
   "dependency_files": [],
   "file_count": 14,
   "local_path": null,
-  "content_hash": "b225ac275d729e28d7ae0f8c0c710d6d50769a065a9d6429acfbf2c1cbac1227",
-  "package_hash": "b9ba884f10dfe7cf02c6c22889810821c252aa7ffd408ba9236da0d7c2d4ef29",
+  "content_hash": "fc1e93a9ed32a0912abf19631231d31bc761d572c9c3f7ea5fa0ef8edc1fa696",
+  "package_hash": "f601f7bd93f752199ba5d0c6f0833d9ef9699962b264e308cc61ef3b0af0844f",
   "categories": [
    "其他与待分类"
   ],
