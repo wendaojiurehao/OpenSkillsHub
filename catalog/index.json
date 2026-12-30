@@ -86953,8 +86953,8 @@
   "author": "vercel-labs",
   "repository": "vercel-labs/skills",
   "source_path": ".vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
-  "source_url": "https://github.com/vercel-labs/skills/blob/f58cf8a2efce7e17020659d6d2b876f7eafcb878/.vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
-  "commit_sha": "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
+  "source_url": "https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/.vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
+  "commit_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -86993,8 +86993,8 @@
   "author": "vercel-labs",
   "repository": "vercel-labs/skills",
   "source_path": ".vc/automations/workflows/triage/skills/triage/SKILL.md",
-  "source_url": "https://github.com/vercel-labs/skills/blob/f58cf8a2efce7e17020659d6d2b876f7eafcb878/.vc/automations/workflows/triage/skills/triage/SKILL.md",
-  "commit_sha": "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
+  "source_url": "https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/.vc/automations/workflows/triage/skills/triage/SKILL.md",
+  "commit_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -87033,8 +87033,8 @@
   "author": "vercel-labs",
   "repository": "vercel-labs/skills",
   "source_path": "skills/find-skills/SKILL.md",
-  "source_url": "https://github.com/vercel-labs/skills/blob/f58cf8a2efce7e17020659d6d2b876f7eafcb878/skills/find-skills/SKILL.md",
-  "commit_sha": "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
+  "source_url": "https://github.com/vercel-labs/skills/blob/d39719a60cc463f507bec94c362b15b2bdd08a4e/skills/find-skills/SKILL.md",
+  "commit_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112582,8 +112582,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-addon-development/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-addon-development/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-addon-development/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112594,8 +112594,8 @@
   "dependency_files": [],
   "file_count": 8,
   "local_path": null,
-  "content_hash": "795cfe12bf4a7c19a944c0f0954d6e8a9e7e47d5fa48f79a3d0be7b2c6f254f2",
-  "package_hash": "ba7fa2e4517bff1c7b0a57eaf545ba182e1cd8683b282bc9c5620162ba659e64",
+  "content_hash": "b18b487a9a30e7f712b81ce5471b2fc6b5979b5d17eea51ffcc907820cba1820",
+  "package_hash": "1e36d3fccd2130c1494d75e380da099e78a4aeaac7593271b5d2041cc4079b80",
   "categories": [
    "编程与软件开发"
   ],
@@ -112623,8 +112623,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-animation/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-animation/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-animation/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112635,8 +112635,8 @@
   "dependency_files": [],
   "file_count": 6,
   "local_path": null,
-  "content_hash": "6f1831104b057113237199c0793a613d4d5c819e0271fb94eb8696e255da581a",
-  "package_hash": "1b6bc5d73dc0b9c531c255fd8fb4567814182a8f2393637720d39ae4bfc3038b",
+  "content_hash": "c986b5358aa67053cd7fa46b089e650ba31b18807d4b38bf20428c867b53d2d4",
+  "package_hash": "72a2b6e0c4a052df94e5ead53c671ca548afc07705a1e35796092d41d6433035",
   "categories": [
    "其他与待分类"
   ],
@@ -112664,8 +112664,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-asset-qa/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-asset-qa/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-asset-qa/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112676,8 +112676,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "d3866cf1c312a918b4155a9d553a4a296bfc952f79bbf721d411c004ffe4f947",
-  "package_hash": "72ea1178e24c8910e7ac29878281ed2c59b23c97ed13eac7789bc0f85c6f0ecf",
+  "content_hash": "6e7e2389e947932787c9a42d953add004822e45ab408c976adc081ddd428b824",
+  "package_hash": "a2d994f686c35ff98669d5f9bffd2afca292616207b7231ac3641c9a4147bd72",
   "categories": [
    "其他与待分类"
   ],
@@ -112705,8 +112705,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-camera-framing/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-camera-framing/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-camera-framing/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112717,8 +112717,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "cd2769ee2c1abecd96ad9ced5cab8490198b5af6399a0fc6c6218a85daedf8f7",
-  "package_hash": "24646db95dee8400f81117b6baa2b53330e7ecffbc852b0409329014e659ada0",
+  "content_hash": "b877ebe463dc5a6297d52e284118aca61fad0990d91b360ef2380ed0da5b0bb8",
+  "package_hash": "1d519d4aa435e38572b7473d64ef993feaa1145a32f792c2816339f181faffb9",
   "categories": [
    "其他与待分类"
   ],
@@ -112746,8 +112746,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-character-rigging/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-character-rigging/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-character-rigging/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112758,8 +112758,8 @@
   "dependency_files": [],
   "file_count": 7,
   "local_path": null,
-  "content_hash": "0f9b0759d398d53893b7f5670785636d75931ae53b2ad4cd4951f2045bf1aa42",
-  "package_hash": "e334497749ff4ce112b9e2dd685ade8ac866dbbc3f6767275bb13c4e816955f6",
+  "content_hash": "48521323fa236da05c50cf603da91ab61ba697e12f649c1cc5b3eb89fe0b1cd5",
+  "package_hash": "2c47331b7b1c13b10ba347e17e705a713084cb0f6f9f7ba34ac134c3f7e8cdf9",
   "categories": [
    "其他与待分类"
   ],
@@ -112787,8 +112787,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-clothing/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-clothing/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-clothing/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112799,8 +112799,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "6d9649650418f2aa1aacce7c6ebbe124a3907f02c8b16f063d1a528e0c91ca98",
-  "package_hash": "146206e7227ee3ed499ed2c06eae8a14343cfbc32574cf93c17fbda8e9c5433f",
+  "content_hash": "2ed3c8f5acea8711607a8daaf42f5608b82459355f252522cb02bdfad8599d90",
+  "package_hash": "39fd654991eb4f635016275efff0a7c23ca6d9ff34850d2b8451e2c734f105d4",
   "categories": [
    "其他与待分类"
   ],
@@ -112828,8 +112828,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-compositing/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-compositing/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-compositing/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112840,8 +112840,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "4d7105043d2ec5fc9ac31b682eaa19f46f91da9b1481f5d139bf9c29dda7d4ed",
-  "package_hash": "35ecbd48d6e5ae01d422f54c418a48df17c40a87181ddc4016feb4586a1c546e",
+  "content_hash": "030e7dd1d833d16f897349764445e68258eb503a38da4d58d569464059089888",
+  "package_hash": "063f39efc8c5eadd82a9e96eb80874b08dfa051ec9b526e95c622244192871e0",
   "categories": [
    "其他与待分类"
   ],
@@ -112869,8 +112869,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-core/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-core/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-core/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112881,8 +112881,8 @@
   "dependency_files": [],
   "file_count": 9,
   "local_path": null,
-  "content_hash": "d6c728ac3a1222283fceedd8dd0e90d9ac3e560b4e3d5ab0eccad362a0ae8eb7",
-  "package_hash": "9931836030fa05230237ec418b14eedde3322ed70e203a4eb8de2f72735c3e3c",
+  "content_hash": "0114048df5f30a13ad445c08250dd1887b6e566aaaa3c1685b9b6a7c61b58e10",
+  "package_hash": "7904ab1258175c7d7e667ec132f9cd6e243eb9e54818e61b3480185adceb6dfd",
   "categories": [
    "其他与待分类"
   ],
@@ -112910,8 +112910,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-environment-kits/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-environment-kits/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-environment-kits/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112922,8 +112922,8 @@
   "dependency_files": [],
   "file_count": 6,
   "local_path": null,
-  "content_hash": "afea1e2edb44be257de5de520b77a507e1fe0a3dd4ba3732afcaa088e5e3b794",
-  "package_hash": "ff9e21a763682cd1fbe563fb6f73cd2fcc86f0d73e7884714dcabc193b75df86",
+  "content_hash": "6a3832f0a8e26427ba279af0a5e7331c6b90f3138ec35a0d546b1c2d9de861b8",
+  "package_hash": "d33203435b912956c97b1d26e4efebbb7edfb00653b150488a482e920583bf29",
   "categories": [
    "其他与待分类"
   ],
@@ -112951,8 +112951,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-export-pipelines/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-export-pipelines/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-export-pipelines/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -112963,8 +112963,8 @@
   "dependency_files": [],
   "file_count": 10,
   "local_path": null,
-  "content_hash": "5c664138cb4a2376787cc9e770a41155487196e1100fe48a55774f1342cfe59c",
-  "package_hash": "8ddf98773115fe37493f1713fa21ed3ce552a7a1a70378c9dba7a3c7c6f6813a",
+  "content_hash": "4b3ca7d2478b5291d8cf14f6e5a3bf099b22cbcf1786b2d9492359408f8e9d26",
+  "package_hash": "6c293e78b6a8d75d2fba8cbc4d8fe83d655464afd183aa4975b1d839e328711e",
   "categories": [
    "其他与待分类"
   ],
@@ -112992,8 +112992,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-facial-shapekeys/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-facial-shapekeys/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-facial-shapekeys/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113004,8 +113004,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "4924e571739c76ed12cbdbbc45f709dea41dfc6e32b68ec7e2ff142d242157d6",
-  "package_hash": "29dcfb6163567df2c639c47394943871f0142448a5356ed9328cad0d0bb134b0",
+  "content_hash": "387442f41f96ea99337d0d9b6dfbf5058428c6ff0c21b33df259706103d0db0a",
+  "package_hash": "fb8df851f1777e0dc4595a25811023acea02712c1c3453cf6b16e34198f8f1d0",
   "categories": [
    "其他与待分类"
   ],
@@ -113033,8 +113033,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-game-optimization/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-game-optimization/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-game-optimization/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113045,8 +113045,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "a9ade2557c48faf3443d2c813606dbd09a9f43a0ac8e57d48b23b29bacdd5d6b",
-  "package_hash": "2829a656050b9e0ef263087a890cbdf54f4241a9cb64819920692e8c4a952fc2",
+  "content_hash": "c2c69a99de261b58ae37606d25724e58ccc6de8a4be1b41e6353f29c762895b5",
+  "package_hash": "820ca26480dedda2b0869fa2102f7839a08ea116d8193489bdd481e239dfc5c1",
   "categories": [
    "其他与待分类"
   ],
@@ -113074,8 +113074,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-gaussian-splats/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-gaussian-splats/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-gaussian-splats/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113086,8 +113086,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "b0edc163403ceb3ce166418621f21f498e6baf56c91c20d00ff64b2c8a418855",
-  "package_hash": "4593943499a68fe37fbd100028884bbba16d58a08c9dce788174b1eb0a69c7ea",
+  "content_hash": "d84c5934f14a43a8a15f687054fa38f6b18937347cbd4ae6d693a2b497c46d8f",
+  "package_hash": "1fec056f2ede16a3117fc3915d1b2a5800ab2ccd003dcda52a9c01aa671c553f",
   "categories": [
    "其他与待分类"
   ],
@@ -113115,8 +113115,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-geometry-nodes/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-geometry-nodes/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-geometry-nodes/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113127,8 +113127,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "2096a8764cd9730861c9addf983d745f8525610c07dd822fcb083d7d04588476",
-  "package_hash": "f5e01af18d64a9da094db5c38e26ba32f5ba443a786186e66bbaea916f9679df",
+  "content_hash": "0a10128a653cf638dea56c151d67e9d160f5a8ecf1059a4471927a8922560894",
+  "package_hash": "fe2177576ceeeab02e6144801e7a67fc9962c9c2c970ae6d2df1873cd5e9e688",
   "categories": [
    "其他与待分类"
   ],
@@ -113156,8 +113156,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-hair-grooming/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-hair-grooming/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-hair-grooming/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113168,8 +113168,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "a2718cc6da4df66c104b32863b8e46733f0ee209813f5845df13c5b237929e76",
-  "package_hash": "dc9a3632256499c1e2a17c6af33ad698a9e1c4e42682d124b5229be183757be6",
+  "content_hash": "df135b59be0aef57d93be13c9f1751682d2624073d8673cff0358fe89dd522c3",
+  "package_hash": "c174a6bcf7bec5a18588582b8f869c07b4955277578b06f4319c926e6a2efea7",
   "categories": [
    "其他与待分类"
   ],
@@ -113197,8 +113197,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-hardsurface-modeling/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-hardsurface-modeling/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-hardsurface-modeling/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113209,8 +113209,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "00c4df0921e1d5d4a8b28d82393d79769f3594ea24a3652b640bc78f6eaa4664",
-  "package_hash": "1c8ed221b0c6daaf77f17f39b2d34a4b4d238158adc3b3632d30c8cd53fde0d8",
+  "content_hash": "192750699de840729192759324e826c00b225c2335f940e5fb8e6a4de8a87630",
+  "package_hash": "d9c85ef646c05dad02362ca1ecd2898c9558d107daae7cbe5559260e8454e866",
   "categories": [
    "其他与待分类"
   ],
@@ -113238,8 +113238,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-lighting-lookdev/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-lighting-lookdev/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-lighting-lookdev/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113250,8 +113250,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "66c94227e8f35984e7d0cfc4d73665030108ce2bfd5e1ebfa6c784a9ce5aecc1",
-  "package_hash": "2992a7c540bf732a188b61244db2a2f4d323d4b5f7b0a4ff4a5f354924acba28",
+  "content_hash": "90d9b540939e4f85f2f1e56b435656777d8da6acc536dec2234a60592efc82d2",
+  "package_hash": "3f9e08c0d875cea87a2bf4ef084971f4c19bf847240720e3a55898de1b1a5e02",
   "categories": [
    "其他与待分类"
   ],
@@ -113279,8 +113279,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-pbr-materials/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-pbr-materials/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-pbr-materials/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113291,8 +113291,8 @@
   "dependency_files": [],
   "file_count": 9,
   "local_path": null,
-  "content_hash": "8c9174a2402a4377bb870a009373d39040c47f9aa3b68c4019554d47a0b9e7e6",
-  "package_hash": "1dc3f232bafaf3d713273490c19eca11c17a638f431e281ea9d647fe9d975aef",
+  "content_hash": "f2faf7d74bd26462432131863fe707135830ba8b60bda7d5302ddc6f996183eb",
+  "package_hash": "90bd1e85e10e7b48c0f9b24999cd3aca6890f877bb62120c8ba284e049a77420",
   "categories": [
    "其他与待分类"
   ],
@@ -113320,8 +113320,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-pipeline-automation/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-pipeline-automation/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-pipeline-automation/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113332,8 +113332,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "f0168a1079c1fa99678eb1ba5509dbd0be4d585e77714f6005c3066c1c171684",
-  "package_hash": "d6c49f8af6301222b6c486ff3d5a82dd9bb54dae41892c6775660cbbbff7998c",
+  "content_hash": "040dba2e3d89c48ce944754d57c49627a1d7558c9cfebbdafb18944f42b98a6b",
+  "package_hash": "1b97925d7eee1de74e0cb559332a93fe1c56af80a11cd1ab06fdfe3f36b1af3b",
   "categories": [
    "MCP 与工具集成"
   ],
@@ -113361,8 +113361,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-rendering/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-rendering/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-rendering/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113373,8 +113373,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "acfad5cd606f133a77f808fde2862b7697e0c0938e17c73975c4aeafd1d29f7d",
-  "package_hash": "b135f8b17702e4cb6f28a5bbd6a037f549fa0590855cd7b30bdbeaf912970eae",
+  "content_hash": "37a00b78f02e84fd32125eaef20ff0d95061307aad9b0a4d6c5b8c24a9880209",
+  "package_hash": "27e2015975c20f6406841bcb43328d981437c9be49e6e463d42e4f57c8ae9501",
   "categories": [
    "其他与待分类"
   ],
@@ -113402,8 +113402,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-retopology-uv/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-retopology-uv/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-retopology-uv/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113414,8 +113414,8 @@
   "dependency_files": [],
   "file_count": 6,
   "local_path": null,
-  "content_hash": "a28dbb7dbb00a253c54a285cad842b67fcd0642343331db1faa9b3a276fc8c53",
-  "package_hash": "8cc28fecdb59cb87e8aa0a08ad107655009b280ffdfb83f2dfaac77b49b6adea",
+  "content_hash": "c60af28aed4cc9f77ed2a5b124baece9020d22d2a755f04037bc796d6f30a41d",
+  "package_hash": "53ab2c9c31966c635d0543b316a4c1b25e0e989f2e5a8c2175697c938328cf70",
   "categories": [
    "其他与待分类"
   ],
@@ -113443,8 +113443,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-scene-setup/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-scene-setup/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-scene-setup/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113455,8 +113455,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "8bcb3f87215aeb1ec950d5b7dd48c8de0d6d27edf97ce4edca712d99c0d89d5e",
-  "package_hash": "c3f3fb7d042033f53879360d0ab9bac17237e54ace8d9ed81313b001e444f39e",
+  "content_hash": "2cc05f4cc73e7b8e1244af69e5470c3ed8eb9daceaf1a03c81f2dfca4a47f31a",
+  "package_hash": "a2e65dd9694a7825815f3c2ba48d814963a85dc51faf59ec935acd7da764d21b",
   "categories": [
    "其他与待分类"
   ],
@@ -113484,8 +113484,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-sculpting/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-sculpting/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-sculpting/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113496,8 +113496,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "6f57bc70adfb89ce37261e7dd9bc7c674aeebf507efbe596ae589bc7da3ed017",
-  "package_hash": "7a68dfa8cabc63c462e943f6d8894bc6fc2c00181af260e30e13e60c6625b4e3",
+  "content_hash": "592db957015bd5d898305cedd993358281726369873c3061f5bf0b95169f8128",
+  "package_hash": "1e2e39062f10516ce091accf52638e98aae0ee91ea5fefa5e16292963edd0f64",
   "categories": [
    "其他与待分类"
   ],
@@ -113525,8 +113525,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-simulation/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-simulation/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-simulation/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113537,8 +113537,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "b7a5f2e8f5ec68ee5d2c7028a53b267f6dd4e1c57226531af26ec2603c60e6c0",
-  "package_hash": "fd8781863c4425b28afe144e3e4a895445519a04f9f94a86fc171439349411d9",
+  "content_hash": "9f3d60e79a337f649cf698fb9f93c4367999cd83b5ed438b0db5c87459bb805a",
+  "package_hash": "23a0de832f7290e75e045ae29435d7fb9f141d176336d62a8ad9061bb06216b1",
   "categories": [
    "其他与待分类"
   ],
@@ -113566,8 +113566,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-stylized-npr/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-stylized-npr/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-stylized-npr/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113578,8 +113578,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "77e4d883e3b4eb66e49506dd3ea2d3cc8c372be8e5df16f9d15b6c761606d986",
-  "package_hash": "22f30ee47ec491eaf8ac27dca544df616ff6113189ce2d8b4b2deebe5322aaef",
+  "content_hash": "6b37efc0ff49f9980160cbb515f66f952dc028d1bdacd2b44cc3803955dbaacb",
+  "package_hash": "85c79dbcb6ee9ea93c3b281fb76f5e55d550ee7cc79aabcf053139db8b1c5776",
   "categories": [
    "其他与待分类"
   ],
@@ -113607,8 +113607,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-texture-baking/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-texture-baking/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-texture-baking/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113619,8 +113619,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "eff049ac52987bdff05765029461c1268e56f303f220bdc9b4aa84c1ff267f6d",
-  "package_hash": "e5ec9294cb8f307e242c907203e791cd9015d67dfe7ca9b73394008389262897",
+  "content_hash": "1d930bf7adc4dc9ce31613db69bf9a930662956c440ddbf6db254ef880a565c0",
+  "package_hash": "0ed04331f9f9dddc0c2a6346ae2ddd00ce7409ec5e09d5dd6b6601706a0573b6",
   "categories": [
    "其他与待分类"
   ],
@@ -113648,8 +113648,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-video-editing/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-video-editing/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-video-editing/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113660,8 +113660,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "d8a3bc950e3dd8235b36bfb686f7fc230bca09739b73537a0190212b5131bcb8",
-  "package_hash": "1a4ddfecdba348a1d4535d2e2d8fe735a03f342969e23ed41b7ed598ad04e8fa",
+  "content_hash": "62d370dc15679539961911d417560e76f792cb1469607064c87f4cac3c88c52c",
+  "package_hash": "36d066c7a5a4a4a3eae199b4ae173feae243d3162b4ad37501be69ee4fe74376",
   "categories": [
    "图片与多媒体"
   ],
@@ -113689,8 +113689,8 @@
   "author": "EL4CTEO",
   "repository": "EL4CTEO/blender-skills",
   "source_path": "skills/blender-weather-fx/SKILL.md",
-  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/04fbfe6f4e93a9c9df623144e4ba64e43645a58b/skills/blender-weather-fx/SKILL.md",
-  "commit_sha": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "source_url": "https://github.com/EL4CTEO/blender-skills/blob/d26a1324ab74b5e1b952b1f7d5e776231d3aae8e/skills/blender-weather-fx/SKILL.md",
+  "commit_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113701,8 +113701,8 @@
   "dependency_files": [],
   "file_count": 13,
   "local_path": null,
-  "content_hash": "06adf3e724a7fbd8b51cb65755194afdcb582d5bef529c54072877756145dd02",
-  "package_hash": "0dbd5e543a52a9e1d16c0035bbf782775c1046d4ca9801b3e7a921359f2c0c11",
+  "content_hash": "589cd9f62e931428970fc1830995f4a8a8307c95c111792f7efe374960325463",
+  "package_hash": "2ae51784be261dc4fa23d2ebe643ccef10d1a1fa032abd193eed922c8c3199e3",
   "categories": [
    "其他与待分类"
   ],
@@ -113771,8 +113771,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113786,7 +113786,7 @@
   "file_count": 114,
   "local_path": null,
   "content_hash": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
-  "package_hash": "061570e3be134fe5b2538a7a590edea5c994bfc56bd10a3836d9f5778f0911c7",
+  "package_hash": "f16f5102889a99f764a9e5a628327c7ec2a2a71223a3492215baa12bed54f177",
   "categories": [
    "其他与待分类"
   ],
@@ -113814,8 +113814,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113855,8 +113855,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113868,7 +113868,7 @@
   "file_count": 3,
   "local_path": null,
   "content_hash": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966",
-  "package_hash": "42928cfc8766731d6bf90d480e46b88a7e6d2e6934826350bf1564f6b024bb43",
+  "package_hash": "a4310337ec403294b2bd877b5ac53f85f71aa060a7d3b34cc8eb57ba0321bab3",
   "categories": [
    "Agent 与多智能体",
    "写作与内容创作"
@@ -113897,8 +113897,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113938,8 +113938,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -113979,8 +113979,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114020,8 +114020,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114032,8 +114032,8 @@
   "dependency_files": [],
   "file_count": 23,
   "local_path": null,
-  "content_hash": "5248f191e902d761b816a04136f60e2c7a413c021d3fc7de696f508f3156977b",
-  "package_hash": "885520e7b8007d6bf1d9c3d876dc0d85b43c31d8d5257064baade4fcb059f389",
+  "content_hash": "8ba0af1a5deb5bdfacd49892674ffa9ce8dd2a5440cbd33fc7120e07295090ea",
+  "package_hash": "67b7fcf5a42491b97aa13775ed77f4a221acddb19a8517d81dbb6e4e9dc4adf8",
   "categories": [
    "其他与待分类"
   ],
@@ -114061,8 +114061,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114102,8 +114102,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114143,8 +114143,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114184,8 +114184,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114225,8 +114225,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114266,8 +114266,8 @@
   "author": "sergebulaev",
   "repository": "sergebulaev/linkedin-skills",
   "source_path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
-  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/5fee38cb1736ff6e28d6cb2360fd04239622517f/.codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
-  "commit_sha": "5fee38cb1736ff6e28d6cb2360fd04239622517f",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/.codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
+  "commit_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114279,7 +114279,7 @@
   "file_count": 3,
   "local_path": null,
   "content_hash": "a9eb720a804a0ebd5e5f3c4006376bf6949e6b7e44fbf8a4aa1eba2847a1f5f8",
-  "package_hash": "5ce053f0bf44ab58e6986e35b2a01c23d329f235ef19daeff4639e3ec3b14c7d",
+  "package_hash": "ec8451e6292105437462a6906f6782c2d431afe746201dba40602c4c295ed63a",
   "categories": [
    "其他与待分类"
   ],
