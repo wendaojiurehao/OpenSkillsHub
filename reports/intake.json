@@ -1,5 +1,5 @@
 {
- "time": "2026-12-29T08:27:29+00:00",
+ "time": "2026-12-30T08:01:14+00:00",
  "channels": {},
  "cursors": {
   "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
@@ -7,18 +7,6 @@
   "events:": 2
  },
  "pending": [
-  "muhaddasgujjar/architectxpert",
-  "iwant2facilitate/facilitation-value-tool",
-  "keneyias666/voice_ver_sign",
-  "Emadmazzawi/recipes-app",
-  "Kedylind/tailr",
-  "HarshithGR5/RxDetect",
-  "Celia-12/Proyecto-Mern",
-  "Esparramador/Shopy-Crafter",
-  "LeoDPraetorian/praetorian-coverage-digest",
-  "cherry2695/MediCare-FullStack-Healthcare-Platform",
-  "NS-Vandana/Med-Save-Hub",
-  "parmarbhargavbhai108-hub/food1",
   "built-for-devs/quiver",
   "rezosnd/MINI-PROJECT-",
   "jeffabailey/learn",
@@ -36,445 +24,308 @@
  ],
  "reviewed": [
   {
-   "repository": "alchaincyf/darwin-skill",
+   "repository": "EL4CTEO/blender-skills",
+   "counts": {
+    "accepted": 28
+   }
+  },
+  {
+   "repository": "dmmulroy/anti-slop",
    "counts": {
     "accepted": 1
    }
   },
   {
-   "repository": "internet-court/internet-court-skill",
-   "counts": {
-    "invalid_package": 8,
-    "static_check": 9,
-    "accepted": 60,
-    "license_unclear": 50
-   }
-  },
-  {
-   "repository": "epoko77-ai/im-not-ai",
+   "repository": "sergebulaev/linkedin-skills",
    "counts": {
     "invalid_package": 1,
-    "accepted": 7
+    "accepted": 13,
+    "duplicate": 12
    }
   },
   {
-   "repository": "AI-Institute-Africa/AIIA-Website--Invoice-and-Receipt-Generator",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "hackzirov-sketch/Honey",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "ad-itya-8788/urbanpuneblogs",
+   "repository": "muhaddasgujjar/architectxpert",
    "counts": {
     "license_unclear": 70
    }
   },
   {
-   "repository": "revanth045/forezcorp",
+   "repository": "iwant2facilitate/facilitation-value-tool",
    "counts": {
-    "license_unclear": 70
+    "license_unclear": 68
    }
   },
   {
-   "repository": "buiquangminh2101024/event-ticketing-platform-deploy",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "dongcao0307/event-ticketing-platform",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "ParthKhillare/Deskly",
+   "repository": "keneyias666/voice_ver_sign",
    "counts": {
     "license_unclear": 69
    }
   },
   {
-   "repository": "kvm9-dev/susanoo",
+   "repository": "Emadmazzawi/recipes-app",
    "counts": {
     "license_unclear": 71
    }
   },
   {
-   "repository": "nguyenus513/3D_WEB",
+   "repository": "Kedylind/tailr",
    "counts": {
     "ineligible_repository": 1
    }
   },
   {
-   "repository": "Pa-shy/zmc-portalfinal-FINAL-PREVIEW-DRAFTS-REVIEWFIX-EXCL-VENDOR_1-2",
+   "repository": "HarshithGR5/RxDetect",
    "counts": {
     "ineligible_repository": 1
    }
   },
   {
-   "repository": "RtGamerz009/Attendance-Verifier",
+   "repository": "Celia-12/Proyecto-Mern",
    "counts": {
-    "license_unclear": 50
+    "ValueError": 1
    }
   },
   {
-   "repository": "Aryanb10/Smart_AgriHub",
+   "repository": "Esparramador/Shopy-Crafter",
    "counts": {
-    "license_unclear": 69
+    "HTTPError": 1
+   }
+  },
+  {
+   "repository": "LeoDPraetorian/praetorian-coverage-digest",
+   "counts": {
+    "ValueError": 1
+   }
+  },
+  {
+   "repository": "cherry2695/MediCare-FullStack-Healthcare-Platform",
+   "counts": {
+    "license_unclear": 77
+   }
+  },
+  {
+   "repository": "NS-Vandana/Med-Save-Hub",
+   "counts": {
+    "license_unclear": 34
+   }
+  },
+  {
+   "repository": "parmarbhargavbhai108-hub/food1",
+   "counts": {
+    "license_unclear": 28
    }
   }
  ],
  "admitted": {
-  "4aef5a52e028666b": [
-   "vercel-labs/skills",
-   "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
-   "f91c7a1048e5b6dcb81fe1e5124198aa539b4fd322a37f8a873c8acd5c7eb8c0"
-  ],
-  "2d7afe2d0d4a0d97": [
-   "alchaincyf/darwin-skill",
-   "753ad572714a7d31045dd93d02ae888c398075f4",
-   "bec2caf564175fe3dc01d840009e11e897d27738967f7583e95d37c8d30ed753"
-  ],
-  "04cc04bf983af888": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "7fef9ae4adaa3e0b2e11d1015260f7c246961a7fe756db0c2ac9bfb6cf29d3a5"
-  ],
-  "cc8e68b0a1a032f8": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "01e64d405cbda618c15f121115854540bce99ea44cfad06767774063ec1b2710"
-  ],
-  "685a746db4407f43": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "1752bffa138f5bc002bf8518159e8b0ad5cfef127267e4523647ec99375f2db0"
-  ],
-  "2c8f1c550349fa1c": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "2b99472e0913461266b9dbd36e7e19219c557cc98fc3225efec1ceb3f94f1d70"
-  ],
-  "88855ee648ec082b": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "b43fd76193278a55c9dbf6a0a364b372d6c3937583d9da6ed0c4b7b5fbda83f7"
-  ],
-  "d3557fd9a689b063": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "7415370c803378ff57a8e324312ba4c865c96f1d44357959b5756be9cf4a317f"
-  ],
-  "c17589ac15633238": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "6042d7e1c90c395cc2e23fa2985a8c348ce19611ac07b2ffd21442fd3834298d"
-  ],
-  "f87d8e3e7f15867e": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "4422d027007ad1b65c70d70e6f7ccf46fa8fc02b4a5f2a130bbbaed108a44ef1"
-  ],
-  "ea9f2e9967972633": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "05b4f565cbd4c28d9b8f116d0ed06672c80aa978ef8763698f466755b7e14b6b"
-  ],
-  "aed8644af2d3c0fc": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "15afaf15685a8a288a4658a6717d018d425777c18e29fec4e4e1afe9c62d1884"
-  ],
-  "c6af1750b58a6c63": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "e735702fc0d33ca60ae2810d2ef58d5e987ffce121fb5176106e868b4532b3c3"
-  ],
-  "9162ab35ae93e8b9": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "9d6f5f45fb99267760eca7ce2b02677169a7561d0292842b3b1782637167ce3e"
-  ],
-  "aaea80182958cc24": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "c9ed3ad706b5bf2e810da138ecbd8359cc24e4c5776f77eb4ee52217ed24dd70"
-  ],
-  "981d75fab636a8c7": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "a2a955663cdee99a5db2e55d79f7a8207501c306247110f12915e45b928960d5"
-  ],
-  "3d9ff1e62ff4e9c9": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "06605bc9a1a21f66e29cd18e87d71de9a0ebb7ce114cc9f74bb45abed136284a"
-  ],
-  "c25afd386acf0ac5": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "060abad992bfeff407acb251044636f0ce40aba2672e621fae851e2c84de65db"
-  ],
-  "ca36d6d53a4e6f2b": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "1b510a685345a19768e36e30f2775de6899d58a34e2120b8f8251565f4e7757e"
-  ],
-  "0d6ca30d02993847": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "86ab652489deedabff6456c9ce51c1d69b543a25e388c5a7e49a5ebd51602740"
-  ],
-  "0efbba091a56e3bb": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "f1f3d4b23635cc87dbf09b2fdd92b0af1d1dc892d47f849b7416063e4a909437"
-  ],
-  "ff3c1061453521fd": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "24b56031bf3be8292649d761dd8b1bb7ef0eda7b9d9da46e5d62b604c9bdf2c0"
-  ],
-  "cb25617da41ccefa": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "030aaeb527eacb958823b0ddb0acaa9f559f29494eb393d0300e28df135d4bba"
-  ],
-  "4270719aed7a1ba6": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "fa6bf19bc81a692ba0e5b4b365c7a7abb026dbf472f57781f1786757d85f9bb7"
-  ],
-  "8cf7dcd2adb730d7": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "969df05fd858ad6d31e1b873c522b119f84ee650d246247594d0220231b2cbcc"
-  ],
-  "a401efa91a86840f": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "079799a30091cc33fd6b6475c316fb4e23f13872d9430e7913908b65acd9d6fc"
-  ],
-  "1a754f904620adad": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "9c35aa86f3f9d24c82639d3939c0c5ac561dbd6c50a3f1eab0af60991c33e029"
-  ],
-  "1c482368a1399bd2": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "b3632cc64230162260c23b74b735ef57a3d95ef2c2488248610aab3a908fa235"
-  ],
-  "a2d7f91e2dd95d40": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "ae97089d5252d9f29530fcbcec4b0c3500abe980b9c321dd0566e946cce0863d"
-  ],
-  "62b7413ee826fb80": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "b06d4bade56d6427ba78e2bf3cdaee7b4c287b69183602125eeebba409fd7e14"
-  ],
-  "78d4b578bead9418": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "02277c91924f5d895e2b77aea266414bb91dc1e935211d788c3b5849c57e580f"
-  ],
-  "6cbd5679a19c8a6f": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "f47e004359a46993e1361d1001d190b6ced1e56aa32843dafdd4a5255dd846be"
-  ],
-  "caddb28c3d34854e": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "07a401bc4da3c8a1eb9620b9dede11e819662b179b11fd47c263a8b91948f3b0"
-  ],
-  "0b19c20658613387": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "9f51137bc83b936e9f62fae323314c20a8e7a6b0fa2295e808337ce25368265a"
-  ],
-  "8e24bcac34cc08cb": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "d672fb822b03a556e928a010c3607816fb08424cacc00a7fef4cd7a2a50473d4"
-  ],
-  "e0dd40035a922104": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "536bda15ea6a0252f96e2fd793d4884e3b3dcdde8d60ad0012a71100f924def6"
-  ],
-  "6a39de7f0c7d49c3": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "73331d85899a1e72ddb4e9afbbe8953f08ad1774c3a05846cb60677f92b4484e"
-  ],
-  "f28565f29972ad7c": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "fbcddb3c063ca281e3e10fa6baf4945656c3e3c9e2b3254f160317e6d169c650"
-  ],
-  "ac8ddc51fed152ce": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "f45d80df74564f10cf3aed8969ad286dd8485f589c1196cc81501334582ea531"
-  ],
-  "2c8854adec008aba": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "cf06f1eea1fd01cb021a1b63862a72fa54cd59060f444aab139bcba856ca10d7"
-  ],
-  "1ff228e5cfbfc84f": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "605c8592c1182e043e211c33a87fd34ef9dd1452b76517e4fce9c9910cbb7ae9"
-  ],
-  "01b604687476eace": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "4c788983b6fc6fddf9017a8e24a7701b30749b272f63897ccce78970ca5f4ec8"
-  ],
-  "14f12137602df66b": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "442bfd52834f3137b2f2e209b35606b74903f79ce26ed2c4254593e9f8b9b8e8"
-  ],
-  "0ae89d8b744bccf7": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "9720ee0f94e0a45dd884a38c319a64b8aa450b95d92974a8a50cc9352cd446ac"
-  ],
-  "84cdac22d9d90ca6": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "220b766b6f4d1bfefdb854a78938309eeb69024a4bc1a57c0ea4b9893bf0ec22"
-  ],
-  "76197e5341120c7a": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "f4914f1cc986c9efa2611d79fb5ffce5d382b6f225e19008a35641ec91ce6aa9"
-  ],
-  "44fc2ea01a9b41e9": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "6ebfaf713f86dbcdb9d77488d4f1a9dbf9be3db9350489605fa9889a26a912a4"
-  ],
-  "68830814eec5dd36": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "8b11583f36ba79df8f4a462456f7afc3bb9f27e9778b0563a28a6b388bd8327f"
-  ],
-  "04040941175930ba": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "81a2a152c165b9dffb041242b8d93a6f6fc4f1dbedcb5224f4d32494e6225c56"
-  ],
-  "d81ceff50b795ecb": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "4c1ebd44211c57d088ad2f4ce3861ad526a68e5adcab186576b5adfb145cf7a2"
-  ],
-  "604346d49a1fec84": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "c88d1c1f6abfe7bf23019617033831bb6f74c4d4ef17917a49fb777e74047c2c"
-  ],
-  "c882d0a2d14b54b8": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "e9df999b2934faf29064ef78c6affad4c61f242a866612a764d2ee5292d41b4a"
-  ],
-  "d0ff1f435ffe3641": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "0629b25ff4d57b966dfc9c2fe1ffa60cb637cd6647bee180633481f7778fe407"
-  ],
-  "3479f6d596e5b545": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "ac5f2f0ebf74c6b0ed881d1cac95e3e7a97313502204da6e03fd74fbfdf9324d"
-  ],
-  "a0feb9ea46ca20cf": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "bc713ab42a76abbc3935995d3876fc6a1b91340bc07c4ebf5e71553ea17bd5dc"
-  ],
-  "4dfa5166bedd8e68": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "c84d8f802c52bd81a533fd58fd26a8e723881b532da5fad50a0e55f2a301efcd"
-  ],
-  "1744c294745ead3e": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "24373f12c5b5af90f41c53b8c3932174929de6cb593e9dfca5fea4bae4708d10"
-  ],
-  "5779df22506e3398": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "c5e754964415ce6bb6370d5a23228ff993a037c9cba2226ad778b52093539fb2"
-  ],
-  "88a270f33418ff10": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "fbf39bdc75b7293b87fd70d3fecca434cf4d23aabe9a6fbe320707ab1bf54ddc"
-  ],
-  "9aae1ae5d071f430": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "07d7ef845684910af0b6cc21e21a59b80eb2f18b33f348f3d77a4eaab25615ac"
-  ],
-  "2f4d75ef5d62a297": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "1de05062e58b36a2836c73041cc74a8a372a12ca89e4ac284c32b2dfcc4b1689"
-  ],
-  "cc9afb07a69ff139": [
-   "internet-court/internet-court-skill",
-   "7815f052a9c63e2cd6556718eb5488219593e45e",
-   "0de7a0bdc328d00b3f972555a6eb605039556c564187713932f316c94cc26925"
-  ],
-  "d3f4efd18f1ddd9f": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "86e0b084df1564eadb8c0000968645ded3b5240296df33c0bfeffaec68fb54fe"
-  ],
-  "4b4f8d5f98377f84": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "70c374316f83adbc18a2c1520033a095b75dcb4cc0f7876c2489d371cd6ad691"
-  ],
-  "f5d344e08940af5d": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "c6eb7c28ec0f609d14b56089cbdbc13052e67d218b702803125ee8e2f9e40b87"
-  ],
-  "375af8505e6d55fd": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "b5ccff174744e9116d4fa3f35e77fecb2a0bf2b33aa181263e617a6036352b04"
-  ],
-  "683961a903d7bfa4": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "e7531754d7e3c868de7e1d5b3ef502f5dce54607f11729e5e2df8630b1aa7689"
-  ],
-  "de5156e46f518ea2": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "51f7f9e025cc5c83e8d9ece768416b23bf24653b6bb234edfcb1cb99ae02ecdd"
-  ],
-  "fad7a8e6c43fa8f8": [
-   "epoko77-ai/im-not-ai",
-   "2b38e63cbb48ac23d2909bce6d8206e214f90b20",
-   "e17b121b33427ee66394c51ca8c7e657b6b14c30afad3e29d031ea0d84ec6a76"
+  "46669e8778b29cfd": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "1e36d3fccd2130c1494d75e380da099e78a4aeaac7593271b5d2041cc4079b80"
+  ],
+  "eaacafa8ee3d30bc": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "72a2b6e0c4a052df94e5ead53c671ca548afc07705a1e35796092d41d6433035"
+  ],
+  "8009a6a3801dd705": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "a2d994f686c35ff98669d5f9bffd2afca292616207b7231ac3641c9a4147bd72"
+  ],
+  "e9c48ba385cf83ea": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "1d519d4aa435e38572b7473d64ef993feaa1145a32f792c2816339f181faffb9"
+  ],
+  "5cdf041a35d909c1": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "2c47331b7b1c13b10ba347e17e705a713084cb0f6f9f7ba34ac134c3f7e8cdf9"
+  ],
+  "2221baeedcf7b9da": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "39fd654991eb4f635016275efff0a7c23ca6d9ff34850d2b8451e2c734f105d4"
+  ],
+  "e68085bb80ffd078": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "063f39efc8c5eadd82a9e96eb80874b08dfa051ec9b526e95c622244192871e0"
+  ],
+  "9db9bb117a4ca080": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "7904ab1258175c7d7e667ec132f9cd6e243eb9e54818e61b3480185adceb6dfd"
+  ],
+  "d80ba860af8d64f6": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "d33203435b912956c97b1d26e4efebbb7edfb00653b150488a482e920583bf29"
+  ],
+  "a732b22bd44b60a0": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "6c293e78b6a8d75d2fba8cbc4d8fe83d655464afd183aa4975b1d839e328711e"
+  ],
+  "a547c2989660c8f0": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "fb8df851f1777e0dc4595a25811023acea02712c1c3453cf6b16e34198f8f1d0"
+  ],
+  "31396dea413e9f2f": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "820ca26480dedda2b0869fa2102f7839a08ea116d8193489bdd481e239dfc5c1"
+  ],
+  "04edb977567ed378": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "1fec056f2ede16a3117fc3915d1b2a5800ab2ccd003dcda52a9c01aa671c553f"
+  ],
+  "2632545516add3ae": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "fe2177576ceeeab02e6144801e7a67fc9962c9c2c970ae6d2df1873cd5e9e688"
+  ],
+  "07fbc607d0547370": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "c174a6bcf7bec5a18588582b8f869c07b4955277578b06f4319c926e6a2efea7"
+  ],
+  "c5059e268b8e08bc": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "d9c85ef646c05dad02362ca1ecd2898c9558d107daae7cbe5559260e8454e866"
+  ],
+  "86346aa8479f6823": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "3f9e08c0d875cea87a2bf4ef084971f4c19bf847240720e3a55898de1b1a5e02"
+  ],
+  "13ac32aefcbfb309": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "90bd1e85e10e7b48c0f9b24999cd3aca6890f877bb62120c8ba284e049a77420"
+  ],
+  "0838955c0d9c553e": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "1b97925d7eee1de74e0cb559332a93fe1c56af80a11cd1ab06fdfe3f36b1af3b"
+  ],
+  "74799966c2e346e2": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "27e2015975c20f6406841bcb43328d981437c9be49e6e463d42e4f57c8ae9501"
+  ],
+  "0e59ce205155f975": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "53ab2c9c31966c635d0543b316a4c1b25e0e989f2e5a8c2175697c938328cf70"
+  ],
+  "8e3430af67f81b5a": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "a2e65dd9694a7825815f3c2ba48d814963a85dc51faf59ec935acd7da764d21b"
+  ],
+  "2134e3ce90d6170f": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "1e2e39062f10516ce091accf52638e98aae0ee91ea5fefa5e16292963edd0f64"
+  ],
+  "15747c13d7cae39d": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "23a0de832f7290e75e045ae29435d7fb9f141d176336d62a8ad9061bb06216b1"
+  ],
+  "5b1c7210a612e753": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "85c79dbcb6ee9ea93c3b281fb76f5e55d550ee7cc79aabcf053139db8b1c5776"
+  ],
+  "e2e9860598b56dd0": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "0ed04331f9f9dddc0c2a6346ae2ddd00ce7409ec5e09d5dd6b6601706a0573b6"
+  ],
+  "65598e74670f490a": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "36d066c7a5a4a4a3eae199b4ae173feae243d3162b4ad37501be69ee4fe74376"
+  ],
+  "58b084eaa8478cdd": [
+   "EL4CTEO/blender-skills",
+   "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+   "2ae51784be261dc4fa23d2ebe643ccef10d1a1fa032abd193eed922c8c3199e3"
+  ],
+  "c62f28ece65d5857": [
+   "dmmulroy/anti-slop",
+   "63dbb09f73438e550a6991dc6d778f979ffbf183",
+   "ea84351a7218b1d1186040cf6bff7298e27190d88954309d5e350f5e488eb3fe"
+  ],
+  "c55c0f157a6e991e": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "f16f5102889a99f764a9e5a628327c7ec2a2a71223a3492215baa12bed54f177"
+  ],
+  "a61d993734930928": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "e68d1cbec8d332d080cc82c5910af52a5fe6f50db220e5d18c99b916a5abb541"
+  ],
+  "35fef5c85dc798c7": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "a4310337ec403294b2bd877b5ac53f85f71aa060a7d3b34cc8eb57ba0321bab3"
+  ],
+  "98cae2bcea49f8a6": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "61b885bd9cbb104a6e9925a4eabfb70df4c7e1772fd0606e6617354a436b9125"
+  ],
+  "badbb88a7e7cc628": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "f3ad5456ce211e14576590c865825fb70305138492b30ffa911e01db467ad374"
+  ],
+  "3029d1dc8805f52d": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "08fd7c11a3fcfd57031c3810953b200bc2992cfa7174d42c2e8eeb79680d3daf"
+  ],
+  "be7792f1a4f66ed4": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "67b7fcf5a42491b97aa13775ed77f4a221acddb19a8517d81dbb6e4e9dc4adf8"
+  ],
+  "8985137c6dd6e117": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "79ac98a671957e9ba453e09daa40b71e5377198f2afaa64b156deef52eb817a5"
+  ],
+  "d643f36563f71f24": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "8d3ba740e09e43353340b5d68da2cf46ed2ce3e87a68982b7591c9f98fe06e5e"
+  ],
+  "a2b727310c896176": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "075039a4032057a797c5b55f9971c8ecd7c7a6266ceac24b89542dce4ea8ec90"
+  ],
+  "82fca2be0ce68214": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "3be58db4918b56a58a1aa70b6d0cdc849938e85dafb7241120554e64dbde688e"
+  ],
+  "e5d2aa641b719bbb": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "03ea2e8a9404a2a9539d499b07c3f8aa3acc1ea5216e3a0b8d66e412006d7862"
+  ],
+  "9ac5333a33511d90": [
+   "sergebulaev/linkedin-skills",
+   "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "ec8451e6292105437462a6906f6782c2d431afe746201dba40602c4c295ed63a"
   ]
  },
  "skipped": {
@@ -630,1836 +481,1720 @@
    "stripe/ai",
    "static_check"
   ],
-  "4d4f7f9d3152c210": [
-   "internet-court/internet-court-skill",
-   "static_check"
+  "df4d3f8a6bdb2821": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "1af41724e816c9f1": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e37391883bc13198": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e0dd199a0ffdf019": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "1580d479ee70c9c6": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "ef2091643c4ed88f": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "cef0065eab4dfaf1": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "12f08391f11eff18": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "d14bcf5568172482": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "5300a512d6036954": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e231346badb5cc99": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e395741d1cde5ba4": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "fed923743d9b458b": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "ff3f89837ee7dc53": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "1304e09636e4ed19": [
-   "internet-court/internet-court-skill",
-   "static_check"
-  ],
-  "3d0a5e6b7c6c27fb": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "197e477035fec463": [
-   "internet-court/internet-court-skill",
-   "static_check"
-  ],
-  "eebab6511f65d720": [
-   "internet-court/internet-court-skill",
-   "static_check"
+  "7fce49675da3ad15": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "411197dd04c17f35": [
-   "internet-court/internet-court-skill",
-   "static_check"
+  "e944c85f439fea84": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "bd02097839573049": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "073deecdf7825997": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "1ecb56fcb6535c5e": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "0477c84956589b79": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "cc72c60dd35c19b6": [
-   "internet-court/internet-court-skill",
-   "static_check"
-  ],
-  "c05ea6fd972a0b9d": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "539019b7376372bb": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "2730ca053520ebcf": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e512177f003d3165": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "f33e688c24d6b05d": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "e27256a92e266cce": [
-   "internet-court/internet-court-skill",
-   "static_check"
+  "0ab06c95db8a2ba9": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "c7af1ab8419022dc": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
-  ],
-  "136cbfd8c80ee9d3": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "a2771bef9e500449": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "519061abd9d0bc76": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "83b49d791130d80f": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "a46aa58c1efa768d": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "6f1a1671585fcd9a": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "bf543d8a415f3422": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "23d251bb7a60a844": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "8695bfa40787464e": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "2adb08c19f37b08e": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "6d940f2034883ba1": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "8d84bfc76c95a154": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "ef82e5339b95728e": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "635d942258a28c13": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "f8c3775a55f7146b": [
-   "internet-court/internet-court-skill",
-   "license_unclear"
+  "d0abb9807fe69a11": [
+   "sergebulaev/linkedin-skills",
+   "duplicate"
   ],
-  "dfed925974c5edff": [
-   "internet-court/internet-court-skill",
+  "e5a5380bcd6afbde": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "d628eed224c6ff04": [
-   "internet-court/internet-court-skill",
+  "6aa6cc923a209fbd": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "8824898085689628": [
-   "internet-court/internet-court-skill",
+  "2aabf89e70db2a4b": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "957dbd3cc69b7edf": [
-   "internet-court/internet-court-skill",
+  "bdc191e9508ce621": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "11b558ea76962ae3": [
-   "internet-court/internet-court-skill",
+  "03a49b3cf8ac6e83": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "1fde0333374f264c": [
-   "internet-court/internet-court-skill",
+  "4719856d75a03f7e": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7346307cd7276308": [
-   "internet-court/internet-court-skill",
+  "7ec353af45e9bc48": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "83e561c367414d4f": [
-   "internet-court/internet-court-skill",
+  "ca8607398777485a": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "95d3289fedd980dd": [
-   "internet-court/internet-court-skill",
+  "1118b6b80b760af1": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7a31228c1d1bc413": [
-   "internet-court/internet-court-skill",
+  "f2548e925d65f590": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "77db0fe92aa4da86": [
-   "internet-court/internet-court-skill",
+  "72c0a95dc52ebce4": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "4aa59d79e4b83aad": [
-   "internet-court/internet-court-skill",
+  "b9519ee4bcba3bac": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "3deabaa4a8549ca8": [
-   "internet-court/internet-court-skill",
+  "7564777acaa01f6b": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c6f109a1d81a6d0f": [
-   "internet-court/internet-court-skill",
+  "ab0a8350a202904c": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7cf783e3deda468e": [
-   "internet-court/internet-court-skill",
+  "0e36d5b41bc029fa": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c4290232b6be134b": [
-   "internet-court/internet-court-skill",
+  "7bcaeb5af42a002e": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c777ea2de662b0b2": [
-   "internet-court/internet-court-skill",
+  "cb490bd81f9956fe": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "f7d777248beb1551": [
-   "internet-court/internet-court-skill",
+  "6577397082041dfb": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
-  ],
-  "52280011fe199957": [
-   "internet-court/internet-court-skill",
-   "static_check"
-  ],
-  "748cede4831449dd": [
-   "internet-court/internet-court-skill",
-   "static_check"
   ],
-  "e8149bf647cdfcf8": [
-   "ad-itya-8788/urbanpuneblogs",
+  "8fc04583f1b7d712": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "f9e09c3d51013168": [
-   "ad-itya-8788/urbanpuneblogs",
+  "7ccbf39315019e50": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7a8935b9a9026782": [
-   "ad-itya-8788/urbanpuneblogs",
+  "51f9b2be6fd0d3a5": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "73d026f158dca396": [
-   "ad-itya-8788/urbanpuneblogs",
+  "37edf2bb1e865f83": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "591fe741d6a65f37": [
-   "ad-itya-8788/urbanpuneblogs",
+  "a34045b983367d94": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "526942efa957deda": [
-   "ad-itya-8788/urbanpuneblogs",
+  "7e1250b5a3053e04": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "b3abe28abc91f200": [
-   "ad-itya-8788/urbanpuneblogs",
+  "7ad24841b92d22b7": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "76a21375b147618e": [
-   "ad-itya-8788/urbanpuneblogs",
+  "3d85ecf203719563": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "17cfa0b0829168a4": [
-   "ad-itya-8788/urbanpuneblogs",
+  "f48c65cabddad006": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "51fb74489ad276ec": [
-   "ad-itya-8788/urbanpuneblogs",
+  "e95ff3e1bda78303": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "153f039a10bc8a0e": [
-   "ad-itya-8788/urbanpuneblogs",
+  "3042e8faa7090405": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "5e9e6222b8170468": [
-   "ad-itya-8788/urbanpuneblogs",
+  "41330d284fa5ea2f": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c9497d255da48fd4": [
-   "ad-itya-8788/urbanpuneblogs",
+  "141fe56539fe46a9": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "1c6b6c7fa6059e0b": [
-   "ad-itya-8788/urbanpuneblogs",
+  "07b8a867113f8c56": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "fae461f3ed12f6e0": [
-   "ad-itya-8788/urbanpuneblogs",
+  "001ed164fd1337a4": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "85872c4d49bc8024": [
-   "ad-itya-8788/urbanpuneblogs",
+  "c9f57d1fdd176352": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "eb7bbecfee24f908": [
-   "ad-itya-8788/urbanpuneblogs",
+  "a48e15cab5fddd15": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "8ac8f8995a499264": [
-   "ad-itya-8788/urbanpuneblogs",
+  "9524b8583a60982b": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7c9aac5a12f6ab3d": [
-   "ad-itya-8788/urbanpuneblogs",
+  "a838f4c434dca74f": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "a0363a8fa27826fc": [
-   "ad-itya-8788/urbanpuneblogs",
+  "0f5b3701206575ef": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "0ad73ec7876f7429": [
-   "ad-itya-8788/urbanpuneblogs",
+  "d67c7c22c07cec47": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "fe695c344993ac19": [
-   "ad-itya-8788/urbanpuneblogs",
+  "896141670b2f6927": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "aace0e7af92ee47c": [
-   "ad-itya-8788/urbanpuneblogs",
+  "cbe35c6dbfc1eff5": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "f4b9581d7a162354": [
-   "ad-itya-8788/urbanpuneblogs",
+  "97638df696266228": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "ff006ce3020d6f5d": [
-   "ad-itya-8788/urbanpuneblogs",
+  "690164efb9ad4d8c": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "e38a034f16dc5da0": [
-   "ad-itya-8788/urbanpuneblogs",
+  "2a8abd1276ef4e7f": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7be16d138ad52654": [
-   "ad-itya-8788/urbanpuneblogs",
+  "c04cad2a4a398b31": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "2c56c4b8c730d58c": [
-   "ad-itya-8788/urbanpuneblogs",
+  "a8912ded31c153fe": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "dfbdde4f80a0ac58": [
-   "ad-itya-8788/urbanpuneblogs",
+  "d1d409e5c94f0070": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "f3443a1bf0184633": [
-   "ad-itya-8788/urbanpuneblogs",
+  "508db6a1af33edbc": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "a764883b140a04f8": [
-   "ad-itya-8788/urbanpuneblogs",
+  "51502353d05e36af": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "72a3ed0fe212a18d": [
-   "ad-itya-8788/urbanpuneblogs",
+  "bf25e158c7467ff6": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "5554adb2146a7671": [
-   "ad-itya-8788/urbanpuneblogs",
+  "b95d05d88c3192b1": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "3a2f6cdbe9fe62aa": [
-   "ad-itya-8788/urbanpuneblogs",
+  "080348a2ba68390a": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "97cd2080babc2e83": [
-   "ad-itya-8788/urbanpuneblogs",
+  "ab2eff4aa7412d82": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "0a5c9fb54dbc9674": [
-   "ad-itya-8788/urbanpuneblogs",
+  "62696400f3943676": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "a1dda9d6c7f9ddfd": [
-   "ad-itya-8788/urbanpuneblogs",
+  "af9a3dc9d29d73bd": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "67751187a47e94b2": [
-   "ad-itya-8788/urbanpuneblogs",
+  "dd683f3019989bc6": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "d670add8fe17645e": [
-   "ad-itya-8788/urbanpuneblogs",
+  "b0001a960d5c6d58": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "eef056ad761205dd": [
-   "ad-itya-8788/urbanpuneblogs",
+  "5b143a1ed75b9725": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c4816557df726cf9": [
-   "ad-itya-8788/urbanpuneblogs",
+  "6ae0f0e29bd16c0c": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "67ab265a21cdf531": [
-   "ad-itya-8788/urbanpuneblogs",
+  "8920d8ea87467cc5": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "52750a2a070782e6": [
-   "ad-itya-8788/urbanpuneblogs",
+  "872490dfd10b5361": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "cf6ec358768e1673": [
-   "ad-itya-8788/urbanpuneblogs",
+  "7a1bc582f38443f5": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "2fbdd34c83c576ea": [
-   "ad-itya-8788/urbanpuneblogs",
+  "dc51c8d63ab7fb8e": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "54866935942f07cc": [
-   "ad-itya-8788/urbanpuneblogs",
+  "79fb3d3ca01d7b5b": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "a6dab9949150512d": [
-   "ad-itya-8788/urbanpuneblogs",
+  "098779a1b6e16e6f": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "7aa53595c8de3c51": [
-   "ad-itya-8788/urbanpuneblogs",
+  "9705b6339a88c925": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "3a8e76c1479b0e89": [
-   "ad-itya-8788/urbanpuneblogs",
+  "836f269d326992c4": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "9cb424740b1c704a": [
-   "ad-itya-8788/urbanpuneblogs",
+  "2270acbad8b9ac3d": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "c7d62c05e6b5d063": [
-   "ad-itya-8788/urbanpuneblogs",
+  "940b631330bdd9dc": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "5c1107a2869e112d": [
-   "ad-itya-8788/urbanpuneblogs",
+  "d56529f67c53f5c2": [
+   "muhaddasgujjar/architectxpert",
    "license_unclear"
   ],
-  "6e930ef383dc4e4e": [
-   "ad-itya-8788/urbanpuneblogs",
+  "affd8087c8854e72": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "cae1c18c36b8b3ff": [
-   "ad-itya-8788/urbanpuneblogs",
+  "9bcccd68113772ab": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "da376a3ca48437ce": [
-   "ad-itya-8788/urbanpuneblogs",
+  "c403c645e077c6e6": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "7448485703a04f4e": [
-   "ad-itya-8788/urbanpuneblogs",
+  "63b16dd6c3ec9b5c": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "febbfd9ba7c2b597": [
-   "ad-itya-8788/urbanpuneblogs",
+  "fdcd4af135dd5978": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "b0f2876f38b8a70b": [
-   "ad-itya-8788/urbanpuneblogs",
+  "e1f7e17dc2bdb836": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "72dafa1f44e68d68": [
-   "ad-itya-8788/urbanpuneblogs",
+  "721c7e6d5448c184": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "17ff8ad2daf8d2d0": [
-   "ad-itya-8788/urbanpuneblogs",
+  "22adb92fb21de662": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "36f93e9caf290aa4": [
-   "ad-itya-8788/urbanpuneblogs",
+  "443bc9f28f9d7026": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "2a55ebf26eab112a": [
-   "ad-itya-8788/urbanpuneblogs",
+  "4034be967c3bf3b7": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "8c465a143ac0333b": [
-   "ad-itya-8788/urbanpuneblogs",
+  "6c537d829ce1f693": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "6c32988c1800bb07": [
-   "ad-itya-8788/urbanpuneblogs",
+  "f1e92d37845c78d5": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "55c53de79edcf234": [
-   "ad-itya-8788/urbanpuneblogs",
+  "1e9e3b843bb3aa14": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "db47085bbdc07344": [
-   "ad-itya-8788/urbanpuneblogs",
+  "82f1f19d795c1f2e": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "42fdd945fc4373f6": [
-   "ad-itya-8788/urbanpuneblogs",
+  "882a7997c77c2461": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "4d30743c1ce65e0a": [
-   "ad-itya-8788/urbanpuneblogs",
+  "0efb8a85e1a83e08": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "7312dff02c8fdbbf": [
-   "ad-itya-8788/urbanpuneblogs",
+  "7fbadbdeffc1c2c6": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "c6e80e212347c56f": [
-   "ad-itya-8788/urbanpuneblogs",
+  "0effd8b371d2ef05": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "0fb50ec6a9fe36ae": [
-   "revanth045/forezcorp",
+  "e968902f0c39ad98": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "1a563c315a2e865a": [
-   "revanth045/forezcorp",
+  "c1516169f33e172a": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "e112caacac9e77e9": [
-   "revanth045/forezcorp",
+  "a2305043fec3aeae": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "8d7f8008c2f2379b": [
-   "revanth045/forezcorp",
+  "2004200a06de9f3d": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "aa700f4323d4735f": [
-   "revanth045/forezcorp",
+  "7c55a2dcb1f4a6f1": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "7cd1cadc95817ffd": [
-   "revanth045/forezcorp",
+  "0be3dfd9058526ce": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "39ec69dd87d8fd4f": [
-   "revanth045/forezcorp",
+  "92a4fdcb23695f67": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "2fbebd28df89cc0f": [
-   "revanth045/forezcorp",
+  "9a7fa7ba4e1a5252": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "20515cd98b047f6c": [
-   "revanth045/forezcorp",
+  "c6d4678ef73ac7b1": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "f74adeb5c63dd029": [
-   "revanth045/forezcorp",
+  "df55f4b7dfcd33ca": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "6dba8d0236a1680d": [
-   "revanth045/forezcorp",
+  "ee54c357bd3af5ea": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "ac4ba9894d2fe504": [
-   "revanth045/forezcorp",
+  "02e9f9fc7af22d8f": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "a044994c428e7ce8": [
-   "revanth045/forezcorp",
+  "8b7c8ffb0f64fe41": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "458bf564a1b4f0a7": [
-   "revanth045/forezcorp",
+  "5c359a265d1eafe9": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "95c1c0555ceb3c25": [
-   "revanth045/forezcorp",
+  "f609818be4fd8c6f": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "07ce10fe5a5dc682": [
-   "revanth045/forezcorp",
+  "ab8e515ec77b0c94": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "83fe88699ae78400": [
-   "revanth045/forezcorp",
+  "c5bd3ce4c9045b51": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "15513991c5810afd": [
-   "revanth045/forezcorp",
+  "98cb3e535e06abf2": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "b637163f6c9dccd4": [
-   "revanth045/forezcorp",
+  "32fcd087fd369131": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "541f2eb79d8fd76f": [
-   "revanth045/forezcorp",
+  "d5f79604e93ef335": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "d410372372128d58": [
-   "revanth045/forezcorp",
+  "0180b7455c70d814": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "97559aae35a214d0": [
-   "revanth045/forezcorp",
+  "5e23f3c72fd0147d": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "a14abf133e5d3660": [
-   "revanth045/forezcorp",
+  "1f4b67d2c85bf8a0": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "f0decc3d5cfa734f": [
-   "revanth045/forezcorp",
+  "3dcbc8d80e96ceef": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "82358c8ff7d312ff": [
-   "revanth045/forezcorp",
+  "2c51298a31d69b76": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "bbce501f97c2b738": [
-   "revanth045/forezcorp",
+  "e21bdb6a9e0503ad": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "d00f6f590c4adda6": [
-   "revanth045/forezcorp",
+  "602b412f104fa446": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "bbb035cd0463c8aa": [
-   "revanth045/forezcorp",
+  "f2538f23905b1b67": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "e12b05414b538324": [
-   "revanth045/forezcorp",
+  "006e1065deadea87": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "a891fe9f30e107e4": [
-   "revanth045/forezcorp",
+  "45487f4b22444098": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "e6711de2ae7ed4f5": [
-   "revanth045/forezcorp",
+  "889f3198df10a62b": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "54912ae2fe082cc5": [
-   "revanth045/forezcorp",
+  "4779f6772613f1e1": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "a34c1ab9c99dafa2": [
-   "revanth045/forezcorp",
+  "d26e45d73bffd757": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "d7137871100b48bb": [
-   "revanth045/forezcorp",
+  "27081d67ceb05c59": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "b1eb66577005a04d": [
-   "revanth045/forezcorp",
+  "8cadc02adbccc482": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "3fb8a8a7e9614c49": [
-   "revanth045/forezcorp",
+  "7a207a179db678d0": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "0a6221420206d393": [
-   "revanth045/forezcorp",
+  "8a8ef75f0d4b6fa9": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "17449dba52cdb944": [
-   "revanth045/forezcorp",
+  "fda90dd5e939cd17": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "fd5254418ab26f96": [
-   "revanth045/forezcorp",
+  "6fbaf791b4944ca8": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "314f3acf933f142c": [
-   "revanth045/forezcorp",
+  "d274a6a84c50024c": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "4e33297db50f3157": [
-   "revanth045/forezcorp",
+  "92bd57614109c96c": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "bc5021ffc4c7d3df": [
-   "revanth045/forezcorp",
+  "578e50e8ba330fd6": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "2e9f63261ee5a594": [
-   "revanth045/forezcorp",
+  "eb2ef97a3ebafa14": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "aa6037289f246146": [
-   "revanth045/forezcorp",
+  "6d4ee0497037138d": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "b7b4c13e0214db5f": [
-   "revanth045/forezcorp",
+  "f5a6acfe0a0e75ed": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "5a41cb6285d24d6e": [
-   "revanth045/forezcorp",
+  "331e353e9164110d": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "ff43625d011a7acd": [
-   "revanth045/forezcorp",
+  "8e88b7489f4e6e10": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "2bc0af6a727128f8": [
-   "revanth045/forezcorp",
+  "9fffd02c0050c8bc": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "026b84f9091f0ec7": [
-   "revanth045/forezcorp",
+  "4e4f83adc66f4391": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "9f19b93cf255aef0": [
-   "revanth045/forezcorp",
+  "c8eab0ca22372dc1": [
+   "iwant2facilitate/facilitation-value-tool",
    "license_unclear"
   ],
-  "cdd7ccc6d599d599": [
-   "revanth045/forezcorp",
+  "7a6b3251e5179058": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7f7987db5b932f2b": [
-   "revanth045/forezcorp",
+  "318c21e83fd024ed": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "c02cb58b9728d199": [
-   "revanth045/forezcorp",
+  "1ab3f4760cd63a74": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "34354a0e792da454": [
-   "revanth045/forezcorp",
+  "0ff071121950bd6b": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "f7fe54adeb6c30c3": [
-   "revanth045/forezcorp",
+  "7b3a026c1e8e2a4b": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "3f9c647b1dc16ec3": [
-   "revanth045/forezcorp",
+  "73e5e43a54611d40": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "90d0b4b8e81bc53f": [
-   "revanth045/forezcorp",
+  "30845d8c54bf8295": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "2eb186d13a0dbf22": [
-   "revanth045/forezcorp",
+  "c30b2ed1fa7d719c": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "76b1a705c3ab2259": [
-   "revanth045/forezcorp",
+  "ce1aa5fbf22b73fb": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "d41b47048743689b": [
-   "revanth045/forezcorp",
+  "0e58e9abff9b82cf": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "c48fca379d454261": [
-   "revanth045/forezcorp",
+  "d5d576e892d09019": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "6198fae452be592c": [
-   "revanth045/forezcorp",
+  "abcbf27d23505ade": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7bb0f20d9a7fedaa": [
-   "revanth045/forezcorp",
+  "26c3b6aec799471d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "915ed04e5190e69f": [
-   "revanth045/forezcorp",
+  "9c21e8491eea7e8b": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7b243df64820717b": [
-   "revanth045/forezcorp",
+  "4bf85ea83bc0e1e3": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "692b40df109601c2": [
-   "revanth045/forezcorp",
+  "bb338cfce5489d28": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "a25823436b7cbc99": [
-   "revanth045/forezcorp",
+  "24efa6d91518511e": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "f260cdc4f19b1923": [
-   "revanth045/forezcorp",
+  "e33703a51eee1a6f": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "651c43a7fdc2e6c3": [
-   "revanth045/forezcorp",
+  "b84b708e38103734": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "0ceb437c4641e49b": [
-   "revanth045/forezcorp",
+  "bd734b0c3c2a2284": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "f476b28e1889f451": [
-   "ParthKhillare/Deskly",
+  "b672490a5f030897": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7b27d771e9562dc4": [
-   "ParthKhillare/Deskly",
+  "c1f178d5c79654e4": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "6453edaa2dfe8788": [
-   "ParthKhillare/Deskly",
+  "e69f93dd02a8cd6a": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "76a8c03e4840bbc8": [
-   "ParthKhillare/Deskly",
+  "94643f6f34790b48": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7760d3ddbdd643dc": [
-   "ParthKhillare/Deskly",
+  "bcdbdeeb347a6630": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7baf85a62c9916e9": [
-   "ParthKhillare/Deskly",
+  "cefdc0012de27a87": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "5253cda01bb7ec5f": [
-   "ParthKhillare/Deskly",
+  "a67befd0467ecdf5": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "584c7820556b5f81": [
-   "ParthKhillare/Deskly",
+  "8b98e096e3db7dd5": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "5c9ae88e7b1233c0": [
-   "ParthKhillare/Deskly",
+  "ce6a9b3b359a58cd": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "752e108cf8d52d22": [
-   "ParthKhillare/Deskly",
+  "533c9fa69da3540e": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "bfa678024e6040b2": [
-   "ParthKhillare/Deskly",
+  "107423b1381e9d72": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "274afd9e960ac085": [
-   "ParthKhillare/Deskly",
+  "e12f9201248c91de": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "b519d4bb7b58e0bd": [
-   "ParthKhillare/Deskly",
+  "eeef65a9e3b552ad": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "d0a8a7ccd3965d5f": [
-   "ParthKhillare/Deskly",
+  "419027b4d08e1515": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "2c362f6ee0ce5027": [
-   "ParthKhillare/Deskly",
+  "0c5f521f7b382a0d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "abb4388884d7faed": [
-   "ParthKhillare/Deskly",
+  "ee5eb5dc4adb5d40": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "5c4c6bcae285e077": [
-   "ParthKhillare/Deskly",
+  "c45378469b97efad": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "79e8a0df9d262b5b": [
-   "ParthKhillare/Deskly",
+  "57f423dc387af70d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "afe62cbe3286d39f": [
-   "ParthKhillare/Deskly",
+  "983b5a85af9aba75": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "532cf44b96e10ca9": [
-   "ParthKhillare/Deskly",
+  "82b52cc4dc2fd541": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "cf4b1adb806fd751": [
-   "ParthKhillare/Deskly",
+  "481935559881e41e": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "930641156ea252dd": [
-   "ParthKhillare/Deskly",
+  "31a88bc32cb5318d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "b7722504fda7f21f": [
-   "ParthKhillare/Deskly",
+  "ad3bc345c8c29ceb": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "15b900573f4e7547": [
-   "ParthKhillare/Deskly",
+  "c8fb9fb416300962": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "675e46d560b6f84c": [
-   "ParthKhillare/Deskly",
+  "efd59940ebc062f2": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "9e68ebdbe58a5354": [
-   "ParthKhillare/Deskly",
+  "1fc72d3dbfc82488": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7a95398486cddf4d": [
-   "ParthKhillare/Deskly",
+  "d087e75e14a8f519": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "2d18aa32b9924b96": [
-   "ParthKhillare/Deskly",
+  "1e886a27dfa06b89": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "87def23d9781723a": [
-   "ParthKhillare/Deskly",
+  "0f948ea1957156c7": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "d3fd3b4d42b3b4d6": [
-   "ParthKhillare/Deskly",
+  "dae8497318de9fb5": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "9553b5ad5be97674": [
-   "ParthKhillare/Deskly",
+  "e269d0b4a028676f": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "97b9073d65a9b980": [
-   "ParthKhillare/Deskly",
+  "e80007d5a760b1be": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "116eb063710c2406": [
-   "ParthKhillare/Deskly",
+  "03a60ad6e16d5180": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "8850057ccc903f99": [
-   "ParthKhillare/Deskly",
+  "39f311822b1407f3": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "b93e5230333b81ea": [
-   "ParthKhillare/Deskly",
+  "19919ab42f2e33cf": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "4eb922370f7c6baf": [
-   "ParthKhillare/Deskly",
+  "419bf818f8782b3d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "70b1d8ab83a222da": [
-   "ParthKhillare/Deskly",
+  "d20b0c3f6ca9c4f0": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "9720a3e02e4d5809": [
-   "ParthKhillare/Deskly",
+  "9c7f99059066854e": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "d20d0bcce8c122a5": [
-   "ParthKhillare/Deskly",
+  "281cfd2bbf39a6a4": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "efaf81619e3ba8eb": [
-   "ParthKhillare/Deskly",
+  "4fcd8d6736c2b6a2": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "b1b2b7aa2666a9ec": [
-   "ParthKhillare/Deskly",
+  "f2fca6f251aed2fc": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "9a22768e84397260": [
-   "ParthKhillare/Deskly",
+  "79b73ff1ae681439": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7d4b8f46dd6c70fb": [
-   "ParthKhillare/Deskly",
+  "8924fce6a4ddda5b": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "cd37cb6b02a5a564": [
-   "ParthKhillare/Deskly",
+  "d3c84ef16fbb0890": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "bcd79f88e5b8bcda": [
-   "ParthKhillare/Deskly",
+  "8f2a3125125995cb": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "dee79b16c9eda6c2": [
-   "ParthKhillare/Deskly",
+  "745caa4d0d20841d": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "a2685286b322c0ab": [
-   "ParthKhillare/Deskly",
+  "6971d88d79d75aca": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "7472aef4b39d1225": [
-   "ParthKhillare/Deskly",
+  "8c43a378a9ea37d4": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "0e6f914e4bd82270": [
-   "ParthKhillare/Deskly",
+  "6e261dc87f48964f": [
+   "keneyias666/voice_ver_sign",
    "license_unclear"
   ],
-  "53641f41e04c1f6c": [
-   "ParthKhillare/Deskly",
+  "2250e858f1667dd4": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "e8cd9c48ecdbec4e": [
-   "ParthKhillare/Deskly",
+  "ad2039363aea7f52": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "beb118a2b7a40720": [
-   "ParthKhillare/Deskly",
+  "8bb8d1b5d06f7fe1": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "88864470cbc01afc": [
-   "ParthKhillare/Deskly",
+  "476d5652c5988be6": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "0efc2db59126d56a": [
-   "ParthKhillare/Deskly",
+  "187cae062cc1d101": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "bda24b3b1b75508e": [
-   "ParthKhillare/Deskly",
+  "87cbe5a2de2fd4fa": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "4f2a1c20bbc86ed0": [
-   "ParthKhillare/Deskly",
+  "a3b4f502fca34b26": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "66cd60c3c92c6937": [
-   "ParthKhillare/Deskly",
+  "3bfb90a03cc720c6": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "69a451e543d96e73": [
-   "ParthKhillare/Deskly",
+  "a0cc72c8ca350413": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "013d2955e4601aa6": [
-   "ParthKhillare/Deskly",
+  "e49938d7201e2f0b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "beb0dbc34a0aed61": [
-   "ParthKhillare/Deskly",
+  "814faf8f46215b4f": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "8fee7fe420904d06": [
-   "ParthKhillare/Deskly",
+  "3903186adcca0b61": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "e352c6ae726b3788": [
-   "ParthKhillare/Deskly",
+  "62867b9e1260d80a": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "358fb7a2bec13793": [
-   "ParthKhillare/Deskly",
+  "a55ff969ac9e7e63": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "f7dd5ea30ef056f2": [
-   "ParthKhillare/Deskly",
+  "20a6dd7b57f2c1d8": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "6ecdc123a5020555": [
-   "ParthKhillare/Deskly",
+  "178dfca65e5d2465": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "e455a7793f766a43": [
-   "ParthKhillare/Deskly",
+  "7a81fde61d7f4dbd": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "652f96c0c0ee4b94": [
-   "ParthKhillare/Deskly",
+  "774b5e14861e0dc7": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "1a386ca0089cb394": [
-   "ParthKhillare/Deskly",
+  "823df33517197c3b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "7e88bf815c3159d3": [
-   "ParthKhillare/Deskly",
+  "592da31c9dbe9ead": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "b8208a161143eacb": [
-   "kvm9-dev/susanoo",
+  "573438b93e9636df": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "b401123ab1797554": [
-   "kvm9-dev/susanoo",
+  "7ff288bf87c6ad5b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "2a17ac2b38d4552a": [
-   "kvm9-dev/susanoo",
+  "67dae23dc30253d6": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "d1cf8803ed3cad07": [
-   "kvm9-dev/susanoo",
+  "3911f1f94a418550": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "f79a0808d780f7bf": [
-   "kvm9-dev/susanoo",
+  "1040b76452d1a893": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "df81769ddc95cf41": [
-   "kvm9-dev/susanoo",
+  "75e35a986278a28a": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "41c9260dbe995f90": [
-   "kvm9-dev/susanoo",
+  "c1bd280d08083beb": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "cb7ddcbea29bb2ab": [
-   "kvm9-dev/susanoo",
+  "cc7427594491726a": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "b4d53a5189e6cd66": [
-   "kvm9-dev/susanoo",
+  "dbd44a533b2e3a84": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "e1ffc16163369f69": [
-   "kvm9-dev/susanoo",
+  "88d231c33d106ba4": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "4fc17c650afd873b": [
-   "kvm9-dev/susanoo",
+  "32c70af581aa09bd": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "1a8f51365705d21b": [
-   "kvm9-dev/susanoo",
+  "d35319af3e7c657f": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "784491fbeb43c26b": [
-   "kvm9-dev/susanoo",
+  "bf2ced50b19f3948": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "3ebdc9a624e2184a": [
-   "kvm9-dev/susanoo",
+  "af70b8b626441524": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "3549d5fbd5c3ebdb": [
-   "kvm9-dev/susanoo",
+  "e4029aa706260080": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "774111ca20b725e2": [
-   "kvm9-dev/susanoo",
+  "b595ed061adb7d3e": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "bbae5d8fb7f6c41b": [
-   "kvm9-dev/susanoo",
+  "e83fd993bd7a7a45": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "4cb66eb475c3d1da": [
-   "kvm9-dev/susanoo",
+  "b7031887a0219b77": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "40d6fcebb76660d8": [
-   "kvm9-dev/susanoo",
+  "e0ec65ef23166640": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "7b1bfe64e956c4f8": [
-   "kvm9-dev/susanoo",
+  "fa1eb9880a0c5b2c": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "f0c86f76cd2e2853": [
-   "kvm9-dev/susanoo",
+  "38d44ad97b1fece5": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "1b53af6c979ce7eb": [
-   "kvm9-dev/susanoo",
+  "18ce09200d6c3669": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "bb4ab133e753dc5d": [
-   "kvm9-dev/susanoo",
+  "9cdea6a6a496a04b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "61dbcbc809a767e6": [
-   "kvm9-dev/susanoo",
+  "6da00b67b4cb1a1e": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "5fa0a00d56771771": [
-   "kvm9-dev/susanoo",
+  "91b3e34aae7c01bb": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "5abf64cb77e8ff9a": [
-   "kvm9-dev/susanoo",
+  "7f6c928faa0a8a90": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "266e5aaea1139fb5": [
-   "kvm9-dev/susanoo",
+  "cecb614b03526c48": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "75a93ae5171ae804": [
-   "kvm9-dev/susanoo",
+  "c8cf986851c5b062": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "f97a743c048be0d6": [
-   "kvm9-dev/susanoo",
+  "27adc3624ed621b4": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "8042f5dfee70ff81": [
-   "kvm9-dev/susanoo",
+  "eba251055e1a569b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "8871a7744c4e4886": [
-   "kvm9-dev/susanoo",
+  "d0952b3ae87abecc": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "d29d901cbab60768": [
-   "kvm9-dev/susanoo",
+  "1388f3a55392c122": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "a37d67fbf5e97014": [
-   "kvm9-dev/susanoo",
+  "9483c35d4253aa4c": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "97fae6b60035e242": [
-   "kvm9-dev/susanoo",
+  "ae631d55dd060a21": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "b06c9ae2f3a7c6f1": [
-   "kvm9-dev/susanoo",
+  "9a4c56e255b91fc7": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "c2dd470697646560": [
-   "kvm9-dev/susanoo",
+  "37260be7b15435af": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "18a025eb3e92eca1": [
-   "kvm9-dev/susanoo",
+  "a059b72ab3946f5b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "12704261bf9aed03": [
-   "kvm9-dev/susanoo",
+  "baa5f3fa9d621e06": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "432215c1c9feacbe": [
-   "kvm9-dev/susanoo",
+  "d24c1131adefb8d1": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "af665bae56759dcb": [
-   "kvm9-dev/susanoo",
+  "87a28eb0c0c10fe1": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "ec23ecfbc382819a": [
-   "kvm9-dev/susanoo",
+  "583fc9f09bf7e46e": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "48390a8663a5feb5": [
-   "kvm9-dev/susanoo",
+  "0edef61dcb0b207b": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "ba5b247a91815fd5": [
-   "kvm9-dev/susanoo",
+  "7f22077ae7b045d7": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "624178aa7f590e25": [
-   "kvm9-dev/susanoo",
+  "f80b71806e6d9dd6": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "8648ea266a70dffb": [
-   "kvm9-dev/susanoo",
+  "8a73859bbbc91201": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "395da9a3d58e663c": [
-   "kvm9-dev/susanoo",
+  "1c97d42feaf1c464": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "cd983e61439cc69b": [
-   "kvm9-dev/susanoo",
+  "704abdb1898c99d4": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "c7a8eaef219ef3b3": [
-   "kvm9-dev/susanoo",
+  "73307c82e967ce7c": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "4d22c4ac68136836": [
-   "kvm9-dev/susanoo",
+  "fcf8307231f6560a": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "8df9f9d5759526c4": [
-   "kvm9-dev/susanoo",
+  "72b09b6349308dd5": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "559ad86bcf423b6b": [
-   "kvm9-dev/susanoo",
+  "4236341fc5a27ba5": [
+   "Emadmazzawi/recipes-app",
    "license_unclear"
   ],
-  "5cbc8e28ae0831c9": [
-   "kvm9-dev/susanoo",
+  "46db432590736c88": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "75e8cb190b2c14a4": [
-   "kvm9-dev/susanoo",
+  "fef9096ea673d6ba": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "dee3853e6680e7f2": [
-   "kvm9-dev/susanoo",
+  "4d401a7928170c29": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "01ba4996a3f189c9": [
-   "kvm9-dev/susanoo",
+  "3afac5f13df87bfd": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "0dbc94f5c44ad406": [
-   "kvm9-dev/susanoo",
+  "7cc8ae7fae70489b": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "f5d73ea792712ade": [
-   "kvm9-dev/susanoo",
+  "8b817ae85ba1c77f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "a56deffdf17f23a2": [
-   "kvm9-dev/susanoo",
+  "52282f5d7199387d": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "f5f16c25a3a8f5b4": [
-   "kvm9-dev/susanoo",
+  "25cd7fc30699476e": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "7ba4d38c91f9caea": [
-   "kvm9-dev/susanoo",
+  "b9fed3d3ab686478": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "538e31da303d2069": [
-   "kvm9-dev/susanoo",
+  "c495159d46530182": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "682e2eb6b66604c8": [
-   "kvm9-dev/susanoo",
+  "13aa1bb5d95e7293": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "970c43b4eee004b6": [
-   "kvm9-dev/susanoo",
+  "b47914f033943d13": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "678261e8c8c3e085": [
-   "kvm9-dev/susanoo",
+  "091d9ce7a77e1b8b": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "7ec9a77de70bb7be": [
-   "kvm9-dev/susanoo",
+  "35b09630b72ed44f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "97cf4ed83c3face6": [
-   "kvm9-dev/susanoo",
+  "1d3db35ac0850206": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "25a62c37ca874af0": [
-   "kvm9-dev/susanoo",
+  "b6f37765ac687c19": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "8d76ad783eea75db": [
-   "kvm9-dev/susanoo",
+  "85e5deea28733007": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "a32fee9f81d3ccbc": [
-   "kvm9-dev/susanoo",
+  "5df419eb21e3b71b": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "5fd7c12ad497cc96": [
-   "kvm9-dev/susanoo",
+  "84703a24ab8dedde": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "755f7913c61af461": [
-   "kvm9-dev/susanoo",
+  "50c7d19f6eaae87f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "153c9ab391866b44": [
-   "RtGamerz009/Attendance-Verifier",
+  "a6885625ad68d299": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "52da324d0ea7dc53": [
-   "RtGamerz009/Attendance-Verifier",
+  "c8965951e55bf337": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "937d6659ad6da1b9": [
-   "RtGamerz009/Attendance-Verifier",
+  "45e81ed77496d3a4": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "8e92a22e4c21ce63": [
-   "RtGamerz009/Attendance-Verifier",
+  "73f735129d49e136": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "b97a4bb3e808f094": [
-   "RtGamerz009/Attendance-Verifier",
+  "5ba48445a5837f43": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "267c8207edefbbbd": [
-   "RtGamerz009/Attendance-Verifier",
+  "954594c1fa1c4662": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "b58d324f423eab56": [
-   "RtGamerz009/Attendance-Verifier",
+  "f3cc1b225fc571e6": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "43ea2097e5003dcb": [
-   "RtGamerz009/Attendance-Verifier",
+  "f1a54a0ceea67dd3": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "4a3a026c80adc64e": [
-   "RtGamerz009/Attendance-Verifier",
+  "12f3fbe8f7f64f4f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "93a1e7c4833fd7e4": [
-   "RtGamerz009/Attendance-Verifier",
+  "cd6e6483691f33d8": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "a6547556df264c79": [
-   "RtGamerz009/Attendance-Verifier",
+  "8032b79d6ce1361c": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "69e58e0df871e54f": [
-   "RtGamerz009/Attendance-Verifier",
+  "52d23868a0eb7043": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "fa261645f44b6b3f": [
-   "RtGamerz009/Attendance-Verifier",
+  "c996c993c0b39544": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "97ef6af878e61810": [
-   "RtGamerz009/Attendance-Verifier",
+  "1a294a1ea3024fb1": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "fa0065db777610da": [
-   "RtGamerz009/Attendance-Verifier",
+  "826d4184378c269f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "c09d3f17b4b82fb2": [
-   "RtGamerz009/Attendance-Verifier",
+  "9105c58010a70b5b": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "31c1bd41c052c90f": [
-   "RtGamerz009/Attendance-Verifier",
+  "c9032446de9b3e19": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "65b9375309ea87f0": [
-   "RtGamerz009/Attendance-Verifier",
+  "47f75fe808231ee3": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "d175afb9ebf3459a": [
-   "RtGamerz009/Attendance-Verifier",
+  "8b18d07046b39d94": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "33350db71e8310f5": [
-   "RtGamerz009/Attendance-Verifier",
+  "993f6e2cb342b284": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "180a974482bcbd87": [
-   "RtGamerz009/Attendance-Verifier",
+  "af5bdd90a71795f2": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "ec660be1155f309d": [
-   "RtGamerz009/Attendance-Verifier",
+  "52495be40a7b479e": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "511e8c82f170cee5": [
-   "RtGamerz009/Attendance-Verifier",
+  "a544f31b2213b6e2": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "d11a9ea9c7aba993": [
-   "RtGamerz009/Attendance-Verifier",
+  "7b4808144510a457": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "a23e53f8e2c2693b": [
-   "RtGamerz009/Attendance-Verifier",
+  "ceb96c6183bf5591": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "eb22e7125792fa70": [
-   "RtGamerz009/Attendance-Verifier",
+  "76abced856879855": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "8ef8a462b7418f0d": [
-   "RtGamerz009/Attendance-Verifier",
+  "8a6606495b0310b1": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "a70e4d939855fe15": [
-   "RtGamerz009/Attendance-Verifier",
+  "c1ee6fd07711fff5": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "46609fba64c7af37": [
-   "RtGamerz009/Attendance-Verifier",
+  "af49eb9b6f4b1827": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "d83d5ec3a665c707": [
-   "RtGamerz009/Attendance-Verifier",
+  "5b4a4b41b890d04a": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "31269feba677b0f9": [
-   "RtGamerz009/Attendance-Verifier",
+  "1faeb0a3f038edf6": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "572a49bf1d4afa3e": [
-   "RtGamerz009/Attendance-Verifier",
+  "4a6e360a0b198eda": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "cd310bba24819bf5": [
-   "RtGamerz009/Attendance-Verifier",
+  "8260563df35b0710": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "3dee091673f03114": [
-   "RtGamerz009/Attendance-Verifier",
+  "63f3392f02b7057a": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "e10d8b69cd91d5f4": [
-   "RtGamerz009/Attendance-Verifier",
+  "4d77644ac211cf74": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "2f30e0e50c144ba5": [
-   "RtGamerz009/Attendance-Verifier",
+  "ba590d1ba3541234": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "1c6ebfa6de40043f": [
-   "RtGamerz009/Attendance-Verifier",
+  "8022cecdaed81572": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "079c0e6737dc2974": [
-   "RtGamerz009/Attendance-Verifier",
+  "1cf74394a6d2f3d0": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "0ccd1aa719d4cf13": [
-   "RtGamerz009/Attendance-Verifier",
+  "0cbc14e141f1b941": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "86b87a6b673f80dc": [
-   "RtGamerz009/Attendance-Verifier",
+  "a895c810989673f2": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "2496c8f0d894b0c1": [
-   "RtGamerz009/Attendance-Verifier",
+  "daec667df781f29f": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "250738f8ffb40b21": [
-   "RtGamerz009/Attendance-Verifier",
+  "4167c34558cdbd52": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "9b1f9693d7c645b8": [
-   "RtGamerz009/Attendance-Verifier",
+  "cdecedcb9bd1ee4a": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "8c48b3184cbcdc31": [
-   "RtGamerz009/Attendance-Verifier",
+  "d1778c2b286df297": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "ddc1ec2aee15c6ec": [
-   "RtGamerz009/Attendance-Verifier",
+  "932af1d2e2dcfd0e": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "add69326b785d422": [
-   "RtGamerz009/Attendance-Verifier",
+  "63407b4da8e6ed50": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "49f620ebb832468b": [
-   "RtGamerz009/Attendance-Verifier",
+  "4d5568c8d61d23ff": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "7c30ef087e17f7ad": [
-   "RtGamerz009/Attendance-Verifier",
+  "8ecab1513264f596": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "660b4c076f48ad9e": [
-   "RtGamerz009/Attendance-Verifier",
+  "4b777227388003b8": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "58847437353adc5c": [
-   "RtGamerz009/Attendance-Verifier",
+  "403664fc13c35b94": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "828c3f99168a7a48": [
-   "Aryanb10/Smart_AgriHub",
+  "ce18b47db880b3cc": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "d1cabd204ab57fd2": [
-   "Aryanb10/Smart_AgriHub",
+  "0f5376f3fb07ac3e": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "c3bbc4d025d82403": [
-   "Aryanb10/Smart_AgriHub",
+  "89f13dbfdbf3e301": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "be03639d74301561": [
-   "Aryanb10/Smart_AgriHub",
+  "ae99eebe23b03a86": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "2eb12d12d0683607": [
-   "Aryanb10/Smart_AgriHub",
+  "86e9770091d28d71": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "57ca8d1a2c46aee5": [
-   "Aryanb10/Smart_AgriHub",
+  "19f1106c0ffac1d8": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "cda0f85a0f8b8be8": [
-   "Aryanb10/Smart_AgriHub",
+  "a3b6b7665d962cc0": [
+   "cherry2695/MediCare-FullStack-Healthcare-Platform",
    "license_unclear"
   ],
-  "f577788bc098a39f": [
-   "Aryanb10/Smart_AgriHub",
+  "73b26e50accdb7f8": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "8a2d981d2922cae5": [
-   "Aryanb10/Smart_AgriHub",
+  "209e68897019043a": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "71924c4be4d4e1e4": [
-   "Aryanb10/Smart_AgriHub",
+  "1812f1d59c72cd92": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "0205d20ecff1dfb3": [
-   "Aryanb10/Smart_AgriHub",
+  "d0e8185af2622513": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "043d79fe2216b4e2": [
-   "Aryanb10/Smart_AgriHub",
+  "3aa994c1b5801b1e": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "f68719331abb1063": [
-   "Aryanb10/Smart_AgriHub",
+  "ce14685c9132c8d9": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "4fafa431d9681b8b": [
-   "Aryanb10/Smart_AgriHub",
+  "d011bc94e0691b84": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "fdb6426a9a924a86": [
-   "Aryanb10/Smart_AgriHub",
+  "f40df77ce55cb363": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "a5a7085697a04f4b": [
-   "Aryanb10/Smart_AgriHub",
+  "97e3b58e74344323": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "04b5b30aa0a85708": [
-   "Aryanb10/Smart_AgriHub",
+  "cb85ae94240d7452": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "bdf810fd9c2cb5a1": [
-   "Aryanb10/Smart_AgriHub",
+  "4e64885e2bb599d6": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "5b085cea1dec4a32": [
-   "Aryanb10/Smart_AgriHub",
+  "3e66453705afccde": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "26bc3a96b6cbc0cf": [
-   "Aryanb10/Smart_AgriHub",
+  "82312bfa1ddf30a8": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "4ced2d494942bcfa": [
-   "Aryanb10/Smart_AgriHub",
+  "290e51160bd3d6a3": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "a3554d72484c0ef3": [
-   "Aryanb10/Smart_AgriHub",
+  "d0e3cc382db4f281": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "58e48502802acaa8": [
-   "Aryanb10/Smart_AgriHub",
+  "e1f3fad3748ea6bb": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "1230fb4d77506315": [
-   "Aryanb10/Smart_AgriHub",
+  "db3f742a89118833": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "a11295575897f328": [
-   "Aryanb10/Smart_AgriHub",
+  "cb4d927c780834a1": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "3a8fbe2cfae6633c": [
-   "Aryanb10/Smart_AgriHub",
+  "bf00453f72eeacda": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "cadfd8446fc39118": [
-   "Aryanb10/Smart_AgriHub",
+  "b423f07730f245f0": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "f6a3b37d3c2b2142": [
-   "Aryanb10/Smart_AgriHub",
+  "18911be10f61e440": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "dbfb60bd7dc6d287": [
-   "Aryanb10/Smart_AgriHub",
+  "cca13ac3c29ccd5b": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "7c8b202fb94c47d4": [
-   "Aryanb10/Smart_AgriHub",
+  "55bc7ae82dfb8e52": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "4a167607d024b46b": [
-   "Aryanb10/Smart_AgriHub",
+  "7d0e38ff966d5867": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "595236c0dcd73992": [
-   "Aryanb10/Smart_AgriHub",
+  "f94bb7d64094b678": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "67d60c4b913bd8f6": [
-   "Aryanb10/Smart_AgriHub",
+  "17c1551d9627669f": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "76e8819a1c7bd456": [
-   "Aryanb10/Smart_AgriHub",
+  "45635b04c032f85f": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "b071e05966ad5a83": [
-   "Aryanb10/Smart_AgriHub",
+  "782b3a4578f9bbd2": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "7b6447ac09773e96": [
-   "Aryanb10/Smart_AgriHub",
+  "218ea89de4e873b5": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "45920c3a721c3ab0": [
-   "Aryanb10/Smart_AgriHub",
+  "3d9c49d8c0b888ec": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "a93582c6a8238e79": [
-   "Aryanb10/Smart_AgriHub",
+  "911dc1282e1aafa5": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "21bcd8eb4c2a20ae": [
-   "Aryanb10/Smart_AgriHub",
+  "fdd7e65f7d8fd75d": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "2ab2ef00869b480b": [
-   "Aryanb10/Smart_AgriHub",
+  "3a86da30c69666e6": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "03102e2809eda28c": [
-   "Aryanb10/Smart_AgriHub",
+  "1727206ba9810b08": [
+   "NS-Vandana/Med-Save-Hub",
    "license_unclear"
   ],
-  "8225cf9bc9eff0e4": [
-   "Aryanb10/Smart_AgriHub",
+  "2cf1015efc6b66d8": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "800c4b4eec53c6e1": [
-   "Aryanb10/Smart_AgriHub",
+  "f550853ccb3b769a": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "a29e5bbf44518641": [
-   "Aryanb10/Smart_AgriHub",
+  "70f6c890ae8f90a1": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "49d090d25e25b629": [
-   "Aryanb10/Smart_AgriHub",
+  "ea9434240fe6aadb": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "628dae1a8528e5c4": [
-   "Aryanb10/Smart_AgriHub",
+  "4118bb8833bfe2a1": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "bfc1bc2a9ccefafb": [
-   "Aryanb10/Smart_AgriHub",
+  "a6789a4b1efc5fbd": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "2cbaba45b5368114": [
-   "Aryanb10/Smart_AgriHub",
+  "b8df66abac78dd3b": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "6a8ef9ba055ce8c4": [
-   "Aryanb10/Smart_AgriHub",
+  "0a0a217a3e0eab8e": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "dc343819f14f4417": [
-   "Aryanb10/Smart_AgriHub",
+  "a716ecf030588732": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "888a61f611ba88b1": [
-   "Aryanb10/Smart_AgriHub",
+  "029f65075592147f": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "5bfa6ad64fef8188": [
-   "Aryanb10/Smart_AgriHub",
+  "5f40bee1e58f780a": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "02b76d918b3e1897": [
-   "Aryanb10/Smart_AgriHub",
+  "c0f1dcaa7b2660cf": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "719985daa2bcd460": [
-   "Aryanb10/Smart_AgriHub",
+  "2fdb0fe17ca300d9": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "0724a7aea39a3599": [
-   "Aryanb10/Smart_AgriHub",
+  "9c949c7abfcd65f5": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "74c372d2bbfbef60": [
-   "Aryanb10/Smart_AgriHub",
+  "910d3a8608ad7986": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "22c53e9f74c614d9": [
-   "Aryanb10/Smart_AgriHub",
+  "f5af04f35fa1e51a": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "86ed2dbbd4f21fee": [
-   "Aryanb10/Smart_AgriHub",
+  "f840d4cb0141af46": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "a84894dd247547ae": [
-   "Aryanb10/Smart_AgriHub",
+  "82851b5aee4b6a7b": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "4de3c0e27d7f50b6": [
-   "Aryanb10/Smart_AgriHub",
+  "5309daf40cc89c7c": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "cbc6fa7742b29470": [
-   "Aryanb10/Smart_AgriHub",
+  "97ae98366a2e1e81": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "1c20bd0e8c95fb41": [
-   "Aryanb10/Smart_AgriHub",
+  "0fbe6f0356b4f3db": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "b1ba1b2eb448e007": [
-   "Aryanb10/Smart_AgriHub",
+  "fb763ef3087d6906": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "3f4e771c3d9b7c4d": [
-   "Aryanb10/Smart_AgriHub",
+  "675f0eb4c9f3f52e": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "a5dcd520337b4891": [
-   "Aryanb10/Smart_AgriHub",
+  "b9bb9511bf5efcba": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "b7e6698deb0a87d8": [
-   "Aryanb10/Smart_AgriHub",
+  "3046bd1ea033b952": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "840fe079d3bf8408": [
-   "Aryanb10/Smart_AgriHub",
+  "0c0c8d4912964e03": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "67d1b54de537a1cb": [
-   "Aryanb10/Smart_AgriHub",
+  "119da47b50d65f8c": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ],
-  "c93f1b7f9a0b9f0a": [
-   "Aryanb10/Smart_AgriHub",
+  "57a4c88bc51b336e": [
+   "parmarbhargavbhai108-hub/food1",
    "license_unclear"
   ]
  },
@@ -2468,13 +2203,9 @@
   "static_check": 15,
   "metadata": 3,
   "license_unclear": 14,
-  "duplicate": 6,
-  "accepted": 1
+  "duplicate": 6
  },
  "rotation": [
-  "EL4CTEO/blender-skills",
-  "dmmulroy/anti-slop",
-  "sergebulaev/linkedin-skills",
   "nateherkai/scroll-craft",
   "htmlstreamofficial/preline",
   "addyosmani/agent-skills",
@@ -2545,7 +2276,10 @@
   "tw93/Waza",
   "alchaincyf/darwin-skill",
   "internet-court/internet-court-skill",
-  "epoko77-ai/im-not-ai"
+  "epoko77-ai/im-not-ai",
+  "EL4CTEO/blender-skills",
+  "dmmulroy/anti-slop",
+  "sergebulaev/linkedin-skills"
  ],
  "new": 0
 }
