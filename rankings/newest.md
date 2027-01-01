@@ -6,43 +6,43 @@
 
 | 收录时间（UTC） | 技能 | 主分类 | 审核状态 |
 |---|---|---|---|
-| 2026-12-28 02:12:35 | [frontend-design](https://github.com/gauravb4875-ux/SP2.0/blob/78ab227558741314c1bc299cb16e359e1f46675a/skills/frontend-design/SKILL.md) | 前端开发 | 自动筛选通过 |
-| 2026-12-28 02:12:31 | [ui-styling](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/ui-styling/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 02:12:29 | [skill-creator](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/skill-creator/SKILL.md) | Skills 创建与管理 | 自动筛选通过 |
-| 2026-12-28 02:12:28 | [canvas-design](https://github.com/dige04/hieu-ccsetup/blob/a1f81e446f2e6c1392dcde160009946d2a079133/config/skills/canvas-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-28 01:45:36 | [github-year-review](https://github.com/malilion/RecapLion/blob/c5be5694e3a22b7b1c8aea04602bb7a9aaf98ffa/skills/github-year-review/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [git-commit-message](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-commit-message/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [git-gpg-signing](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-gpg-signing/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [git-rebase](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/git-rebase/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [record-live-notes](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/record-live-notes/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [review-pr-contributor](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/review-pr-contributor/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-28 01:45:35 | [write-pr-description](https://github.com/LitoMore/skills/blob/f8cafbcac9336a58cb2244cdd42ed61763d2187a/skills/write-pr-description/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:32 | [gh-research](https://github.com/raystyle/gh-mcp/blob/3e6868acb7b57ccc1a479381518bd4660dbe761e/skills/gh-research/SKILL.md) | 学术研究 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [my-next-contrib](https://github.com/yurisalesc/my-next-contrib/blob/d387e6b8eee3e2eedafab080b7587e6420957cd9/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [auto-task](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/auto-task/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [backlog-manager](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/backlog-manager/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [design-exploration](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/design-exploration/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [git-push](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/git-push/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [github-repo-search](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/github-repo-search/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [goal-setter](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/goal-setter/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [hermes-persona-builder](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/hermes-persona-builder/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [image-assistant](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/image-assistant/SKILL.md) | 图片与多媒体 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [issue-triage](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/issue-triage/SKILL.md) | DevOps 与云计算 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [lesson-builder](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/lesson-builder/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [macos-product-design](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/macos-product-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [memory-init](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/memory-init/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [multi-perspective-analysis](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/multi-perspective-analysis/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [organize](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/organize/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [plan-report](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/plan-report/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [prd-auto-test-loop](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-auto-test-loop/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [prd-doc-writer](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-doc-writer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [prd-test-writer](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/prd-test-writer/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [priority-judge](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/priority-judge/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [product-naming](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/product-naming/SKILL.md) | 商业与产品管理 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [project-map-builder](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/project-map-builder/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [readable-output](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/readable-output/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [req-change-workflow](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/req-change-workflow/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [system-study](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/system-study/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [thinking-partner](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thinking-partner/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [thought-mining](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/thought-mining/SKILL.md) | 其他与待分类 | 自动筛选通过 |
-| 2026-12-28 01:45:30 | [ui-design](https://github.com/jordi-murgo/agent-skills/blob/2451051f73716108b937f702a3a2d5f23c8763cb/ui-design/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2027-01-01 08:33:42 | [antialgorithm](https://github.com/mankidev/antialgorithm/blob/f01c0ae312d9c70a54c5b8633e857e5e960449c2/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:41 | [session-handoff](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/session-handoff/skills/session-handoff/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:41 | [ship-learn-next](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/ship-learn-next/skills/ship-learn-next/SKILL.md) | 教育与学习 | 自动筛选通过 |
+| 2027-01-01 08:33:41 | [skill-judge](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/skill-judge/skills/skill-judge/SKILL.md) | Skills 创建与管理 | 自动筛选通过 |
+| 2027-01-01 08:33:41 | [web-to-markdown](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/web-to-markdown/skills/web-to-markdown/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:41 | [writing-clearly-and-concisely](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/SKILL.md) | 写作与内容创作 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [blender-anything](https://github.com/TiElixir/blender-anything/blob/04adc9f1490c1af231711d3dea0bd6f707900f00/skills/blender-anything/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [agent-md-refactor](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/agent-md-refactor/skills/agent-md-refactor/SKILL.md) | Agent 与多智能体 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [backend-to-frontend-handoff-docs](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/backend-to-frontend-handoff-docs/skills/backend-to-frontend-handoff-docs/SKILL.md) | 前端开发 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [c4-architecture](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/c4-architecture/skills/c4-architecture/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [command-creator](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/command-creator/skills/command-creator/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [commit-work](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/commit-work/skills/commit-work/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [crafting-effective-readmes](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/crafting-effective-readmes/skills/crafting-effective-readmes/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [daily-meeting-update](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/daily-meeting-update/skills/daily-meeting-update/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [database-schema-designer](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/database-schema-designer/skills/database-schema-designer/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [datadog-cli](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/datadog-cli/skills/datadog-cli/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [design-system-starter](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/design-system-starter/skills/design-system-starter/SKILL.md) | UI 与设计 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [difficult-workplace-conversations](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/difficult-workplace-conversations/skills/difficult-workplace-conversations/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [domain-name-brainstormer](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/domain-name-brainstormer/skills/domain-name-brainstormer/SKILL.md) | 商业与产品管理 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [draw-io](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/draw-io/skills/draw-io/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [excalidraw](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/excalidraw/skills/excalidraw/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [feedback-mastery](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/feedback-mastery/skills/feedback-mastery/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [frontend-to-backend-requirements](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/frontend-to-backend-requirements/skills/frontend-to-backend-requirements/SKILL.md) | 前端开发 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [game-changing-features](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/game-changing-features/skills/game-changing-features/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [gemini](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/gemini/skills/gemini/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [gepetto](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/gepetto/skills/gepetto/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [humanizer](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/humanizer/skills/humanizer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [jira](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/jira/skills/jira/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [lesson-learned](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/lesson-learned/skills/lesson-learned/SKILL.md) | 教育与学习 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [marp-slide](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/marp-slide/skills/marp-slide/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [meme-factory](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/meme-factory/skills/meme-factory/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/mermaid-diagrams/skills/mermaid-diagrams/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [mui](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/mui/skills/mui/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [naming-analyzer](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/naming-analyzer/skills/naming-analyzer/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [openapi-to-typescript](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/openapi-to-typescript/skills/openapi-to-typescript/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [perplexity](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/perplexity/skills/perplexity/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [plugin-forge](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/plugin-forge/skills/plugin-forge/SKILL.md) | MCP 与工具集成 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [professional-communication](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/professional-communication/skills/professional-communication/SKILL.md) | 其他与待分类 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [qa-test-planner](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/qa-test-planner/skills/qa-test-planner/SKILL.md) | 软件测试与质量保障 | 自动筛选通过 |
+| 2027-01-01 08:33:40 | [react-dev](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/react-dev/skills/react-dev/SKILL.md) | 前端开发 | 自动筛选通过 |
