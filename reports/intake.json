@@ -1,373 +1,1003 @@
 {
- "time": "2026-12-31T08:01:19+00:00",
- "channels": {},
+ "time": "2027-01-01T08:33:31+00:00",
+ "channels": {
+  "repositories": 97,
+  "code": 86,
+  "events": 0
+ },
  "cursors": {
-  "repositories:topic:agent-skills size:<32768 archived:false fork:false": 2,
-  "code:": 2,
-  "events:": 2
+  "repositories:topic:agent-skills size:<32768 archived:false fork:false": 3,
+  "code:": 1,
+  "events:": 3
  },
  "pending": [
-  "github/gh-aw",
-  "gabrielmoreira/agent-skills-mirror"
+  "yaojingang/yao-meta-skill",
+  "Illyism/seo-skills",
+  "komako-workshop/stringers",
+  "romainsimon/paperasse",
+  "everyinfra/seo-skills",
+  "brianlee0113/hire-your-mck",
+  "amontlabs/lcu",
+  "kevinluosl/deepbot",
+  "Tejashmakwana/motionmaxxing",
+  "apify/agent-skills",
+  "antonbabenko/terraform-skill",
+  "Moh4696/cinematic-skill",
+  "coldteadotai/pr-lens",
+  "alchaincyf/huashu-skills",
+  "DenisSergeevitch/agents-best-practices",
+  "Jesseovo/last30days-skill-cn",
+  "tourmind-com/Tourmind-Booking-Skills",
+  "FANzR-arch/Numerologist_skills",
+  "FrancyJGLisboa/agent-skills-platform",
+  "morganlinton/BeautifulRust",
+  "zanwei/design-dna",
+  "daveebbelaar/bama",
+  "atomicstrata/llm-wiki-compiler",
+  "Sahir619/fable-method",
+  "bergside/typeui",
+  "scrolltide/ai-studio-skill",
+  "Nexting-ai/nexting",
+  "zhuyansen/new-term-radar",
+  "liangdabiao/ecom-details-image",
+  "NVIDIA-Omniverse/usd-brep",
+  "hanzohanzhe/Grandet",
+  "gulucaptain/Best-Paper-Writing-Skill",
+  "coji/natural-japanese",
+  "oil-oil/beautify-github-readme",
+  "juliobsz/skills",
+  "boyang-hu/website-rebuild-skill",
+  "nexscope-ai/eCommerce-Skills",
+  "feichanggege/ecommerce-visual-copywriting-skill",
+  "Gabberflast/academic-pptx-skill",
+  "ReScienceLab/opc-skills",
+  "eatmoreduck/boss-zhipin-scraper",
+  "TubeLabHQ/youtube-research-skills",
+  "tjboudreaux/cc-thinking-skills",
+  "devcelio/resume-template",
+  "pedrohcgs/claude-code-my-workflow",
+  "AgentDock/AgentDock",
+  "abdiraimov-otabek/dashboard-design-skill",
+  "filtalgo/Filtmall-Shopping-Skill",
+  "AvdLee/Swift-Concurrency-Agent-Skill",
+  "microsoft/azure-skills",
+  "undefined-ui/second-brain-os",
+  "dmoshehun-prog/learn-from-materials",
+  "mikehasa/golive-skill",
+  "bubbuild/bub",
+  "openqodex/openqodex",
+  "O2eg/prompt-and-agent-engineering",
+  "michaelshimeles/rstack",
+  "Kaelio/ktx",
+  "hyhmrright/brooks-lint",
+  "huytieu/COG-second-brain",
+  "imxv/Pretty-mermaid-skills",
+  "alibaba/skill-up",
+  "agentplugins/agent-plugins-spec",
+  "dzhng/skills",
+  "evo-hq/evo",
+  "nejib1/Free-LLM",
+  "LilMGenius/paperthin",
+  "fossasia/arnstack",
+  "matlab/matlab-agentic-toolkit",
+  "bevibing/tutor-skills",
+  "adithya-s-k/manim_skill",
+  "Dodaios/ste80-humanizer",
+  "GanyuanRan/Aegis",
+  "nucliweb/webperf-snippets",
+  "maobao-ai/banana3-25d-parallax",
+  "renezander030/capcut-cli",
+  "HiveForensics-AI/knolo-core",
+  "CloudAI-X/claude-workflow-v2",
+  "JayPokale/Chisle",
+  "felipebasurto/unslop-ui",
+  "chubbyguan/chubbyskills",
+  "alchaincyf/x-mentor-skill",
+  "dpearson2699/swift-ios-skills",
+  "noobnooc/agent",
+  "fahniazz/shorts-studio-skills",
+  "pashov/skills",
+  "DeadInternetStudios/unslop-godot",
+  "giusber2005/Lilos-Candle-Design",
+  "MolochDaGod/Dungeon-Crawler-Quest",
+  "muhaddasgujjar/architectxpert",
+  "iwant2facilitate/facilitation-value-tool",
+  "keneyias666/voice_ver_sign",
+  "Emadmazzawi/recipes-app",
+  "Kedylind/tailr",
+  "ISHUKR41/ishu.fun-videos",
+  "Sudarshaningle/Inventory-Manager",
+  "1uc4sm4theus/Epstein-Brasil-Map",
+  "Suchi173/ML-POWERED-TOMATO-CROP-DISEASE-IDENTIFICATION-AND-MONITORING",
+  "naopensedoit2-design/Claramente-nao-sou-um-Escritor",
+  "Atharv-M-Patil/drowsiness-detection-system",
+  "code-withdavid/visa-flow",
+  "veralbilgehan/bigshare",
+  "VpkDevs/oscore",
+  "maikonadvogadomg-alt/novo-modelo-skpc-apli",
+  "Akshaya-somu/CyberDesk",
+  "Promethean-Games/pftc-android",
+  "sheikh-abubakar/FitTrack",
+  "Hari8749/waste_analysis",
+  "prshant28/Gen_AI_APAC_V2",
+  "prshant28/Gen_AI_APAC",
+  "prshant28/x247_Gen_AI",
+  "Tamzid-Ibna-Wahid/Mess-Finder-app",
+  "Barton0209/HR_System",
+  "AugustEmna/FlexMatch",
+  "KartikSharma4448/Aegiscare",
+  "Muzammil592/Portfolio_Website",
+  "computeintelligence/Abangani-Stokvel-Fund2",
+  "sutirthasoor/FELOSAK-23-06",
+  "KhaledMKhaled/FodaStore",
+  "Darsh20009/genmz-shop",
+  "dheejay282002/final_project",
+  "vivi-9999/WT",
+  "Gundlapuriswathiii006/AI_TICKET_SYSTEM_TEAM",
+  "se1111th/VisionPort-Visual-Refresh_SRC",
+  "Just-sayin-abhi/Finall",
+  "Devvraj10/Niv",
+  "ckrono-prog/Kotlin-Code-Builder",
+  "patriotnewsactivism/Instant-Connect",
+  "ckrono-prog/FA",
+  "Bindu-Bhukkal08/weather-app",
+  "kondurupriyanka/redesign_saaspayflowai",
+  "JeffCorpInc/Academia_Hub",
+  "k75chen/intero",
+  "shiaam181/autorees",
+  "karthik-pj/careset2",
+  "Foglandia/rotary-sf-west",
+  "ExpoStudio/DuoBot",
+  "offers-png/one-time-checkout",
+  "FayezWangde/MiniProject",
+  "Pranil9699/Payroll-Employment-System",
+  "TyByers21/drakkariblack",
+  "jscr3ator/mathstudiesfinal",
+  "l8yh1/adw",
+  "ahmad41/indane-cylinder-management",
+  "barrysballytv-jpg/ballyverse-hub",
+  "rajattaluri6/metaracing",
+  "ri00099/Website",
+  "l8yh1/kami2.0",
+  "AnonymousXIVV/Chain5",
+  "AnonymousXIVV/Chain3",
+  "Digital-Studio-Hub/EphaphathaSite",
+  "gauthierntudi/memo-day",
+  "Digital-Studio-Hub/Women-Empowerment-Hub",
+  "Mo7amed-Mahmoud/ZeinaGuard-Pro",
+  "Digital-Studio-Hub/PretoriaFridgeRepair",
+  "Digital-Studio-Hub/Ukuhanjiswa-Deliveries",
+  "Digital-Studio-Hub/UJ-Creative-Studio",
+  "Digital-Studio-Hub/Sethebe-Projets-Site",
+  "adithya-a-labs/ArtistGallery",
+  "Digital-Studio-Hub/rahmani-connect",
+  "victord07-dev/Enterprise-Resource-Hub",
+  "Promethean-Games/Par",
+  "soq123/SE3354-Calo-fit",
+  "samir-45/portfolio-akib",
+  "Digital-Studio-Hub/City-Fresh-Delivery",
+  "slamsmart/putik-cemerlang-final",
+  "OmarOsama1232/----",
+  "TARUN062005/ROUTEGAURDIAN-PROJECT",
+  "rehman3725/fbm",
+  "GarimaGupta40/MahaVastu",
+  "preetesh15032206/Weather-Prediction",
+  "businessdc91-alt/novaura.life-official",
+  "built-for-devs/artemis"
  ],
  "reviewed": [
   {
-   "repository": "nateherkai/scroll-craft",
+   "repository": "blader/humanizer",
    "counts": {
     "accepted": 1
    }
   },
   {
-   "repository": "htmlstreamofficial/preline",
+   "repository": "phuryn/pm-skills",
+   "counts": {
+    "accepted": 72
+   }
+  },
+  {
+   "repository": "Appllama/appllama-skills",
+   "counts": {
+    "accepted": 2
+   }
+  },
+  {
+   "repository": "github/gh-aw",
+   "counts": {
+    "ineligible_repository": 1
+   }
+  },
+  {
+   "repository": "gabrielmoreira/agent-skills-mirror",
+   "counts": {
+    "ineligible_repository": 1
+   }
+  },
+  {
+   "repository": "deusyu/translate-book",
+   "counts": {
+    "invalid_package": 1,
+    "accepted": 1
+   }
+  },
+  {
+   "repository": "chengyi-ai/native-subtitle-quote-image",
    "counts": {
     "accepted": 1
    }
   },
   {
-   "repository": "addyosmani/agent-skills",
+   "repository": "amElnagdy/delegate-skills",
    "counts": {
-    "static_check": 2,
-    "accepted": 24
+    "accepted": 22,
+    "static_check": 1
    }
   },
   {
-   "repository": "built-for-devs/quiver",
+   "repository": "Tiger3807861189/J-Space-Cognition-Suite",
    "counts": {
-    "ValueError": 1
+    "static_check": 1
    }
   },
   {
-   "repository": "rezosnd/MINI-PROJECT-",
+   "repository": "cisco-ai-defense/skill-scanner",
    "counts": {
-    "ineligible_repository": 1
+    "invalid_package": 4,
+    "license_unclear": 32,
+    "static_check": 2
    }
   },
   {
-   "repository": "jeffabailey/learn",
+   "repository": "Mahanaicoach/google-maps-scraper-kit",
    "counts": {
-    "license_unclear": 89
+    "accepted": 1
    }
   },
   {
-   "repository": "samibrahmi/instanotes-api",
+   "repository": "TiElixir/blender-anything",
    "counts": {
-    "ineligible_repository": 1
+    "accepted": 1
    }
   },
   {
-   "repository": "Neha-Priya-1171/sensor-telemetry-pipeline",
+   "repository": "softaworks/agent-toolkit",
    "counts": {
-    "license_unclear": 82
+    "accepted": 41,
+    "static_check": 4,
+    "duplicate": 41
    }
   },
   {
-   "repository": "ouzayr/Utilities",
+   "repository": "morluto/awesome-reverse-engineering",
    "counts": {
-    "license_unclear": 76
+    "no_skill": 1
    }
   },
   {
-   "repository": "skynight137/setup",
+   "repository": "mankidev/antialgorithm",
    "counts": {
-    "ValueError": 1
-   }
-  },
-  {
-   "repository": "lostitonce420-beep/novaura.life-official",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "rahul123996/digital-shadow-tracker",
-   "counts": {
-    "ValueError": 1
-   }
-  },
-  {
-   "repository": "bcwgames/FNaF-TVE",
-   "counts": {
-    "ineligible_repository": 1
-   }
-  },
-  {
-   "repository": "Amna-exe/EventFlow_App",
-   "counts": {
-    "license_unclear": 79
-   }
-  },
-  {
-   "repository": "CatRabbit499/Digital_Portfolio",
-   "counts": {
-    "license_unclear": 70
+    "accepted": 1
    }
   }
  ],
  "admitted": {
-  "fe2665bd114927cf": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "af4c51d9ff659afde9088430a4aa1ff767657ca1f7a162cdf07b47a91ec1a0cb"
+  "2452c3c49ed7e099": [
+   "blader/humanizer",
+   "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
+   "436e6a3737006b42dac153796ee9f81a117dc15dea97be393002a1be45b6db8d"
   ],
-  "b7a4ee96cf4d3a9c": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "0eb78462ce582b698fa1f4015e657b975a4d4c276c10624db522ebba3c63c5b2"
+  "363abf97d4539dde": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "60b629e8cc58f8263606b6676307d4f5ff72d2cf331dc97fca47112b42fda4f4"
   ],
-  "20a86a60b9d87ed0": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "dcbba8c7c233db4e11adc9f3575e4f58d73837fbaacd9cf93ca71bbb0a7bfc0d"
+  "1996bf9b862e7397": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "68c14d27cd15630cf45c4d4ef2b6ad592492e9b25e35b30160408e0d44e20072"
   ],
-  "aa4c511980981437": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "3a3c4b1f975d08c9195b479053fe69ed1d8361822663cd190b195f8592f759d0"
+  "25d7c6a68778009a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "757d91837ac564c7e187cb76ff514adbd1fdcc7c857d338f650885cced66b04a"
   ],
-  "610b24e5e0844085": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "e14e3f71623c899b56675b2c57f8e33965f60a20030a55ba62df00ddb125020e"
+  "ae0c2c3dabc0aa92": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b83496ad8752e986ae6c2d5c799a512d25059949eb040161030fc92ebe26fc85"
   ],
-  "c0780811a7f881b3": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "a317bf3c2948097fb741eebe405a10bf4bce864d646583ea21a7898a852dd33f"
+  "7720b45da6c90c14": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d0ab9020347ffbc90fd5c15f9a7cf5fe9be138f66d8e86416c8caba0db0e0af8"
   ],
-  "25b1009b330439af": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "2f6b886f53b71754f2d105914d0b0cf3ec4fb4f4de7eb6cfe42d9300125b9fbc"
+  "abbce270fbcfd3f5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "be904edf047ac23a9998483ba03e3786842a8f70c4b38e11cc43ed76f2d25b3e"
   ],
-  "88e6355dc7e31ac2": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "f2413dae23b978ea824212272adb1803dabb07ce98fb6875cdfd0a6f18738a44"
+  "3e59a6f86f812c9b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c27bddfc0283287ec2c7f5e5bf19d1d91fe360cf4f7385e20aea673d0316f71a"
   ],
-  "c07600b9fd77dba1": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "6f8595d95a9ace18f57b2ec24a0f8914f8db0638c7f1a4a1cf74eacd7a87b448"
+  "401d6b1002e41893": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ee6a0051922ac2f68e73474d3cb84affc529a03313b11dae5fbc4c661ee615a0"
   ],
-  "49807ad4dc361d48": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "4ced96d8fef917149e822de577417182252519492dd29be901cce3c6bcca10d0"
+  "300fe533665127fb": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "43fe16d2d30ee76b7ec415560d4da07665545253daf3fbd118ed15647ba99d64"
   ],
-  "80622722f9c108b0": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "f7b102bb84c6909515700c9a5d92ceef95ce64686da2cd9d139e1732e6d3340c"
+  "7d81af1ea1ed31f1": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "0b26af8b2605448ea6a9a3bdb2793873afaed26169a3a6342b051f38db05e119"
   ],
-  "8ec8353b51e6981f": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "6837551f4d34ccea54a6f22313819080a5dd732d4c748fbb26ae3bc7454960c8"
+  "311f5af74b83b637": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "236a1ee10c4058ca74df3441064231a5045c184f9ad1e0edcc801414ebf86c4d"
   ],
-  "e91048ce53a0162b": [
-   "github/awesome-copilot",
-   "a76e5d427864407dd014a49602153da65083da3e",
-   "609f0783e6c4d385665db302c765684c09bfd0706cbd12a2ea2a2d8ce05a2025"
+  "9dfe3fa4bb32e61b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "2ef8c4c3cc22b047d2f5a78a05324c14bb6d8d2074f71fdd33bf2ed97f2e19cc"
   ],
-  "273f98af5b3b2095": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "1af73410270d0b3cec6a652f1be53612bc66cccfc55e4e4f4c1df39dc94ad5a1"
+  "56c96dfa1d417f51": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4a8d4635158dd3ea3fe7f7210cb4768cc8d253513005902fb4bbcd574c1ea95f"
   ],
-  "fd3277b9777c052f": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "dabe81b120135456c7ec7455aadc607c971dc7f4858f90b6a476376ad5e87072"
+  "a28d59c22171f37a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "db9d67a741172ea08ddae1c3d1b84f66ef5d87d938917cd40a62c804b997847a"
   ],
-  "4ad459999b846533": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "9e6b35f3341b81086d44ad10f760ff01cebe92e7fe1ed05189f39075ad649313"
+  "52e9d98c241c9260": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b39267a0216fb6936d75c22cbd6d4709ee3d0c6ed79b5e22c500cd9aab453624"
   ],
-  "14039d673100554f": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "38ad040762db29c28dc4ddd740ea57903c61428f5f726b15d796ce3fa71c09a2"
+  "5c0f128a2f04e37c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "57645dbc8bc66228858f5fb613288faa910cde0b1dae544a0f2568f36083d154"
   ],
-  "f5c320b4114d4016": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "8c15bbe6371403a97ae3941948caedeefab1212092c6800fca569fded80866a9"
+  "974b32fcab5cdeaa": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "990f50c7e9af7baeb8c33e74a5a13f862c5904b4517490a4f94e90f010b4f674"
   ],
-  "90aad5cf4ab5816b": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "213648a93573b5ee03b5e3fcb5b262839320ddd51067372967a48e9b1fd2b52e"
+  "04d41130479f1b00": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "783e6e0c790ec585463d18b557b64cfc68c08bef7d4b85e62ba8254479191f42"
   ],
-  "3a6c1d306bf415e4": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "a7d5d9fe775fdce333ba3fc7d586bac3bfce97f5046e6f4e08166c4d2c1de023"
+  "4786de9a9a632739": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d1a08bb15ccd779ec6e15b678c0c55eec6ddfb6bf5c7a6c8e23364d747e3a252"
   ],
-  "7edc3163341a12d9": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "7bcc0c1c1e680669e89242fc603da196fc1bd2929d48819674acd29914237730"
+  "6669054731da00f7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ded9c92809ba91d4210e8d09197603093523f0ae26d15648a7acf2593c0a54eb"
   ],
-  "0b8244d9e25c66cb": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "b38fa724d2cdecb1f7e23a7630b112c1277d6cd8e140ff54c87708873468a1a5"
+  "c6eb2c184c5147ac": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "58a1c60adbed0ba4653c5655aa453205a0b0bda9a4bd5d56a8ae17705b65c75c"
   ],
-  "c069755fe41d7c3a": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "1182f112b270b3c9be3fd935d4782a935e57147ccbe5c140bb4e1bf2b355087d"
+  "e78299b49e950783": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "6e60f955b64cf3cfc8e8bb59d17a4232ae8abbd94fa6a371538febad09dd6ae6"
   ],
-  "0a881f8f6f5a1795": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "147adddff3454f59670df1b907b7d44a914072dd612756d5cc5e71e84dafff48"
+  "211eb68b33a0ab2a": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "80f4c38530deb091486193938b73bd3b2f5f1480de1c25a9a595798de3e82983"
   ],
-  "b4b7a1f022d6932a": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "fff1bddeeb5ef1530f1954928f7fd7bf88a75b9831b6f406832d851b724c1ffe"
+  "6476c9b221adaa27": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "bc9e52bc7c3bec624d60121bc9d63d8fd402c1d1c387d86d011ec1312f359a69"
   ],
-  "05f0632b3091e5dc": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "4f6ed734d1dffa8c7ec2cc66404cce265afc398760377aff298327f4aec35b3e"
+  "5f78d962b30a68b2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "f10834a28166e0517162d7b728c8a131c6e37a4809592d81720eadf7a2c05f97"
   ],
-  "c9bdd01d7506c34c": [
-   "remotion-dev/skills",
-   "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-   "4d1db200542d15d05e0791fd0785658bc432c2ec53715a8960ffbeb468c5bfa4"
+  "18fc9fc73194e34c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "cec46ffb32d0e680afd0ce5d22646eb3a76ecc3de1f51f73b0098d36cbc8e3ff"
   ],
-  "4f0cb634ac0476fe": [
-   "nateherkai/scroll-craft",
-   "75d81f74e83692add18cd7a8a8e078b8a887a579",
-   "6af09e8ba08e0cdc9ac3de83734f609f73e36b39b57c2865d180cf2bdc13b41e"
+  "95f6ffa8582b77ed": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ef431a9f130cc67d018dd700bbde047d7a76e500afe004f4ae10cd46aca028fa"
   ],
-  "8b669d447a6e5fc5": [
-   "htmlstreamofficial/preline",
-   "0dfbc35c10360c2608fd134021bc1dbc18d8c8eb",
-   "1a7c429cce364015720b7c436351c1fd6480b799290da6bb27f91374e19178a0"
+  "8a522e3fae077349": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ed3e1378636f6e6b1401fa9caf604cd08ab4fdf8f824b454c2791f9d92cdc571"
   ],
-  "638a8354d352f280": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "1a42a73e097df67c0724b392729b661f9449586048c1d5f8b5267ca8d74d3a54"
+  "a6a4ab1bf6555f49": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "954817ce0a9dabe399831bf2e4cc5ad426580702d2ef025c6de4933f6ccb8868"
   ],
-  "04e2b674a28deb1c": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "13532f47c25caae8b23525304c2cab144fafe90a78f0a9ea42f47a622f6d7656"
+  "8b7ec83912b49fcc": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "947d0b0c325e4c0d17054d2bb23534c791cf5b656390ac17c4d731d8ad799ed4"
   ],
-  "7a7b684693db54b3": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "6c6c2e172070fadbcba62397540247268fb4d1de67e38fb60ef4843059eb50b2"
+  "f50e916412a282e7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "9e5e22759fdc1cf11dec6fc129b4e63c90172f134f116464051f4ceeb1a424d2"
   ],
-  "f0a48d5c922f835f": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "80955a7b3d5dfc441079376a17b75aacf368c18956b2e433c0e52485f782f9f6"
+  "83a2c8608c0e63b3": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "15a4003bdb58d86ceeb9c9fd962b4a87e0b30f764782d8aa2df7d2fab05edb8e"
   ],
-  "4e8ec9e9e1f6763e": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "36954a3db008bfddcc66648fa9cdaab4bda46250d11069ea7d56370d109e2049"
+  "fda170a152a4578f": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a36fcfc617c1f9cd33b0026ccf88fe41e9cbb19a06be7b33b59a634924fc1579"
   ],
-  "7117ba924d0d0521": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "9fe5b0f4cdb21eb7104ae7e48da24536b6a1e2dcca61f128c4508e21babaaccb"
+  "cd05f94397de82b1": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a3ee343e39805b4756d150480a5166537a04934c098037113b17cec4681fe8a9"
   ],
-  "5eb6ebdf4ebcc27e": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "322ef7ef6f774b5487ed9230b161b75ea86158b3bd3bb5a5dd06a2c00e23e0ca"
+  "b332c6efa433fed5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "b7bf8f360d64e25cb792c58cf10f2d25ca6fbdc6ee567b95e8bc25ffe419e60c"
   ],
-  "bbdb7d7779c2c386": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "eb43bd551bd99092fbddb6c5b695457bfdd9892dd1cab52ced1f33cb9746cbb0"
+  "54da0462e9712b4c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "225bbdbbca6ebc0a8820b199a92443b4617bcc16f35e11852fa7f74f00bce1a1"
   ],
-  "24d5dfd556d0cab0": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "c3a25ddc6ebd41ce5e21b134134af60848b8f2d1d1c28d88f39fbe665b70e414"
+  "dd7d3acf5e4957a2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "f347db179d31038a0d57f952cf7d9644e04d45b1366f7c3e2dd1f6cfe072eabf"
   ],
-  "955024726a80b8c1": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "77bb95ef7deee52cd7e53c87fe07d7fa4de3ab4532dcb3c28aee7cce545927ee"
+  "7a202d231d04af40": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "8cec719d0ccf565be32ecd0e74aff78c531104395817f4b01e2b9f6d8e2d1890"
   ],
-  "ccada43482c3268a": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "9e94f2ea52bfe98985bfe5cf81dc5cda87b91a09dab8a6d289ce5b6ab692f0ac"
+  "4e7d321becd41c60": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "cad434fc7f25f3d77daef001467a0c550e57247b558e80bf0bb76fe194424d8c"
   ],
-  "4760bf48ca4629eb": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "699aca334cd81ff5f6b1097180e6f6753eef017598a093e9182b2d3d6b62d07c"
+  "da666e741b1b9b92": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "92cc022f7a8cbc8768dd93e576b750cfac602e7f1f20fdd174aedae4e41884c0"
   ],
-  "258cc6d8d327e6c2": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "0f9af3fa97dedad2dcdd6294a1281e24ae0148090ade2ba9e27179165a2b1002"
+  "95cacf93c448fb5d": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "bfe518df00557a3f23c4e5d94982f11679c3a6f315f7dd18bd3816569c106879"
   ],
-  "ab38ca74db1be367": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "1e2ce80b2a62c2a48e12b5e25042c516e6317ccfbfe9b06d5ef4d84adb1a1b80"
+  "09f5113be4b4219f": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "3f1d1e0939a2ca7d9a96e0edebc63e46b4766ce90000b8879b7fa01517d2f482"
   ],
-  "e1ba2f2463d84a6f": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "4cf0c193c96083a539b92f45ec2c91de17e6df655c3e86abdd363082eeadc532"
+  "ceb47ac599a18887": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d61b97ba45344eb87d0f1e9eeedd4f06eb7bb8b73a9e9fddccedaa08dcc8e535"
   ],
-  "1a2c99b4035eb3e5": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "ab1447acc027655c880a25b35497d729a93bebe4f877603bcfc9ec828133e201"
+  "f522822dfb493690": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "137ac89e34fbca8c338a0c3af90f3df009b2696c1f9e8b136eafc7c6ce34d1ff"
   ],
-  "ac01b45ee642d5ba": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "63f1ef62321a671e3fef191d0e01671be67df8e55d83c0fe18a7f03bd6a49676"
+  "4d7fe5715f25f0c7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "26301bc12cd70df2cd3dd22eaf856067a3e82dfe0affe7f612208a802208660b"
   ],
-  "f1457d70e27a52a5": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "83e681e694c4d6112fc7f1c2b78f292a9f2462f806b3a83afdf89b082201d153"
+  "01fdb0aa54e49b0b": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c4edb56555e92677b8d612f4af7556f1969c4fbff7d6bae94396d77766efef89"
   ],
-  "69b836b4bec51db6": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "048ec28be28d9b1de8d8bf0d557e346d5527a9a28d1c4692a1a1b08405cb3f4a"
+  "a8c8a495dcefb38c": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a08475bfefd9e6186cb641001086164e6219de9c8dd0aa2bea69b02c67d92e39"
   ],
-  "638fa5dfd0b119b8": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "56cc6c9e174139dbf5b7307bb6cfb470ec71c5cf3bd9acac7789125a50a981c5"
+  "f3d1450477d1c264": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "e80ecdb84b937aa9ce5a246eaf9d25aa3f0a496edccd804a8aeacaff0c640044"
   ],
-  "1dd8beb7513bcfdc": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "33fb7228e81b90e226292adec5edd830c0049ea85385e8a891f1ef6ae4865c9b"
+  "14924fcf12ea2616": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "2fba78e5717dcd5ecef22fbe94995024447a8a3b0d9d28a212e0bae917727bdb"
   ],
-  "4881f34362bab703": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "0638b927266293ceba1e125edc81c7d6ec4b561726d95efdd660225239e7e0f7"
+  "d75807e5856ea2b6": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "651c139a76ed39beeb16630040e121dce5cc57d4cc564ad01dc4e0705fb6796d"
   ],
-  "c3f6a9a414a830b6": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "176f277769cc80c9ee9909087cfe18c5cce4fc1a85e09ed5d21b305a144fc73b"
+  "012a837cef68d0c4": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "fcc8e2d3b50e741b42441a4b4a8fae81c2f25942d0c6603b3959ad26a2257303"
   ],
-  "85816ca1048f06c2": [
-   "addyosmani/agent-skills",
-   "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
-   "7e96e12d4e6d1325c5ac4e65dfdc6b26c0f5cf967720b20981ac34376693b1a8"
+  "978240c20502f9da": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "c1f74641d83b1572802f99d36e21196e93c2ef4e84df5e711c2afc6cf8c2c359"
+  ],
+  "fc867a284552b004": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "6c47f004fda847570a2ac53ec9fe22cd3a7ac0f0e1f69fd07d7cb2d13bcf1067"
+  ],
+  "2a5c0036f49bdcf5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "abf37c416008f462664f87148b471745b20a49804b8c5ff7fb6316010a8e74bb"
+  ],
+  "b0f555e2eb69cc52": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "d4bb2456643103d92747399dc17c56c7441ae4a99f068b9c966ed4dd6c7ce760"
+  ],
+  "c941e710e4e213d9": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "23608cffe2c8b139a652183f4a189ae27d2b010254bfa5fd3b1cee63d6224ba5"
+  ],
+  "99d5981cc7a594f5": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4122b54718d3f1883aad6be2ef59301b2db092763a96c1db55eb0478d498f917"
+  ],
+  "e3f7bf7515640950": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "102f7fc99fb675dcbfa98834475912ae7c7bbd7960a90cebd213745f5c382218"
+  ],
+  "37806985d18cdc85": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "ac757deed3034c39916e803963ebc71b64cce218e451a9028321912c3fd1bca4"
+  ],
+  "94ad928f31b81363": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a781d6c37348706fb8258a6b17e7ceee56bdbe77695c607056d9d5cc2ad9e9f0"
+  ],
+  "fae4f327bd97d652": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7efc7cd5e742759f79024afc35d5a8280839d1058e1b784cd864aec8c17d189c"
+  ],
+  "a89c77229e6e51d2": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "1e184a17ff4844dd1e0334fbbdf7a0ccfb378e7dfe38976836a8b325c419ea3a"
+  ],
+  "fc3c20bd1cdcc343": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "be8e78e65dd9656f1ac04bf1606e31a5a8df10baf417a1c4357029274a3975f1"
+  ],
+  "1a5ab12b9f6f94f7": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "47bc22649b804e4d7042b6df9c0f5d3bb82fe645e0ff11282cb493a6797d5637"
+  ],
+  "ae63d034350e5bde": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "79d618412343b53c89b0c489d959b6da792eace8b74533fb44f366469fe7e4ad"
+  ],
+  "dbe61556a28bb5cd": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "a1cfa88dc6477823e648a60e029ea789206dfe29f4b0c652225ca6145e95da2b"
+  ],
+  "1a5c41c950195307": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "4cb251df1d1156a46fe0602b22dfcd081d6b73869c2c8b82c437f8d7a8769e7d"
+  ],
+  "b98c25836fcda191": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "e072757cbe7a4b0cf91c396651f8c32303b989f6789b26cc5f612f9432ebef9e"
+  ],
+  "07590b650178b8e4": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7ac8009f3bd1b528c8b0af719b8c7b426babc1474411d7ce0463957356aea479"
+  ],
+  "b4a590173a0bfe38": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "275bef9c618a4b54db9befa00a258a28d1fc4c0fe7a919c662f1be5a1b4eff6c"
+  ],
+  "46baeba06bda89df": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "095e7dc5cab309ece2308946742cc7b0f3e5e48472a42fbf3c20b22ac4a7bc40"
+  ],
+  "81b210f92d48204d": [
+   "phuryn/pm-skills",
+   "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+   "7f2d14165c65b51b0fca58564899d7101f1e4f12f64e52b5da6294babfdb091b"
+  ],
+  "b42ae7745c4ab233": [
+   "Appllama/appllama-skills",
+   "161a413023932b710d5902f911bf89f20d54e5bb",
+   "6a160a6a093eda585c2d74cd34a41132aec52eac43c9f17439572acb3fc579a1"
+  ],
+  "81c785e300402fe3": [
+   "Appllama/appllama-skills",
+   "161a413023932b710d5902f911bf89f20d54e5bb",
+   "a3393c686666893ebdf3fa5a500168dc408005672d99390d45fb7a344f036bae"
+  ],
+  "476bd67b576d22f9": [
+   "deusyu/translate-book",
+   "2c30fedc190b2ebd8f900c2e622ac31867fce5cb",
+   "7aa463697b2999f0e6e178d34cea48a6475ca0e9c841ce8f06fb898b62970048"
+  ],
+  "291ff832e27c007e": [
+   "chengyi-ai/native-subtitle-quote-image",
+   "060a213e594b5b31c0e1677912f8f402ac001a48",
+   "a84868044435f06d91126eba2df609098ee90c9c4563109715db98d3f7179692"
+  ],
+  "5a30282d7fd696c6": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "372a3dd54c70a7075b4e01cedc86624f107282fd98ba8350db1a45553e112c18"
+  ],
+  "5a7d9ca120937dc8": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "8cf44545c254fc10d7fcbec39538190978c0b440f3f686c385e1262a1c4aa17d"
+  ],
+  "c3560526765d999a": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "af95e271f55430c978a28088a000395134ce2fb5ba2611d2f0da6836939698c1"
+  ],
+  "89606fa64847f2bd": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "9f11bb4eaf3d3aa8d80c5697f0008226c1410b4ec04da294716f24a8c435281e"
+  ],
+  "96dc8c350f13db75": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "93c5579630ef33b78c07ac45d73694f3cca938bbf0f42416887de96ded8fa005"
+  ],
+  "19a29f8727e1a67d": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "88c34a5dec704321ac988aa321d73df283f82b92a28813a12d5c4b7bbb33c6a1"
+  ],
+  "82bc71b265655774": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "5d754cd89090324c138c8059f3954d4b548590cb5799614e8df2ad5084dc2aa2"
+  ],
+  "ecc5844ab58f91a2": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "020a4ee315d706ec6d7bdef1753b4c40aa77f05ebb0a67175df638479eac7f19"
+  ],
+  "98c456ca15710ccf": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "10991a648a73e563a6b9fb05a5dd71638bf0dee8c6a37e3f804c4a9573f77b68"
+  ],
+  "db0cf8d5895ecb03": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "3829ad1ffd74d607c69b6deefed92dd2555a9c82b154e665f2b50f829d1c48e5"
+  ],
+  "c0d18e7103e1c187": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "115358591e0158c6c7580fb4119fa4cd51910568e928456724a1821cae890a63"
+  ],
+  "a7196e6bbc4b0cfa": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "279cfaeca1c437b2cbdd538f7132e322dcf4f0e73907885fc57036c8f1695fb9"
+  ],
+  "97b3d4d044ea2b19": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "da11ec44a10e9dcdad98a9335a61b547d88e24533e75fda71867c8a9f1879d89"
+  ],
+  "d5bcd6e7976c9b32": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "581da904b7aa811de91ca65b357c51950db66bf2bd8630c0c54d6e956bf4a1f2"
+  ],
+  "a582555c9f81f932": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "2622ef5fb3c8aa58471f7cc2c809f5f357d2e9e9ce6ed01c44fa8da2527cd7f9"
+  ],
+  "0c41ac2a8d8d9ae2": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "14a093fbce7fe377d529375e9d61471bf68786f1c07e8a444356f1d7169053fa"
+  ],
+  "6926cd4a60fe60ee": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "add673ae18e21a6fb27bd3e8c67859d3ba5fbafdda41f0fc193b7ef16c92c424"
+  ],
+  "a908ac994a50151e": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "b0ff1e01305ef37028ed74a9a2e204e3ca4bec717f953666f2ef9badae8b5c94"
+  ],
+  "e0f98b81f6742713": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "8c05aebcc495937b47ea32db4ae2b62b338025b229be702318924806f12af264"
+  ],
+  "0e1c6257c26b4c09": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "206c5f3712310002dd340b8f4dd20d4b37f56dfadd28657c27281b667a64ef25"
+  ],
+  "2b91ff53719a6081": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "6c187f582695f27dbbbe1139a7e2ed6891dbf1d036ac5bbbebe18f06130862e8"
+  ],
+  "015c36788409b784": [
+   "amElnagdy/delegate-skills",
+   "04fca1c2e97d9faf40edc6d3f59f9864c7e2db85",
+   "bb8ddd5237880917b5beb7cc5df8f82c4bfd79786f2b22fd0c98e3aaada743ea"
+  ],
+  "4ab517296060239b": [
+   "Mahanaicoach/google-maps-scraper-kit",
+   "6e2b7cd6ef8d1500a4ff451a520e8767ee0aee04",
+   "89914102b07f910623add95a66ceb05b8ba21998463eab1274ee15f4c78046b7"
+  ],
+  "2badbbad51379e53": [
+   "TiElixir/blender-anything",
+   "04adc9f1490c1af231711d3dea0bd6f707900f00",
+   "318787d83b6f75c1d3f1b684cfd953e8ea439aa914a48ec5dfaf2c3a6ba2e77f"
+  ],
+  "6e09064928d5e2e0": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "fbb6a159bb9bc8ffc78638748199c1167627b5baac730155eda1d34681e98d03"
+  ],
+  "d1d3299b5f3d3074": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "61a41b47a18a7b87af2a890734395862de17ea3ca07fb0db089bd9e105478408"
+  ],
+  "059fe3890e38c4bf": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "3373062143d87ddd9b9d253d7814f9429ec37fe46e045bae6e76b08b048009f2"
+  ],
+  "392d94f1ee3f2a58": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "c9dcc6ec4885071c7c4b6b1082f0344bdb829b41e7d8305617cadd8784a3bd52"
+  ],
+  "67fa82f670be615a": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "dc05b00162f93bc0da6f5200d5ac7131630c02ea0951edb511c2c668a87d5460"
+  ],
+  "fb8b075d89ab24b7": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "e13be115bb1df7fd6f923253f55e79266fcb6b16217150450905111a9bfaf9a4"
+  ],
+  "abf3d1e7707b8bdc": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "21bebdd5472dc4a45beec1b612ea4f967e00c00161d6961ba267df0cfccceb9f"
+  ],
+  "04b6e938307b50f5": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "6e67490c5236f6c59a42367b74f6d1e0669bef5b2c7e68ed7783f8ab1926eb55"
+  ],
+  "77839fbd1dca1cfc": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "b19b71c1a1d51d10df079577ce7c3da82afaf2c86f8cab128bebdddb3c49633f"
+  ],
+  "1d6c02b79528f0cd": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "028d7c55b60226666f13f8f6c56e6e6b4ba511e01ae21dd28d7ccdbf0dde9f3b"
+  ],
+  "726f1cc15bb036b7": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "bad6b4f8bda9fc1b75aef091241ca74c8894caa36e061f1b7cc5a34210b4e986"
+  ],
+  "431ba75698df290c": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "0aa5dc0c420d61a8fb70dfb7dbb85ea56186e068cada1f23473543dcce597ca8"
+  ],
+  "081f56a5d4ca4bf6": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "be61c54e5a65d2b9c7567a0ae11f50b6a4503cd32fe07c6c559a25782f512b06"
+  ],
+  "0a84bd2cbc556f65": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "66bd86db1b192915cfe6ca35bdaf893360a294b8d6567a454be35df21925bd47"
+  ],
+  "033009a32ffdcb52": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "3eb1e11c76b330dbcde01675a6c5c3f607ac5204edf02a757d383df47d28fdfb"
+  ],
+  "04b08f77d8d397ed": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "ab4533f758be0b4a25468e1096faabe18a5f7e8e76d7738d9eebd1675884400f"
+  ],
+  "51120d7d28a78e9a": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "9ea0d1d2d76c0c0733c19883bf9b96e5261f4fe74b4a6abdaf7af7fad0b8bff0"
+  ],
+  "f3ef7e3adeb07ced": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "7fd08f5df7cb7e8d126ffa2746a525bcbab3f15e7fc4aa2cc3656ecac5e2618c"
+  ],
+  "79e8d9c3f57e20b1": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "be8ce39676a6e6951c571311d781f4c9d1fecf0ab19d78d6f8d48d05c1df6af0"
+  ],
+  "b4b2997e61f3ebcc": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "66ee8f1e6272426f00cb84d94df237bc68d3bda1c78eb8db0551d06a9fc24c52"
+  ],
+  "7cc98283458d8951": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "6d0c9d63e7cd436b327f4ad9960b4cef4b442aeb8e5e9d1b6bd0a8cf63328f10"
+  ],
+  "ce0831733b61d4a7": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "1caf1933c20d5ec6f2fdc5d2273fb665c786f27b8e9fa7c4ee3b87f4a0c56029"
+  ],
+  "fa2467eee170ab33": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "fbdba9c8cd2ab26d1b5dba038bc5a70038eeb015c5e8835fb0bdee4b1649c6f0"
+  ],
+  "fd832fc08b4ad166": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "517ef0471b59dae682522c1d21d390fb9f7f2cca919be9e716ffe89807d88454"
+  ],
+  "9bd8cbc0df5c33a3": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "614335fb2d9fed77f8f45d2731bba56be64e710dbc10fb35b14e420911e7479f"
+  ],
+  "ca52d67ca9ec9700": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "d1d4cf6e5bbf4e1380532c34ad10663024246b8e3a52972c83965420e0525330"
+  ],
+  "a7f865dda6cc1738": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "2ab65aa7a43294417ee42026c9f56e21b5a2b9053de979e600fc76a3ebdd732a"
+  ],
+  "ddfeb0aae396635f": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "1c49767292529aff9d8d58bcf6588e7bdc557ccc75a9ca30a67bb1bfa565ad20"
+  ],
+  "72502f5807b1595b": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "91fcec7007d905003ad32b8c852d5a315822404893371fa2fb99a1eda64dbb98"
+  ],
+  "d6c1774b4386e93d": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "58aecd356ed9a3a4300ac9261388de3fb1a23f2b0addbf4f1c92b1ec98cf589f"
+  ],
+  "374db444cb3945b8": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "016260b59ca95a5d365256ea4b9713f36a289537a9f6917ea1e4e23ed6ff2356"
+  ],
+  "f25a0c8ceabbd16e": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "0b320b1d57855e02ad0fdd7efb21a7d65add90b21a56e9c5c27a0025a65d2fa3"
+  ],
+  "1a7e82da5b00f118": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "06789f64d8f14d4edfa6e56c7e3d5405463b5d34ff48e671b48891dff3d845f9"
+  ],
+  "fb3c99b4ffbc2bdf": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "229e71bafe2dae5a01efeef4db3dc3500732d0bca40f802236130bed035aa795"
+  ],
+  "d0f67f4f3231e74d": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "dc47a3f51102eef4810b312ba692546daf74486884faeec90b67aec990625dc8"
+  ],
+  "c5e5692643ba54a0": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "6b33ec65457c5976c1188f48230d71b82b3ff2d9e8bf4a17d92f42e8cb1dfa9e"
+  ],
+  "a85560d802182388": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "247ca5cdfd73573a963075b654232eb27f58042f7bdb7f8e54975d51bffff857"
+  ],
+  "391f19fe52ea631d": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "3c56ccd6f296ef4e075bf4a2db3a82f0766017da9ba94ce45388f82aa419229e"
+  ],
+  "eb58ddccc1e484e1": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "47860197549d3f0e8e44e5b1a0b21907baff64821aebd21a5f751ca007d4a684"
+  ],
+  "f66d8d3fb8801d5b": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "22502171e6e1132cb91f97c96d924848d7810469f4c0f5894e0ba2cea6277aa3"
+  ],
+  "0563f85e23b21686": [
+   "softaworks/agent-toolkit",
+   "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "579c29384e270d6309fdc539153bf2e51c4a7db699ca1776d5d2b078e4e41e0a"
+  ],
+  "b3366b8cd843b1b9": [
+   "mankidev/antialgorithm",
+   "f01c0ae312d9c70a54c5b8633e857e5e960449c2",
+   "0ed9130dc4a37d360d205b24dd91175378fc358881f61baef8960ac5538b7080"
   ]
  },
  "skipped": {
@@ -479,1610 +1109,338 @@
    "stripe/ai",
    "static_check"
   ],
-  "f893b15f701368f0": [
-   "addyosmani/agent-skills",
+  "889a749ddc454668": [
+   "amElnagdy/delegate-skills",
    "static_check"
   ],
-  "f0d3a3b8ca136b4b": [
-   "addyosmani/agent-skills",
+  "1df0a97c15d75f4f": [
+   "Tiger3807861189/J-Space-Cognition-Suite",
    "static_check"
   ],
-  "88a9d855b5959e75": [
-   "jeffabailey/learn",
+  "06e73111ef46cf45": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "d39747a868ca2071": [
-   "jeffabailey/learn",
+  "6191c328268b5be3": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "e809f0661e3cc935": [
-   "jeffabailey/learn",
+  "e9b9d723cc0cafeb": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "c143c52d8a03c15f": [
-   "jeffabailey/learn",
+  "cfce717091e0850b": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "f7e1324ce73556ed": [
-   "jeffabailey/learn",
+  "d1dc184b9b6fe6b9": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "3879d5755ef1e7f8": [
-   "jeffabailey/learn",
+  "96e91b4b06a2d68f": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "b348bbee31a58822": [
-   "jeffabailey/learn",
+  "2cd253614166bc3f": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "5759fed6019ae605": [
-   "jeffabailey/learn",
+  "788db93418fbee85": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "4b414d4264efe90b": [
-   "jeffabailey/learn",
+  "c2731e19c40c40fc": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "863e440ff52a04c0": [
-   "jeffabailey/learn",
+  "92cef6e5c09918e8": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "767157b95ba02d62": [
-   "jeffabailey/learn",
+  "bdacd21a3495b8fe": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "a1883812f655b7cf": [
-   "jeffabailey/learn",
+  "80fa7cf06909a878": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "126e9335d5cbdddb": [
-   "jeffabailey/learn",
+  "b86f25b12c87fe22": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "bfd75a958af356ed": [
-   "jeffabailey/learn",
+  "9df6f16135aafc9c": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "53fc0ad966661f1a": [
-   "jeffabailey/learn",
+  "859cd4f1add932be": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "80349d785c281122": [
-   "jeffabailey/learn",
+  "141790c9e81cea9d": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "fb9f69d657501c83": [
-   "jeffabailey/learn",
+  "9de2e73221e349a9": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "35358de878370c4a": [
-   "jeffabailey/learn",
+  "66f3f419b7d33519": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "eb1b5224d83d95fa": [
-   "jeffabailey/learn",
+  "7f5379690813b7a5": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "eb726031d8a765a4": [
-   "jeffabailey/learn",
+  "98520d85e300cce6": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "3f937fbaf5cc7927": [
-   "jeffabailey/learn",
+  "9b8032b477803a78": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "d32b845a5969e347": [
-   "jeffabailey/learn",
+  "bdfe33755c792149": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "8d8f761d49af7cc6": [
-   "jeffabailey/learn",
+  "f39433915ecc68c4": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "14e86562e4570f36": [
-   "jeffabailey/learn",
+  "a4c9b2efd3e7f7a6": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "44e60ec93c0423c2": [
-   "jeffabailey/learn",
+  "d4c4cb7245512722": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "a95d0a7ba020c04c": [
-   "jeffabailey/learn",
+  "b21492d97327b425": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "d6d0ecd41a86b324": [
-   "jeffabailey/learn",
+  "227e32ec81f96132": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "461d524cd4a1e648": [
-   "jeffabailey/learn",
+  "d5ecd482f8b2a586": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "2e39c8abb66d6aea": [
-   "jeffabailey/learn",
+  "405f7e2530607d5b": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "1fe1e223e379ce10": [
-   "jeffabailey/learn",
+  "084cbb96a34beef0": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "4254089889cf578b": [
-   "jeffabailey/learn",
+  "18179e5568a79adc": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "c95b16afe0240c0c": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "4cd07b09e89c3f81": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "1fc3ddd19544ef7a": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "a65e0444f2e6efb5": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "b4f1874ae85d382f": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "df963f0b7d727362": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "0bcb2d2ef9287547": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "dddee1ff9764074a": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "ceb459575337eba3": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "9c67da14cda046ce": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "788c3ee4e405e7fe": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "7bae772845d01f2b": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "1dffba42a626f367": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "35ed1751965b04a3": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "75cf54a056cacb38": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "dabf4e739e54b634": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "cf8c3212729b2329": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "978b88b473abe1aa": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "ab562b7d8b86d2d8": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "c6e1ad4462855bd8": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "2bd309baaaa6c494": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "3f0fd92ae84d5eb2": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "65492a8b45ad45c3": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "11e3cd1fd803313e": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "04e013b5d98f6853": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "d3bac4b8a8e2ee15": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "bae246bcc524130a": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "ee53c022c59aae63": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "3db2f865d965d1b4": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "c145da72e5d05672": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "e6880369b235bbb9": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "4642d1ec3118c78f": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "daf8ccde5f700568": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "b0e4f9f96c8c5305": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "040edebcb633273f": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "c7fdeec7d69773ee": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "5ec753b064c1f333": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "d335efd9bc4e1220": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "5f350f1a0960a42e": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "b42cea89b8984c08": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "b9b990bda2fa9274": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "4d9b9d65f6bbe201": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "7fa9361cee356201": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "d1ec80e108f40b56": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "77b9f5228d330a3b": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "529b5e6e0d4da526": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "1a8078355937f95c": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "ec506fb41037757e": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "e334722fba4cee74": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "b130454b350e5902": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "a33c84f35040e67b": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "1a869513eca7d158": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "3533811602016ba6": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "7159a0c2a3a9135f": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "f0eb0db141486a32": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "fc6e539ca4a83e39": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "528ca6a17fa7b074": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "4ce7df5702244b15": [
-   "jeffabailey/learn",
-   "license_unclear"
-  ],
-  "bdf18a16bb341581": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "d7e45b07f2bc92c6": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "80379f68bdbe6c37": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "1ce61bb0728dc7be": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "7738015d1212b3f5": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "1e6a5645b3248d38": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "e3acd1f70b3d9f69": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "a6ed6b3c244bb399": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "761862b87ac530a2": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "5d1dceb5cce00430": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "817af5951ca85896": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ba37950aa3598937": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "336ba79cb146b502": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "9e9ac6d2ed3dba3e": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "99247f663fb35aa3": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "6e1f030e48f1d203": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "5ae36d8319dac520": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "0c3c50bfb2d61577": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "28295c54eef2e01b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "c95442c893e7d9da": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "41852dcb0466f403": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "0c59f20755cc477b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "8300a153477c1592": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "cb35521ec794976f": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "00afa87f38193043": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "19bfafb4c6458453": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "02e362f93a2a727a": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "9fb93874fc62d4b2": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "c38a21d4aeaba49c": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "512108e9ff0160ca": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "5becfd7eb75afabd": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "4401edda1dd238ad": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "89bdc9b74ef25278": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "5ecc39ade70c9855": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "fc45dedce59385f5": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "20412b5ac8130d29": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "cdc24db20d5bb3ce": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "d376398fed40b07f": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ca07160aeefa1143": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ca4c5960bc3f271e": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "e4254b5fd7f7309f": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "e74bcfdcd451a119": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "e91d566ced553c52": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "b51d65b594c7f250": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "8e6d56b91b527c24": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "d25e2b16f5321513": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "8b5e5ab8d17eb06a": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ef158d1b315550d7": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "436ea3e09f7d031f": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "0fd5013b7321d7a0": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "415a45f0ccb081a2": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "7b12d2bdf96dfa1b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "2b77243a20d0afb0": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "9ccc9632f0fe3974": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "5c464fcad2ca5ef2": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "f21a4364994bbcf8": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "f60aa80f4195af5a": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "2edb730cbda065dc": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "280db6b4bb6f798d": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "df9d24e46712497d": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "7225ccd0ed6aa2d1": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "dc582d7b51129a5b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "c9ef3a32253a05fb": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "22eb2573a40675a5": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ffc3d10ee4ba63cd": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "b7ff25b7f3257558": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "7557a8c6e2f2009a": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "0554d6c748afe3d1": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "0b1c178a138324e2": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "9eb489cb50e5d6af": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "4a76209be792dd27": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "ae42bcc9b6d1c203": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "b707fb5ae1885082": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "03515184582627a5": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "a7488e31d4bdb3d6": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "4831682f5437272f": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "f296ae7e2915e11b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "410c7575805b754b": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "9afe590bb34fb28d": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "011c5ee3df3dd8f7": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "bf561c2e3f1a4168": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "c9820b416c7b493e": [
-   "Neha-Priya-1171/sensor-telemetry-pipeline",
-   "license_unclear"
-  ],
-  "a0be5e7fbaa31bf2": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "634a4939241730dd": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "c34ffaab26376618": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "960b05faa4789e3a": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "2f9f824d3cbbba7a": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "b759f8c5700faccb": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "c425821b26e95889": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "38b30370e2b5c98d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "a188269f00f177a3": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "dc867703aaf7495d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "4ef625cab13eeb49": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "3994873f6b08df8d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0b0b36caa4431e58": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e33a64e42046bba7": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "6fb6578711842e3c": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f95599b7dd350663": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0e667c0e576434b3": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f1735f948b1c6ef9": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0350bb5cf1ccde85": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0d2f26d721c34a08": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "07556b1b1e890d6e": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "cd915338101ab326": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "fa26764c46647598": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "805bd51d533a7514": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "c3e9800f0e0c1e07": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "53d58f0cac0dc5b9": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "1824c10f2dd4f412": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "57ff4a52300183c6": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d2fa06c37634018b": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "8bd33e1032073e68": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e712bda76cc7df5d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "232cac7a5636b3e4": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "8ea639a962edf9a3": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d570cbebc4a1d573": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f2566111b2ef41ec": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "a9f7454bc41994a9": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "def73b184e02fd94": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d5bdb503b72c4876": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "69b1539506264267": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e51b136307d9eae1": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e89f5e872e20066c": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e713bf2865618fe8": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0fca10ca11502d11": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "26019696cb11d659": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "b6156e158e06a400": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "309be211a929c841": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "99caeaca85387742": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "bbc4def69640d7f5": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "4a6392e5a8522b9b": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "bc9abeeb741ae0f3": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d5ced854bc458547": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d9192596ee1096e7": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "bb042715f7a6bdcc": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "130faa7d850fc871": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d09c6fac09a01d6d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "bc3fc27b3ce29e85": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e113ecc04f095ef4": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f53821ea7e60dfad": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "322b8c2d9b918604": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "1db91310d299e6dd": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "ad56bb1140f5fde8": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "fe43d479a27d33df": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "e36146e022043219": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "5e4d939a4addbee8": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f6d9a1bdc096bc65": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "1fbdfc335eea4034": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "d08606c4d3eac40f": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "1c0c7a29c51baff2": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "0745a0b1de537b2d": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "3055507b88bcda2e": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "7bc405e97c7c7d9a": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "637ed67ac89c3f9b": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "19d3e661c2eba9f7": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "3508cfcfa6216230": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "ae77918a42bae6d0": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "846c357f5c3d0deb": [
-   "ouzayr/Utilities",
-   "license_unclear"
-  ],
-  "f45bfebf4989b6ed": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "283804eca082b2cb": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "a2d76e0bf8ebf3bb": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "b22e0dc23cbebef5": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "9b308f2921fdb7c7": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "bd3d6f3fc1210ff2": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "a92abaa36323b2e8": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "072a5a9c7a5247bf": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "db0a40cf332815e7": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "21a6990f5cd088f5": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "1eeb2360b9a41371": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e85b78cfbb35261c": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "f491fa4c478d8830": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "27479066d7650cf7": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "0f2774bebd4bd975": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "4a4595d7af83afac": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "de25aab3b5985ea5": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "b26212cbe1beba68": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "a32d866b28754c91": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "8b271727821b1cbf": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "945e675c89cbb6e9": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "04c203ba8f8a2fd6": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "68348602ebaa0ab7": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "98d4fb279932fe7c": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "9cdce80bc30e8920": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e31abae0525087dc": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "eb96dec78288de7f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e3fc8539f91c2dbd": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "b7e12fb9d3d5abaa": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "4067696254b90d97": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "bda863e8754501ab": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "a18fbe038b57ad57": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "56bbc8e5778d84a6": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "621eb5db08316dee": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "90bf1fce406509c2": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "95b1099e7db977d8": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "cddef8e7c3868866": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e95cd7a0888e1d5c": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "c2a465d73575854f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "3e954b06d7c09938": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "9318078a01fced1d": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "8a8318c96afa818d": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "d71312e25cb5bf94": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "74a68a04695d2999": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "681d1045c4a5f109": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "6c3d9b6266f444ae": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "06cf4663831f2882": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "1a9b8552c0867a65": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e6c270e1c3df9a45": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "97e4006e3fc02a72": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "751a4fd5dc5d95c1": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "f1ed9c6f143b16ca": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "45c6beda81ef3462": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "5ddba8393afc16b8": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "02a07ab084fb98a0": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "240cb5519e28af0f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "231b0598ff1ecd48": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "7ff8d29081755c5e": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "c00876b749848fa5": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "df5df9c3ecdb9d29": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "57d8a6c31f3fa425": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e7fee7eccc9c8e1f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "2da441ab64ee7ccb": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "e68024b693612108": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "ef21dd7c5e818dbb": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "fab71590ef8b791f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "bbfca6a59233b3ba": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "997b32a8e19218bf": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "579f12c1bd262514": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "3b27ea83dde0d3b3": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "89ed4bc640ed61b7": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "0b3cc41fc21f649b": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "65c22b5c02ead721": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "fce31d7c699653eb": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "0bbd1bdb54dfd91f": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "33988dca482aae56": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "77b3aebde09c0c7b": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "f30605f658e965d5": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "7fbef8a19d791489": [
-   "Amna-exe/EventFlow_App",
-   "license_unclear"
-  ],
-  "b1beff28b4fd86da": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "efa78d835d7ebb98": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "ed1518c2ffe2c7e5": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "46a989a465431319": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "79ab421cb5e28a8d": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "6e602fb08634f85d": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "2b6e98423b43f13d": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "7fadcba7e3945f0e": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "1cc481fad9e3bd2a": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "f07ffb8ae8844840": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "be2566dd21b40544": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "c9e2fab1d5e2c7aa": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "073772cebcd59639": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "3098388e9b86d95d": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "f0fc4dfe2d208c80": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "10dcf714526edab0": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "40656e1fab861ea8": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "9796d872861f9b1a": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "71589fe7281bff1b": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "b6efce11d0458098": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "2574dd0a1bf347f4": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "0f5ac57d48aecc2a": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
-  ],
-  "030b77af2d65f873": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "a0f0bd688f98ca5e": [
+   "cisco-ai-defense/skill-scanner",
+   "static_check"
   ],
-  "776a1abd938a6952": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "dfab071e1ebcd6bb": [
+   "cisco-ai-defense/skill-scanner",
+   "static_check"
   ],
-  "a3a0a500872377c8": [
-   "CatRabbit499/Digital_Portfolio",
+  "6a77a7010aaa8854": [
+   "cisco-ai-defense/skill-scanner",
    "license_unclear"
   ],
-  "a941c7c86ffd5392": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "65bce8a79074bd4a": [
+   "softaworks/agent-toolkit",
+   "static_check"
   ],
-  "8900d5cd114aa809": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "0bbcb6deca2a7c4f": [
+   "softaworks/agent-toolkit",
+   "static_check"
   ],
-  "d07f25f0b465f829": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "99c37e229c748b3f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "99e7c6e6344988a8": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "8020c84b6b6b937c": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "308b2baf6d37c162": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "8a38936740a42f9f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "5a692d3e9da05369": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "5ffd9b7cd02d5ac7": [
+   "softaworks/agent-toolkit",
+   "static_check"
   ],
-  "ea5b3d49d8a78a47": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "a519c199319c8591": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "4c11bfbd3bf2bf2e": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "81ff52f481ccb100": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "f2e8d116e80f7595": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "b59d17191ce80062": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "730f9407b74a90fb": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "00c9f44bb2b4af53": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "5b370f683acdacbb": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "de4c40e4cd640d6f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "fbce9e61a0d969c2": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "376473bdc9f28c17": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "fa8bcb0a8ff8d7e0": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "201466ee9b05c9f3": [
+   "softaworks/agent-toolkit",
+   "static_check"
   ],
-  "1ce6d4b3d457a929": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "9679c9545beae596": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "1fb579fb06c71577": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "63fec2c767a9af1f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "ea947d4596c2b1d9": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "830c94d45f4a8f79": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "e37f3a89d497382c": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "d5db9c869a577c8c": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "8345e0212e4fa72c": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "49dc80801fff963f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "67b4822dbe5014b2": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "88c5d50f2e4ae0c1": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "e084b16414b99adf": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "4baa548f64679f2f": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "22f3443cf03ac1f8": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "315d40aa9638f21e": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "c0e2f33f6c71366c": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "a6ca8ebf03cdcc58": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "f44b4a8cd3552432": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "0c7954d00bafa554": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "a4fa98516f156236": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "54759d8957bc4237": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "cef356698261f687": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "cfb779a839f9ff63": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "497067dda13be77f": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "bf9a66c4c513c4cc": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "f5802980c65f75ec": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "0006bb7266507225": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "86dddb743d5494d4": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "f26075c3274cb015": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "42319bceb8b3f63a": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "7f9531fbe88d8ecd": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "6e71dfcf0aed32a9": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "2b345aa3449349a1": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "d12bd0ee313d56fe": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "11be2f7f79470cfe": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "5b9c0c9c3d9289d8": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "2eba0988365711a0": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "db971325f9dad793": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "4c6ee2938ef14bf8": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "c0a32fecd13149ee": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "fa7b2555a2307218": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "b4388e2f6e54a577": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "7a037f9bc5a9c27e": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "7d3fd681a63f9b1f": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "8811da8e1d870c08": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "3399e00b0194e8ec": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "4d42d6102749e76b": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "40b4d8de43381183": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "189694929dfd50c4": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "4dd114f2dda9127e": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "cfaa76876ac9ae54": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "3154297c43ee2a28": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "15f65dadb5adb25e": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "d2ce5a92975166f5": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "2f3f99a6311d942a": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "b3247671f55b5d55": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "83d0cbc07ee0518c": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "e92edaa6aa047c55": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "fbd9f8289bf6c787": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "f49262841aeeeb1d": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "96961eb51d7038fb": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ],
-  "39bc4e3fc8d4d358": [
-   "CatRabbit499/Digital_Portfolio",
-   "license_unclear"
+  "ad43a07d9ba0236d": [
+   "softaworks/agent-toolkit",
+   "duplicate"
   ]
  },
  "retry": [],
  "configured": {
   "static_check": 18,
-  "accepted": 27,
   "metadata": 3,
   "duplicate": 6
  },
  "rotation": [
-  "blader/humanizer",
-  "phuryn/pm-skills",
-  "Appllama/appllama-skills",
   "antfu/skills",
   "michael-denyer/pstack-claude",
   "KKKKhazix/human-writing",
@@ -2153,7 +1511,17 @@
   "sergebulaev/linkedin-skills",
   "nateherkai/scroll-craft",
   "htmlstreamofficial/preline",
-  "addyosmani/agent-skills"
+  "addyosmani/agent-skills",
+  "blader/humanizer",
+  "phuryn/pm-skills",
+  "Appllama/appllama-skills",
+  "deusyu/translate-book",
+  "chengyi-ai/native-subtitle-quote-image",
+  "amElnagdy/delegate-skills",
+  "Mahanaicoach/google-maps-scraper-kit",
+  "TiElixir/blender-anything",
+  "softaworks/agent-toolkit",
+  "mankidev/antialgorithm"
  ],
- "new": 0
+ "new": 68
 }

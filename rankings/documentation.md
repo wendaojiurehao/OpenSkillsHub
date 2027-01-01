@@ -33,8 +33,8 @@
 | **85** | [aeon](https://github.com/K-Dense-AI/claude-scientific-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/aeon/SKILL.md) | 学术研究 | K-Dense-AI/claude-scientific-skills |
 | **85** | [aflpp](https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/testing-handbook-skills/skills/aflpp/SKILL.md) | 网络与信息安全 | trailofbits/skills |
 | **85** | [agent-framework-azure-ai-py](https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-python/skills/agent-framework-azure-ai-py/SKILL.md) | Agent 与多智能体 | microsoft/skills |
+| **85** | [agent-md-refactor](https://github.com/softaworks/agent-toolkit/blob/3027f20f3181758385a1bb8c022d4041dfb4de84/dist/plugins/agent-md-refactor/skills/agent-md-refactor/SKILL.md) | Agent 与多智能体 | softaworks/agent-toolkit |
 | **85** | [agent-supply-chain](https://github.com/github/awesome-copilot/blob/a76e5d427864407dd014a49602153da65083da3e/skills/agent-supply-chain/SKILL.md) | Agent 与多智能体 | github/awesome-copilot |
 | **85** | [agent-wallet](https://github.com/internet-court/internet-court-skill/blob/7815f052a9c63e2cd6556718eb5488219593e45e/vendored/chaingpt/agent-wallet/SKILL.md) | Agent 与多智能体 | internet-court/internet-court-skill |
 | **85** | [Ahrefs Automation](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/ahrefs-automation/SKILL.md) | MCP 与工具集成 | ComposioHQ/awesome-claude-skills |
 | **85** | [ai-behavior-trees-utility-ai](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md) | 其他与待分类 | gamedev-skills/awesome-gamedev-agent-skills |
-| **85** | [ai-code-census](https://github.com/milad-ahmd/agent-skills/blob/b2cba7c3eb119aa5b98983a285c57b971761f168/skills/ai-code-census/SKILL.md) | 编程与软件开发 | milad-ahmd/agent-skills |
