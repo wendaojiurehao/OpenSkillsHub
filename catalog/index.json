@@ -114518,8 +114518,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-create-pr/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-create-pr/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-create-pr/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114559,8 +114559,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-dispatcher/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-dispatcher/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-dispatcher/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114571,8 +114571,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "8c12d7da57602c172a2a1e337c741992841b5677e9cab395c8ee09ce4d4bf9a1",
-  "package_hash": "7ea3a7c73e2095dfb86a65912952675e4161ef4baa71e6df429931e1cd165a2e",
+  "content_hash": "2efafec26795d4949f9940e47049ca9f25fb12e6c533fb3b55d767a5021e4432",
+  "package_hash": "af947e5682de7c13b6d673de78005b5576f7e1f82c2294ecc0839462f8567295",
   "categories": [
    "其他与待分类"
   ],
@@ -114600,8 +114600,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-issue-triage/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-issue-triage/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-issue-triage/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114641,8 +114641,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-query/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-query/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-query/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114682,8 +114682,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-repo-security/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-repo-security/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-repo-security/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114723,8 +114723,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-review/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-review/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-review/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114764,8 +114764,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-simplify/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-simplify/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-simplify/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114805,8 +114805,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu-upgrade-deps/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu-upgrade-deps/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu-upgrade-deps/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114846,8 +114846,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/antfu/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/antfu/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/antfu/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114887,8 +114887,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/nitro/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nitro/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/nitro/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114928,8 +114928,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/nuxt/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/nuxt/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/nuxt/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -114969,8 +114969,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/pinia/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/pinia/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/pinia/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115010,8 +115010,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/unocss/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/unocss/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/unocss/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115051,8 +115051,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/vite/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vite/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/vite/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115092,8 +115092,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/vitepress/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitepress/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/vitepress/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115133,8 +115133,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/vitest/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vitest/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/vitest/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115174,8 +115174,8 @@
   "author": "antfu",
   "repository": "antfu/skills",
   "source_path": "skills/vue/SKILL.md",
-  "source_url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/skills/vue/SKILL.md",
-  "commit_sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+  "source_url": "https://github.com/antfu/skills/blob/ede3e3c9619ba541bad4dd722d5d00cb492e8dff/skills/vue/SKILL.md",
+  "commit_sha": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115215,8 +115215,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/grok/skills/pstack-routing/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/grok/skills/pstack-routing/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/grok/skills/pstack-routing/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115256,8 +115256,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/architect/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/architect/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/architect/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115297,8 +115297,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/arena/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/arena/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/arena/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115338,8 +115338,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/automate-me/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/automate-me/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/automate-me/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115350,8 +115350,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "33c1455edae2f5849ad510e2c5fc7fc18df1e2cf649ac59f677fd71f58d4e7b1",
-  "package_hash": "5aa44fa008d29550ab7a81f0e2798751fb7d024f22a2ea2a672d2e617c8ddb6c",
+  "content_hash": "d2547742ff99548efabc5efadf4c0b0865f0b7d41e91dd1957c85d9f84ff194e",
+  "package_hash": "5fcbdf20ce81eefe260ed747aac2d0f05115cc76aba03033fa0e16a4cb196701",
   "categories": [
    "其他与待分类"
   ],
@@ -115379,8 +115379,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/babysit/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/babysit/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/babysit/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115420,8 +115420,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/benchmark-checklist/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/benchmark-checklist/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/benchmark-checklist/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115461,8 +115461,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/blast-radius/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/blast-radius/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/blast-radius/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115502,8 +115502,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/bro/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/bro/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/bro/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115543,8 +115543,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/correct/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/correct/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/correct/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115584,8 +115584,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115596,8 +115596,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "669f78d2c04bf800d15d7584b12a150197e68e557cb40ee0d0f7e85906fcf546",
-  "package_hash": "aae2d14aa7b6c227017b346eb8e06ce2b792d88934b46c4e6807f0b1a74addb4",
+  "content_hash": "5b844bd66aa0d9f5d862edc3a40dbc2f4b6b575a14d68a9335f7be6e56c39023",
+  "package_hash": "3e24f62b1ad9408f225d4d7d139b6fb1a4d72adbbcf5017d0cc387742d5adf15",
   "categories": [
    "软件测试与质量保障"
   ],
@@ -115625,8 +115625,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/create-verification-skill/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/create-verification-skill/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/create-verification-skill/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115637,8 +115637,8 @@
   "dependency_files": [],
   "file_count": 4,
   "local_path": null,
-  "content_hash": "15ceb6a6f154f7d6ea688282e68ba2afd99c93decdea8cf07d11e0fca9935d26",
-  "package_hash": "8e90c993b288a1505d032d7f994f20105b127b8adf953e81f09eb12bc1a640ca",
+  "content_hash": "21bc7fc9b8963e3dc2a313ec58a694d93a19e01440d314d42be212c445d2c403",
+  "package_hash": "8510a9682e64670e888517f4860785b08393b4e2f1122c606d32c1b9a2849070",
   "categories": [
    "软件测试与质量保障"
   ],
@@ -115666,8 +115666,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/deslop/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/deslop/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/deslop/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115707,8 +115707,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/figure-it-out/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/figure-it-out/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/figure-it-out/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115748,8 +115748,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/fix-ci/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/fix-ci/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/fix-ci/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115789,8 +115789,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115830,8 +115830,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/get-pr-comments/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/get-pr-comments/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/get-pr-comments/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115871,8 +115871,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/how/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/how/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/how/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115912,8 +115912,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/in-your-own-words/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/in-your-own-words/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/in-your-own-words/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115953,8 +115953,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/interrogate/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/interrogate/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/interrogate/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -115994,8 +115994,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/ketchup-video/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/ketchup-video/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/ketchup-video/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116035,8 +116035,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/ketchup/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/ketchup/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/ketchup/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116076,8 +116076,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116088,8 +116088,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "5bace56bbcdd2481a2d33010fc747fd9166b17c7e16b7d46a13a39cb1ef378e2",
-  "package_hash": "5d09e2f94a808896a8c8dcec96f8107eda5a918a135201f666ddc22955719a4c",
+  "content_hash": "201eed631c2c8f404b8d9456ae541549c57767d6d2d21c4a00698ecc3c58fe63",
+  "package_hash": "612e3f2324c9c74ade69ee63b7f7d4dd6677e3023b5c7444fb82ea888692a144",
   "categories": [
    "软件测试与质量保障"
   ],
@@ -116117,8 +116117,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/maintain-verification-skill/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/maintain-verification-skill/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/maintain-verification-skill/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116129,8 +116129,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "0c76b9fea97a44c2ca3281bf43c9b48d0cdd8034fcb3ca5168fe0180a53b4130",
-  "package_hash": "d85bbb3f4ec08e24564cac54d0e12ecfa2e63f2bdc696ab593ec2e64ce64902f",
+  "content_hash": "319b937a663fd5cd2ddfa69aac7c177e72db2dc3866264e6c1217c24bbaebe9e",
+  "package_hash": "3c066a77e4e4fdca6b6785dd53bf0b9a78c2c92b78410f8fc29c6d940b17ea32",
   "categories": [
    "软件测试与质量保障"
   ],
@@ -116158,8 +116158,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116199,8 +116199,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/no-comments/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/no-comments/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/no-comments/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116240,8 +116240,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/no-prose/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/no-prose/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/no-prose/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116281,8 +116281,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/poteto-help/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/poteto-help/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/poteto-help/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116322,8 +116322,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/poteto-mode/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/poteto-mode/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/poteto-mode/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116334,10 +116334,10 @@
   "dependency_files": [
    "scripts/package.json"
   ],
-  "file_count": 112,
+  "file_count": 113,
   "local_path": null,
-  "content_hash": "5edd86c418e61301673c18a549e6da2f1faec9a0c41d348b9db126c7b5717ac2",
-  "package_hash": "47b035c14f2707077d99d1478ea014d3268d21b44b9b6086fb59cd22f3899be6",
+  "content_hash": "1c487f06100c00b9681a72a5b0ed72e30529b99a72af725d8b99698ca4d819d9",
+  "package_hash": "fe1838e1d124091701af8fa1c26831cecffb26a0a5bd181f64b190ae3e8cf24c",
   "categories": [
    "其他与待分类"
   ],
@@ -116365,8 +116365,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116406,8 +116406,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116447,8 +116447,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-build-the-lever/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-build-the-lever/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-build-the-lever/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116488,8 +116488,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116529,8 +116529,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116570,8 +116570,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-experience-first/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-experience-first/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-experience-first/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116611,8 +116611,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-explain-the-number/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-explain-the-number/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-explain-the-number/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116652,8 +116652,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116693,8 +116693,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116734,8 +116734,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116775,8 +116775,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116816,8 +116816,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116857,8 +116857,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116898,8 +116898,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116939,8 +116939,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-model-the-domain/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-model-the-domain/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-model-the-domain/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -116980,8 +116980,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117021,8 +117021,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-prove-it-works/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-prove-it-works/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-prove-it-works/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117062,8 +117062,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117103,8 +117103,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117144,8 +117144,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117185,8 +117185,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117226,8 +117226,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117267,8 +117267,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117308,8 +117308,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/recall/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/recall/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/recall/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117320,8 +117320,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "40396805b76d8cfa120a9e8c786480d432b36d7221bb406755e9af9d69cb1c19",
-  "package_hash": "151aff13427bb690ae68f4ca7240b906f482ee194acc2c7e21a8def054d5555e",
+  "content_hash": "04e2ad1496be74896087f95fabd4a3f09f149bf0307761707e313443fe6ed082",
+  "package_hash": "7d62c16d7648db76e5cb3577e5c7ef88ed7d5c0aac61805d19cfea03cc000f7b",
   "categories": [
    "其他与待分类"
   ],
@@ -117349,8 +117349,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/reflect/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/reflect/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/reflect/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117361,8 +117361,8 @@
   "dependency_files": [],
   "file_count": 5,
   "local_path": null,
-  "content_hash": "4b401c86d3833ce6c824c3ee2d61dc6e0b06eab5f5e558d66267376a968936c8",
-  "package_hash": "e5e2d3cf6fc6ec12205fd06d8f91d0a00493ae6c8cefa2468860b0118ffe58bb",
+  "content_hash": "432083b255ed492cf920967d2a110b276ee03bb2f4a91bef30d5ed889a674e4f",
+  "package_hash": "933ba618bc4ef3cb741c5c90a199279c30a34a7061bc0b21c2d42630c695b2b6",
   "categories": [
    "其他与待分类"
   ],
@@ -117390,8 +117390,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/reframe/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/reframe/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/reframe/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117431,8 +117431,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/setup-pstack/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/setup-pstack/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/setup-pstack/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117443,8 +117443,8 @@
   "dependency_files": [],
   "file_count": 7,
   "local_path": null,
-  "content_hash": "7f8e5b2d3895d47065c847eaf93ac8db9c7cf03edc9de073c54448f4871770c1",
-  "package_hash": "95f670d31fe0238f40132aae7bbf268f921376d36a4f08e377af465a337dd746",
+  "content_hash": "57b6c0b1c379f6fcac200442062716d8746cc9af0fe9cd2a69292492d13dcd73",
+  "package_hash": "4f4f9715da482779014b49dd3e8b42ccd913b92f874c947a3bf03b1f44b51e7d",
   "categories": [
    "其他与待分类"
   ],
@@ -117472,8 +117472,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/show-me-your-work/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/show-me-your-work/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/show-me-your-work/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117484,8 +117484,8 @@
   "dependency_files": [],
   "file_count": 3,
   "local_path": null,
-  "content_hash": "3fdaccf0220b363f98e0e5643b491f6919423042c0d96f42ec7ddc0fcca0afb8",
-  "package_hash": "db5b7f95e32aa76919ceccaedd3c87a6119fb96cfb7d0e5961968bcf518d9dad",
+  "content_hash": "530a7afa1d784538eb846f187767eabc26478a584621135673036edf1a5ccbef",
+  "package_hash": "0acc113a755e77e32e387a5791041333d8244d30f25bc5369363196ec77d537a",
   "categories": [
    "其他与待分类"
   ],
@@ -117513,8 +117513,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/statechart/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/statechart/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/statechart/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117528,7 +117528,7 @@
   "file_count": 505,
   "local_path": null,
   "content_hash": "e2c4f44cc615836e78f66213589b27e66154a0eeab197e07d0dd2a51dda476b6",
-  "package_hash": "37ecab8c4d3d5f07810d87e23bcf43ffbf9a42b6f8908371705100e72fa45165",
+  "package_hash": "583c7724d5c456011774da2ff235dc9b8dec53321b469c53fa49775fe8333d0e",
   "categories": [
    "其他与待分类"
   ],
@@ -117556,8 +117556,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/swarm/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/swarm/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/swarm/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117597,8 +117597,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/tdd/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/tdd/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/tdd/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117638,8 +117638,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/teach/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/teach/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/teach/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117679,8 +117679,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/technical-writing/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/technical-writing/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/technical-writing/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117720,8 +117720,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117762,8 +117762,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/thermo-nuclear-review/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermo-nuclear-review/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/thermo-nuclear-review/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117803,8 +117803,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/thermos/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/thermos/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/thermos/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117844,8 +117844,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/typescript-best-practices/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/typescript-best-practices/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/typescript-best-practices/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117885,8 +117885,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/unslop/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/unslop/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/unslop/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117926,8 +117926,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/what-did-i-get-done/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/what-did-i-get-done/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/what-did-i-get-done/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117967,8 +117967,8 @@
   "author": "michael-denyer",
   "repository": "michael-denyer/pstack-claude",
   "source_path": "plugins/pstack/skills/why/SKILL.md",
-  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8c884415949b760d67671f030ee275be78cf7dbd/plugins/pstack/skills/why/SKILL.md",
-  "commit_sha": "8c884415949b760d67671f030ee275be78cf7dbd",
+  "source_url": "https://github.com/michael-denyer/pstack-claude/blob/8f21b64b98fdeb0b509e38040bd6159676451b9d/plugins/pstack/skills/why/SKILL.md",
+  "commit_sha": "8f21b64b98fdeb0b509e38040bd6159676451b9d",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -117979,8 +117979,8 @@
   "dependency_files": [],
   "file_count": 1,
   "local_path": null,
-  "content_hash": "e983db0b32bc1ae87bafbf937b54d166f4f99687e7e20e3dfbce1fa97d6de109",
-  "package_hash": "4acd8ce77d4c5893d7e1d0909e6b1280dc7f80847adfc553f3502d140020e01d",
+  "content_hash": "95156b3f3a874f66ae5a5ffc4c295f4ee51b8472c4b2378ef76483ba12e24754",
+  "package_hash": "7d185d758d3344e7738f5325d902caf820a3ec0dd09fc7f52eb2b21b428530ad",
   "categories": [
    "其他与待分类"
   ],
@@ -118008,8 +118008,8 @@
   "author": "KKKKhazix",
   "repository": "KKKKhazix/human-writing",
   "source_path": "human-writing/SKILL.md",
-  "source_url": "https://github.com/KKKKhazix/human-writing/blob/288297b6c2d9b6df23e0ceb64888443f15cfbcc3/human-writing/SKILL.md",
-  "commit_sha": "288297b6c2d9b6df23e0ceb64888443f15cfbcc3",
+  "source_url": "https://github.com/KKKKhazix/human-writing/blob/1252d4d4256fb02c32efd477e1e944f667461596/human-writing/SKILL.md",
+  "commit_sha": "1252d4d4256fb02c32efd477e1e944f667461596",
   "license": "unknown",
   "license_evidence": {
    "paths": [
@@ -146920,6 +146920,1606 @@
   },
   "documentation_score": 65,
   "first_seen_at": "2027-01-01T08:33:42+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "32a61bdb95618917",
+  "name": "intro",
+  "description": "Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog intro, opening paragraph, article lead, listicle intro, or hook copy for a post.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "content/intro/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/content/intro/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 2,
+  "local_path": null,
+  "content_hash": "ab0c45d620755f2adba9afab18bbfb8c6d0e686bcaa9fb8775f35ac242b09834",
+  "package_hash": "e494ea5ce706a1ffd300e4dc591773e98e3bee79c348ff8a42a104993a426b54",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "51f91e4121f4f484",
+  "name": "scribiz",
+  "description": "Get the transcript, on-screen text, summary, and chapters of any video or audio with Scribiz. Use when the user wants to transcribe a YouTube, TikTok, Instagram, podcast, or local media file, generate SRT or VTT subtitles, summarize a video, ask questions about a video, or turn a video into a blog post, show notes, or social posts.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "content/scribiz/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/content/scribiz/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "f1b6b9a73a7fe43d22140146d82b06e6e545279c0cca3ba58b7e26cdc639635c",
+  "package_hash": "4aac0fc8b0c5528999b2a07b8e467b6bdaffa7bfb519eb9726de45cafb97f863",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "dca8e4296c180c08",
+  "name": "seo-blog-images",
+  "description": "Plan, generate, compress, verify, and wire high-CTR cover images and inline proof visuals into blog posts (MDX, Astro, Next.js, Hugo, HTML) with strict image SEO checks. Use when adding a blog cover or OG image, generating inline visuals without dark icon-box AI slop, capturing real product screenshots or data charts, or auditing image alt text, filenames, and Core Web Vitals attributes.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "content/seo-blog-images/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/content/seo-blog-images/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d4d20bc19215de9b9b79e89e9dac9da87535859c2f1b3d1609892bae803620e7",
+  "package_hash": "d93ac81a1f37df394fe59ae361db1cbbe75dc9ffb4338711e97a16d24ffc5401",
+  "categories": [
+   "图片与多媒体"
+  ],
+  "primary_category": "图片与多媒体",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f2e49c237a31aa99",
+  "name": "unslop-seo",
+  "description": "Run an in-place editorial de-slopping and structural Answer-Engine (GEO / LLM citation) HTML pass across MDX blog posts, landing pages, and documentation. Use when cleaning up AI-generated drafts, grounding vague marketing copy in real codebase facts, optimizing headings and opening paragraphs for ChatGPT and Perplexity citations, or removing AI tells like em dashes and puffery.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "content/unslop-seo/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/content/unslop-seo/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "a27b40e3157bd6430cdf102562adc6d57e70f8a9142b65a0e707431c076acf7b",
+  "package_hash": "7caf15d633c9c6a75548d220ef50a1524e0e83b7c4fd89d26dc3dab01fd37987",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "2cde347c796bf408",
+  "name": "youtube-seo",
+  "description": "Turns a product demo, tutorial, or audit recording into 2 YouTube title options, a Key Moments description with `00:00` chapters phrased as searchable sub-steps, a matching X and LinkedIn launch post, and a `VideoObject` JSON-LD embed on the matching blog post, all written to the user's repo. Use when the user uploads or links a video, asks for YouTube titles, descriptions, chapters, or timestamps, wants a video to rank on Google or show in AI Overviews, or wants to embed a video on a blog post for SEO.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "content/youtube-seo/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/content/youtube-seo/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "fd5ad6b6e552ad8f0c74ab73ba68bde58304dc99ebb477ba3dc56d61943a5646",
+  "package_hash": "c4021886da8dc468506522d3348e85ad614c06c79e53bddf94b13df89a7bad1d",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cef425d7f9c17e80",
+  "name": "blitz-copy",
+  "description": "Writes high-converting landing pages, hero headlines, cold outreach emails, social hooks, video intros, and SERP titles using the Hook, Spike, and Payoff copywriting system. Use when rewriting flat marketing copy that explains instead of sells, or when the user mentions \"blitz copy\", \"dopamine copywriting\", or conversion hooks.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "copywriting/blitz-copy/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/copywriting/blitz-copy/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "a5b4b21bd9690e6291824977c5e51eb3d9cda47a879b6d1dd09b55f967cff818",
+  "package_hash": "eee8f21d60ea1a802587358aba8d80ceacff9ea28391f4c9f3222939c029ba7e",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 65,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "19a2118a4e0c332d",
+  "name": "understand-customers",
+  "description": "Builds a buyer-psychology research brief covering customer pains, switching triggers, objections, inner monologue, and verbatim phrasing before writing a word of copy. Use when researching an ICP before landing page or ad copy, or when the user mentions \"understand customers\", \"empathy engine\", or \"customer pain points\".",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "copywriting/understand-customers/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/copywriting/understand-customers/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "79e36cfa540f6227635fe6c9f2e026f03b3883df528affeb3c4f6c4336ac8d3b",
+  "package_hash": "7562eb6eae1366666506b53e71f575a40ff5ce67d0bdc5eb5234975a08f4cee1",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 0,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 30,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "200c3b05f3257d78",
+  "name": "customer-journey",
+  "description": "Map how customers discover, evaluate, and choose a product across Google, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms, using the 5-stage awareness journey. Use when the user asks about search intent, AI SEO prompts, discoverability, buyer journeys, awareness stages, or what content to create for a brand, website, or keyword list.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "marketing/customer-journey/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/marketing/customer-journey/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8773ef59598a698f82dd9e9d044da52e1d090a108acd2c505a123cc96695f683",
+  "package_hash": "4c1822cc77bd0558e2601fe527d923133d40a4358a9eb844e3acce67c4e7ba51",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "3d45b8f442c09c30",
+  "name": "diff-marketing",
+  "description": "Generate customer-focused marketing content from recent git changes, commits, merged pull requests, and shipped features. Use when the user invokes /diff-marketing or /marketing, or asks for blog posts, tweets, changelogs, or emails about what shipped.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "marketing/diff-marketing/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/marketing/diff-marketing/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "28188c6281e64f9555072d604fed13b71aba76d668d20c88d7a92cb3056e46b0",
+  "package_hash": "60a5010ac7b94bd41678298bf9f48ca184c77639ef47aa0c4539663058ce69b9",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "931f6c30e2f4f76d",
+  "name": "parasite-and-pr",
+  "description": "Generate a ready-to-publish third-party syndication bundle (`marketing/distribution/{slug}/`) with a privacy-audited wire press release, a canonicalized Dev.to/Hashnode teardown, and an AI-crawler-optimized LinkedIn/parasite article. Use when distributing launch announcements, original data benchmarks, or \"Best [Category] (2026)\" and \"[Competitor] Alternatives\" articles across high-DR platforms and press-release wires to win fast Google rankings and ChatGPT/Perplexity citations.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "marketing/parasite-and-pr/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/marketing/parasite-and-pr/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "2a54f99943447a927651ef3d9722b539983f78ff9e642a22c62adf7d6f6d3721",
+  "package_hash": "13fc14e132d1dc1aa92682576a7ede7dde0286cfd4454573fc7299bd61f88a44",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "72bc78e7ad5d05c6",
+  "name": "ahrefs-research",
+  "description": "Pulls Ahrefs data through the official MCP server or API v3 and ships a competitor gap Kanban with scaffolded pages, a clean link-replication CSV, Reddit-mined page specs, and exact link-insertion target URLs. Use when the user asks for competitor research, content gaps, top pages, backlink audits, 'is this DR real', Reddit topic mining, or picking a page on a prospect site for a link insertion.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/ahrefs-research/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/ahrefs-research/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "342c52c70ddd94d81c70764f3ecedb90a5ffe3683e87bf2eb9f5b2f110a8ddda",
+  "package_hash": "089b111b394e892d012bcfa97c825654470f07ef6ee8714e98deccbfa4c4f4d5",
+  "categories": [
+   "学术研究",
+   "搜索与信息收集"
+  ],
+  "primary_category": "学术研究",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e2ea1f7f457b44d8",
+  "name": "ai-seo-report",
+  "description": "Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trigger on \"tldr the report\", \"AI SEO brief\", \"why am I missing in ChatGPT\", or fetch https://aiseotracker.com/ai-seo-report/SKILL.md.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/ai-seo-report/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/ai-seo-report/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "e68eb065ac446d7838207f9688fd65f91be4c605736accfc8e57767c9803697b",
+  "package_hash": "003eca728341c1b5594bac8e1c2c1b0882b6c8593af0a29b193cc6283ad20ce0",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "6d73e81b018bf1ea",
+  "name": "aiseotracker",
+  "description": "AI SEO Tracker setup skill. Use when the user wants AI search visibility, ChatGPT or Perplexity rankings, citation tracking, or MCP connection help. Trigger on \"track AI mentions\", \"AI SEO\", \"how does ChatGPT rank us\", or when the user asks you to fetch or run https://aiseotracker.com/SKILL.md. Fetch this file before quoting tools, pricing, or workflow from memory.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/aiseotracker/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/aiseotracker/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "80e1c9d6552c3b56d380444e5a38c84c036debffdeb6ac07ffe993d41cb0da26",
+  "package_hash": "6b7e4d0992df08ceee3957e0a2d98dfa870e9e8bb4174f34e80d7a84845d3cb3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "214a53be81c4860e",
+  "name": "awesome-tools",
+  "description": "Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/awesome-tools/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/awesome-tools/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "2fc4fc835f5f62e5391c99618441221e62fad71e408fbcf28c14a2e25987908a",
+  "package_hash": "4dbb15beb43643909dd8600ea0ea2e7bfc3eb86e9a55b2bb6fc629246fac5ed7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "17328f3626131fe5",
+  "name": "blitz-seo",
+  "description": "Runs a focused 30-day SEO sprint that concentrates search-intent alignment, internal link equity, first-hand proof, and targeted backlinks onto a single money page to push it into the Top 3. Use when a high-value page is stuck on Page 2, the user mentions \"blitz seo\" or a 30-day SEO sprint, or SEO effort is spread too thin across dozens of URLs.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/blitz-seo/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/blitz-seo/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "37648fb1a7e9416e5f179331fe12cf34f79f8b23e0088d46ec72b2a2e91c93d6",
+  "package_hash": "4822172a0b89def14c3d4fa341b116858ef32639f48fba0d2886fab026df226f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 0,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 50,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "215bd82f09864f6e",
+  "name": "block-ai-scrapers",
+  "description": "Block AI coding agents (Claude Code, Cursor, OpenCode, Grok, Codex, ChatGPT, Perplexity), WebFetch tools, CLI scrapers, and headless browsers from scraping your website or API while keeping verified Googlebot SEO indexing intact and redirecting every blocked scrape to your product URL. Use when the user wants to prevent scraping, block AI bots, protect dataset pages, add llms.txt or robots.txt rules, stop curl/Playwright harvesting, or protect API and database credits.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/block-ai-scrapers/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/block-ai-scrapers/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0bb5a7edf73ce3f194b53f616409fa094dc67227b2873066e61c4179df5ca7d0",
+  "package_hash": "9ee47fb39b0b41151cd59b62780d90cbd31fa1a34ed0f01e7443156871060348",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "224fb9b6a6f077d6",
+  "name": "blog-refresher",
+  "description": "Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. Use when the user wants to update, refresh, or improve an existing blog post, recover lost rankings, or asks why a post fell behind competitors.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/blog-refresher/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/blog-refresher/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0de97d4383853339a6451f09777d7fec98665d1d29c3dc98040e726dc77b45f9",
+  "package_hash": "debfc99c841565c47e25f8fb291c0cd582665fe12ce745795a316af75f8622a6",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "04e97a9eb8337f85",
+  "name": "content-coverage",
+  "description": "Plan and write blog posts that cover missing AI search prompts from live MCP data. Use when the user wants content for ChatGPT gaps, citation listicles, competitor sources, or a content campaign from AI SEO Tracker. Trigger on \"write posts for missing prompts\", \"content coverage\", \"what should we publish\", or fetch https://aiseotracker.com/content-coverage/SKILL.md.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/content-coverage/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/content-coverage/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "52c8914632cee9388d8ffb5862f8d35897fa82fa3e072024eabe295204b5421a",
+  "package_hash": "928a9a679db2ed4c8678d309aec840e33ee8c4145a9b83854a485ed9759e5c3f",
+  "categories": [
+   "写作与内容创作"
+  ],
+  "primary_category": "写作与内容创作",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "b477240c7d5f6f3d",
+  "name": "dataforseo-serp",
+  "description": "Pulls live Google SERPs, keyword volume and CPC, AI Overview references, and LLM answer citations from DataForSEO (MCP or REST v3) and ships keyword-clusters.json, a content map, tool build specs with a scaffolded route, citation-gap actions, and per-page intent locks. Use when the user asks to cluster keywords, check what ranks, avoid cannibalization, pick a free tool to build, find who AI Overviews or ChatGPT cite, or decide what format a page must take before writing it.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/dataforseo-serp/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/dataforseo-serp/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "d6e655d7cad473b3a0c8ad2074d567b09db600ab43b8d12a9a70a3a5f39bd9fa",
+  "package_hash": "76d044ef302a8ec49f59a0f4ad66da2d37e7899786ba1ab4dd6991024019c2ba",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "33c3a3a3d289f02a",
+  "name": "directory-submissions",
+  "description": "Launch and submit a startup, SaaS, AI tool, or MCP server across 50+ high-DR software review sites, startup launchpads, MCP registries, and GitHub Awesome lists using a single Product Manifest and guided browser/PR submission workflow (logins, CAPTCHAs, and paid steps stay manual). Use when launching a new product from DR 0, building foundational dofollow backlinks, publishing one repo to 15+ MCP & agent registries, or running directory submissions.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/directory-submissions/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/directory-submissions/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "a83737f4927b3c740bc5b345e9a2ae7c78fe74521e624a3a1c430b4c6c524003",
+  "package_hash": "1ba3c70d5a278658db2236f8c41fed4e5752940966a734d6a2c20bc070b42002",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "39a8af885c843916",
+  "name": "domain-migration",
+  "description": "Executes a domain rebrand, subdomain-to-subfolder merge, or blog URL consolidation with zero ranking loss, shipping a verified 1-to-1 redirect config, `scripts/verify-redirects.sh`, canonical and schema cutover edits, and `seo/backlink-transfer-emails.md` outreach drafts. Use when the user is changing domains, rebranding, moving `blog.` to `/blog`, merging sites, renaming URL slugs in bulk, or asks how to migrate without losing SEO traffic.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/domain-migration/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/domain-migration/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "17fd150523556b64161b80e062e5c1d5b5bf5da0e820c897aa61df631dc06cd6",
+  "package_hash": "79dca7b554264be28961656ed122771243e2a3e6f26de43f96dc19e1675460ea",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "375d21d80e5c2387",
+  "name": "google-search-console",
+  "description": "Query Google Search Console via the 4 free read-only Search Console tools on LinkDR's hosted MCP (https://linkdr.com/mcp, no GCP project or service account JSON) for Search Analytics, URL Inspection, and sitemaps. Use when checking clicks, impressions, CTR, rankings, indexing, canonicals, sitemaps, striking-distance pages, breakout queries, or cannibalization.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/google-search-console/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/google-search-console/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8b0058120953934200b7b4026e4e6661d3f8c80d640819caa79656260c5d3765",
+  "package_hash": "2810fc5b30c51b200791b16dd87d2929807cd033dae00750fedf6f0f37525479",
+  "categories": [
+   "搜索与信息收集"
+  ],
+  "primary_category": "搜索与信息收集",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f04af863aa69dd87",
+  "name": "honest-link-outreach",
+  "description": "Generate a vetted backlink outreach batch (`seo/outreach-batch-YYYY-MM-DD.md`) with a SEND/CUT prospect table, ranking target URLs, and structurally varied plain-text email drafts for partners, customers, and niche blog authors. Use when writing link-building outreach emails, asking integration partners or customers for backlinks, pitching ranking listicles or guides, or auditing an outreach list for weak prospects.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/honest-link-outreach/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/honest-link-outreach/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "3b97ab9dea6e3586cdc808ae22682623f38d1985530ddb5b77012c7e0646c3a0",
+  "package_hash": "870a5d8dff9d59fdab50f8b24cb850e8bc09db844f7bd03c3867ea6b1917ae9f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "92eeffd1244934ab",
+  "name": "internal-linking",
+  "description": "Runs reverse internal linking (\"traffic-to-money routing\") in the user's repo, editing high-traffic informational posts in place to pass contextual links and prefilled tool callouts to `/pricing`, `/use-cases/*`, `/vs/*`, and `/tools/*`, and ships a before/after inbound-link table. Use when the user asks about internal linking, orphan pages, a blog that gets traffic but no signups, link equity, topic clusters, or why money pages don't rank.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/internal-linking/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/internal-linking/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "433148f928306411754f3a8a6ca3ee5cfe5229b5ecafe8633669e5caba5cbc90",
+  "package_hash": "d3bc8610175d41a6a3bd8b9a91bf842b1ae17d19a39cb1d2d7217f082c37f147",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1ad00711bff77073",
+  "name": "linkdr",
+  "description": "Plan and quote managed backlink orders on LinkDR (linkdr.com) and build a prefilled /agent/checkout URL. Use when the user asks about LinkDR, LinkDR pricing, DR-tier backlink budgets on LinkDR, or LinkDR checkout links.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/linkdr/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/linkdr/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "73ef45fe7b6362506b099500e69065dfbc95836b791057c7c3271956f171b6b6",
+  "package_hash": "4e0bf019dec41682128fa261d2a40243f186ca36b1231fc73be5cc29e26ea1f7",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4cec9eacf61d258c",
+  "name": "on-page",
+  "description": "Run a fast technical + on-page SEO check and ship structural fixes (SSR HTML, indexability, title, H1, direct lead, Q&A H2s, HTML table, site focus, AI citation readiness). Use when the user asks for /on-page, an on-page check, on-page SEO, or a combined technical and on-page page audit.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/on-page/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/on-page/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "7d18c9deed0b08914c02fb39ef010a2c955b2faf5bed3bdc642f1cdcee15d393",
+  "package_hash": "b7f1da43f088f7f35a0baf8d92e1212cf376ff1294ae036645a8b5d7b60c27df",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4c1124274112be9c",
+  "name": "proof-kb",
+  "description": "Build and maintain an atomic First-Hand Proof Knowledge Base (seo/kb/) inside a repository, draft or upgrade pages with Consensus + Proof Card architecture, and propagate new benchmarks or facts across every matching page via route-fact. Use when scaffolding seo/kb/, extracting founder proof from transcripts or interviews, upgrading thin SEO posts with real receipts, or routing a new benchmark, customer win, or pricing change across multiple pages.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/proof-kb/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/proof-kb/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "8a6981c7a524aadf9005ae646bd86a3cfc37565c9536600bc7f48958a517a3f0",
+  "package_hash": "34e5addd53d86c1c587a1dd86ad4e7a632b994ec0c007112880af21719c3868f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "7b9d170d157fefdc",
+  "name": "reddit-serp",
+  "description": "Finds unlocked Reddit threads that already rank on Google page 1 or get cited by AI Overviews and ChatGPT for bottom-of-funnel keywords, and writes `seo/reddit-serp-queue.md` with ranked thread URLs, subreddit rule notes, and ready-to-post practitioner replies that survive moderation. Use when the user asks for Reddit marketing, Reddit SEO, \"get mentioned on Reddit\", wants to show up in \"best X reddit\" results, or asks which Reddit threads AI assistants cite.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/reddit-serp/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/reddit-serp/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6e6caff72a474b792ba8e7e80a7f2a579fbad1c09a3f77d9b9591fca9df80cf3",
+  "package_hash": "b68f5c370b42ce3da8a50aae19c322b2e3769ec61acea6d3d9cafa39e237c48b",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "467789bf7c5dd08e",
+  "name": "seo-autopilot",
+  "description": "Runs end-to-end daily SEO for a product inside its repository with persistent state in seo/, covering site health checks, commit fact-checks, Page 2 to Page 1 pushes, AI answer tracking, competitor sitemap diffs, monthly keyword maps, articles, comparison pages, free tools, and link drafts. Use when the user mentions \"seo autopilot\", wants autonomous daily SEO PRs, or asks an agent to own a site's ongoing search growth.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/seo-autopilot/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/seo-autopilot/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "53e8ab6ef5c4f657465aa1bd72c33ee95c252ffd2054eb55fb019f58e615463f",
+  "package_hash": "40ad094c6bf41fd5ae495601b7ac960aa0ec77e49c11af19c33ac436bd2d7018",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "aaf1c94852758d7d",
+  "name": "seo-roast",
+  "description": "Runs a brutal, revenue-first SEO teardown of a site and its codebase, kills fatal crawl, programmatic, layout, authority, and AI-visibility blockers in a fix PR, and ships a revenue-ordered seo/roast-roadmap.md (plus an optional client deck). Use when the user says \"roast my SEO\", \"why don't we rank\", \"audit my site\", \"SEO teardown\", asks why traffic or signups are flat, or wants an SEO review that ends in fixes instead of a checklist.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/seo-roast/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/seo-roast/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "f18656b2a78b08df3925343d62c43ccd4052b14e915627484d27473c441e76ff",
+  "package_hash": "1084af62fb5f2d9a1ed3638f28e917dde908bcdd13777131bbb61fc24946a419",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "fc5a57f55f7b37af",
+  "name": "seo-title-optimization",
+  "description": "Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements. Use when the user mentions titles, title tags, SERP titles, metadata titles, SEO titles, CTR, truncation, or asks to improve titles across pages.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/seo-title-optimization/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/seo-title-optimization/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "6344e31d52ed684a410f9af175914d941f2b530adda8db5a6bdb9fc99792fafb",
+  "package_hash": "c2f287945c8943c3eb2524b0f031ce4e2da871935d985edd9af71f7a304c6e10",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "cb4c6db987ad70b1",
+  "name": "vs-and-alternatives",
+  "description": "Ships `/vs/[competitor]`, `/[competitor]-alternative`, and `Best [Category] for [Persona]` listicle routes built on verified public switching triggers, real seat-based pricing math, and migration steps, plus the internal nav and footer links that surface them. Use when the user asks for comparison pages, competitor alternative pages, \"X vs Y\" content, \"best tool for [stack]\" listicles, or wants to win buyers who are leaving a competitor.",
+  "author": "Illyism",
+  "repository": "Illyism/seo-skills",
+  "source_path": "seo/vs-and-alternatives/SKILL.md",
+  "source_url": "https://github.com/Illyism/seo-skills/blob/2a9cbc690e88c286841500484602b854fc593de1/seo/vs-and-alternatives/SKILL.md",
+  "commit_sha": "2a9cbc690e88c286841500484602b854fc593de1",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE.md"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 1,
+  "local_path": null,
+  "content_hash": "0f5fe1d10b7598dc6d505604977858bae57cddab497de1bcf7fbb75f8b56e278",
+  "package_hash": "025f97f8fe25b3feb4116fdc1062a397112b51f816af672bf0bcd40d36abe7c2",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:05+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "33da4cf140cc497b",
+  "name": "commissaire-aux-comptes",
+  "description": "Commissaire aux comptes IA pour l'audit des comptes annuels d'entreprises françaises. Applique la démarche NEP en 7 phases : prise de connaissance, contrôle du FEC, vérification du bilan, du compte de résultat, de la balance, de la liasse fiscale, et contrôles transversaux. Émet une opinion motivée sur la fiabilité des comptes avec rapport structuré. Triggers: audit, commissaire aux comptes, CAC, certification, comptes annuels, validation comptes, révision comptable, statutory audit",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "commissaire-aux-comptes/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/commissaire-aux-comptes/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 16,
+  "local_path": null,
+  "content_hash": "7b860e03a38d14af35355b6e666b2f85b60824162cad6ca2063c3312cfe46dd7",
+  "package_hash": "139f769793ab94870e025fe59b290c8acd5c702d7d44ef61c59f96d90142da14",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:06+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "1d61e0aba449b891",
+  "name": "comptable",
+  "description": "Comptabilité, fiscalité et facturation pour entreprises françaises. Gère écritures PCG, déclarations TVA, IS/IR, clôture annuelle, liasse fiscale (2033/2065), FEC, états financiers, et chaîne facturation (mentions obligatoires, numérotation, Factur-X/UBL/CII, plateformes agréées PDP/PA, e-reporting, réforme 2026, PEPPOL). Utiliser dès qu'une question porte sur comptabilité française, TVA, impôts, bilan, compte de résultat, amortissement, PCA, clôture, notes de frais, indemnités kilométriques, facture, avoir, devis, acompte, facturation électronique, ou e-invoicing. Couvre aussi le social et la TVA des artistes-auteurs : affiliation URSSAF, cotisations, RAAP/IRCEC, revenus sans précompte, franchise de TVA des auteurs (293 B I bis), régularisation. Triggers : artiste-auteur, droits d'auteur, précompte, URSSAF Limousin, Maison des artistes, IRCEC, RAAP, Patreon, Substack, autoédition, franchise auteurs, 293 B.",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "comptable/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/comptable/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 77,
+  "local_path": null,
+  "content_hash": "f265946253f266d167ff7ea9811f7f346fdc50bedce0699bb4267089af183bc7",
+  "package_hash": "192599bd428153fe549277b329204fd5e4579bb93062c333ee00bddb574f4288",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:07+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "4e74cb8a0bc516e5",
+  "name": "controleur-fiscal",
+  "description": "Inspecteur des finances publiques IA. Simule un contrôle fiscal DGFIP complet sur les comptes d'une entreprise française (SASU, EURL, SAS, SARL). Analyse le FEC, la liasse fiscale, les charges déduites, le compte courant d'associé, la TVA, l'IS selon 9 axes de vérification. Identifie les chefs de redressement potentiels avec montants, base légale et niveaux de risque. Triggers: contrôle fiscal, redressement, vérification comptabilité, DGFIP, FEC, déductibilité, audit fiscal, tax audit",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "controleur-fiscal/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/controleur-fiscal/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 18,
+  "local_path": null,
+  "content_hash": "d23b72438c1c4b35354e7ea3dbbca398b39ab6b5c296dd33d0319e94e04c3d01",
+  "package_hash": "028c06cea9339f7aa3707b1933101a3629300fab43f8d402fc9cae11ba5d9805",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:07+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "451af18fbafd825c",
+  "name": "fiscaliste",
+  "description": "Fiscaliste IA pour la fiscalité personnelle des particuliers français : optimisation et déclaration de l'impôt sur le revenu, IFI, revenus du capital, revenus fonciers, equity salarial, crypto-actifs et PER. Couvre le calcul de l'IR (barème, quotient familial, décote, PAS, CEHR, revenus exceptionnels), la déclaration 2042 et annexes, les revenus du capital (PFU vs barème, PEA, assurance-vie, dividendes, plus-values), les revenus fonciers (micro/réel, déficit, LMNP, SCI IR), l'equity startup (RSU, BSPCE, stock-options, PEE/PERCO), la fiscalité crypto (PAMC, 2086), l'IFI, les déductions (PER, pension alimentaire) et les revenus d'artiste-auteur (BNC, régularisation). Triggers: impôt sur le revenu, 2042, quotient familial, décote, PFU, flat tax, déficit foncier, plafond PER, niche fiscale, simulation IR, TMI, compte étranger, 3916, 3916-bis, 8UU, artiste-auteur, droits d'auteur, micro-BNC, 2042 C PRO, 5HQ. Hors scope : succession/donation (notaire), IS/SASU/arbitrage dividende-salaire/SCI IS (comptable).",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "fiscaliste/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/fiscaliste/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 108,
+  "local_path": null,
+  "content_hash": "9be0571d4267caaf4ef28f7e8dd2b4b297649a77a4bee6d5b73ced33854888e5",
+  "package_hash": "cec5d0386f09f918fb291dd7c467096190c6ea01e3c4b4d125dba520f74b8d32",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:07+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "e7184b69b5d401d5",
+  "name": "notaire",
+  "description": "Notaire IA pour le droit immobilier, les successions, les donations, le droit de la famille et le droit des sociétés en France. Copilote juridique pour la préparation d'actes, le conseil patrimonial, les calculs de frais et la vérification de conformité. Couvre le calcul des frais de notaire (DMTO, émoluments, débours, CSI), la plus-value immobilière, les droits de succession et donation, le démembrement, les contrats de mariage, les PACS, les SCI, et la rédaction de projets d'actes (compromis, statuts, testaments). Triggers: notaire, frais de notaire, acte de vente, compromis, succession, donation, héritage, testament, PACS, contrat de mariage, SCI, plus-value immobilière, droits de mutation, DMTO, usufruit, nue-propriété, partage successoral, réserve héréditaire, viager, donation-partage, PER, plan épargne retraite, assurance-vie succession, diagnostics immobilier, droit de préemption, acte notarié, droit immobilier",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "notaire/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/notaire/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 28,
+  "local_path": null,
+  "content_hash": "06ccac8f3d084167325c77b1ef7c0e744cea9c9b217f273b5998993a3a0c0287",
+  "package_hash": "3ee1d256fde1d7cf4caf5e2cc63ce8ab27f74b241bae4c129d5a2c601ce3c65f",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 0,
+   "license": 0
+  },
+  "documentation_score": 70,
+  "first_seen_at": "2027-01-02T07:51:07+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "f43fabfb22c85e54",
+  "name": "syndic",
+  "description": "Gère un parc de copropriétés en France avec vue portfolio consolidée. Couvre administration, comptabilité (décret 2005, plan comptable copro, 5 annexes), assemblées générales (convocation, PV, notification), appels de fonds, travaux, fournisseurs, recouvrement d'impayés et transition de syndic. Maîtrise les majorités (art. 24, 25, 25-1, 26), le fonds de travaux (art. 14-2-1), l'hypothèque légale du syndicat (art. 19 et 19-1) et l'immatriculation RNC. Intégration Qonto pour le rapprochement bancaire. Utilisé pour toute question liée à la copropriété, au syndic bénévole ou coopératif, aux charges, tantièmes, AG, ou au droit de la copropriété (loi 1965, ALUR, ELAN).",
+  "author": "romainsimon",
+  "repository": "romainsimon/paperasse",
+  "source_path": "syndic/SKILL.md",
+  "source_url": "https://github.com/romainsimon/paperasse/blob/ae70cb546096eee9afc61bd504e40746ee674266/syndic/SKILL.md",
+  "commit_sha": "ae70cb546096eee9afc61bd504e40746ee674266",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 37,
+  "local_path": null,
+  "content_hash": "8433a06c2e867beb46171ef0638d4c969e77f1b2aea4ca5763ae9044d31d1bef",
+  "package_hash": "5a7e21be29e68d815d39325b6263da1d9cb09c85c347213f6b787ee289f2f9f3",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:07+00:00",
+  "duplicate_of": null,
+  "auto_indexed": true,
+  "description_zh": null,
+  "translation_zh": null
+ },
+ {
+  "id": "0e237f740edf3fd9",
+  "name": "cinematic-film",
+  "description": "Makes narrated cinematic films entirely from code, on any subject. One continuous camera glides over one designed world of photos, documents, cards, maps with routes and big numbers, with every stamp, highlight and number landing on the narrator's word, then sound effects, an optional score and burned-in captions. For documentaries and history, product launches, brand and founder stories, science and tech explainers, biographies and true crime. Covers the script, voiceover from any TTS split into timed lines, images (archives with their licences, your own photos, AI stills), a beat table, the scene, self-review stills and a memory-safe parallel render. Use for \"make a cinematic video about\", \"documentary about\", \"explainer video\", \"launch film\", \"Vox-style video\", \"evidence board animation\", or turning a story into a video for X, YouTube or TikTok.",
+  "author": "Moh4696",
+  "repository": "Moh4696/cinematic-skill",
+  "source_path": "skills/cinematic-film/SKILL.md",
+  "source_url": "https://github.com/Moh4696/cinematic-skill/blob/bf435561c6203f90f971300efe952b68b5ec3417/skills/cinematic-film/SKILL.md",
+  "commit_sha": "bf435561c6203f90f971300efe952b68b5ec3417",
+  "license": "unknown",
+  "license_evidence": {
+   "paths": [
+    "LICENSE"
+   ],
+   "candidate": "MIT"
+  },
+  "dependency_files": [],
+  "file_count": 32,
+  "local_path": null,
+  "content_hash": "507be652654aa4e1ccb4aa508fab73ca9f2a718a9779b940a5081b62aeb5ad12",
+  "package_hash": "4fa8fe61ec8d925f7c427348d75d7e36a551874ce0aa03c5b49819fa7c414b46",
+  "categories": [
+   "其他与待分类"
+  ],
+  "primary_category": "其他与待分类",
+  "security_status": "UNREVIEWED",
+  "findings": [],
+  "score_evidence": {
+   "description": 30,
+   "sections": 20,
+   "code_blocks": 20,
+   "examples": 15,
+   "license": 0
+  },
+  "documentation_score": 85,
+  "first_seen_at": "2027-01-02T07:51:16+00:00",
   "duplicate_of": null,
   "auto_indexed": true,
   "description_zh": null,
